@@ -1,40 +1,58 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Jutland</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Jutland</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="../modern/battle-player/player.css" rel="stylesheet">
+  <link href="../modern/battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="maps.js"></script>
+  <script defer src="fleets.js"></script>
+  <script defer src="jutland/scene.js"></script>
+  <script defer src="../modern/battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Jutland (1916)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Jutland" class="cards"/></a>
-      <p class="tag">Naval, World War I, Britain, Germany</p>
-      <p class="text_column">The Battle of Jutland in 1916 was the largest naval battle of the First World War and the only full-scale clash between the British Grand Fleet and the German High Seas Fleet. It was tactically ambiguous but strategically favored Britain, which retained command of the sea.</p>
-      <p class="text_column">Dreadnought battleships represented the industrial might of the states that built them. Steel production, gunnery science, fire control, wireless communication, and coal logistics all converged in fleets of immense cost and prestige.</p>
-      <p class="text_column">German planners hoped to lure out part of the British fleet and destroy it piecemeal. British signals intelligence and fleet readiness, however, complicated that plan and brought both main forces into action.</p>
-      <p class="text_column">The battle involved multiple phases, beginning with fast battlecruisers under Beatty and Hipper. Poor visibility, smoke, and high-speed maneuver made command and gunnery extraordinarily difficult.</p>
-      <p class="text_column">British battlecruisers suffered catastrophic magazine explosions, highlighting the dangers of ammunition handling and the vulnerability of lightly protected capital ships under heavy shellfire. The industrial battlefield punished technical shortcuts severely.</p>
-      <p class="text_column">When the main battle fleets met, Admiral Jellicoe succeeded in crossing the German line, creating a tactically dangerous situation for Scheer. German maneuver and fading light allowed the High Seas Fleet to escape destruction.</p>
-      <p class="text_column">In raw ship losses, Britain suffered more. Yet the strategic balance remained unchanged: Germany could not break the blockade or force the Royal Navy from the North Sea.</p>
-      <p class="text_column">Jutland therefore revealed a central truth of industrial naval warfare. A battle could be tactically indecisive and still strategically meaningful because sea control depended on the ability to remain in being, not simply on sinkings in one engagement.</p>
-      <p class="text_column">The battle also accelerated lessons in naval doctrine, signaling, armor protection, and ammunition safety. It shaped how navies thought about major fleet engagements for the rest of the dreadnought era.</p>
-      <p class="text_column">For military historians, Jutland is a study in the interaction between industrial technology, command friction, and grand strategy. It was not the Trafalgar many expected, but it defined the possibilities and limitations of battleship warfare.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Massie, Robert K. <em>Castles of Steel</em>. Random House, 2003.</li>
-        <li>Campbell, John. <em>Jutland: An Analysis of the Fighting</em>. Naval Institute Press, 1986.</li>
-        <li>Tarrant, V. E. <em>Jutland</em>. Naval Institute Press, 1995.</li>
-        <li>Halpern, Paul G. <em>A Naval History of World War I</em>. Naval Institute Press, 1994.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">First World War <span>31 May – 1 June 1916</span> North Sea</p>
+        <h1>The Battle of Jutland</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="jutland/jellicoe.png" alt="">Britain</span>
+        <span><img src="jutland/scheer.png" alt="">Germany</span>
+      </div>
     </div>
-  </div>
-</div>
+    <div class="player"></div>
+    <p class="map-note">Each group of ships represents a larger formation. The chart enlarges the turns and the gaps between fleets. Times are GMT.</p>
+  </section>
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p>The Battle of Jutland in 1916 was the largest naval battle of the First World War and the only full-scale clash between the British Grand Fleet and the German High Seas Fleet. It was tactically ambiguous but strategically favored Britain, which retained command of the sea.</p>
+    <p>Dreadnought battleships represented the industrial might of the states that built them. Steel production, gunnery science, fire control, wireless communication, and coal logistics all converged in fleets of immense cost and prestige.</p>
+    <p>German planners hoped to lure out part of the British fleet and destroy it piecemeal. British signals intelligence and fleet readiness, however, complicated that plan and brought both main forces into action.</p>
+    <p>The battle involved multiple phases, beginning with fast battlecruisers under Beatty and Hipper. Poor visibility, smoke, and high-speed maneuver made command and gunnery extraordinarily difficult.</p>
+    <p>British battlecruisers suffered catastrophic magazine explosions, highlighting the dangers of ammunition handling and the vulnerability of lightly protected capital ships under heavy shellfire. The industrial battlefield punished technical shortcuts severely.</p>
+    <p>When the main battle fleets met, Admiral Jellicoe succeeded in crossing the German line, creating a tactically dangerous situation for Scheer. German maneuver and fading light allowed the High Seas Fleet to escape destruction.</p>
+    <p>In raw ship losses, Britain suffered more. Yet the strategic balance remained unchanged: Germany could not break the blockade or force the Royal Navy from the North Sea.</p>
+    <p>Jutland therefore revealed a central truth of industrial naval warfare. A battle could be tactically indecisive and still strategically meaningful because sea control depended on the ability to remain in being, not simply on sinkings in one engagement.</p>
+    <p>The battle also accelerated lessons in naval doctrine, signaling, armor protection, and ammunition safety. It shaped how navies thought about major fleet engagements for the rest of the dreadnought era.</p>
+    <p>For military historians, Jutland is a study in the interaction between industrial technology, command friction, and grand strategy. It was not the Trafalgar many expected, but it defined the possibilities and limitations of battleship warfare.</p>
+    <h3>Map sources</h3>
+    <ul>
+      <li>Thomas G. Frothingham, <a href="https://www.gutenberg.org/files/47949/47949-h/47949-h.htm">A True Account of the Battle of Jutland</a>. See the fleet diagrams.</li>
+      <li>UK Government, <a href="https://assets.publishing.service.gov.uk/media/6ae8a40c5b14ba0182a27255/Jutland_Final_PDF_Commemorative_Programme_Redacted.pdf#page=31">Battle of Jutland commemorative programme</a>.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Massie, Robert K. <em>Castles of Steel</em>. Random House, 2003.</li>
+      <li>Campbell, John. <em>Jutland: An Analysis of the Fighting</em>. Naval Institute Press, 1986.</li>
+      <li>Tarrant, V. E. <em>Jutland</em>. Naval Institute Press, 1995.</li>
+      <li>Halpern, Paul G. <em>A Naval History of World War I</em>. Naval Institute Press, 1994.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

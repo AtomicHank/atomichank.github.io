@@ -1,40 +1,59 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Stalingrad</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Stalingrad</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="../modern/battle-player/player.css" rel="stylesheet">
+  <link href="../modern/battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="maps.js"></script>
+  <script defer src="stalingrad/scene.js"></script>
+  <script defer src="../modern/battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Stalingrad (1942-1943)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Stalingrad" class="cards"/></a>
-      <p class="tag">World War II, Soviet Union, Germany, Urban Warfare</p>
-      <p class="text_column">The Battle of Stalingrad was one of the most decisive campaigns of World War II. What began as a German drive toward the Volga and the Caucasus ended with the destruction of the German Sixth Army and a strategic shift that Germany never reversed.</p>
-      <p class="text_column">The city carried symbolic importance because it bore Stalin's name, but its real value also lay in transport links and its position on the Volga. German planners hoped that taking it would secure the flank of their southern offensive and damage Soviet morale.</p>
-      <p class="text_column">Industrial war reached an extreme intensity at Stalingrad. Air bombardment reduced the city to ruins, but the destruction often helped defenders by creating broken terrain ideal for close fighting and concealment.</p>
-      <p class="text_column">The battle became a brutal urban struggle measured in factories, apartment blocks, stairwells, and cellars. Soviet defenders held on in small groups at extraordinary cost, preventing the Germans from converting local gains into full control.</p>
-      <p class="text_column">While German forces concentrated on seizing the city, Soviet command prepared a wider counteroffensive against the weaker Axis armies guarding the flanks. This showed the centrality of operational design in mechanized war.</p>
-      <p class="text_column">Operation Uranus struck in November 1942 and encircled the Sixth Army. Once trapped, the Germans depended on air supply and political hope rather than realistic logistics.</p>
-      <p class="text_column">The Luftwaffe could not sustain the pocket, and relief efforts failed. Starvation, cold, artillery, and continued Soviet assault reduced the trapped army until surrender became unavoidable.</p>
-      <p class="text_column">Stalingrad mattered because it destroyed a major German formation, shattered the myth of unstoppable Wehrmacht advance, and transferred the strategic initiative on the Eastern Front increasingly to the Soviets.</p>
-      <p class="text_column">It also revealed the totality of industrial war: air power, armor, artillery, mass mobilization, ideological determination, and enormous civilian suffering all fused into one campaign.</p>
-      <p class="text_column">For military historians, Stalingrad is a case study in urban warfare, encirclement, logistics failure, and the consequences of political interference in command. It remains one of the defining battles of the twentieth century.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Beevor, Antony. <em>Stalingrad</em>. Viking, 1998.</li>
-        <li>Glantz, David M., and Jonathan House. <em>When Titans Clashed</em>. University Press of Kansas, 1995.</li>
-        <li>Roberts, Geoffrey. <em>Stalin's Wars</em>. Yale University Press, 2006.</li>
-        <li>Citino, Robert M. <em>The Wehrmacht Retreats</em>. University Press of Kansas, 2012.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Second World War <span>August 1942 – February 1943</span> Lower Volga</p>
+        <h1>The Battle of Stalingrad</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="stalingrad/su62.png" alt="">Soviet Union</span>
+        <span><img src="stalingrad/de6.png" alt="">Germany</span>
+        <span><img src="stalingrad/ro3.png" alt="">Romania</span>
+      </div>
     </div>
-  </div>
-</div>
+    <div class="player"></div>
+    <p class="map-note">The map enlarges the city and the banks of the Volga to show the crossings. The shaded pocket marks the forces cut off from the west.</p>
+  </section>
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p>The Battle of Stalingrad was one of the most decisive campaigns of World War II. What began as a German drive toward the Volga and the Caucasus ended with the destruction of the German Sixth Army and a strategic shift that Germany never reversed.</p>
+    <p>The city carried symbolic importance because it bore Stalin's name, but its real value also lay in transport links and its position on the Volga. German planners hoped that taking it would secure the flank of their southern offensive and damage Soviet morale.</p>
+    <p>Industrial war reached an extreme intensity at Stalingrad. Air bombardment reduced the city to ruins, but the destruction often helped defenders by creating broken terrain ideal for close fighting and concealment.</p>
+    <p>The battle became a brutal urban struggle measured in factories, apartment blocks, stairwells, and cellars. Soviet defenders held on in small groups at extraordinary cost, preventing the Germans from converting local gains into full control.</p>
+    <p>While German forces concentrated on seizing the city, Soviet command prepared a wider counteroffensive against the weaker Axis armies guarding the flanks. This showed the centrality of operational design in mechanized war.</p>
+    <p>Operation Uranus struck in November 1942 and encircled the Sixth Army. Once trapped, the Germans depended on air supply and political hope rather than realistic logistics.</p>
+    <p>The Luftwaffe could not sustain the pocket, and relief efforts failed. Starvation, cold, artillery, and continued Soviet assault reduced the trapped army until surrender became unavoidable.</p>
+    <p>Stalingrad mattered because it destroyed a major German formation, shattered the myth of unstoppable Wehrmacht advance, and transferred the strategic initiative on the Eastern Front increasingly to the Soviets.</p>
+    <p>It also revealed the totality of industrial war: air power, armor, artillery, mass mobilization, ideological determination, and enormous civilian suffering all fused into one campaign.</p>
+    <p>For military historians, Stalingrad is a case study in urban warfare, encirclement, logistics failure, and the consequences of political interference in command. It remains one of the defining battles of the twentieth century.</p>
+    <h3>Map sources</h3>
+    <ul>
+      <li>Rutgers University, <a href="https://oralhistory.rutgers.edu/projects/facing-stalingrad/facing-stalingrad-interviews/2928-facing-stalingrad-the-battle-of-stalingrad">The Battle of Stalingrad</a>.</li>
+      <li>Association of the United States Army, <a href="https://www.ausa.org/sites/default/files/LWP-14-Marshal-Tukhachevsky-and-the-Deep-Battle-An-Analysis-of-Operational-Level-Soviet-Tank-and-Mechanized-Doctrine-1935-1945.pdf#page=17">Operation Uranus, 19–23 November 1942</a>.</li>
+      <li>Air &amp; Space Forces Magazine, <a href="https://www.airandspaceforces.com/article/turning-point-at-stalingrad/">Turning Point at Stalingrad</a>.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Beevor, Antony. <em>Stalingrad</em>. Viking, 1998.</li>
+      <li>Glantz, David M., and Jonathan House. <em>When Titans Clashed</em>. University Press of Kansas, 1995.</li>
+      <li>Roberts, Geoffrey. <em>Stalin's Wars</em>. Yale University Press, 2006.</li>
+      <li>Citino, Robert M. <em>The Wehrmacht Retreats</em>. University Press of Kansas, 2012.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>
