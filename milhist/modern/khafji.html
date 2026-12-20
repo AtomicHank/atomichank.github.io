@@ -1,171 +1,60 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Khafji</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Khafji</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="battle-player/player.css" rel="stylesheet">
+  <link href="battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="khafji/scene.js"></script>
+  <script defer src="battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Khafji (1991)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <p class="tag">Gulf War, Saudi Arabia, Iraq, Coalition</p>
-      <section class="battle-map" data-battle-map>
-        <div class="battle-map-header">
-          <h3>Animated Battle Map</h3>
-          <div class="battle-map-status" data-phase-status>Phase 1</div>
-        </div>
-        <figure class="battle-map-figure">
-          <svg
-            class="battle-map-svg"
-            viewBox="0 0 900 520"
-            role="img"
-            aria-label="Animated schematic battle map of Khafji"
-          >
-            <defs>
-              <marker id="khafji-arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
-                <path d="M 0 0 L 12 6 L 0 12 z" fill="#245fa8"></path>
-              </marker>
-              <marker id="khafji-arrow-red" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
-                <path d="M 0 0 L 12 6 L 0 12 z" fill="#9a2d23"></path>
-              </marker>
-            </defs>
-
-            <rect x="678" y="0" width="222" height="520" fill="#8fc4d6"></rect>
-            <rect x="614" y="66" width="170" height="248" rx="18" ry="18" fill="rgba(240, 225, 194, 0.78)" stroke="rgba(73, 49, 12, 0.18)"></rect>
-            <rect x="636" y="96" width="126" height="46" rx="10" ry="10" fill="rgba(255,255,255,0.34)"></rect>
-            <rect x="636" y="160" width="126" height="46" rx="10" ry="10" fill="rgba(255,255,255,0.34)"></rect>
-            <rect x="636" y="224" width="126" height="46" rx="10" ry="10" fill="rgba(255,255,255,0.34)"></rect>
-            <path d="M 0 112 C 118 102 268 114 430 154 S 638 196 706 206" fill="none" stroke="rgba(73, 49, 12, 0.22)" stroke-width="14"></path>
-            <path d="M 0 368 C 122 358 252 352 408 354 S 604 362 692 378" fill="none" stroke="rgba(73, 49, 12, 0.22)" stroke-width="14"></path>
-            <path class="battle-map-boundary" d="M 146 78 C 218 112 286 148 362 186 S 492 250 574 286"></path>
-
-            <text class="battle-map-terrain" x="702" y="42">Persian Gulf</text>
-            <text class="battle-map-label" x="650" y="86">Khafji urban area</text>
-            <text class="battle-map-label" x="76" y="98">Kuwaiti side</text>
-            <text class="battle-map-label" x="78" y="344">Saudi rear area</text>
-            <text class="battle-map-label" x="188" y="62">Border approach</text>
-
-            <g data-phase="1" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-red"
-                d="M 118 126 C 216 138 304 156 404 180 S 552 218 624 236"
-                marker-end="url(#khafji-arrow-red)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-red"
-                d="M 148 274 C 250 264 352 244 466 232 S 576 222 632 214"
-                marker-end="url(#khafji-arrow-red)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-red" x="78" y="108" width="122" height="36"></rect>
-              <text class="battle-map-unit-text" x="139" y="131">IRAQI COLUMN N</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="108" y="256" width="126" height="36"></rect>
-              <text class="battle-map-unit-text" x="171" y="279">IRAQI COLUMN S</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="520" y="340" width="118" height="36"></rect>
-              <text class="battle-map-unit-text" x="579" y="363">USMC SCREEN</text>
-            </g>
-
-            <g data-phase="2" class="battle-map-phase">
-              <path class="battle-map-front" d="M 602 90 C 628 124 630 168 618 222 S 608 276 628 312"></path>
-              <rect class="battle-map-unit battle-map-unit-red" x="604" y="114" width="134" height="38"></rect>
-              <text class="battle-map-unit-text" x="671" y="138">IRAQI IN TOWN</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="598" y="200" width="142" height="38"></rect>
-              <text class="battle-map-unit-text" x="669" y="224">BLOCKING POSITIONS</text>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 460 348 C 532 328 590 304 632 276"
-                marker-end="url(#khafji-arrow-blue)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="420" y="332" width="124" height="36"></rect>
-              <text class="battle-map-unit-text" x="482" y="355">OBSERVERS / CAS</text>
-            </g>
-
-            <g data-phase="3" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 210 378 C 308 362 410 340 534 314 S 650 278 700 244"
-                marker-end="url(#khafji-arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 310 446 C 394 420 486 394 594 370 S 682 346 720 318"
-                marker-end="url(#khafji-arrow-blue)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="170" y="360" width="122" height="36"></rect>
-              <text class="battle-map-unit-text" x="231" y="383">SAUDI ATTACK</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="270" y="428" width="136" height="36"></rect>
-              <text class="battle-map-unit-text" x="338" y="451">QATARI / SUPPORT</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="636" y="174" width="118" height="36"></rect>
-              <text class="battle-map-unit-text" x="695" y="197">URBAN FIGHT</text>
-            </g>
-
-            <g data-phase="4" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-red"
-                d="M 618 150 C 556 144 490 136 410 128 S 264 116 166 118"
-                marker-end="url(#khafji-arrow-red)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="620" y="250" width="130" height="38"></rect>
-              <text class="battle-map-unit-text" x="685" y="274">CITY SECURED</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="520" y="326" width="132" height="38"></rect>
-              <text class="battle-map-unit-text" x="586" y="350">COALITION CONTROL</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="170" y="100" width="110" height="36"></rect>
-              <text class="battle-map-unit-text" x="225" y="123">WITHDRAWAL</text>
-            </g>
-          </svg>
-          <figcaption class="battle-map-caption">
-            Schematic map, not to scale. It emphasizes the Iraqi thrust into Khafji, coalition air-ground shaping, and the counterattack into the city.
-          </figcaption>
-        </figure>
-        <div class="battle-map-controls">
-          <button type="button" class="battle-map-button" data-map-prev>Prev</button>
-          <button type="button" class="battle-map-button" data-map-next>Next</button>
-          <button type="button" class="battle-map-button" data-map-play aria-pressed="false">Play</button>
-        </div>
-        <ol class="battle-map-step-list">
-          <li class="battle-map-step" data-phase-step="1" data-phase-title="Phase 1 | Iraqi incursion southward">
-            <strong class="battle-map-step-title">Phase 1</strong>
-            <p>Iraqi armored and mechanized columns cross the border into Saudi Arabia and push toward Khafji, exploiting the open coastal road approaches.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="2" data-phase-title="Phase 2 | Occupation of Khafji">
-            <strong class="battle-map-step-title">Phase 2</strong>
-            <p>Iraqi forces enter the city and establish positions, but coalition surveillance and air power begin isolating the penetration.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="3" data-phase-title="Phase 3 | Coalition counterattack">
-            <strong class="battle-map-step-title">Phase 3</strong>
-            <p>Saudi and Qatari forces, supported by U.S. Marines and coalition command networks, counterattack into the urban area.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="4" data-phase-title="Phase 4 | Clearance and Iraqi withdrawal">
-            <strong class="battle-map-step-title">Phase 4</strong>
-            <p>Khafji is retaken and remaining Iraqi elements withdraw north under pressure, showing the failure of the offensive.</p>
-          </li>
-        </ol>
-      </section>
-      <p class="text_column">The Battle of Khafji in January 1991 was the first major ground battle of the Gulf War. Iraqi forces crossed into Saudi Arabia and briefly occupied the town, only to be driven out by coalition and Saudi-Qatari counterattacks heavily supported by air power.</p>
-      <p class="text_column">The Iraqi move came during the coalition air campaign and appears to have been intended to disrupt coalition plans, score a political success, and test enemy ground response. It was one of the few attempts by Iraq to seize the initiative on the ground.</p>
-      <p class="text_column">Khafji revealed the increasing importance of sensors, reconnaissance, and command networks. Coalition forces often knew far more about Iraqi movement than would have been possible in earlier eras.</p>
-      <p class="text_column">Air power played a dominant role from the outset, striking Iraqi armored columns and reducing their ability to sustain the advance. The battle demonstrated that modern ground combat could be shaped decisively before close engagement even began.</p>
-      <p class="text_column">Saudi and Qatari ground forces, supported by U.S. Marines and coalition command systems, retook the town after sharp fighting. This gave the battle political significance for coalition unity and Arab participation.</p>
-      <p class="text_column">Urban terrain introduced confusion, identification problems, and command friction, but Iraqi forces were increasingly isolated. Their tactical foothold could not overcome coalition control of the wider battlespace.</p>
-      <p class="text_column">Khafji mattered because it previewed the wider ground war. Iraqi formations showed bravery in places, but coalition integration of air-ground operations, communications, and surveillance was on another level.</p>
-      <p class="text_column">The battle also demonstrated that modern war was not simply about platform quality. It depended on how information, targeting, and command relationships turned separate weapons into a coherent system.</p>
-      <p class="text_column">For military historians, Khafji remains an important transitional engagement between Cold War mechanized doctrine and the networked coalition warfare that would define the 1991 campaign.</p>
-      <p class="text_column">It also matters because it showed regional allies operating successfully in a modern coalition framework, not merely as symbolic participants.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Atkinson, Rick. <em>Crusade</em>. Houghton Mifflin, 1993.</li>
-        <li>Gordon, Michael R., and Bernard E. Trainor. <em>The Generals' War</em>. Little, Brown, 1995.</li>
-        <li>Schubert, Frank N., and Theresa L. Kraus. <em>The Whirlwind War</em>. U.S. Army Center of Military History, 1995.</li>
-        <li>Hallion, Richard P. <em>Storm Over Iraq</em>. Smithsonian Institution Press, 1992.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Gulf War <span>28 January – 1 February 1991</span> Saudi Arabia</p>
+        <h1>The Battle of Khafji</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="khafji/s7.png" alt="">Saudi Arabia</span>
+        <span><img src="khafji/qatar.png" alt="">Qatar</span>
+        <span><img src="khafji/d3.png" alt="">U.S. Marines</span>
+        <span><img src="khafji/iraq15.png" alt="">Iraq</span>
+      </div>
     </div>
-  </div>
-</div>
-<script src="../battle-map.js"></script>
+    <div class="player"></div>
+    <p class="map-note">Black triangles mark observation posts. The map follows the coast road into town, then pulls back for the fight over reinforcements. Choose Border map to keep the regional view or Ground only to hide aircraft and fire effects.</p>
+  </section>
+  <article class="account">
+    <h2>Why the coast road mattered</h2>
+    <p>At al-Zabr on the evening of 29 January, Marine scouts heard tanks before they could see them. They were watching one of a chain of posts along Saudi Arabia’s border with Kuwait. The Iraqi force bearing down on them belonged to the 6th Armored Brigade. Far to the east, a second fight was developing on the road to the Saudi oil town of al-Khafji.</p>
+    <p>Iraq had invaded Kuwait the previous August. By late January the coalition had been bombing Iraqi forces for nearly two weeks, but its ground offensive had yet to begin. An Iraqi advance into Saudi Arabia could force a ground battle on Iraqi timing. The attacks along the border gave the troops at the coast a chance to enter al-Khafji.</p>
+    <h3>Two fights along the frontier</h3>
+    <p>At Observation Post 4, light armored vehicles covered the scouts’ withdrawal. In the confusion, fire from a Marine vehicle struck another Marine vehicle. A U.S. Air Force A-10 later hit a second one. Those incidents accounted for eleven Marine deaths. Farther east, at Observation Post 1, Marines called in aircraft and artillery against another Iraqi force trying to cross the berm.</p>
+    <p>The coastal highway was open. The Saudi National Guard battalion screening it had moved the vehicle assigned to the road closer to the rest of the battalion. Communications with nearby American teams were poor. As the Saudis withdrew under artillery fire, vehicles of the Iraqi 15th Mechanized Brigade drove into town. Two Marine teams in separate buildings found themselves behind Iraqi lines.</p>
+    <h3>The fight at the arches</h3>
+    <p>The road from the south bent around a salt marsh and passed under a set of arches. On 30 January Saudi troops and Qatari tank crews took up positions below that entrance. To the north, Saudi National Guard troops and regular army tanks tried to cut the road back to Kuwait. They could call aircraft onto Iraqi columns but could not seal every approach.</p>
+    <p>That evening the Saudi 7th Battalion drove toward the arches with Qatari support. Iraqi fire stopped the first vehicles as they entered town. The force withdrew. Overnight, aircraft continued to attack traffic in Kuwait. In al-Khafji the Marine observers helped direct artillery fire close to their own buildings.</p>
+    <p>On 31 January the Saudi and Qatari troops broke through. As they fought their way along the streets the observers escaped. The Saudi 8th Battalion relieved the 7th. The next morning Saudi forces passed through town and established a new position to the north.</p>
+    <h3>After the occupation</h3>
+    <p>The Iraqi army had briefly occupied Saudi territory. It could not keep its garrison supplied or turn the seizure into a larger advance. Coalition aircraft disrupted the forces approaching from Kuwait, while the Saudi and Qatari units fought for the streets. The coalition began its main ground offensive on 24 February.</p>
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Paul W. Westermeyer, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D214-PURL-gpo52758/pdf/GOVPUB-D214-PURL-gpo52758.pdf#page=114"><em>U.S. Marines in the Gulf War, 1990–1991: Liberating Kuwait</em></a>, Marine Corps History Division. The town plan, border attacks and counterattack maps appear on PDF pages 114, 123 and 136.</li>
+      <li><a href="https://www.usmcu.edu/Portals/218/With%20the%201st%20Marine%20Division%20in%20Desert%20Shield%20and%20Desert%20Storm.pdf#page=51"><em>With the 1st Marine Division in Desert Shield and Desert Storm</em></a>, History and Museums Division, U.S. Marine Corps.</li>
+      <li><a href="https://www.airandspaceforces.com/article/0298khafji/">“The Epic Little Battle of Khafji,”</a> <em>Air Force Magazine</em>, February 1998, on the air campaign.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Rick Atkinson, <em>Crusade</em>. Houghton Mifflin, 1993.</li>
+      <li>Michael R. Gordon and Bernard E. Trainor, <em>The Generals’ War</em>. Little, Brown, 1995.</li>
+      <li>Frank N. Schubert and Theresa L. Kraus, eds., <em>The Whirlwind War</em>. U.S. Army Center of Military History, 1995.</li>
+      <li>Richard P. Hallion, <em>Storm Over Iraq</em>. Smithsonian Institution Press, 1992.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

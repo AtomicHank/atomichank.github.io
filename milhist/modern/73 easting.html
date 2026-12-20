@@ -1,199 +1,211 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of 73 Easting</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of 73 Easting</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="73-easting/map.css" rel="stylesheet">
+  <script defer src="73-easting/map.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of 73 Easting (1991)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <p class="tag">Gulf War, Armor, United States, Desert</p>
-      <section class="battle-map" data-battle-map>
-        <div class="battle-map-header">
-          <h3>Animated Battle Map</h3>
-          <div class="battle-map-status" data-phase-status>Phase 1</div>
-        </div>
-        <figure class="battle-map-figure">
-          <svg
-            class="battle-map-svg"
-            viewBox="0 0 900 520"
-            role="img"
-            aria-label="Animated schematic battle map of 73 Easting"
-          >
-            <defs>
-              <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
-                <path d="M 0 0 L 12 6 L 0 12 z" fill="#245fa8"></path>
-              </marker>
-              <marker id="arrow-red" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
-                <path d="M 0 0 L 12 6 L 0 12 z" fill="#9a2d23"></path>
-              </marker>
-            </defs>
-
-            <g class="battle-map-grid">
-              <line x1="120" y1="40" x2="120" y2="470"></line>
-              <line x1="280" y1="40" x2="280" y2="470"></line>
-              <line x1="450" y1="40" x2="450" y2="470"></line>
-              <line x1="620" y1="40" x2="620" y2="470"></line>
-              <line x1="780" y1="40" x2="780" y2="470"></line>
-              <text x="108" y="28">67 Easting</text>
-              <text x="268" y="28">70 Easting</text>
-              <text x="438" y="28">73 Easting</text>
-              <text x="608" y="28">75 Easting</text>
-              <text x="768" y="28">78 Easting</text>
-            </g>
-
-            <text class="battle-map-terrain" x="112" y="478">Coalition approach from the west</text>
-            <text class="battle-map-label" x="564" y="194">Iraqi defensive belt</text>
-            <path class="battle-map-boundary" d="M 470 102 C 515 145 550 145 585 182 S 652 246 705 284 S 738 360 790 404"></path>
-
-            <g data-phase="1" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 120 150 C 180 155 232 164 288 178"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 120 286 C 192 286 238 284 300 282"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 120 390 C 184 370 230 356 292 338"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="88" y="132" width="90" height="34"></rect>
-              <text class="battle-map-unit-text" x="133" y="154">2 ACR N</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="92" y="268" width="90" height="34"></rect>
-              <text class="battle-map-unit-text" x="137" y="290">2 ACR C</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="88" y="372" width="90" height="34"></rect>
-              <text class="battle-map-unit-text" x="133" y="394">2 ACR S</text>
-            </g>
-
-            <g data-phase="2" class="battle-map-phase">
-              <path class="battle-map-front" d="M 326 110 C 372 160 358 212 404 258 S 384 355 424 412"></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 210 280 C 268 280 322 278 388 270"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-red"
-                d="M 570 238 C 520 244 476 256 430 266"
-                marker-end="url(#arrow-red)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="326" y="250" width="108" height="36"></rect>
-              <text class="battle-map-unit-text" x="380" y="273">E TROOP</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="518" y="220" width="126" height="36"></rect>
-              <text class="battle-map-unit-text" x="581" y="243">18TH MECH BDE</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="520" y="300" width="120" height="36"></rect>
-              <text class="battle-map-unit-text" x="580" y="323">T AWAKALNA</text>
-            </g>
-
-            <g data-phase="3" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 404 174 C 442 172 486 176 532 190 S 618 214 672 208"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 404 278 C 456 274 512 276 565 286 S 654 310 708 318"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 398 356 C 446 342 504 328 560 328 S 660 334 724 344"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="380" y="156" width="110" height="36"></rect>
-              <text class="battle-map-unit-text" x="435" y="179">1-41 IN</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="378" y="258" width="112" height="36"></rect>
-              <text class="battle-map-unit-text" x="434" y="281">2 ACR MAIN</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="372" y="340" width="112" height="36"></rect>
-              <text class="battle-map-unit-text" x="428" y="363">SUPPORTING AXIS</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="642" y="178" width="114" height="36"></rect>
-              <text class="battle-map-unit-text" x="699" y="201">REAR POSITIONS</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="650" y="314" width="98" height="36"></rect>
-              <text class="battle-map-unit-text" x="699" y="337">RETREAT</text>
-            </g>
-
-            <g data-phase="4" class="battle-map-phase">
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 530 242 C 602 238 666 236 760 228"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <path
-                class="battle-map-arrow battle-map-arrow-blue"
-                d="M 542 330 C 618 334 684 348 786 376"
-                marker-end="url(#arrow-blue)"
-              ></path>
-              <rect class="battle-map-unit battle-map-unit-blue" x="522" y="222" width="124" height="38"></rect>
-              <text class="battle-map-unit-text" x="584" y="246">COALITION LINE</text>
-              <rect class="battle-map-unit battle-map-unit-blue" x="554" y="352" width="122" height="38"></rect>
-              <text class="battle-map-unit-text" x="615" y="376">OBJECTIVE EAST</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="734" y="192" width="92" height="34"></rect>
-              <text class="battle-map-unit-text" x="780" y="214">BROKEN</text>
-              <rect class="battle-map-unit battle-map-unit-red" x="744" y="362" width="80" height="34"></rect>
-              <text class="battle-map-unit-text" x="784" y="384">WITHDRAW</text>
-            </g>
-          </svg>
-          <figcaption class="battle-map-caption">
-            Schematic map, not to scale. It is meant to show the sequence of movement and contact rather than precise unit locations.
-          </figcaption>
-        </figure>
-        <div class="battle-map-controls">
-          <button type="button" class="battle-map-button" data-map-prev>Prev</button>
-          <button type="button" class="battle-map-button" data-map-next>Next</button>
-          <button type="button" class="battle-map-button" data-map-play aria-pressed="false">Play</button>
-        </div>
-        <ol class="battle-map-step-list">
-          <li class="battle-map-step" data-phase-step="1" data-phase-title="Phase 1 | West-to-east advance">
-            <strong class="battle-map-step-title">Phase 1</strong>
-            <p>2nd Armored Cavalry Regiment advances east through poor visibility, maintaining multiple troop axes across the desert frontage.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="2" data-phase-title="Phase 2 | Contact at 73 Easting">
-            <strong class="battle-map-step-title">Phase 2</strong>
-            <p>E Troop and adjacent elements hit Iraqi prepared positions near the 73 Easting line and force a rapid engagement.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="3" data-phase-title="Phase 3 | Assault through the defense">
-            <strong class="battle-map-step-title">Phase 3</strong>
-            <p>Coalition armored formations press through the defensive belt, using thermal sights, gunnery, and command speed to keep momentum.</p>
-          </li>
-          <li class="battle-map-step" data-phase-step="4" data-phase-title="Phase 4 | Collapse and exploitation">
-            <strong class="battle-map-step-title">Phase 4</strong>
-            <p>Iraqi cohesion breaks down and surviving elements pull east as coalition units continue the advance into the wider ground campaign.</p>
-          </li>
-        </ol>
-      </section>
-      <p class="text_column">The Battle of 73 Easting in February 1991 was a brief but revealing armored clash during the Gulf War. U.S. cavalry and armored units smashed Iraqi Republican Guard elements in poor visibility, showing the enormous advantages of training, sensors, and fire control in modern mechanized warfare.</p>
-      <p class="text_column">The battle took place during the coalition's sweeping left-hook ground offensive into Iraq and Kuwait. Rather than a deliberate set-piece battle, it emerged from aggressive movement and contact in a fast-moving operational environment.</p>
-      <p class="text_column">Desert conditions, dust, smoke, and limited visibility made detection and engagement difficult. Yet thermal sights, navigation systems, and superior gunnery allowed coalition crews to find and destroy targets at ranges and speeds that overwhelmed Iraqi defenders.</p>
-      <p class="text_column">The engagement highlighted the degree to which modern armored warfare had become an electronics contest as much as a contest of armor thickness and gun caliber. Situational awareness could decide the battle before the first shot was fired.</p>
-      <p class="text_column">Iraqi units were not necessarily passive, but they faced opponents with far better reconnaissance, command flexibility, and crew proficiency. Once contact began, coalition units translated those advantages into rapid battlefield destruction.</p>
-      <p class="text_column">The action was tactically intense but operationally only part of a much larger collapse of Iraqi positions. That is typical of modern mechanized warfare, where a sharp local engagement can reflect a much broader systems imbalance.</p>
-      <p class="text_column">73 Easting mattered because it displayed the practical meaning of the late-Cold War \"revolution in military affairs\" before that phrase became fashionable. Networking, sensors, mobility, and professional training combined into a lethal whole.</p>
-      <p class="text_column">It also shaped postwar thinking about armored combat, especially in the United States Army. The battle seemed to validate high-technology maneuver warfare against a conventionally organized opponent.</p>
-      <p class="text_column">For military historians, 73 Easting is important not because of scale alone, but because it condensed key features of modern mechanized battle into a single engagement.</p>
-      <p class="text_column">It remains one of the clearest examples of what happens when one side achieves overwhelming dominance in information, night fighting, and battlefield execution.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Macgregor, Douglas A. <em>Warrior's Rage</em>. Naval Institute Press, 2009.</li>
-        <li>Scales, Robert H. <em>Certain Victory</em>. Brassey's, 1994.</li>
-        <li>Atkinson, Rick. <em>Crusade</em>. Houghton Mifflin, 1993.</li>
-        <li>Schubert, Frank N., and Theresa L. Kraus. <em>The Whirlwind War</em>. U.S. Army Center of Military History, 1995.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Animated battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline"><strong>Gulf War</strong> <span>26 February 1991</span> Southern Iraq</p>
+        <h1>The Battle of 73 Easting</h1>
+      </div>
+      <div class="legend" aria-label="Map key">
+        <span class="us"><img src="73-easting/eagle.png" alt=""> 2nd ACR troops</span>
+        <span class="iraq"><img src="73-easting/iraq-armor.png" alt=""> Iraqi units</span>
+      </div>
     </div>
-  </div>
-</div>
-<script src="../battle-map.js"></script>
+
+    <div class="player">
+      <div class="map" role="img" aria-label="North is up. Blue counters show U.S. cavalry troops moving east toward red Iraqi positions. Ghost (G) and Eagle (E) belong to 2nd Squadron. Ghost advances in the north and Eagle passes north of the village. Iron (I) of 3rd Squadron follows to the south. The Iraqi 18th Mechanized Brigade defends east of the village. The 9th Armored Brigade counterattacks in the north. The dark vertical line marks 73 Easting.">
+        <svg class="terrain" viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="90" height="90" x="60" y="12" patternUnits="userSpaceOnUse">
+              <path d="M0 90V0H90" fill="none" stroke="#674a29" stroke-opacity=".35" stroke-width="1.5"/>
+              <path d="M0 6V0H6M84 0h6M0 84v6" stroke="#634323" stroke-opacity=".5" stroke-width="2" fill="none"/>
+            </pattern>
+            <pattern id="ticks" width="18" height="8" x="6" patternUnits="userSpaceOnUse">
+              <path d="M0 0v7" stroke="#604321" stroke-width="2"/>
+            </pattern>
+            <path id="road" d="M-5 327 206 309 285 313 389 305 557 314 865 298 1030 316 1205 312"/>
+            <marker id="arrow" orient="auto" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="19" refY="10">
+              <path d="M0 0 22 10 0 20 5 10Z" fill="#1255ac"/>
+            </marker>
+            <radialGradient id="smoke">
+              <stop stop-color="#513923" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#725538" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="fire">
+              <stop stop-color="#fff"/>
+              <stop offset=".25" stop-color="#ffef96"/>
+              <stop offset=".55" stop-color="#ff8c17"/>
+              <stop offset="1" stop-color="#c3460b" stop-opacity="0"/>
+            </radialGradient>
+            <g id="impact">
+              <circle r="35" fill="url(#smoke)"/>
+              <circle r="27" fill="none" stroke="#9e5420" stroke-width="1.6"/>
+              <circle r="20" fill="url(#fire)"/>
+              <path d="M-21-9l9 4m4-15 4 10M1 12l1 5m13-30-6 6m5 10 8 2m-30 2-8 7" stroke="#ffdf72" stroke-width="2"/>
+            </g>
+          </defs>
+          <rect width="1200" height="480" fill="url(#grid)"/>
+          <path d="M240 0v480 M510 0v480 M1050 0v480" stroke="#644220" stroke-opacity=".48" stroke-width="1.6"/>
+          <path d="M780 0v480" stroke="#382f21" stroke-width="3" stroke-dasharray="10 5"/>
+          <rect width="1200" height="8" fill="url(#ticks)" opacity=".7"/>
+          <rect width="1200" height="8" fill="url(#ticks)" opacity=".7" transform="translate(0 480) scale(1 -1)"/>
+          <g fill="none" stroke-linejoin="round">
+            <use href="#road" stroke="#977248" stroke-width="5"/>
+            <use href="#road" stroke="#fff2c8" stroke-width="2.5"/>
+          </g>
+          <!-- Village and revetments on the reverse slope. -->
+          <g transform="translate(374 306) rotate(-5)" fill="#795636" stroke="#fff1ce" stroke-width="1.4">
+            <path d="M-31-16h10v12h-10zM-18-22h15v8h-15zM-16-12h11v8h-11zM1-24h8v20H1zM11-17h13v13H11zM27-20h7v10h-7zM-22 4h15v11h-15zM-4 4h9v12h-9zM8 4h12v8H8z"/>
+          </g>
+          <g class="defenses" stroke="#99392b" fill="none" stroke-linejoin="round">
+            <path d="M462 62Q431 155 465 216L491 282 M503 332Q513 398 487 451" stroke-dasharray="7 6" stroke-width="2"/>
+            <path d="m446 94 13 5 5-14m-25 43 13 3 2-14m-15 45 13-1-1-14m-8 47 13-4-4-13m4 49 12-6-6-12m8 50 12-6-6-12m21 119 13-2-2-14m-11 51 13 1 2-14m-23 45 13 5 5-14" stroke-width="4"/>
+          </g>
+          <g fill="none" class="routes">
+            <path id="ghost-route" d="M142 111C341 121 537 78 762 102"/>
+            <path id="eagle-route" d="M188 224C253 214 330 187 393 199S500 261 576 247 697 205 780 218"/>
+            <path id="iron-route" d="M110 393C253 390 315 368 424 379S576 393 735 384"/>
+            <path id="counter-route" d="M1080 88Q1020 89 969 106"/>
+            <path id="ghost-arrow" class="advance" d="M202 113 Q298 113 403 106"/>
+            <path id="eagle-arrow" class="advance" d="M248 212 Q337 185 404 202"/>
+            <path id="iron-arrow" class="advance" d="M155 391 Q252 388 354 382"/>
+          </g>
+          <g id="contacts"></g>
+        </svg>
+        <svg class="compass" viewBox="0 0 64 84" aria-hidden="true">
+          <text x="32" y="13" text-anchor="middle" fill="currentColor" font-size="16" font-weight="800">N</text>
+          <g stroke="currentColor" fill="none">
+            <circle cx="32" cy="50" r="21"/>
+            <circle cx="32" cy="50" r="24" stroke-dasharray="1 3.19" stroke-width="3"/>
+            <path d="M1 50h62M32 20v61M15 33l34 34m0-34L15 67"/>
+            <path d="M32 18 42 65 32 57 22 65Z" fill="#fff1cb" stroke-width="2"/>
+            <path d="M32 18 42 65 32 57Z" fill="currentColor"/>
+          </g>
+        </svg>
+        <div class="eastings">
+          <span style="left:20%">67</span>
+          <span style="left:42.5%">70</span>
+          <span style="left:65%" class="objective">73 Easting</span>
+          <span style="left:87.5%">76</span>
+        </div>
+        <div class="place village">Village</div>
+        <div class="place road">Road to Kuwait</div>
+        <div class="place belt">Iraqi defenses</div>
+
+        <div class="unit iraq" id="north" style="--x:958; --y:106" title="Iraqi tanks in prepared positions, unit number and parent formation unknown">
+          <img src="73-easting/iraq-dug-in.png" alt="Unknown unit number and parent formation" draggable="false">Dug-in tanks
+        </div>
+        <div class="unit iraq" id="brigade" style="--x:580; --y:210" title="18th Mechanized Brigade, Tawakalna Division">
+          <img src="73-easting/iraq-18-mech.png" alt="Mechanized infantry, Tawakalna Division" draggable="false">18th Brigade
+        </div>
+        <div class="unit iraq" id="reserve" style="--x:864; --y:219" title="Iraqi T-72 tank reserve, unit number and parent formation unknown">
+          <img src="73-easting/iraq-reserve.png" alt="Unknown unit number and parent formation" draggable="false">T-72 reserve
+        </div>
+        <div class="unit iraq" id="south" style="--x:640; --y:383" title="Iraqi armor south of the village, unit number and parent formation unknown">
+          <img src="73-easting/iraq-armor.png" alt="Unknown unit number and parent formation" draggable="false">Iraqi armor
+        </div>
+        <div class="unit iraq" id="counter" style="--x:1080; --y:88; opacity:0" title="9th Armored Brigade, Tawakalna Division">
+          <img src="73-easting/iraq-9-armor.png" alt="Tawakalna Division" draggable="false">9th Armored
+        </div>
+        <div class="unit us" id="ghost" style="--x:142; --y:111" title="G Troop, 2nd Squadron, 2nd Armored Cavalry Regiment">
+          <img src="73-easting/ghost.png" alt="G 2" draggable="false">Ghost<span> Troop</span>
+        </div>
+        <div class="unit us" id="eagle" style="--x:188; --y:224" title="E Troop, 2nd Squadron, 2nd Armored Cavalry Regiment">
+          <img src="73-easting/eagle.png" alt="E 2" draggable="false">Eagle<span> Troop</span>
+        </div>
+        <div class="unit us" id="iron" style="--x:110; --y:393" title="I Troop, 3rd Squadron, 2nd Armored Cavalry Regiment">
+          <img src="73-easting/iron.png" alt="I 3" draggable="false">Iron<span> Troop</span>
+        </div>
+      </div>
+
+      <div class="controls" hidden>
+        <div class="transport">
+          <button type="button" data-map-prev aria-label="Previous phase" title="Previous phase" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zm16 0L8 12l12 8z"/></svg>
+          </button>
+          <button type="button" data-map-play aria-label="Play" title="Play">
+            <svg viewBox="0 0 24 24">
+              <path class="play" d="M6 3v18l15-9z"/>
+              <path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/>
+              <path class="restart" d="M3 3v7h7L7 7a7 7 0 1 1-2 7H2a10 10 0 1 0 3-9Z"/>
+            </svg>
+          </button>
+          <button type="button" data-map-next aria-label="Next phase" title="Next phase">
+            <svg viewBox="0 0 24 24"><path d="M20 4h-3v16h3zM4 4l12 8-12 8z"/></svg>
+          </button>
+        </div>
+        <div class="timeline">
+          <span id="elapsed">0:00</span>
+          <input type="range" min="0" max="40" step="0.1" value="0" aria-label="Battle playback position">
+          <span>0:40</span>
+        </div>
+        <select aria-label="Playback speed" title="Playback speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <button type="button" class="fullscreen" aria-label="Full screen" title="Full screen" hidden>
+          <svg viewBox="0 0 24 24">
+            <path class="expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="chapters" role="group" aria-label="Battle phases">
+        <button type="button" aria-current="step"><time>16:00</time>Advance east</button>
+        <button type="button"><time>16:07</time>First contact</button>
+        <button type="button"><time>16:25</time>Breakthrough</button>
+        <button type="button"><time>16:40</time>73 Easting</button>
+        <button type="button"><time>17:45</time>Counterattack</button>
+      </div>
+      <div class="narration" aria-live="polite" aria-atomic="true">
+        <p>In blowing sand, the U.S. 2nd Armored Cavalry Regiment moves east. Eagle Troop leads, with Ghost to its north and Iron trailing to the south.</p>
+        <p>Eagle’s scouts come under fire from the village. The troop’s Abrams tanks fire back, then pass north of the buildings and engage the Tawakalna Division’s 18th Mechanized Brigade.</p>
+        <p>Eagle breaks through the Iraqi positions and crosses 70 Easting, its assigned limit of advance. Farther north, Ghost spots dug-in tanks through thermal sights.</p>
+        <p>Eagle turns northeast and catches the Iraqi T-72 reserve on the ridge at 73 Easting. Iron fights through the defenses south of the village.</p>
+        <p>At dusk, Iraqi armor moves west against Ghost’s northern flank. U.S. artillery helps stop the counterattack, and the cavalry holds the line into the night.</p>
+      </div>
+    </div>
+    <p class="map-note">Blue counters show the troop letter at left and the squadron number at right. On red counters, UNK marks an unknown unit number at left or an unknown parent formation at right. An X above the diamond marks a brigade. TAW stands for the Tawakalna Division. Each easting is a north–south grid line. Positions and local times are approximate.</p>
+  </section>
+
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p class="text_column">The Battle of 73 Easting in February 1991 was a brief but revealing armored clash during the Gulf War. U.S. cavalry and armored units smashed Iraqi Republican Guard elements in poor visibility, showing the enormous advantages of training, sensors, and fire control in modern mechanized warfare.</p>
+    <p class="text_column">The battle took place during the coalition's sweeping left-hook ground offensive into Iraq and Kuwait. Rather than a deliberate set-piece battle, it emerged from aggressive movement and contact in a fast-moving operational environment.</p>
+    <p class="text_column">Desert conditions, dust, smoke, and limited visibility made detection and engagement difficult. Yet thermal sights, navigation systems, and superior gunnery allowed coalition crews to find and destroy targets at ranges and speeds that overwhelmed Iraqi defenders.</p>
+    <p class="text_column">The engagement highlighted the degree to which modern armored warfare had become an electronics contest as much as a contest of armor thickness and gun caliber. Situational awareness could decide the battle before the first shot was fired.</p>
+    <p class="text_column">Iraqi units were not necessarily passive, but they faced opponents with far better reconnaissance, command flexibility, and crew proficiency. Once contact began, coalition units translated those advantages into rapid battlefield destruction.</p>
+    <p class="text_column">The action was tactically intense but operationally only part of a much larger collapse of Iraqi positions. That is typical of modern mechanized warfare, where a sharp local engagement can reflect a much broader systems imbalance.</p>
+    <p class="text_column">73 Easting mattered because it displayed the practical meaning of the late-Cold War "revolution in military affairs" before that phrase became fashionable. Networking, sensors, mobility, and professional training combined into a lethal whole.</p>
+    <p class="text_column">It also shaped postwar thinking about armored combat, especially in the United States Army. The battle seemed to validate high-technology maneuver warfare against a conventionally organized opponent.</p>
+    <p class="text_column">For military historians, 73 Easting is important not because of scale alone, but because it condensed key features of modern mechanized battle into a single engagement.</p>
+    <p class="text_column">It remains one of the clearest examples of what happens when one side achieves overwhelming dominance in information, night fighting, and battlefield execution.</p>
+    <h3>Sources</h3>
+    <ul>
+      <li>Macgregor, Douglas A. <em>Warrior's Rage</em>. Naval Institute Press, 2009.</li>
+      <li>Scales, Robert H. <em>Certain Victory</em>. Brassey's, 1994.</li>
+      <li>Atkinson, Rick. <em>Crusade</em>. Houghton Mifflin, 1993.</li>
+      <li>Schubert, Frank N., and Theresa L. Kraus. <em>The Whirlwind War</em>. U.S. Army Center of Military History, 1995.</li>
+      <li>McMaster, H. R. <a href="https://historynet.com/learned-battle-73-easting/">What We Learned from the Battle of 73 Easting</a>. <em>HistoryNet</em>, 2017.</li>
+      <li>Davis, Daniel L. “The 2d ACR at the Battle of 73 Easting.” <em>Field Artillery</em>, April 1992.</li>
+      <li>Army Science Board. “The Battle of 73 Easting, 26 February 1991.” <em>Concepts and Technologies for the Army Beyond 2010</em>, March 1999.</li>
+      <li>Bourque, Stephen A. <a href="https://3ad.com/history/gulf.war/feature.pages/correcting.myths.htm">Correcting Myths About the Persian Gulf War: The Last Stand of the Tawakalna</a>. <em>Middle East Journal</em>, Autumn 1997.</li>
+      <li>Iraqi counters use the <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Iraq_(1991%E2%80%932004).svg">1991 flag</a>, <a href="https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Iraq_(1991%E2%80%932004).svg">national emblem</a> and <a href="https://commons.wikimedia.org/wiki/File:Iraqi_Republican_Guard_Symbol.svg">Republican Guard insignia</a> from Wikimedia Commons.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

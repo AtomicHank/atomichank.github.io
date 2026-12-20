@@ -1,40 +1,187 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Inchon</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Inchon</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="inchon/map.css" rel="stylesheet">
+  <script defer src="inchon/harbor.js"></script>
+  <script defer src="inchon/seawall.js"></script>
+  <script defer src="inchon/map.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Inchon (1950)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Inchon" class="cards"/></a>
-      <p class="tag">Korean War, Amphibious, UN, MacArthur</p>
-      <p class="text_column">The Battle of Inchon in September 1950 was one of the most dramatic operational reversals in modern military history. The amphibious landing transformed the Korean War by collapsing the North Korean advance and restoring the initiative to United Nations forces.</p>
-      <p class="text_column">Before Inchon, North Korean forces had driven South Korean and UN troops into the Pusan Perimeter. The strategic situation was severe enough that a direct counterstroke seemed risky, especially against a strong enemy already deep in the south.</p>
-      <p class="text_column">General Douglas MacArthur proposed a landing far behind enemy lines at Inchon, near Seoul. The plan was controversial because Inchon featured extreme tides, narrow channels, seawalls, and many natural difficulties for amphibious assault.</p>
-      <p class="text_column">Those same difficulties, however, encouraged surprise. North Korean planners did not expect a major landing there, and the operation achieved the kind of operational shock that modern warfare rarely allows against a prepared enemy.</p>
-      <p class="text_column">Naval gunfire, air power, and carefully staged landing waves made the assault possible. This was joint warfare in the fullest sense, combining sea control, aviation, logistics, and ground assault in one integrated operation.</p>
-      <p class="text_column">Once ashore, UN forces secured the port area and drove inland toward Seoul. The threat to North Korean supply lines and rear areas forced rapid strategic recalculation.</p>
-      <p class="text_column">Simultaneously, forces broke out from the Pusan Perimeter, trapping or disorganizing large parts of the North Korean army. The invasion of the South was transformed from apparent success into impending collapse.</p>
-      <p class="text_column">Inchon mattered because it showed how mobility and operational daring could overturn a bad battlefield situation. It was not merely a tactical success at the beach, but a wider campaign decision.</p>
-      <p class="text_column">The landing also demonstrated the continued relevance of amphibious operations in the post-World War II era, even amid the rise of nuclear weapons and jet aircraft. Combined-arms integration remained decisive.</p>
-      <p class="text_column">For military historians, Inchon stands as a classic example of surprise, joint planning, and operational risk rewarded at the highest level. It remains one of the signature campaigns of the early Cold War.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Alexander, Bevin. <em>Korea: The First War We Lost</em>. Hippocrene, 1986.</li>
-        <li>Appleman, Roy E. <em>South to the Naktong, North to the Yalu</em>. U.S. Army Center of Military History, 1961.</li>
-        <li>Heinl, Robert D. <em>Victory at High Tide</em>. J. B. Lippincott, 1968.</li>
-        <li>Halberstam, David. <em>The Coldest Winter</em>. Hyperion, 2007.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Animated battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline"><strong>Korean War</strong> <span>15 September 1950</span> Operation Chromite</p>
+        <h1>The Battle of Inchon</h1>
+      </div>
+      <div class="legend" aria-label="Map key">
+        <span><img src="inchon/3-5.png" alt=""> U.S. Marines</span>
+        <span><img src="inchon/kpa.png" alt=""> North Korean forces</span>
+      </div>
     </div>
-  </div>
-</div>
+
+    <div class="player">
+      <div class="scene">
+        <div class="map">
+          <canvas id="harbor" role="img" aria-label="Inchon harbor, north up. The morning landing is on Wolmi-do at Green Beach. A causeway links the island to the city. The main force lands at Red Beach to the northeast and Blue Beach to the southeast."></canvas>
+          <select class="view" aria-label="Map view" title="Map view">
+            <option value="follow">Follow action</option>
+            <option value="harbor">Whole harbor</option>
+            <option value="green">Green Beach</option>
+            <option value="red">Red Beach</option>
+            <option value="blue">Blue Beach</option>
+          </select>
+          <svg class="compass" viewBox="0 0 64 84" aria-hidden="true">
+            <text x="32" y="13" text-anchor="middle" fill="currentColor" font-size="16" font-weight="800">N</text>
+            <g stroke="currentColor" fill="none">
+              <circle cx="32" cy="50" r="21"/>
+              <circle cx="32" cy="50" r="24" stroke-dasharray="1 3.19" stroke-width="3"/>
+              <path d="M1 50h62M32 20v61M15 33l34 34m0-34L15 67"/>
+              <path d="M32 18 42 65 32 57 22 65Z" fill="#f9f4d8" stroke-width="2"/>
+              <path d="M32 18 42 65 32 57Z" fill="currentColor"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="log">
+          <div class="observations">
+            <div class="reading">
+              <time id="clock">06:25</time>
+              <span id="tide-status">Rising tide</span>
+            </div>
+            <div class="narration" aria-live="polite" aria-atomic="true">
+              <div>
+                <h2>The guns open up</h2>
+                <p>Warships cover the run to Green Beach. Before the main landings, the 3rd Battalion, 5th Marines (3/5) must take Wolmi-do, the island overlooking the harbor.</p>
+              </div>
+              <div hidden>
+                <h2>The first wave lands</h2>
+                <p>Companies G and H land at Green Beach. Marines climb Radio Hill and cut off the causeway. Elements of the North Korean 3rd Battalion, 226th Independent Marine Regiment defend the island.</p>
+              </div>
+              <div hidden>
+                <h2>Wolmi-do is secure</h2>
+                <p>The Marines report the island secure. The morning high tide has passed. Across the causeway, the water is already dropping below the top of the Red Beach seawall.</p>
+              </div>
+              <div hidden>
+                <h2>The harbor empties</h2>
+                <p>Mudflats separate the channels from the seawalls. Landing craft cannot reach the city. The main force waits offshore for the evening tide.</p>
+              </div>
+              <div hidden>
+                <h2>Two approaches</h2>
+                <p>Amphibian tractors set out for Blue Beach on the long southern approach. To the north, landing craft carry two battalions of the 5th Marines toward Red Beach.</p>
+              </div>
+              <div hidden>
+                <h2>Over the seawalls</h2>
+                <p>The first waves reach Blue Beach at 17:32 and Red Beach a minute later. At Red, Marines climb ladders or pass through gaps in the wall. At Blue, 2/1 lands on the left and 3/1 on the right.</p>
+              </div>
+              <div hidden>
+                <h2>An amber flare</h2>
+                <p>A flare signals that Company A of 1/5 holds Cemetery Hill. The 5th Marines push toward Observatory Hill while the 1st Marines advance inland from Blue Beach.</p>
+              </div>
+              <div hidden>
+                <h2>The fight moves inland</h2>
+                <p>At sunset, Marines hold Wolmi-do and have footholds at both mainland beaches. Fighting for the heights continues after dark. The next objective lies inland, toward Seoul.</p>
+              </div>
+            </div>
+          </div>
+          <figure>
+            <figcaption>Red Beach <span>Seawall profile</span></figcaption>
+            <canvas id="seawall" role="img" aria-label="A cross section at Red Beach shows the changing water level against the wall, the mudflats exposed at low tide and the landing craft bringing scaling ladders at high water."></canvas>
+          </figure>
+        </div>
+      </div>
+
+      <div class="controls" hidden>
+        <div class="transport">
+          <button type="button" data-map-prev aria-label="Previous phase" title="Previous phase" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zm16 0L8 12l12 8z"/></svg>
+          </button>
+          <button type="button" data-map-play aria-label="Play" title="Play">
+            <svg viewBox="0 0 24 24">
+              <path class="play" d="M6 3v18l15-9z"/>
+              <path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/>
+              <path class="restart" d="M3 3v7h7L7 7a7 7 0 1 1-2 7H2a10 10 0 1 0 3-9Z"/>
+            </svg>
+          </button>
+          <button type="button" data-map-next aria-label="Next phase" title="Next phase">
+            <svg viewBox="0 0 24 24"><path d="M20 4h-3v16h3zM4 4l12 8-12 8z"/></svg>
+          </button>
+        </div>
+        <div class="tide-track">
+          <div class="scrub">
+            <svg viewBox="0 0 640 48" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="depth" x2="0" y2="1">
+                  <stop stop-color="#6fcbd7" stop-opacity=".46"/>
+                  <stop offset="1" stop-color="#63c2cf" stop-opacity=".06"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 9H640M0 25H640M0 41H640" stroke="#aadddf" opacity=".23" stroke-dasharray="2 4"/>
+              <path id="fill" fill="url(#depth)"/>
+              <path id="waterline" stroke="#7abec7" fill="none" stroke-width="2" vector-effect="non-scaling-stroke"/>
+              <path id="progress" stroke="#ffda87" fill="none" stroke-width="2.5" vector-effect="non-scaling-stroke" pathLength="1"/>
+            </svg>
+            <span class="cursor"></span>
+            <input type="range" min="0" max="64" step="0.05" value="0" aria-label="Seek through the day along the tide curve">
+          </div>
+          <div class="chapters" role="group" aria-label="Jump to an event">
+            <button type="button" data-second="0" aria-current="step"><time>06:25</time>Approach</button>
+            <button type="button" data-second="8"><time>06:33</time>Green Beach</button>
+            <button type="button" data-second="19"><time>07:59</time>Island secured</button>
+            <button type="button" data-second="27"><time>13:00</time>Mudflats</button>
+            <button type="button" data-second="35"><time>16:45</time>Second wave</button>
+            <button type="button" data-second="46"><time>17:30</time>Red &amp; Blue</button>
+            <button type="button" data-second="54"><time>17:55</time>Cemetery Hill</button>
+            <button type="button" data-second="64"><time>18:52</time>Sunset</button>
+          </div>
+        </div>
+        <select class="speed" aria-label="Playback speed" title="Playback speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <button type="button" class="fullscreen" aria-label="Full screen" title="Full screen" hidden>
+          <svg viewBox="0 0 24 24">
+            <path class="expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <p class="map-note">Drag along the tide curve to change the time. Use the map menu to look closer at any beach. The chart follows selected battalions. For example, 3/5 means 3rd Battalion, 5th Marines. KPA stands for Korean People’s Army. UNK marks an unidentified unit or parent formation.</p>
+    <p class="map-note">Times are local. The replay compresses the wait between landings. The tide curve interpolates between the morning and evening high tides. The seawall, routes, positions and number of craft are illustrative.</p>
+  </section>
+
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p class="text_column">On 15 September 1950, U.S. Marines landed at Inchon, the port serving Seoul. The landing, code-named Operation Chromite, put United Nations forces astride the approaches to the capital, far behind the North Korean army fighting in the south.</p>
+    <p class="text_column">Before Inchon, North Korean forces had driven South Korean and UN troops into the Pusan Perimeter. The strategic situation was severe enough that a direct counterstroke seemed risky, especially against a strong enemy already deep in the south.</p>
+    <p class="text_column">General Douglas MacArthur proposed a landing far behind enemy lines at Inchon, near Seoul. The plan was controversial because Inchon featured extreme tides, narrow channels, seawalls, and many natural difficulties for amphibious assault.</p>
+    <p class="text_column">The tides set the timetable. Planners expected high water at 06:59 and again at 19:19. The Marines had one morning window to take Wolmi-do, the island overlooking the harbor. The main assault would have to begin on the rising evening tide, with little daylight left.</p>
+    <p class="text_column">Aircraft and warships struck the defenses before the landing craft went in. At Red Beach, Marines carried ladders to scale the seawall. South Korean Marines followed the U.S. assault battalions ashore. Farther south, amphibian tractors carried the 1st Marines to Blue Beach.</p>
+    <p class="text_column">Once ashore, UN forces secured the port area and drove inland toward Seoul. The threat to North Korean supply lines and rear areas forced rapid strategic recalculation.</p>
+    <p class="text_column">On 16 September, the Eighth Army began its offensive from the Pusan Perimeter. As it broke through in the south, the advance from Inchon threatened the North Korean army’s route of retreat through Seoul.</p>
+    <p class="text_column">The landing gave the UN a second front and a port through which to supply it. The fight for Seoul would take almost two more weeks.</p>
+    <p class="text_column">The landing also demonstrated the continued relevance of amphibious operations in the post-World War II era, even amid the rise of nuclear weapons and jet aircraft. Combined-arms integration remained decisive.</p>
+    <p class="text_column">For military historians, Inchon stands as a classic example of surprise, joint planning, and operational risk rewarded at the highest level. It remains one of the signature campaigns of the early Cold War.</p>
+    <h3>Sources</h3>
+    <ul>
+      <li>Alexander, Bevin. <em>Korea: The First War We Lost</em>. Hippocrene, 1986.</li>
+      <li>Appleman, Roy E. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf#page=539"><em>South to the Naktong, North to the Yalu</em></a>. U.S. Army Center of Military History, 1961, chapter XXV, map 16.</li>
+      <li>Heinl, Robert D. <em>Victory at High Tide</em>. J. B. Lippincott, 1968.</li>
+      <li>Halberstam, David. <em>The Coldest Winter</em>. Hyperion, 2007.</li>
+      <li>Simmons, Edwin H. <a href="https://www.usmcu.edu/Portals/218/Over%20the%20Seawall%20U_S_%20Marines%20at%20Inchon%20PCN%2019000315100.pdf#page=28"><em>Over the Seawall: U.S. Marines at Inchon</em></a>. Marine Corps Historical Center, 2000, pp. 26–42.</li>
+      <li>U.S. Army Center of Military History. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo126577/pdf/GOVPUB-D114-PURL-gpo126577.pdf#page=8"><em>The Korean War: The UN Offensive</em></a>, p. 8. The harbor drawing follows this campaign map.</li>
+      <li>Naval History and Heritage Command. <a href="https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/korean-war/inchon-landing/inchon-assault-landings.html">Inchon Assault Landings</a>. Photographs of the landing beaches.</li>
+      <li>Counter insignia follow the <a href="https://www.1stmardiv.marines.mil/Portals/122/241022-M-GC001-001.png">1st Marine Division patch</a> and the cap badge in <a href="https://www.cuttersguide.com/pdf/Military-and-Uniforms/Uniform%2C%20insignia%2C%20equipment%2C%20North%20Korean%20Army%2C%20August%201950.pdf#page=13"><em>Uniform, Insignia, Equipment, North Korean Army</em></a>, August 1950.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

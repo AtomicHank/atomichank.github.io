@@ -1,0 +1,72 @@
+/* Scoped additions to the existing American Culture article styles. */
+.route-explorer {margin:24px 0 32px;padding:26px;border:1px solid var(--panel-edge);border-radius:20px;background:#f7e9c9;box-shadow:var(--shadow)}
+.explorer-heading {display:flex;align-items:start;justify-content:space-between;gap:24px;margin-bottom:20px}
+.explorer-heading h2 {margin:4px 0 8px;font-size:clamp(1.6rem,3vw,2.15rem);letter-spacing:-.035em}
+.explorer-heading p {margin:0;max-width:64ch;line-height:1.6}
+.explorer-heading .eyebrow {color:#5a4821;font-weight:700;font-size:.75rem;letter-spacing:.13em;text-transform:uppercase}
+.route-shield {width:72px;flex:none;align-self:center;text-align:center;font-weight:800;font-size:32px;line-height:1.1;padding:10px 8px;border:3px solid #142b3b;border-radius:12px 12px 30px 30px;color:#142b3b}
+.route-shield small {display:block;font-size:10px;letter-spacing:.12em}
+.explorer-controls {border:0;margin:0 0 18px;padding:0;min-width:0}
+.filter-row {display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.filter-row .field {display:flex;flex-direction:column;gap:6px;font-weight:650;font-size:.88rem}
+.filter-row .search-field {flex:1;min-width:180px}
+.route-explorer input[type="search"],.route-explorer select {border:1px solid #7a7f78;border-radius:7px;background:#fffef9;color:#132b3b;min-height:44px;font:inherit;padding:10px 12px;width:100%}
+.route-explorer button {font:inherit;font-weight:650;border:1px solid #234b60;border-radius:7px;background:#173f55;color:#fff;min-height:44px;padding:9px 13px;cursor:pointer}
+.route-explorer button.secondary {background:transparent;color:#173f55}
+.route-explorer button:disabled {opacity:.5;cursor:default}
+.layer-filters {display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px}
+.layer-filters label {display:flex;gap:7px;align-items:center;min-height:32px;cursor:pointer;font-size:.9rem}
+.layer-filters input {width:17px;height:17px;accent-color:#173f55}
+.map-key {display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;font-size:14px;font-weight:800;color:white;flex:none}
+.map-key.attraction {background:#155b55;border-radius:50%}
+.map-key.lost {background:#a43727;border-radius:3px}
+.map-key.relocated {background:#614c91;border-radius:50%}
+.map-key.line {height:3px;background:#235874}
+.explorer-layout {display:grid;grid-template-columns:minmax(0,1fr) 315px;border:1px solid #c3bea9;border-radius:12px;overflow:hidden;background:#fffdf7}
+.map-column {min-width:0;position:relative}
+#route-map {height:548px;width:100%;background:#dfe8e7;z-index:0}
+.landmark-panel {border-left:1px solid #d6cdb7;min-width:0;display:flex;flex-direction:column;height:548px}
+.landmark-panel-top {padding:15px 16px 12px;border-bottom:1px solid #e8dfcf;flex:none}
+.landmark-panel-top h3 {font-size:1.05rem;margin:0 0 4px}
+.landmark-panel-top p {font-size:.82rem;color:#4a5b61;margin:0}
+.landmark-list {list-style:none;padding:0;margin:0;overflow-y:auto;flex:1;overscroll-behavior:contain}
+.landmark-card {padding:15px 16px;border-bottom:1px solid #e8dfcf}
+.landmark-card.selected {background:#f5e2ae;box-shadow:inset 4px 0 #173f55}
+.landmark-card h4 {font-size:1rem;line-height:1.4;margin:0 0 5px}
+.landmark-card h4 a {color:#173f55;text-underline-offset:3px}
+.landmark-card p {font-size:.82rem;line-height:1.45;margin:4px 0;color:#40515a}
+.landmark-card .card-status {display:flex;align-items:center;gap:7px;color:#273e49}
+.route-explorer .show-landmark {font-size:.78rem;min-height:34px;margin-top:7px;padding:5px 9px;background:transparent;color:#173f55;border-color:#b6bcb9}
+#landmark-empty {padding:20px;font-size:.95rem}
+.map-caption {font-size:.82rem;line-height:1.6;color:#3c505c;margin:14px 0 0}
+.map-caption a,.map-message a {color:#173f55}
+.map-message {font-size:.82rem;margin:8px 0 0;color:#334d5c}
+.map-message:empty {display:none}
+.route-marker {display:flex!important;align-items:center;justify-content:center;color:white!important;border:2px solid white;box-shadow:0 1px 5px #0008;font-size:18px;font-weight:bold;line-height:1}
+.route-marker.attraction {background:#155b55;border-radius:50%;font-size:12px}
+.route-marker.lost {background:#a43727;border-radius:5px}
+.route-marker.relocated {background:#614c91;border-radius:50%}
+.route-marker:focus-visible {outline:3px solid #102b3d;outline-offset:3px}
+.landmark-popup {font-family:"Segoe UI",sans-serif;color:#183343;line-height:1.5}
+.landmark-popup h3 {font-size:1.15rem;line-height:1.25;margin:4px 0 7px}
+.landmark-popup p {margin:8px 0}
+.landmark-popup .popup-kind {font-size:.67rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;margin:0}
+.landmark-popup .popup-kind.lost {color:#983125}.landmark-popup .popup-kind.relocated {color:#614c91}
+.landmark-popup .popup-location,.landmark-popup .popup-note {font-size:.78rem;color:#52636d}
+.landmark-popup .popup-status {font-weight:700;font-size:.78rem}
+.landmark-popup a.popup-detail {display:inline-block;margin:3px 0 1px;color:#164964;font-weight:750;text-underline-offset:3px}
+.landmark-article .lede {font-size:1.18rem;line-height:1.7;margin:12px 0 24px}
+.landmark-facts {display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px 18px;line-height:1.6;padding:20px;background:#fff5dc88;border-radius:12px}
+.landmark-facts dt {font-weight:750}.landmark-facts dd {margin:0;overflow-wrap:anywhere}
+.landmark-article p {line-height:1.75}
+.landmark-article .back-to-map {display:inline-block;padding:12px 18px;border-radius:8px;background:#173f55;color:white;text-decoration:none;font-weight:700;margin:0 0 20px}
+.landmark-article .source-list a {overflow-wrap:anywhere}
+.landmark-title {max-width:100%;font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.1}
+.landmark-article .research-meta {font-size:.85rem;color:#3c505c;margin-top:24px}
+.visually-hidden {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[hidden] {display:none!important}
+.route-explorer :focus-visible {outline:3px solid #0b596e;outline-offset:3px}
+.skip-link {z-index:2000}
+@media(max-width:900px){.explorer-layout{grid-template-columns:minmax(0,1fr) 280px}.route-explorer{padding:20px}}
+@media(max-width:680px){.container{width:min(calc(100% - 20px),1180px);margin-top:10px}.route-explorer{padding:15px}.explorer-heading{gap:12px}.route-shield{width:58px;font-size:26px}.explorer-layout{grid-template-columns:1fr}#route-map{height:420px}.landmark-panel{height:340px;border-left:0;border-top:1px solid #d6cdb7}.filter-row{gap:10px}.filter-row .search-field{flex-basis:100%}.filter-row .state-field{flex:1}.layer-filters{gap:5px 14px}.thumbnail{padding:22px}.landmark-facts{grid-template-columns:1fr;gap:3px}.landmark-facts dd{margin-bottom:12px}.logo{padding:32px 24px}.map-caption{font-size:.78rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

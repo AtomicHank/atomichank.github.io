@@ -1,40 +1,57 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Mosul</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Mosul</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="battle-player/player.css" rel="stylesheet">
+  <link href="battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="mosul/scene.js"></script>
+  <script defer src="battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Mosul (2016-2017)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Mosul" class="cards"/></a>
-      <p class="tag">Iraq, Islamic State, Urban, Coalition</p>
-      <p class="text_column">The Battle of Mosul from 2016 to 2017 was the largest urban campaign in Iraq since 2003 and one of the most complex coalition operations of the modern era. Iraqi forces, supported by international airpower and advisers, fought to retake a major city from the Islamic State.</p>
-      <p class="text_column">Mosul mattered operationally, politically, and symbolically. It had been the largest city held by the Islamic State and a central pillar of the group's claim to statehood.</p>
-      <p class="text_column">The battle required coordination among Iraqi army units, federal police, counterterrorism forces, Kurdish Peshmerga, militias in the wider theater, and coalition air support. Modern war often consists of managing fragile coalitions as much as defeating the enemy.</p>
-      <p class="text_column">Islamic State fighters used tunnels, drones, human shields, snipers, explosive traps, and fortified urban positions. They turned civilian infrastructure into a defensive system designed to slow and politically complicate the offensive.</p>
-      <p class="text_column">Coalition air and artillery support played a central role, but the density of the city imposed constant risks of civilian casualties and destruction. Precision still operated under severe limits in a crowded urban environment.</p>
-      <p class="text_column">The eastern side of the city was eventually cleared, but west Mosul proved even more difficult because of dense construction and narrow streets. Progress depended on exhausting, small-unit advances rather than dramatic operational movement.</p>
-      <p class="text_column">Mosul mattered because it demonstrated how defeating a modern insurgent-state hybrid requires persistence across intelligence, logistics, special operations, urban clearing, and information operations. No single arm could solve the problem alone.</p>
-      <p class="text_column">The battle also underscored the humanitarian dimension of modern conflict. Massive displacement, infrastructure damage, and the challenge of post-battle stabilization were inseparable from military outcomes.</p>
-      <p class="text_column">For military historians, Mosul is a key twenty-first-century case of coalition urban warfare against entrenched non-state forces employing modern communications and adaptive tactics.</p>
-      <p class="text_column">It remains important because it shows both the effectiveness and the limits of contemporary coalition warfare in dense cities where every tactical decision can have strategic political consequences.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Mansoor, Peter R., and Williamson Murray, eds. <em>The Culture of Military Organizations</em>. Cambridge University Press, 2019.</li>
-        <li>Knights, Michael. \"The Battle for Mosul.\" <em>CTC Sentinel</em>, 2017.</li>
-        <li>West, Bing. <em>The Last Platoon</em>. Random House, 2021.</li>
-        <li>Gordon, Michael R. \"How the Iraqi Army Lost Mosul.\" <em>The New York Times</em>, 2016.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">War against ISIS <span>October 2016 – July 2017</span> Iraq</p>
+        <h1>The Battle of Mosul</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="mosul/iraq9.png" alt="">Iraqi forces</span>
+        <span><img src="mosul/krg.png" alt="">Peshmerga</span>
+        <span><img src="mosul/isis.png" alt="">Islamic State</span>
+      </div>
     </div>
-  </div>
-</div>
+    <div class="player"></div>
+    <p class="map-note">Gold dots mark the five road bridges. Crosses appear once all five were out of service. Shading highlights the district in the account. Choose Whole city to keep both banks in view or River crossings to study the bridges.</p>
+  </section>
+  <article class="account">
+    <h2>One city, two battles</h2>
+    <p>Five road bridges linked the two halves of Mosul when Iraqi troops began their offensive in October 2016. By the time they reached the Tigris, none of those bridges could carry an armored column into the west. The troops who would fight for western Mosul had to approach it from outside the city.</p>
+    <p>Islamic State had captured Mosul in June 2014. That summer its leader, Abu Bakr al-Baghdadi, appeared in the al-Nuri Mosque on the west bank and called on Muslims to obey him. The city gave the group control of a major population center, roads toward Syria and a place to raise money through taxes and confiscation.</p>
+    <h3>The advance from the plain</h3>
+    <p>On 17 October 2016 the Iraqi government announced the start of the operation to retake Mosul. Kurdish Peshmerga helped clear the approaches from the east. Iraqi army divisions advanced from several directions, with coalition aircraft, artillery and advisers in support. On 1 November the Iraqi Counter Terrorism Service reached the eastern edge of the city.</p>
+    <p>Within the first few blocks, the difficulty of holding a street became clear. Islamic State fighters cut openings through the walls of adjoining houses and moved through them unseen. They could reappear behind the leading troops or drive a vehicle loaded with explosives along a side street. In December, when a column of the 9th Armored Division pushed toward al-Salam Hospital, the defenders cut in behind it. Other Iraqi units had to fight their way in to help the survivors out.</p>
+    <h3>Across the Tigris</h3>
+    <p>Coalition aircraft struck bridges and their approaches to interrupt the movement of reinforcements and car bombs. On 28 December an airstrike disabled the last road crossing. Iraqi forces renewed their offensive the following day. In January they took the university and reached the eastern ends of the bridges. Fighters still crossed in small boats. On 24 January the government declared eastern Mosul secure.</p>
+    <p>The offensive on the west bank began on 19 February. The airport and Ghazlani base lay directly in the path of troops coming up from the south. Once inside the city, police and army units encountered denser neighborhoods. They reached the provincial government buildings in March, but it took another three months to enter the maze of narrow streets around the mosque.</p>
+    <h3>Finding shelter</h3>
+    <p>Families had to decide whether to shelter in a house or risk crossing a street. Islamic State fighters forced people to move with them and shot at civilians trying to escape. Artillery and airstrikes also killed residents. In al-Jadida on 17 March, a U.S. aircraft struck a building where Iraqi troops had spotted two snipers. The U.S. investigation counted 105 civilian deaths and attributed the collapse to secondary explosions from explosives stored inside.</p>
+    <p>In May, Iraqi troops opened a new front from the northwest. On 18 June they began the final assault on the Old City. Three days later Islamic State fighters destroyed the al-Nuri Mosque and its leaning minaret. Iraqi troops reached the ruins on 29 June and pressed toward the river.</p>
+    <h3>After the announcement</h3>
+    <p>Prime Minister Haider al-Abadi announced victory on 10 July. Small groups of fighters continued to resist. For displaced families, getting home depended on whether the route was clear of explosives, the house was still standing and there was water to drink. In the Old City, rescue workers were still looking for people beneath collapsed buildings.</p>
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Modern War Institute at West Point, <a href="https://mwi.westpoint.edu/urban-warfare-project-case-study-2-battle-of-mosul/">Urban Warfare Project case study on Mosul</a>, for formations, operations and the two riverbanks.</li>
+      <li>Michael Knights and Alex Mello, <a href="https://ctc.westpoint.edu/?p=38436">“Defeat by Annihilation,”</a> <em>CTC Sentinel</em>, April 2017. The <a href="https://css.ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/resources/docs/CTC-Sentinel_Vol10Iss4.pdf#page=6">Institute for the Study of War map on page 4</a> informed the river course, bridges and districts. Individual streets and buildings are illustrative.</li>
+      <li>UN Assistance Mission for Iraq and the Office of the UN High Commissioner for Human Rights, <a href="https://www.ecoi.net/en/file/local/1417896/1226_1510821127_mosul-report-17oct2016-10jul201731-october-2017.pdf#page=11">report on the protection of civilians during the Ninewa operations</a>, including a chronology.</li>
+      <li>U.S. Department of Defense, <a href="https://www.war.gov/News/News-Stories/Article/Article/1194311/isis-planted-explosives-caused-civilian-deaths-in-mosul-strike/">findings of the al-Jadida investigation</a>, May 2017.</li>
+      <li>Reuters, <a href="https://www.arabnews.com/world/iraqi-forces-open-new-front-against-daesh-in-mosul-commander-says-1094311">the northwest offensive</a>, 4 May 2017, and <a href="https://www.arabnews.com/middle-east/iraqi-forces-launch-assault-on-mosul-old-city-1116936">the assault on the Old City</a>, 18 June 2017.</li>
+      <li>UN Iraq, <a href="https://iraq.un.org/en/214589-briefing-security-council-srsg-iraq-j%C3%A1n-kubi%C5%A1-prepared">briefing to the Security Council</a>, 17 July 2017, and International Organization for Migration, <a href="https://iraq.un.org/en/184425-personal-accounts-west-mosul-victims-war-iom-field-hospital">accounts from a field hospital</a>, 29 July 2017.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

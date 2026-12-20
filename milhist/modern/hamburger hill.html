@@ -1,40 +1,195 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Hamburger Hill</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Hamburger Hill</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="hamburger-hill/battle.css" rel="stylesheet">
+  <script defer src="hamburger-hill/mountain.js"></script>
+  <script defer src="hamburger-hill/battle.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Hamburger Hill (1969)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Hamburger Hill" class="cards"/></a>
-      <p class="tag">Vietnam War, Air Assault, Attrition, A Shau Valley</p>
-      <p class="text_column">The Battle of Hamburger Hill in May 1969 became one of the most controversial engagements of the Vietnam War. U.S. and South Vietnamese forces fought repeatedly to seize Dong Ap Bia, only for the position to be abandoned soon afterward.</p>
-      <p class="text_column">The battle occurred in the A Shau Valley, an area important to North Vietnamese movement and logistics. Dense jungle, steep terrain, and bad weather made the operation physically punishing and tactically confused.</p>
-      <p class="text_column">American commanders aimed to engage enemy forces and disrupt their use of the region. Yet the practical value of the hill itself became a major issue once casualties mounted.</p>
-      <p class="text_column">Helicopter mobility, air strikes, and artillery were all available, but terrain and close fighting limited how decisively technology could resolve the engagement. Modern firepower did not eliminate the need for repeated infantry assaults.</p>
-      <p class="text_column">The defenders used bunkers, concealment, and terrain effectively. This forced attackers into costly close combat and made progress slow despite superior supporting fire.</p>
-      <p class="text_column">After multiple assaults, the hill was finally taken. Militarily, the attacking force had succeeded in destroying enemy positions and asserting control over the immediate objective.</p>
-      <p class="text_column">Politically, however, the battle became a symbol of questionable attrition strategy. The nickname \"Hamburger Hill\" reflected public anger at the apparent human cost of seizing ground not intended for permanent occupation.</p>
-      <p class="text_column">The controversy mattered because it influenced debate over U.S. strategy in Vietnam, especially the value of body-count metrics and costly operations without obvious lasting gain.</p>
-      <p class="text_column">Hamburger Hill is important in modern military history because it illustrates the gap that can open between tactical victory and political legitimacy. In limited war, the meaning of success is never purely local.</p>
-      <p class="text_column">For historians, the battle remains a case study in media impact, attritional logic, and the way democratic societies judge battlefield cost against strategic purpose.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Zaffiri, Samuel. <em>Hamburger Hill</em>. Presidio, 1988.</li>
-        <li>Santoli, Al. <em>Everything We Had</em>. Random House, 1981.</li>
-        <li>Prados, John. <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
-        <li>Willbanks, James H. <em>Abandoning Vietnam</em>. University Press of Kansas, 2004.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Vietnam War <span>10–20 May 1969</span> A Shau Valley</p>
+        <h1>The Battle of Hamburger Hill</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="hamburger-hill/3-187.png" alt="">U.S. Army</span>
+        <span><img src="hamburger-hill/arvn.png" alt="">South Vietnam</span>
+        <span><img src="hamburger-hill/pavn.png" alt="">North Vietnam</span>
+      </div>
     </div>
-  </div>
-</div>
+
+    <div class="player">
+      <div class="stage">
+        <div class="mountain">
+          <canvas id="terrain" role="img" aria-label="Hill 937 on Dong Ap Bia with Hill 916 to the southwest. The initial American approach comes from the northwest. By 20 May, four battalions approach from different directions. Red trench symbols mark North Vietnamese defenses."></canvas>
+          <div class="views" role="group" aria-label="Terrain view">
+            <button type="button" aria-pressed="true" data-view="relief">Relief</button>
+            <button type="button" aria-pressed="false" data-view="top">Overhead</button>
+          </div>
+          <svg class="compass" viewBox="0 0 42 57" aria-hidden="true">
+            <text x="21" y="12" text-anchor="middle" fill="currentColor" font-size="13" font-weight="700">N</text>
+            <circle cx="21" cy="36" r="15" fill="none" stroke="currentColor" stroke-dasharray="1 3" stroke-width="2"/>
+            <path d="M21 16 28 49 21 43 14 49Z" fill="#192b26" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M21 16 21 43 14 49Z" fill="currentColor"/>
+          </svg>
+          <div class="focus-name" hidden></div>
+          <div class="key">
+            <span><svg viewBox="0 0 30 12"><path d="M1 7h5V3h5v4h5V3h5v4h8"/></svg>Entrenchments</span>
+            <span><svg viewBox="0 0 30 12"><path d="M1 6h27m-6-4 6 4-6 4"/></svg>Advance</span>
+          </div>
+        </div>
+
+        <aside class="journal" aria-label="Battle chronology and unit selection">
+          <div class="entry" aria-live="polite" aria-atomic="true">
+            <div class="stamp"><time id="day" datetime="1969-05-10">10 May</time><span id="count">Day 1 of 11</span></div>
+            <div class="story">
+              <h2>An air assault in the valley</h2>
+              <p>Helicopters put the 3rd Battalion, 187th Infantry (3/187) down northwest of Hill 937. The soldiers head into thick jungle to search for North Vietnamese troops and supply sites.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Fire from the bunkers</h2>
+              <p>Near the abandoned village of A Luoi, Company B runs into concealed bunkers. The soldiers fall back, return for their wounded and clear the hillside by late afternoon.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>A slow climb</h2>
+              <p>Bamboo and elephant grass slow the climb. As the men of 3/187 reach the next line of bunkers, fire from the hillside stops them again. Artillery shells the higher ground through the night.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Pressure on the ridge</h2>
+              <p>The battalion pushes farther up the ridges behind air strikes and artillery. North Vietnamese troops keep firing from positions that survive the bombardment.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Three companies attack</h2>
+              <p>Companies B and C attack from the west while D comes down from the north. A platoon of C nearly reaches the crest. Its retreat leaves B exposed on both flanks, and B pulls back too.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Within reach of the crest</h2>
+              <p>Companies A, B and D advance again. A U.S. gunship mistakenly fires on B’s command group. With too few men to hold the crest overnight, the battalion pulls back.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>A second approach</h2>
+              <p>The 1st Battalion, 506th Infantry (1/506) moves in from the south. Machine guns in bunkers on Hill 916 stop two companies, delaying the planned attack on Hill 937.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Through the saddle</h2>
+              <p>The men of 1/506 work from bunker to bunker along the southern approach. By nightfall they are in position for a joint assault with 3/187 on the opposite slope.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Rain on the bare slopes</h2>
+              <p>Both battalions attack. Heavy fire stops the northern advance. A downpour turns the exposed hillside to mud, forcing 3/187 back. South of the crest, 1/506 digs in.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Two new landing zones</h2>
+              <p>Helicopters bring the U.S. 2/501 to the northeast and South Vietnam’s 2/3 to the southeast. On the southern ridge, 1/506 closes to within about 200 meters of the summit.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Four battalions converge</h2>
+              <p>After a morning bombardment, 3/187 reaches the crest shortly before noon. South Vietnamese troops climb from the southeast as the other battalions block escape routes. Clearing the bunkers takes hours.</p>
+            </div>
+          </div>
+          <div class="roster" role="group" aria-label="Highlight a unit on the map">
+            <h3>Trace a unit</h3>
+            <button type="button" data-unit="3-187" aria-pressed="false" title="U.S. 3rd Battalion, 187th Infantry">
+              <img src="hamburger-hill/3-187.png" alt=""><b>3/187</b><span>Northwest ridge</span>
+            </button>
+            <button type="button" data-unit="1-506" aria-pressed="false" title="U.S. 1st Battalion, 506th Infantry">
+              <img src="hamburger-hill/1-506.png" alt=""><b>1/506</b><span>Southwest ridge</span>
+            </button>
+            <button type="button" data-unit="2-501" aria-pressed="false" title="U.S. 2nd Battalion, 501st Infantry">
+              <img src="hamburger-hill/2-501.png" alt=""><b>2/501</b><span>Northeast slope</span>
+            </button>
+            <button type="button" data-unit="arvn" aria-pressed="false" title="South Vietnamese 2nd Battalion, 3rd Regiment">
+              <img src="hamburger-hill/arvn.png" alt=""><b>2/3</b><span>Southeast slope</span>
+            </button>
+            <button type="button" data-unit="pavn" aria-pressed="false" title="North Vietnamese 29th Regiment">
+              <img src="hamburger-hill/pavn.png" alt=""><b>29th</b><span>Hill defenses</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+      <div class="controls" hidden>
+        <div class="transport">
+          <button type="button" data-map-prev aria-label="Previous day" title="Previous day" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zm16 0L8 12l12 8z"/></svg>
+          </button>
+          <button type="button" data-map-play aria-label="Play" title="Play">
+            <svg viewBox="0 0 24 24">
+              <path class="play" d="M6 3v18l15-9z"/>
+              <path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/>
+              <path class="restart" d="M3 3v7h7L7 7a7 7 0 1 1-2 7H2a10 10 0 1 0 3-9Z"/>
+            </svg>
+          </button>
+          <button type="button" data-map-next aria-label="Next day" title="Next day">
+            <svg viewBox="0 0 24 24"><path d="M20 4h-3v16h3zM4 4l12 8-12 8z"/></svg>
+          </button>
+        </div>
+        <div class="timeline">
+          <input type="range" min="0" max="77" step="0.05" value="0" aria-label="Battle playback position">
+          <div class="dates" role="group" aria-label="Jump to a day in May 1969">
+            <button type="button" title="10 May · An air assault in the valley" aria-label="10 May" aria-current="step">10</button>
+            <button type="button" title="11 May · Fire from the bunkers" aria-label="11 May">11</button>
+            <button type="button" title="12 May · A slow climb" aria-label="12 May">12</button>
+            <button type="button" title="13 May · Pressure on the ridge" aria-label="13 May">13</button>
+            <button type="button" title="14 May · Three companies attack" aria-label="14 May">14</button>
+            <button type="button" title="15 May · Within reach of the crest" aria-label="15 May">15</button>
+            <button type="button" title="16 May · A second approach" aria-label="16 May">16</button>
+            <button type="button" title="17 May · Through the saddle" aria-label="17 May">17</button>
+            <button type="button" title="18 May · Rain on the bare slopes" aria-label="18 May">18</button>
+            <button type="button" title="19 May · Two new landing zones" aria-label="19 May">19</button>
+            <button type="button" title="20 May · Four battalions converge" aria-label="20 May">20</button>
+          </div>
+        </div>
+        <select class="speed" aria-label="Playback speed" title="Playback speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <button type="button" class="fullscreen" aria-label="Full screen" title="Full screen" hidden>
+          <svg viewBox="0 0 24 24">
+            <path class="expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <p class="map-note">Choose a day in May or select a unit to trace its approach. Selecting a unit before it arrives jumps to its first day on the map. A dashed line shows its later movements. Select it again to see all units.</p>
+    <p class="map-note">The relief exaggerates height to show the ridges. Elevations between the Army map’s contour bands, unit positions, routes and changes in tree cover are approximate. Each day takes seven seconds.</p>
+  </section>
+
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p>On 10 May 1969, U.S. and South Vietnamese troops began Operation Apache Snow in the A Shau Valley, near the border with Laos. North Vietnamese forces used the valley to move troops and supplies into South Vietnam. The operation sought to disrupt that movement and bring those forces to battle.</p>
+    <p>West of the valley, ridges climbed through dense jungle to the summit of Dong Ap Bia. The Americans called it Hill 937 for its elevation in meters. Soldiers who fought there gave it another name, Hamburger Hill.</p>
+    <p>North Vietnamese troops of the 29th Regiment had built mutually supporting bunkers along the slopes. Helicopters could deliver infantry to the mountain, but the soldiers had to climb the narrow ridges on foot. Air strikes and artillery stripped away much of the cover without silencing all the bunkers. When heavy rain fell on 18 May, the exposed earth gave way beneath the attackers.</p>
+    <p>On 20 May, the U.S. 101st Airborne Division and South Vietnam’s 1st Infantry Division attacked from four directions. The 3rd Battalion, 187th Infantry reached the top shortly before noon. Fighting continued as the troops cleared the remaining defenses.</p>
+    <p>U.S. troops left the hill in early June. For the commanders, the objective had been to destroy an enemy force in the valley. For critics in Congress and the press, the cost of taking ground the Army would soon leave called the whole strategy of attrition into question.</p>
+
+    <h3>Reading the map</h3>
+    <p>On the U.S. and South Vietnamese counters, the first number identifies the battalion and the second identifies the regiment. For example, 2/501 is the 2nd Battalion, 501st Infantry. The red counter represents elements of the North Vietnamese 29th Regiment. The smaller letters on the map identify companies of 3/187.</p>
+
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Traas, Adrian G. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo92555/pdf/GOVPUB-D114-PURL-gpo92555.pdf#page=31"><em>Transition, November 1968–December 1969</em></a>. U.S. Army Center of Military History, 2018, pp. 31–39. The relief and approaches follow <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo92555/pdf/GOVPUB-D114-PURL-gpo92555.pdf#page=32">map 9</a> and <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo92555/pdf/GOVPUB-D114-PURL-gpo92555.pdf#page=38">map 10</a>.</li>
+      <li>Headquarters, 3rd Brigade, 101st Airborne Division. <a href="https://2ndbde.org/archives/after_action_reports/operation_apache_snow_hq_3bde_25_june_1969.pdf#page=38"><em>Combat Operations After Action Report, Apache Snow</em></a>, 25 June 1969. The <a href="https://2ndbde.org/archives/after_action_reports/operation_apache_snow_hq_3bde_25_june_1969.pdf#page=110">3/187 account</a> and the Army history differ on which company reached the summit first.</li>
+      <li>McGrath, John J. <a href="https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/Brigade-AHistory.pdf#page=88"><em>The Brigade: A History</em></a>. Combat Studies Institute Press, 2004, figure 28.</li>
+      <li>HISTORY. <a href="https://www.history.com/this-day-in-history/June-5/u-s-troops-abandon-hamburger-hill">U.S. troops abandon “Hamburger Hill”</a>, 5 June 1969.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Zaffiri, Samuel. <em>Hamburger Hill</em>. Presidio, 1988.</li>
+      <li>Santoli, Al. <em>Everything We Had</em>. Random House, 1981.</li>
+      <li>Prados, John. <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
+      <li>Willbanks, James H. <em>Abandoning Vietnam</em>. University Press of Kansas, 2004.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

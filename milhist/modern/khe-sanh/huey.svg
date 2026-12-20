@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="240" height="80" viewBox="0 0 240 80" stroke-linejoin="round" stroke-linecap="round">
+  <title>UH-1 Huey troop helicopter</title>
+  <!-- The rotating blades are drawn by the map around the mast at 180,40. -->
+  <defs>
+    <path id="boom" d="M16 37L119 30L132 50L16 43Z"/>
+    <path id="body" d="M101 31L126 26Q139 14 154 14H209Q234 16 237 40Q234 64 209 66H154Q139 66 126 54L101 49Z"/>
+    <path id="stabilizer" d="M52 39L48 11L52 7H64L68 39Z"/>
+    <path id="runner" d="M123 6L211 6Q217 6 221 10"/>
+    <g id="gear" fill="none">
+      <path d="M142 6L151 19M201 6L196 19" stroke="#f8efcf" stroke-width="8"/>
+      <path d="M142 6L151 19M201 6L196 19" stroke="#263228" stroke-width="5"/>
+      <use xlink:href="#runner" stroke="#f8efcf" stroke-width="8"/>
+      <use xlink:href="#runner" stroke="#1b2924" stroke-width="5"/>
+      <use xlink:href="#runner" stroke="#88916c" stroke-width="1.5"/>
+    </g>
+    <g id="side">
+      <path d="M133 26Q143 16 155 16H188V25L177 28H149Z" fill="#24332b" stroke-width="2"/>
+      <path d="M140 25L147 19H173V25Z" fill="#121f20"/>
+      <path d="M138 24L148 18H159V27L148 28Z" fill="#81865a" stroke-width="1.6"/>
+      <path d="M143 24L149 20H155V24Z" fill="#334b45" stroke-width="1.2"/>
+      <path d="M163 18H187V25H163Z" fill="#111f1c" stroke-width="1.2"/>
+      <path d="M166 20V23H184" fill="none" stroke="#596b57" stroke-width="2"/>
+      <path d="M191 16H210L218 20L211 25H191Z" fill="#233a39" stroke-width="2.2"/>
+      <path d="M194 18H208" stroke="#88a498" stroke-width="1.8"/>
+      <path d="M195 28H207L211 30L210 37H195Z" fill="#3c6354" stroke-width="2"/>
+      <path d="M213 26L220 21Q232 27 233 38H215Z" fill="#1c343a" stroke-width="2.5"/>
+      <path d="M217 27L220 24Q227 28 229 35L225 33Z" fill="#8bada8" stroke="none"/>
+    </g>
+    <g id="fin">
+      <use xlink:href="#stabilizer" stroke="#f8efcf" stroke-width="6"/>
+      <use xlink:href="#stabilizer" fill="#7f8659" stroke-width="3"/>
+      <path d="M54 12L57 34" stroke="#454f33" stroke-width="2"/>
+      <path d="M52 12H62" stroke="#d3ba6a" stroke-width="3"/>
+    </g>
+  </defs>
+  <g stroke="#17251e">
+    <use xlink:href="#gear"/>
+    <use xlink:href="#gear" transform="translate(0 80) scale(1 -1)"/>
+    <use xlink:href="#fin"/>
+    <use xlink:href="#fin" transform="translate(0 80) scale(1 -1)"/>
+    <use xlink:href="#boom" stroke="#f8efcf" stroke-width="6"/>
+    <use xlink:href="#boom" fill="#74794e" stroke-width="3"/>
+    <path d="M30 40H112" stroke="#444f34" stroke-width="2.5"/>
+    <path d="M77 34.8V45.2M92 34V46" stroke="#343e2a" stroke-width="1.6"/>
+    <path d="M17 37L25 35L44 39V41L25 45L17 43Z" fill="#7b8058" stroke-width="2.5"/>
+    <!-- The tail rotor is seen edge on, to port of the fin. -->
+    <path d="M23 27V39" stroke="#f8efcf" stroke-width="7"/>
+    <path d="M23 27V39" stroke-width="4"/>
+    <path d="M5 26H41" stroke="#f8efcf" stroke-width="8"/>
+    <path d="M5 26H41" stroke-width="5"/>
+    <path d="M5 26H9M37 26H41" stroke="#edb64b" stroke-width="3"/>
+    <circle cx="23" cy="26" r="3.5" fill="#babda1" stroke-width="2"/>
+
+    <use xlink:href="#body" stroke="#f8efcf" stroke-width="6"/>
+    <use xlink:href="#body" fill="#82885d" stroke-width="3"/>
+    <path d="M110 33L128 29L159 25H189L193 40L189 55H159L128 51L110 47Z" fill="#545f3f" stroke-width="1.8"/>
+    <use xlink:href="#side"/>
+    <use xlink:href="#side" transform="translate(0 80) scale(1 -1)"/>
+    <path d="M215 40H233" stroke="#9eaa82" stroke-width="1.5"/>
+
+    <!-- Single turbine, exhaust, transmission and rotor head. -->
+    <path d="M106 34L140 31V49L106 46Z" fill="#929681" stroke-width="2.5"/>
+    <path d="M106 34Q111 40 106 46H101V34Z" fill="#19231e" stroke-width="2"/>
+    <path d="M120 32V48" stroke="#394135" stroke-width="3"/>
+    <path d="M129 29L148 26H167L176 33V47L167 54H148L129 51Z" fill="#929669" stroke-width="2.6"/>
+    <path d="M135 31V49M141 30V50" stroke="#454e36" stroke-width="2"/>
+    <path d="M149 31V49M154 31V49M159 31V49M164 31V49" stroke="#243225" stroke-width="3"/>
+    <circle cx="180" cy="40" r="11.5" fill="#43533c" stroke-width="2.5"/>
+    <circle cx="180" cy="40" r="7.5" fill="#c2c2a1" stroke-width="2.5"/>
+    <circle cx="180" cy="40" r="3.5" fill="#222e27" stroke-width="1"/>
+  </g>
+</svg>

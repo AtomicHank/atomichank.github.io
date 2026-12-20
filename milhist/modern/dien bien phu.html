@@ -1,40 +1,281 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Dien Bien Phu</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Dien Bien Phu</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="dien-bien-phu/battle.css" rel="stylesheet">
+  <script defer src="dien-bien-phu/siege.js"></script>
+  <script defer src="dien-bien-phu/battle.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Dien Bien Phu (1954)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Dien Bien Phu" class="cards"/></a>
-      <p class="tag">First Indochina War, France, Viet Minh, Siege</p>
-      <p class="text_column">The Battle of Dien Bien Phu in 1954 ended French hopes of military victory in Indochina. A fortified French base, intended to lure the Viet Minh into destruction, instead became the site of one of the most consequential siege defeats of the postwar era.</p>
-      <p class="text_column">French strategy relied on creating a strongpoint in a remote valley that could be supplied by air and used to dominate the surrounding region. The assumption was that superior firepower and fortification would offset geographic isolation.</p>
-      <p class="text_column">General Vo Nguyen Giap answered with a remarkable logistical effort. Viet Minh forces hauled artillery through jungle and mountains, concealed guns in prepared positions, and built trench systems that steadily tightened around the French base.</p>
-      <p class="text_column">The battle showed that modern war in decolonization settings would not always favor the side with aircraft and conventional superiority. Terrain, political will, engineering, and manpower could reverse apparent technological advantage.</p>
-      <p class="text_column">As the siege progressed, French strongpoints were attacked one by one. The valley position that was supposed to dominate the battlefield became a trap once surrounding heights fell under enemy control.</p>
-      <p class="text_column">Air resupply was increasingly ineffective under anti-aircraft fire and worsening conditions. This revealed a core principle of modern warfare: if logistics fail, even well-armed defenders become strategically helpless.</p>
-      <p class="text_column">By May 1954, the French garrison was exhausted, fragmented, and unable to continue organized resistance. The position collapsed, and thousands were captured.</p>
-      <p class="text_column">Dien Bien Phu mattered because it accelerated the political end of French rule in Indochina. The defeat strengthened the case for negotiation and directly influenced the Geneva settlement that followed.</p>
-      <p class="text_column">The battle also became an enduring case study in anti-colonial warfare. It showed how an insurgent-nationalist movement could defeat a European power through adaptation, endurance, and operational imagination.</p>
-      <p class="text_column">For military historians, Dien Bien Phu remains one of the clearest examples of a fortress concept collapsing under siege, logistics failure, and the political realities of modern war.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Fall, Bernard B. <em>Hell in a Very Small Place</em>. Lippincott, 1966.</li>
-        <li>Windrow, Martin. <em>The Last Valley</em>. Da Capo Press, 2004.</li>
-        <li>Davidson, Phillip B. <em>Vietnam at War</em>. Oxford University Press, 1988.</li>
-        <li>Giap, Vo Nguyen. <em>Dien Bien Phu</em>. Foreign Languages Publishing House, 1964.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive siege map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">First Indochina War <span>1953–1954</span> Northwest Vietnam</p>
+        <h1>The Battle of Dien Bien Phu</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="dien-bien-phu/3-13-dble.png" alt="">French Union</span>
+        <span><img src="dien-bien-phu/312.png" alt="">Việt Minh</span>
+      </div>
     </div>
-  </div>
-</div>
+
+    <div class="player">
+      <div class="locations" role="group" aria-label="Jump to a phase">
+        <button type="button" data-phase="0" aria-pressed="true"><span>01</span>Airhead</button>
+        <button type="button" data-phase="1" aria-pressed="false"><span>02</span>Siege lines</button>
+        <button type="button" data-phase="2" aria-pressed="false"><span>03</span>Final assaults</button>
+        <label class="camera">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></svg>
+          <select aria-label="Map view" id="view">
+            <option value="auto">Follow action</option>
+            <option value="valley">Full valley</option>
+            <option value="center">Main camp</option>
+            <option value="east">Eastern hills</option>
+          </select>
+        </label>
+      </div>
+      <div class="stage">
+        <div class="scene">
+          <canvas id="chart" role="img" aria-label="Map of the Dien Bien Phu valley. The Nam Yum River separates the main airfield from the eastern hills."></canvas>
+          <div class="map-key">
+            <span>French post</span><span>Contested</span><span>Lost</span>
+          </div>
+          <button type="button" class="units-toggle" aria-pressed="true" title="Show or hide unit counters">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h16v10H1ZM1 4l16 10M1 14 17 4"/></svg>Units
+          </button>
+        </div>
+        <div class="journal">
+          <div class="entry" aria-live="polite" aria-atomic="true">
+            <div class="stamp"><span id="date">20 November 1953</span><span id="step">01 / 16</span></div>
+            <div class="story" data-date="20 November 1953" data-air="Parachute landings">
+              <h2>Operation Castor</h2>
+              <p>French transports drop two battalions north and south of the village. Paratroopers secure the old airstrip so engineers can reopen it for supply flights.</p>
+            </div>
+            <div class="story" data-date="26 January 1954" data-air="Runway open" hidden>
+              <h2>Giáp changes the plan</h2>
+              <p>The French have built fortified posts around the airfield. General Võ Nguyên Giáp postpones the assault. His troops dig gun positions in the hills and prepare for a siege.</p>
+            </div>
+            <div class="story" data-date="13 March 1954" data-air="Airfield under fire" hidden>
+              <h2>The fall of Béatrice</h2>
+              <p>Shells hit the airfield and the northeastern outpost of Béatrice, known locally as Him Lam. The Việt Minh 312th Division overruns the Foreign Legion positions that night.</p>
+            </div>
+            <div class="story" data-date="14–15 March" data-air="Night flights" hidden>
+              <h2>Gabrielle falls</h2>
+              <p>The 308th and 312th Divisions attack the Algerian battalion on Gabrielle. A relief force with tanks and paratroopers brings back survivors but cannot hold the hill.</p>
+            </div>
+            <div class="story" data-date="17–18 March" data-air="Night flights" hidden>
+              <h2>Anne-Marie breaks up</h2>
+              <p>Most of the Tai defenders abandon the two outer positions at Anne-Marie. The two posts nearer the runway remain in French hands. The next day they become Huguette 6 and 7.</p>
+            </div>
+            <div class="story" data-date="18–27 March" data-air="Evacuation flights" hidden>
+              <h2>The road to Isabelle</h2>
+              <p>Trenches spread across the rice fields. French convoys fight to reach the artillery post at Isabelle. By the end of March its garrison is cut off from the main camp.</p>
+            </div>
+            <div class="story" data-date="28 March" data-air="Airdrops only" hidden>
+              <h2>The last landing</h2>
+              <p>A C-47 sent to evacuate casualties is disabled on the ground. Flight nurse Geneviève de Galard stays to care for the wounded. Supplies and reinforcements must now come by parachute.</p>
+            </div>
+            <div class="story" data-date="30–31 March" data-air="Airdrops only" hidden>
+              <h2>The Five Hills</h2>
+              <p>East of the river, the 312th Division takes Dominique 1 and 2. The 316th seizes Éliane 1. The defenders hold Éliane 4 and part of Éliane 2, above headquarters.</p>
+            </div>
+            <div class="story" data-date="4–5 April" data-air="Airdrops only" hidden>
+              <h2>Huguette 6 holds</h2>
+              <p>The 165th Regiment attacks the north end of the runway. Tanks and paratroopers from II/1 RCP and 6 BPC help drive the attackers off Huguette 6.</p>
+            </div>
+            <div class="story" data-date="10 April" data-air="Airdrops only" hidden>
+              <h2>Back onto Éliane 1</h2>
+              <p>Paratroopers of the 6th Colonial Parachute Battalion retake the crest of Éliane 1. The two sides dig in close together on the hill, also known as C1.</p>
+            </div>
+            <div class="story" data-date="18 April" data-air="Drop zone shrinking" hidden>
+              <h2>Huguette 6 cut off</h2>
+              <p>Trenches cut the paths to Huguette 6. With water and ammunition running low, the defenders try to break through to the posts farther south.</p>
+            </div>
+            <div class="story" data-date="23–24 April" data-air="Drop zone shrinking" hidden>
+              <h2>The runway is divided</h2>
+              <p>Huguette 1 falls. A Legion parachute battalion fails to retake it. Việt Minh trenches now cross the runway, and more of the supply bundles land beyond French reach.</p>
+            </div>
+            <div class="story" data-date="1–2 May" data-air="Drop zone shrinking" hidden>
+              <h2>Both flanks give way</h2>
+              <p>The 308th Division takes Huguette 5 on the west. Across the river, the 312th takes Dominique 3 and the 316th regains Éliane 1.</p>
+            </div>
+            <div class="story" data-date="Night of 6–7 May" data-air="Final airdrops" hidden>
+              <h2>The mine at Éliane 2</h2>
+              <p>A mine explodes beneath the defenders on Éliane 2, known as A1. Fighting continues through the night. By morning the Việt Minh hold both Éliane 2 and Éliane 4.</p>
+            </div>
+            <div class="story" data-date="7 May · 17:30" data-air="Main camp lost" hidden>
+              <h2>The main camp falls</h2>
+              <p>General Christian de Castries orders the central garrison to cease fire. Troops of the 312th Division reach his command post west of the bridge. Isabelle still holds out.</p>
+            </div>
+            <div class="story" data-date="Night of 7–8 May" data-air="Airlift over" hidden>
+              <h2>Isabelle stands alone</h2>
+              <p>The southern garrison tries to break out toward Laos. The 304th Division blocks the escape. The last radio message from Isabelle reaches French command early on 8 May.</p>
+            </div>
+          </div>
+          <div class="supply">
+            <svg viewBox="0 0 26 26" aria-hidden="true">
+              <g id="chute"><path d="M2 12a11 10 0 0 1 22 0q-2.8-2.8-5.5 0Q15.7 9 13 12q-2.8-3-5.5 0Q5 9 2 12Zm0 0 9 8m13-8-9 8M7.5 12q0-8 5.5-10 5 2 5.5 10M7.5 12l5 8m6-8-5 8M10 20h6v4h-6Z"/></g>
+              <path id="plane" d="M12 9V4q1-4 3 0v5l9 6v2l-9-3v6l3 2v2l-4.5-1-4.5 1v-2l3-2v-6l-9 3v-2Z"/>
+              <path id="closed" d="M5 5l16 16M5 21 21 5M24 13a11 11 0 1 1-22 0 11 11 0 1 1 22 0"/>
+            </svg>
+            <span id="air">Parachute landings</span>
+          </div>
+          <div class="events" role="group" aria-label="Events in this phase">
+            <button type="button" data-second="0"><span>20 Nov</span>Operation Castor</button>
+            <button type="button" data-second="8"><span>26 Jan</span>Giáp changes the plan</button>
+            <button type="button" data-second="16"><span>13 Mar</span>The fall of Béatrice</button>
+            <button type="button" data-second="24"><span>14–15 Mar</span>Gabrielle falls</button>
+            <button type="button" data-second="32"><span>17–18 Mar</span>Anne-Marie breaks up</button>
+            <button type="button" data-second="40"><span>18–27 Mar</span>The road to Isabelle</button>
+            <button type="button" data-second="48"><span>28 Mar</span>The last landing</button>
+            <button type="button" data-second="56"><span>30–31 Mar</span>The Five Hills</button>
+            <button type="button" data-second="64"><span>4–5 Apr</span>Huguette 6 holds</button>
+            <button type="button" data-second="72"><span>10 Apr</span>Back onto Éliane 1</button>
+            <button type="button" data-second="80"><span>18 Apr</span>Huguette 6 cut off</button>
+            <button type="button" data-second="88"><span>23–24 Apr</span>The runway is divided</button>
+            <button type="button" data-second="96"><span>1–2 May</span>Both flanks give way</button>
+            <button type="button" data-second="104"><span>6–7 May</span>The mine at Éliane 2</button>
+            <button type="button" data-second="112"><span>7 May</span>The main camp falls</button>
+            <button type="button" data-second="120"><span>7–8 May</span>Isabelle stands alone</button>
+          </div>
+        </div>
+      </div>
+      <div class="controls" hidden>
+        <div class="transport">
+          <button type="button" data-map-prev aria-label="Previous event" title="Previous event" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zm16 0L8 12l12 8z"/></svg>
+          </button>
+          <button type="button" data-map-play aria-label="Play" title="Play">
+            <svg viewBox="0 0 24 24">
+              <path class="play" d="M6 3v18l15-9z"/>
+              <path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/>
+              <path class="restart" d="M3 3v7h7L7 7a7 7 0 1 1-2 7H2a10 10 0 1 0 3-9Z"/>
+            </svg>
+          </button>
+          <button type="button" data-map-next aria-label="Next event" title="Next event">
+            <svg viewBox="0 0 24 24"><path d="M20 4h-3v16h3zM4 4l12 8-12 8z"/></svg>
+          </button>
+        </div>
+        <div class="timeline">
+          <div class="track">
+            <input type="range" min="0" max="128" step="0.05" value="0" aria-label="Battle playback position">
+          </div>
+          <div class="ticks" aria-hidden="true"><span>Nov ’53</span><span>13 Mar</span><span>28 Mar</span><span>10 Apr</span><span>1 May</span><span>8 May</span></div>
+        </div>
+        <select class="speed" aria-label="Playback speed" title="Playback speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <button type="button" class="fullscreen" aria-label="Full screen" title="Full screen" hidden>
+          <svg viewBox="0 0 24 24">
+            <path class="expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <p class="map-note">Select a date or drag the timeline to follow the siege. Choose <strong>Full valley</strong> to keep Isabelle in view, or <strong>Eastern hills</strong> to follow individual posts. The <strong>Units</strong> button hides or shows the counters.</p>
+    <p class="map-note">North is up. The dashed blue line marks the main French perimeter. Red zigzags show Việt Minh trenches. DZ means drop zone. The maps show selected positions and compress time between events. Terrain, troop movements, flight paths and drop zones are approximate.</p>
+  </section>
+
+  <details class="units">
+    <summary>Unit guide <span>18 formations</span></summary>
+    <p>Choose a counter to see the unit in the replay. A counter can represent part of a formation. The French Union counters identify battalions and the Việt Minh counters identify divisions.</p>
+    <div class="roster">
+      <button type="button" data-jump="9">
+        <img src="dien-bien-phu/6-bpc.png" alt="6 BPC"><span><strong>6 BPC</strong>6th Colonial Parachute Battalion</span>
+      </button>
+      <button type="button" data-jump="0">
+        <img src="dien-bien-phu/2-1-rcp.png" alt="II/1 RCP"><span><strong>II/1 RCP</strong>2nd Battalion, 1st Parachute Chasseur Regiment</span>
+      </button>
+      <button type="button" data-jump="2">
+        <img src="dien-bien-phu/3-13-dble.png" alt="III/13 DBLE"><span><strong>III/13 DBLE</strong>3rd Battalion, 13th Foreign Legion Demi-Brigade</span>
+      </button>
+      <button type="button" data-jump="3">
+        <img src="dien-bien-phu/5-7-rta.png" alt="V/7 RTA"><span><strong>V/7 RTA</strong>5th Battalion, 7th Algerian Tirailleurs</span>
+      </button>
+      <button type="button" data-jump="3">
+        <img src="dien-bien-phu/5-bpvn.png" alt="5 BPVN"><span><strong>5 BPVN</strong>5th Vietnamese Parachute Battalion</span>
+      </button>
+      <button type="button" data-jump="3">
+        <img src="dien-bien-phu/1-bep.png" alt="1 BEP"><span><strong>1 BEP</strong>1st Foreign Parachute Battalion</span>
+      </button>
+      <button type="button" data-jump="4">
+        <img src="dien-bien-phu/3-bt.png" alt="3 BT"><span><strong>3 BT</strong>3rd Tai Battalion</span>
+      </button>
+      <button type="button" data-jump="5">
+        <img src="dien-bien-phu/1-13-dble.png" alt="I/13 DBLE"><span><strong>I/13 DBLE</strong>1st Battalion, 13th Foreign Legion Demi-Brigade</span>
+      </button>
+      <button type="button" data-jump="15">
+        <img src="dien-bien-phu/3-3-rei.png" alt="III/3 REI"><span><strong>III/3 REI</strong>3rd Battalion, 3rd Foreign Infantry Regiment</span>
+      </button>
+      <button type="button" data-jump="6">
+        <img src="dien-bien-phu/1-2-rei.png" alt="I/2 REI"><span><strong>I/2 REI</strong>1st Battalion, 2nd Foreign Infantry Regiment</span>
+      </button>
+      <button type="button" data-jump="7">
+        <img src="dien-bien-phu/3-3-rta.png" alt="III/3 RTA"><span><strong>III/3 RTA</strong>3rd Battalion, 3rd Algerian Tirailleurs</span>
+      </button>
+      <button type="button" data-jump="7">
+        <img src="dien-bien-phu/1-4-rtm.png" alt="I/4 RTM"><span><strong>I/4 RTM</strong>1st Battalion, 4th Moroccan Tirailleurs</span>
+      </button>
+      <button type="button" data-jump="11">
+        <img src="dien-bien-phu/2-bep.png" alt="2 BEP"><span><strong>2 BEP</strong>2nd Foreign Parachute Battalion</span>
+      </button>
+      <button type="button" data-jump="15">
+        <img src="dien-bien-phu/304.png" alt="304"><span><strong>304</strong>304th Division · Southern sector</span>
+      </button>
+      <button type="button" data-jump="11">
+        <img src="dien-bien-phu/308.png" alt="308"><span><strong>308</strong>308th Division · Western sector</span>
+      </button>
+      <button type="button" data-jump="2">
+        <img src="dien-bien-phu/312.png" alt="312"><span><strong>312</strong>312th Division · Northern sector</span>
+      </button>
+      <button type="button" data-jump="7">
+        <img src="dien-bien-phu/316.png" alt="316"><span><strong>316</strong>316th Division · Eastern hills</span>
+      </button>
+      <button type="button" data-jump="1">
+        <img src="dien-bien-phu/351.png" alt="351"><span><strong>351</strong>351st Heavy Division · Artillery and engineers</span>
+      </button>
+    </div>
+  </details>
+
+  <article class="account">
+    <h2>The airfield in the valley</h2>
+    <p>On 20 November 1953, French Union paratroopers landed among the rice fields of the Mường Thanh valley in northwestern Vietnam. The French command wanted a base that could threaten Việt Minh routes into Laos and draw General Võ Nguyên Giáp’s divisions into a battle on open ground.</p>
+    <p>Engineers filled craters in the old airstrip. By 25 November a C-47 transport could land. Aircraft brought in artillery, ammunition and even tanks in pieces. On the way back they could carry out wounded men. Both journeys depended on a strip of ground just west of the Nam Yum River.</p>
+    <h3>Two supply lines</h3>
+    <p>The French garrison included troops from metropolitan France, North Africa, Vietnam and the Foreign Legion, as well as local Tai soldiers. They built fortified posts on the low hills and among the paddies. The northern posts guarded the approaches to the airstrip. Isabelle, about five kilometers south of headquarters, housed artillery that could support the main camp.</p>
+    <p>Giáp faced his own supply problem. Tens of thousands of civilians helped move food and ammunition over mountain roads and trails. Porters pushed heavily loaded bicycles. Soldiers hauled guns into covered positions on the slopes. When the bombardment began on 13 March, French guns had difficulty finding the batteries firing into the valley.</p>
+    <h3>What the trenches changed</h3>
+    <p>Béatrice and Gabrielle fell in the opening nights. By the end of March the airstrip was closed to landings. Transports continued to fly over the valley, but parachutes could only bring people and supplies in. Wounded soldiers accumulated in the underground aid stations.</p>
+    <p>On the eastern hills, a counterattack could still win back a crest. West of the river, each advance of the Việt Minh trenches took away another stretch of open ground. By mid-April even carrying water to Huguette 6 required a fighting escort. As the drop zone shrank, men had to leave cover to retrieve the bundles that had drifted beyond their lines.</p>
+    <h3>The last night</h3>
+    <p>On 6 May, Việt Minh engineers detonated a mine under Éliane 2. By morning the defenders had lost the heights overlooking the bridge and headquarters. The main garrison stopped fighting on the afternoon of 7 May. Isabelle’s last radio report reached French command at 1:50 a.m. on 8 May, after an attempted breakout.</p>
+    <p>Thousands of prisoners began the march to camps far from the valley. In Geneva, delegates opened talks on Indochina on 8 May. The July agreements ended the fighting in Vietnam and established a temporary military demarcation line near the 17th parallel.</p>
+
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>James R. McLean, “Assessing the Adversary at Dien Bien Phu,” in <em>Combined Arms in Battle Since 1939</em>, U.S. Army Command and General Staff College Press, 1992. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS59316/pdf/GOVPUB-D110-PURL-LPS59316.pdf#page=134">Map 13, p. 128</a>, shows the valley, Route 41 and the main French positions.</li>
+      <li>Kevin Boylan, <a href="https://www.ospreypublishing.com/us/osprey-blog/2020/maps-of-decisive-phases-of-the-siege-of-dien-bien-phu/">“Maps of Decisive Phases of the Siege of Dien Bien Phu,”</a> Osprey, 2020. Four maps show the eastern hills, the airstrip and the final attacks.</li>
+      <li>France’s Ministry of Defence, <a href="https://www.cheminsdememoire.gouv.fr/sites/default/files/2018-09/cm_243.pdf#page=8"><em>Les Chemins de la mémoire</em>, no. 243</a>, pp. 8–10. See also the French memorial’s daily accounts of <a href="https://dienbienphu-memorial.fr/20-novembre-1953/">Operation Castor</a>, <a href="https://dienbienphu-memorial.fr/13-mars-1954/">the opening bombardment</a>, <a href="https://dienbienphu-memorial.fr/18-mars-1954/">the renaming of Anne-Marie’s surviving posts</a> and <a href="https://dienbienphu-memorial.fr/8-mai-1954/">Isabelle’s breakout</a>.</li>
+      <li><em>Nhân Dân</em>, <a href="https://en.nhandan.vn/dien-bien-phu-victory-pinnacle-of-vietnamese-military-art-post147663.html">Giáp’s decision to change his plan</a> and the <a href="https://en.nhandan.vn/megastory/2024/dbp/">campaign chronology</a>. The entries for <a href="https://en.nhandan.vn/april-17-1954-the-vietnamese-army-made-careful-preparations-before-attacking-fortresses-105-and-206-huguette-6-1-post134893.html">17 April</a> and <a href="https://en.nhandan.vn/april-24-1954-french-troops-launch-a-counterattack-to-recapture-base-206-and-the-airport-area-post135057.html">24 April</a> describe the trenches at Huguette.</li>
+      <li>Air University Press, <a href="https://www.airuniversity.af.edu/Portals/10/AUPress/Papers/DP_0019_BEARDEN_RISKY_BUSINESS.PDF#page=34"><em>Risky Business: Reducing Moral Hazard in Airlift Operations</em></a>, on the change from landings to airdrops. The French memorial describes the <a href="https://dienbienphu-memorial.fr/28-mars-1954/">last evacuation aircraft</a>.</li>
+      <li>U.S. Department of State, <a href="https://history.state.gov/historicaldocuments/frus1952-54v16/ch5subch1">The Geneva Conference on Indochina</a> and the <a href="https://history.state.gov/historicaldocuments/frus1952-54v16/d1038">final declaration of 21 July 1954</a>.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Fall, Bernard B. <em>Hell in a Very Small Place</em>. Lippincott, 1966.</li>
+      <li>Windrow, Martin. <em>The Last Valley</em>. Da Capo Press, 2004.</li>
+      <li>Davidson, Phillip B. <em>Vietnam at War</em>. Oxford University Press, 1988.</li>
+      <li>Giáp, Võ Nguyên. <em>Dien Bien Phu</em>. Foreign Languages Publishing House, 1964.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

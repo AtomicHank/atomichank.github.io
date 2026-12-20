@@ -1,40 +1,59 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Khe Sanh</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Khe Sanh (1968)</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="battle-player/player.css" rel="stylesheet">
+  <link href="battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="khe-sanh/scene.js"></script>
+  <script defer src="battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Khe Sanh (1968)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Khe Sanh" class="cards"/></a>
-      <p class="tag">Vietnam War, Siege, Marines, Firepower</p>
-      <p class="text_column">The Battle of Khe Sanh in 1968 became one of the most heavily publicized and debated sieges of the Vietnam War. U.S. Marines and allied forces held an isolated combat base under bombardment and assault while the wider Tet Offensive unfolded elsewhere.</p>
-      <p class="text_column">Khe Sanh sat near the Laotian border and held importance for surveillance, interdiction, and frontier control. Its remote position, however, made it vulnerable to encirclement and politically sensitive as a symbol.</p>
-      <p class="text_column">North Vietnamese forces massed around the base and subjected it to artillery, rockets, and ground attacks. Comparisons to Dien Bien Phu quickly shaped public and military thinking, even if the tactical circumstances differed significantly.</p>
-      <p class="text_column">American air power and artillery were central to the defense. Massive bombardment of surrounding positions and continuous air resupply prevented the siege from becoming a full isolation disaster.</p>
-      <p class="text_column">The battle highlighted the extent to which modern warfare depends on control of the air. Without that advantage, Khe Sanh would likely have become untenable far sooner.</p>
-      <p class="text_column">At the same time, the siege raised broader questions: was the base strategically necessary, or had it become an expensive commitment driven partly by prestige? Modern war often forces commanders to fight for symbols as well as terrain.</p>
-      <p class="text_column">The siege was eventually relieved, and U.S. forces held the field. Yet later abandonment of the base complicated claims of straightforward victory and fueled debate about the campaign's real strategic meaning.</p>
-      <p class="text_column">Khe Sanh mattered because it combined tactical endurance with information warfare. In an era of television coverage, the image of a besieged outpost carried consequences far beyond the immediate battlefield.</p>
-      <p class="text_column">The battle also demonstrated the extraordinary scale of firepower that a modern state could concentrate to sustain an isolated position. Logistics, aviation, and artillery made the defense possible.</p>
-      <p class="text_column">For military historians, Khe Sanh remains a key study in siege conditions under air supremacy, the political weight of battlefield symbolism, and the blurred line between tactical and strategic success in limited war.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Prados, John, and Ray W. Stubbe. <em>Valley of Decision</em>. Houghton Mifflin, 1991.</li>
-        <li>Brush, Peter. <em>Two Suns in the Sky</em>. Savas Beatie, 2022.</li>
-        <li>Davidson, Phillip B. <em>Vietnam at War</em>. Oxford University Press, 1988.</li>
-        <li>Palmer, Dave R. <em>Summons of the Trumpet</em>. Presidio, 1978.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Vietnam War <span>January–April 1968</span> South Vietnam</p>
+        <h1>The Battle of Khe Sanh</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="khe-sanh/126.png" alt="">U.S. Marines</span>
+        <span><img src="khe-sanh/2-7.png" alt="">U.S. Army</span>
+        <span><img src="khe-sanh/rgr.png" alt="">South Vietnam</span>
+        <span><img src="khe-sanh/304.png" alt="">North Vietnam</span>
+      </div>
     </div>
-  </div>
-</div>
+    <div class="player"></div>
+    <p class="map-note">The map shifts between the hill outposts, the airstrip and the road from Ca Lu. Hill numbers give elevations in meters. LZ means landing zone. Gold dashes trace supply routes.</p>
+  </section>
+  <article class="account">
+    <h2>Keeping Khe Sanh supplied</h2>
+    <p>Early on 21 January 1968, North Vietnamese shells set off the main ammunition dump at Khe Sanh. Hours earlier, Marines had fought off an attack on Hill 861. The two attacks exposed a problem that would shape the siege. The defenders needed the hills to protect the airfield, and the men on the hills depended on aircraft for ammunition, water and food.</p>
+    <p>The combat base stood on a plateau in western Quảng Trị Province, near the Laotian border. Route 9 linked it to Marine positions farther east. By January the road could no longer carry supplies through to the base. Colonel David Lownds, commanding the 26th Marines, had to hold a perimeter around the runway as well as a string of separate hilltop positions. The 37th Ranger Battalion of the Army of the Republic of Vietnam joined the defense on 27 January, taking the exposed eastern sector.</p>
+
+    <h3>Beyond the wire</h3>
+    <p>The People’s Army of Vietnam (PAVN) had concentrated elements of its 304th and 325C Divisions around Khe Sanh. While the Tet Offensive spread across South Vietnam, fighting continued on the ridges. At Hill 861A on 5 February, North Vietnamese soldiers penetrated Echo Company’s lines before the Marines drove them back. Two nights later, tanks and infantry overran the Special Forces camp at Lang Vei. Survivors and civilians streamed toward Khe Sanh. By the morning of 8 February, about 3,000 people, including Laotian soldiers displaced in an earlier attack, had reached the southern perimeter.</p>
+    <p>Heavy shelling continued even as North Vietnamese troops dug toward the perimeter. The <a href="https://www.gutenberg.org/cache/epub/54613/pg54613-images.html#Page_122">Marine history</a> records 1,307 rounds in eight hours on 23 February. On the night of 29 February the Rangers called for fire on troops gathering outside their lines. The attackers never reached the wire.</p>
+
+    <h3>Two ways to unload a Hercules</h3>
+    <p>After a Marine C-130 crashed on 10 February, landing a large transport became an exceptional risk. Air Force crews could drop bundles by parachute onto open ground west of the strip. That left men and trucks to collect them under fire. A second method brought the aircraft within feet of the runway. A parachute pulled a loaded pallet out of the rear ramp and the pallet slid along the strip. The crew could climb away immediately.</p>
+    <p>The hill outposts had no runway. In missions the Marines called the “Super Gaggle,” attack aircraft struck antiaircraft positions and laid smoke while groups of CH-46 helicopters delivered supplies and evacuated casualties. Many flights went straight from Đông Hà to the hills, bypassing the combat base entirely.</p>
+
+    <h3>Three dates for relief</h3>
+    <p>By mid-March, U.S. intelligence had detected major PAVN units moving away. On 1 April, Operation Pegasus began at Ca Lu. Marines advanced on both sides of Route 9, engineers repaired the road behind them, and U.S. Army helicopters carried the 1st Cavalry Division to landing zones ahead of the column. Marines at the quarry pushed out to take Hill 471, which overlooked the road junction south of the base.</p>
+    <p>On 6 April, a South Vietnamese airborne company flew into Khe Sanh. On 8 April, the 2nd Battalion, 7th Cavalry made the formal ground linkup. Only on 11 April did engineers open Route 9 to traffic. The distinction mattered to the garrison. Until trucks could reach the base, aircraft still had to carry the supplies.</p>
+    <p>The Marines returned to Hill 881 North on 14 April, nearly three months after the advance that opens the map. The U.S. command subsequently shifted toward mobile operations in western Quảng Trị. In June the Marines began clearing the base, salvaging equipment and destroying fortifications. They completed the withdrawal in July.</p>
+
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Capt. Moyers S. Shore II, <a href="https://www.gutenberg.org/cache/epub/54613/pg54613-images.html#map_6"><em>The Battle for Khe Sanh</em></a>, U.S. Marine Corps. Maps 6 and 7 show the hill posts and perimeter. <a href="https://www.gutenberg.org/cache/epub/54613/pg54613-images.html#APPENDIX_C">Appendix C</a> gives the sequence of attacks and relief operations.</li>
+      <li>Bernard C. Nalty, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48251/pdf/GOVPUB-D301-PURL-LPS48251.pdf#page=47"><em>Air Power and the Fight for Khe Sanh</em></a>, U.S. Air Force. The account follows the transport crews and explains <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-LPS48251/pdf/GOVPUB-D301-PURL-LPS48251.pdf#page=63">cargo extraction at the runway</a>.</li>
+      <li>John J. McGrath, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS71583/pdf/GOVPUB-D110-PURL-LPS71583.pdf#page=142"><em>Crossing the Line of Departure</em></a>, U.S. Army Combat Studies Institute, pp. 121–133. Figures 18–23 trace Operation Pegasus and the landing zones along Route 9.</li>
+      <li>Richard D. Camp with Leonard A. Blasiol, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D214-PURL-gpo119497/pdf/GOVPUB-D214-PURL-gpo119497.pdf#page=87"><em>Ringed by Fire</em></a>, Marine Corps History Division. The epilogue covers Operation Charlie and the withdrawal from Khe Sanh.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

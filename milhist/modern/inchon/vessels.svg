@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="240" height="164" viewBox="0 0 240 164" stroke-linejoin="round">
+  <defs>
+    <path id="hull" d="M5 15Q6 10 20 9L63 6Q112 4 159 6C194 7 217 14 235 22C217 30 194 37 159 38Q112 40 63 38L20 35Q6 34 5 29Z"/>
+    <path id="barge" d="M5 55L10 51L100 49L119 53V93L100 97L10 95L5 91Z"/>
+    <path id="amtrac" d="M5 112L13 107H108L116 112L119 122V144L116 154L108 159H13L5 154Z"/>
+
+    <g id="turret" stroke="#132936">
+      <circle r="8" fill="#485d65" stroke-width="1.5"/>
+      <path d="M3-2.5H18M3 2.5H18" stroke-width="3" stroke-linecap="round"/>
+      <path d="M5-2.5H18M5 2.5H18" stroke="#c3cfca"/>
+      <path d="M-6-6H3L7-3V3L3 6H-6Z" fill="#d2dad1" stroke-width="1.6"/>
+      <path d="M-3-4V4M4-2V2" stroke="#667b81" stroke-width="1.8"/>
+    </g>
+    <g id="funnel">
+      <rect x="-7" y="-6" width="14" height="12" rx="5" fill="#d6e0d9" stroke="#1b3744" stroke-width="2"/>
+      <rect x="-4" y="-3.5" width="8" height="7" rx="3" fill="#10222c"/>
+    </g>
+    <g id="launch">
+      <path d="M-9-3H2L10 0L2 3H-9Z" fill="#ebe1c3" stroke="#162d3a" stroke-width="1.5"/>
+      <path d="M-6 0H4" stroke="#85908b" stroke-width="2.5" stroke-dasharray="3 1"/>
+    </g>
+    <g id="mount">
+      <circle r="4.25" fill="#9baaac" stroke="#19303d" stroke-width="1.5"/>
+      <path d="M-2-2H2V2H-2ZM-1-1L-7-3M-1 1L-7 0" fill="#142b39" stroke="#142b39" stroke-width="1.8"/>
+    </g>
+    <g id="passenger">
+      <rect x="-4.5" y="-5.5" width="8" height="11" rx="3.5" fill="#777451" stroke="#152932" stroke-width="1.5"/>
+      <circle cx="1" r="3.5" fill="#b5b283" stroke="#29342d" stroke-width="1.3"/>
+    </g>
+    <g id="rank">
+      <use xlink:href="#passenger" y="-11"/>
+      <use xlink:href="#passenger" x="-1"/>
+      <use xlink:href="#passenger" y="11"/>
+    </g>
+  </defs>
+
+  <!-- Destroyer, broad deck silhouette with paired gun mounts. -->
+  <g stroke="#142c39">
+    <use xlink:href="#hull" stroke="#fff5da" stroke-width="6"/>
+    <use xlink:href="#hull" fill="#81969c" stroke-width="3"/>
+    <path d="M14 13L80 8H160Q197 10 225 22Q197 34 160 36H80L14 31" fill="none" stroke="#d0d8cf"/>
+    <path d="M10 15H20M10 19H20M10 25H20M10 29H20" stroke-width="2.5"/>
+    <path d="M50 14L63 11H129V8H155L165 13H179L188 22L179 31H165L155 36H129V33H63L50 30Z"
+          fill="#4d6570" stroke-width="1.8"/>
+    <path d="M51 15H69V29H51ZM74 14H122V30H74Z" fill="#91a6aa" stroke-width="1.5"/>
+    <path d="M73 16V28M78 16V28M98 16V28M102 16V28" stroke-width="2"/>
+    <path d="M210 16L226 22L210 28" fill="none" stroke-width="1.5"/>
+    <circle cx="218" cy="22" r="1.8" fill="#142c39"/>
+    <use xlink:href="#turret" transform="translate(36 22) rotate(180)"/>
+    <use xlink:href="#mount" x="59" y="13"/>
+    <use xlink:href="#mount" x="59" y="31"/>
+    <use xlink:href="#funnel" x="88" y="22"/>
+    <use xlink:href="#funnel" x="113" y="22"/>
+    <use xlink:href="#launch" x="102" y="10"/>
+    <use xlink:href="#launch" x="102" y="34"/>
+    <path d="M133 10H150L157 16V28L150 34H133Z" fill="#d1dcd6" stroke-width="1.8"/>
+    <path d="M147 13L152 17V27L147 31" stroke-width="3" fill="none"/>
+    <path d="M136 22H144M129 7V37M125 14L133 30M133 14L125 30" stroke-width="2"/>
+    <circle cx="141" cy="22" r="4.5" fill="#67818b" stroke-width="2"/>
+    <use xlink:href="#turret" x="171" y="22"/>
+    <use xlink:href="#turret" x="196" y="22"/>
+  </g>
+
+  <!-- Landing craft with a protected steering station and a closed bow ramp. -->
+  <g stroke="#142c39">
+    <use xlink:href="#barge" stroke="#fff5da" stroke-width="6"/>
+    <use xlink:href="#barge" fill="#a2b3b0" stroke-width="3.2"/>
+    <path d="M11 57L38 55H103V91H38L11 89Z" fill="#344b51" stroke-width="2.5"/>
+    <path d="M14 65H39V81H14Z" fill="#92a4a4" stroke-width="2"/>
+    <path d="M19 68V78M23 68V78M27 68V78" stroke-width="2"/>
+    <path d="M9 55H21V65H9ZM9 81H21V91H9Z" fill="#576c73" stroke-width="2"/>
+    <use xlink:href="#mount" x="15" y="60"/>
+    <use xlink:href="#mount" x="15" y="86"/>
+    <use xlink:href="#passenger" x="31" y="59"/>
+    <path d="M35 53L40 55V91M25 86H36" stroke="#d6dfd8" stroke-width="3" fill="none"/>
+    <use xlink:href="#rank" x="48" y="73"/>
+    <use xlink:href="#rank" x="59" y="73"/>
+    <use xlink:href="#rank" x="70" y="73"/>
+    <use xlink:href="#rank" x="81" y="73"/>
+    <use xlink:href="#rank" x="92" y="73"/>
+    <path d="M103 51L118 54V92L103 95Z" fill="#70858b" stroke-width="2.5"/>
+    <path d="M107 55V91M114 56V90" stroke="#dde2d8" stroke-width="2.5"/>
+    <path d="M109 59H113M109 66H113M109 73H113M109 80H113M109 87H113" stroke-width="2.5"/>
+  </g>
+
+  <!-- Tracked amphibian with open cargo well and forward cab. -->
+  <g stroke="#142c39">
+    <use xlink:href="#amtrac" stroke="#fff5da" stroke-width="6"/>
+    <use xlink:href="#amtrac" fill="#4e6252" stroke-width="3.2"/>
+    <path d="M9 113L14 109H107L114 114L108 117H14ZM9 153L14 157H107L114 152L108 149H14Z" fill="#253839" stroke-width="2"/>
+    <path d="M13 113H111M13 153H111" stroke="#a8af90" stroke-width="6" stroke-dasharray="3 4"/>
+    <path d="M9 118H93L109 115L117 123V143L109 151L93 148H9Z" fill="#929d75" stroke-width="2.4"/>
+    <path d="M15 120V146M19 120V146" stroke-width="2"/>
+    <path d="M24 120H68V146H24Z" fill="#313f38" stroke-width="2.5"/>
+    <path d="M29 123V143M35 123V143M41 123V143M47 123V143M53 123V143M59 123V143" stroke="#697354" stroke-width="3"/>
+    <path d="M25 124H66M25 142H66" stroke="#a4a682" stroke-width="3"/>
+    <path d="M71 118H97L105 123V143L97 148H71Z" fill="#657354" stroke-width="2.3"/>
+    <path d="M80 119V147M84 120V146M109 122V144" stroke-width="2"/>
+    <path d="M74 122V144" stroke="#bdc19a" stroke-width="3" stroke-dasharray="3 2"/>
+    <circle cx="94" cy="126" r="5" fill="#b4b692" stroke-width="2"/>
+    <circle cx="94" cy="140" r="5" fill="#b4b692" stroke-width="2"/>
+    <path d="M103 124V129M103 137V142" stroke-width="3.5"/>
+  </g>
+</svg>

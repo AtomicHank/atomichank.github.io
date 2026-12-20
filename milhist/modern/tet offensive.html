@@ -1,40 +1,68 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Tet Offensive</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Tet Offensive (1968)</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="battle-player/player.css" rel="stylesheet">
+  <link href="battle-player/compass.svg" rel="icon" type="image/svg+xml">
+  <script defer src="tet-offensive/scene.js"></script>
+  <script defer src="battle-player/player.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Tet Offensive (1968)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Tet Offensive" class="cards"/></a>
-      <p class="tag">Vietnam War, Offensive, Urban, Psychological</p>
-      <p class="text_column">The Tet Offensive of 1968 was not a single battle but a coordinated wave of attacks across South Vietnam that changed the political course of the war. Militarily costly for the attackers, it nevertheless reshaped perceptions of the conflict in the United States and beyond.</p>
-      <p class="text_column">North Vietnamese and Viet Cong planners sought surprise on a massive scale, striking cities, bases, and administrative centers during the Tet holiday. The offensive aimed to provoke political collapse or at least severe shock in South Vietnam and the United States.</p>
-      <p class="text_column">The attacks hit many locations simultaneously, including Saigon, Hue, and numerous provincial capitals. This scale challenged U.S. and South Vietnamese assumptions that the enemy had been strategically weakened.</p>
-      <p class="text_column">In purely military terms, many assaults failed to hold their objectives and inflicted devastating losses on the attacking forces. Yet modern war is not judged by casualties alone, especially in limited conflicts fought under public scrutiny.</p>
-      <p class="text_column">The fighting in Hue was especially intense and prolonged, showing how urban warfare could absorb large forces and produce heavy destruction even when one side ultimately retook the city.</p>
-      <p class="text_column">Tet mattered because it broke the credibility of claims that victory was near. The very fact that such a broad offensive could occur undermined official confidence and altered media and political narratives in the United States.</p>
-      <p class="text_column">This was one of the clearest demonstrations of strategic effect through psychological and political shock in the television age. The battlefield and the home front were now tightly connected.</p>
-      <p class="text_column">The offensive also exposed the difficulties of counterinsurgency and coalition warfare in a contested state. Tactical success in individual engagements could coexist with strategic deterioration.</p>
-      <p class="text_column">For historians, Tet is essential because it showed that modern conflict is fought in information space as much as in terrain and attrition. Surprise, visibility, and narrative can outweigh unfavorable casualty ratios.</p>
-      <p class="text_column">The offensive remains one of the defining examples of how limited war can be lost politically even when tactical engagements are won militarily.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Bowden, Mark. <em>Hue 1968</em>. Atlantic Monthly Press, 2017.</li>
-        <li>Oberdorfer, Don. <em>Tet!</em> Johns Hopkins University Press, 2001.</li>
-        <li>Prados, John. <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
-        <li>Willbanks, James H. <em>The Tet Offensive</em>. Columbia University Press, 2007.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Vietnam War <span>January–February 1968</span> South Vietnam</p>
+        <h1>The Tet Offensive</h1>
+      </div>
+      <div class="legend" aria-label="Forces">
+        <span><img src="tet-offensive/ar1.png" alt="">South Vietnam</span>
+        <span><img src="tet-offensive/1-1.png" alt="">United States</span>
+        <span><img src="tet-offensive/nva6.png" alt="">North Vietnam</span>
+        <span><img src="tet-offensive/vc267.png" alt="">Viet Cong</span>
+      </div>
     </div>
-  </div>
-</div>
+    <div class="player"></div>
+    <p class="map-note">The city chapters each return to 31 January. Gold rings mark fighting at selected sites. In Huế, shading shows the broad areas each side fought to hold. Choose <strong>Full area</strong> to keep the whole map in view.</p>
+  </section>
+  <article class="account">
+    <h2>One morning in two cities</h2>
+    <p>Early on 31 January 1968, Viet Cong sappers blasted a hole in the wall of the U.S. Embassy in Saigon. They fought from the grounds for several hours. By nine that morning the compound was back in American hands. In Huế, more than 600 kilometers to the north, U.S. Marines were just setting out to relieve an isolated American post. The battle there would last nearly a month.</p>
+
+    <h3>The holiday truce</h3>
+    <p>Many South Vietnamese soldiers had gone home for Tết, the lunar new year. In the north, American attention had turned to the siege of <a href="khe%20sanh.html">Khe Sanh</a>. Across South Vietnam, the People’s Army of Vietnam (PAVN) and the Viet Cong (VC) prepared to strike city centers, airfields and government offices. Their leaders hoped to bring down the government in Saigon through a general uprising.</p>
+    <p>Some commands struck a day early. Reports of fighting in Nha Trang, Pleiku and other towns on 30 January gave the allies time to recall troops from leave. The warning mattered, but many small assault teams had already entered the cities.</p>
+
+    <h3>The fight for Saigon</h3>
+    <p>A striking example of how the plan unraveled came at the national radio station. The attackers had a recording ready to play. A South Vietnamese officer at the transmitter outside the city cut the connection, leaving the men who held the studio unable to reach their audience.</p>
+    <p>To the west, guides led a Viet Cong battalion to the racetrack in Chợ Lớn. The next guides, who were to take it to a prison, failed to appear. Part of the battalion stayed at the track, where South Vietnamese Rangers and U.S. troops eventually converged. At Tân Sơn Nhứt, security troops, tanks and helicopter gunships checked an assault inside the air base while cavalry arriving down Highway 1 struck the attackers’ flank.</p>
+
+    <h3>A city divided by the Perfume River</h3>
+    <p>In Huế, the Army of the Republic of Vietnam (ARVN) held its 1st Division headquarters inside the Citadel. The American advisory compound held out across the river. Fire from the Citadel forced back the Marines who tried to link the two positions by bridge. South Vietnamese troops expanded their foothold on the north bank while U.S. Marines fought west through the southern city.</p>
+    <p>Landing craft carried reinforcements to Mang Cá. In mid-February, the 1st Battalion, 5th Marines joined the fighting inside the walls. South Vietnamese troops recaptured the southern gate and entered the palace on 24 February. Thousands of civilians died in Huế. Many were executed by Communist forces. Survivors returned to homes and neighborhoods devastated by shelling and street fighting.</p>
+
+    <h3>What changed after Tết</h3>
+    <p>On <a href="https://history.state.gov/historicaldocuments/frus1964-68v06/d50">3 February, General William Westmoreland reported</a> that the offensive was already subsiding. The government survived, the expected uprising failed to materialize and the attackers suffered heavy losses. Fighting in Huế continued for another three weeks after his assessment.</p>
+    <p>For Americans who had heard repeated assurances of progress, the reach of the offensive was hard to reconcile with those claims. Support for President Lyndon Johnson’s handling of the war fell. On 31 March he announced that he would not seek reelection. Further waves of attacks began in May and August, beyond the opening battles shown here.</p>
+
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Erik B. Villard, <em>Staying the Course, October 1967 to September 1968</em>, U.S. Army Center of Military History, 2017. See the operational maps of <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo88253/pdf/GOVPUB-D114-PURL-gpo88253.pdf#page=354">Saigon</a>, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo88253/pdf/GOVPUB-D114-PURL-gpo88253.pdf#page=362">Tân Sơn Nhứt</a>, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo88253/pdf/GOVPUB-D114-PURL-gpo88253.pdf#page=389">the Mekong Delta</a> and Huế during the <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo88253/pdf/GOVPUB-D114-PURL-gpo88253.pdf#page=422">initial assault</a> and <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo88253/pdf/GOVPUB-D114-PURL-gpo88253.pdf#page=444">counterattack</a>.</li>
+      <li>U.S. Marine Corps, <a href="https://www.usmcu.edu/Portals/218/Task%20Force%20X-Ray%20-%20After%20Action%20Report%20-%2031%20Jan%20-%202%20Mar%201968.PDF#page=13">Task Force X-Ray after-action report</a>, 31 January–2 March 1968.</li>
+      <li>Office of the Historian, U.S. Department of State, <a href="https://history.state.gov/milestones/1961-1968/tet">The Tet Offensive, 1968</a>.</li>
+      <li>Regional geography comes from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a>. <a href="https://github.com/tilezen/joerd/blob/master/docs/data-sources.md">Mapzen terrain tiles</a> include SRTM elevations from the U.S. Geological Survey and ETOPO1 ocean depths from the U.S. National Oceanic and Atmospheric Administration. The city plans simplify the Army maps. Individual buildings and fields are illustrative.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Mark Bowden, <em>Hue 1968</em>. Atlantic Monthly Press, 2017.</li>
+      <li>Don Oberdorfer, <em>Tet!</em> Johns Hopkins University Press, 2001.</li>
+      <li>John Prados, <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
+      <li>James H. Willbanks, <em>The Tet Offensive</em>. Columbia University Press, 2007.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

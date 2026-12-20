@@ -3,12 +3,19 @@
  <head>
   <meta charset="utf-8"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <meta content="The Chicago-to-Los Angeles corridor became an enduring symbol of the American road trip." name="description"/>
+  <meta name="description" content="Explore Route 66 with an interactive map of attractions, lost landmarks, and former locations. Follow each marker to its history and sources.">
   <title>
    Route 66 | American Culture
   </title>
   <link href="../article.css" rel="stylesheet"/>
- </head>
+ <link rel="stylesheet" href="route-66/assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="route-66/assets/route-66-map.css">
+<script defer src="route-66/assets/vendor/leaflet/leaflet.js"></script>
+<script defer src="route-66/assets/map-config.js"></script>
+<script defer src="route-66/data/landmarks.js"></script>
+<script defer src="route-66/data/route-trace.js"></script>
+<script defer src="route-66/assets/route-66-map.js"></script>
+</head>
  <body>
   <a class="skip-link" href="#main">
    Skip to content
@@ -43,6 +50,270 @@
     </span>
    </nav>
    <main class="gallery" id="main">
+<!-- ROUTE66 EXPLORER START -->
+<section id="explore" class="route-explorer" aria-labelledby="explorer-title">
+<div class="explorer-heading"><div><p class="eyebrow">Chicago to the Pacific · Eight states</p>
+<h2 id="explorer-title">The road, then and now</h2><p>Explore roadside attractions and the places Route 66 has lost. Select a marker, then follow the link to its story.</p></div>
+<div class="route-shield" aria-hidden="true"><small>US ROUTE</small>66</div></div>
+<fieldset class="explorer-controls" id="explorer-controls" disabled><legend class="visually-hidden">Filter landmarks</legend>
+<div class="filter-row"><label class="field search-field" for="landmark-search">Find a place<input id="landmark-search" type="search" placeholder="Name, town, or type of landmark" autocomplete="off"></label>
+<label class="field state-field" for="landmark-state">State<select id="landmark-state"><option value="">All eight states</option><option value="IL">Illinois</option><option value="MO">Missouri</option><option value="KS">Kansas</option><option value="OK">Oklahoma</option><option value="TX">Texas</option><option value="NM">New Mexico</option><option value="AZ">Arizona</option><option value="CA">California</option></select></label>
+<button id="fit-results" type="button">Fit results</button><button id="reset-map" class="secondary" type="button">Reset</button></div>
+<div class="layer-filters"><label><input type="checkbox" name="landmark-layer" value="attraction" checked><span class="map-key attraction" aria-hidden="true">●</span>Attractions & heritage (100)</label><label><input type="checkbox" name="landmark-layer" value="lost" checked><span class="map-key lost" aria-hidden="true">×</span>Lost landmarks (19)</label><label><input type="checkbox" name="landmark-layer" value="relocated" checked><span class="map-key relocated" aria-hidden="true">↗</span>Former locations (2)</label><label><input type="checkbox" id="route-line-toggle" checked><span class="map-key line" aria-hidden="true"></span>Historic route trace</label></div>
+</fieldset>
+<div class="explorer-layout"><div class="map-column"><div id="route-map" role="region" aria-label="Interactive Route 66 landmark map" aria-describedby="map-help"></div></div>
+<aside class="landmark-panel" aria-label="Landmark results"><div class="landmark-panel-top"><h3>Places along the road</h3><p id="landmark-count" role="status" aria-live="polite">121 places</p></div>
+<p id="landmark-empty" hidden>No matching places. Try another search, state, or layer.</p>
+<ul class="landmark-list"><li class="landmark-card" data-id="R66_013"><h4><a href="route-66/landmarks/american-giants-museum-atlanta-il.html">American Giants Museum</a></h4>
+<p>Atlanta, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_013" aria-label="Show American Giants Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_008"><h4><a href="route-66/landmarks/polk-a-dot-drive-in-braidwood-il.html">Polk-a-Dot Drive In</a></h4>
+<p>Braidwood, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_008" aria-label="Show Polk-a-Dot Drive In on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_001"><h4><a href="route-66/landmarks/grant-park-chicago-il.html">Grant Park</a></h4>
+<p>Chicago, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_001" aria-label="Show Grant Park on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_003"><h4><a href="route-66/landmarks/lou-mitchell-s-restaurant-chicago-il.html">Lou Mitchell&#x27;s Restaurant</a></h4>
+<p>Chicago, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_003" aria-label="Show Lou Mitchell&#x27;s Restaurant on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_002"><h4><a href="route-66/landmarks/route-66-begin-sign-chicago-il.html">Route 66 Begin Sign</a></h4>
+<p>Chicago, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_002" aria-label="Show Route 66 Begin Sign on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_019"><h4><a href="route-66/landmarks/world-s-largest-catsup-bottle-collinsville-il.html">World&#x27;s Largest Catsup Bottle</a></h4>
+<p>Collinsville, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_019" aria-label="Show World&#x27;s Largest Catsup Bottle on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H001"><h4><a href="route-66/landmarks/wishing-well-motel-countryside-il.html">Wishing Well Motel</a></h4>
+<p>Countryside, Illinois</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H001" aria-label="Show Wishing Well Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_009"><h4><a href="route-66/landmarks/ambler-s-texaco-gas-station-dwight-il.html">Ambler&#x27;s Texaco Gas Station</a></h4>
+<p>Dwight, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_009" aria-label="Show Ambler&#x27;s Texaco Gas Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H002"><h4><a href="route-66/landmarks/riviera-roadhouse-gardner-il.html">Riviera Roadhouse</a></h4>
+<p>Gardner, Illinois</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Destroyed by fire</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H002" aria-label="Show Riviera Roadhouse on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_006"><h4><a href="route-66/landmarks/joliet-area-historical-museum-joliet-il.html">Joliet Area Historical Museum</a></h4>
+<p>Joliet, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_006" aria-label="Show Joliet Area Historical Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_005"><h4><a href="route-66/landmarks/old-joliet-prison-joliet-il.html">Old Joliet Prison</a></h4>
+<p>Joliet, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_005" aria-label="Show Old Joliet Prison on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_016"><h4><a href="route-66/landmarks/ariston-cafe-litchfield-il.html">Ariston Cafe</a></h4>
+<p>Litchfield, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_016" aria-label="Show Ariston Cafe on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_018"><h4><a href="route-66/landmarks/old-chain-of-rocks-bridge-madison-st-louis-il.html">Old Chain of Rocks Bridge</a></h4>
+<p>Madison / St. Louis, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_018" aria-label="Show Old Chain of Rocks Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_017"><h4><a href="route-66/landmarks/soulsby-service-station-mount-olive-il.html">Soulsby Service Station</a></h4>
+<p>Mount Olive, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_017" aria-label="Show Soulsby Service Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_012"><h4><a href="route-66/landmarks/sprague-s-super-service-normal-il.html">Sprague&#x27;s Super Service</a></h4>
+<p>Normal, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_012" aria-label="Show Sprague&#x27;s Super Service on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_010"><h4><a href="route-66/landmarks/standard-oil-gas-station-odell-il.html">Standard Oil Gas Station</a></h4>
+<p>Odell, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_010" aria-label="Show Standard Oil Gas Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_011"><h4><a href="route-66/landmarks/illinois-route-66-hall-of-fame-and-museum-pontiac-il.html">Illinois Route 66 Hall of Fame and Museum</a></h4>
+<p>Pontiac, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_011" aria-label="Show Illinois Route 66 Hall of Fame and Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_015"><h4><a href="route-66/landmarks/cozy-dog-drive-in-springfield-il.html">Cozy Dog Drive In</a></h4>
+<p>Springfield, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_015" aria-label="Show Cozy Dog Drive In on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_014"><h4><a href="route-66/landmarks/lincoln-home-national-historic-site-springfield-il.html">Lincoln Home National Historic Site</a></h4>
+<p>Springfield, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_014" aria-label="Show Lincoln Home National Historic Site on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_004"><h4><a href="route-66/landmarks/dell-rhea-s-chicken-basket-willowbrook-il.html">Dell Rhea&#x27;s Chicken Basket</a></h4>
+<p>Willowbrook, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_004" aria-label="Show Dell Rhea&#x27;s Chicken Basket on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_007"><h4><a href="route-66/landmarks/gemini-giant-wilmington-il.html">Gemini Giant</a></h4>
+<p>Wilmington, Illinois</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_007" aria-label="Show Gemini Giant on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H020"><h4><a href="route-66/landmarks/gemini-giant-former-launching-pad-site-wilmington-il.html">Gemini Giant - former Launching Pad site</a></h4>
+<p>Wilmington, Illinois</p><p class="card-status"><span class="map-key relocated" aria-hidden="true">↗</span>Relocated</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H020" aria-label="Show Gemini Giant - former Launching Pad site on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_032"><h4><a href="route-66/landmarks/66-drive-in-theatre-carthage-mo.html">66 Drive-In Theatre</a></h4>
+<p>Carthage, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_032" aria-label="Show 66 Drive-In Theatre on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_031"><h4><a href="route-66/landmarks/red-oak-ii-carthage-mo.html">Red Oak II</a></h4>
+<p>Carthage, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_031" aria-label="Show Red Oak II on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H004"><h4><a href="route-66/landmarks/66-park-in-theater-crestwood-mo.html">66 Park-In Theater</a></h4>
+<p>Crestwood, Missouri</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H004" aria-label="Show 66 Park-In Theater on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_026"><h4><a href="route-66/landmarks/wagon-wheel-motel-cuba-mo.html">Wagon Wheel Motel</a></h4>
+<p>Cuba, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_026" aria-label="Show Wagon Wheel Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_027"><h4><a href="route-66/landmarks/fanning-66-outpost-rocking-chair-fanning-mo.html">Fanning 66 Outpost Rocking Chair</a></h4>
+<p>Fanning, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_027" aria-label="Show Fanning 66 Outpost Rocking Chair on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H003"><h4><a href="route-66/landmarks/coral-court-motel-marlborough-mo.html">Coral Court Motel</a></h4>
+<p>Marlborough, Missouri</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H003" aria-label="Show Coral Court Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_024"><h4><a href="route-66/landmarks/red-cedar-inn-museum-and-visitor-center-pacific-mo.html">Red Cedar Inn Museum and Visitor Center</a></h4>
+<p>Pacific, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_024" aria-label="Show Red Cedar Inn Museum and Visitor Center on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H006"><h4><a href="route-66/landmarks/totem-pole-trading-post-final-site-rolla-mo.html">Totem Pole Trading Post - final site</a></h4>
+<p>Rolla, Missouri</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H006" aria-label="Show Totem Pole Trading Post - final site on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H007"><h4><a href="route-66/landmarks/zeno-s-motel-and-steakhouse-rolla-mo.html">Zeno&#x27;s Motel and Steakhouse</a></h4>
+<p>Rolla, Missouri</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H007" aria-label="Show Zeno&#x27;s Motel and Steakhouse on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_030"><h4><a href="route-66/landmarks/route-66-car-museum-springfield-mo.html">Route 66 Car Museum</a></h4>
+<p>Springfield, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_030" aria-label="Show Route 66 Car Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_021"><h4><a href="route-66/landmarks/city-museum-st-louis-mo.html">City Museum</a></h4>
+<p>St. Louis, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_021" aria-label="Show City Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_020"><h4><a href="route-66/landmarks/gateway-arch-st-louis-mo.html">Gateway Arch</a></h4>
+<p>St. Louis, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_020" aria-label="Show Gateway Arch on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_022"><h4><a href="route-66/landmarks/ted-drewes-frozen-custard-st-louis-mo.html">Ted Drewes Frozen Custard</a></h4>
+<p>St. Louis, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_022" aria-label="Show Ted Drewes Frozen Custard on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_028"><h4><a href="route-66/landmarks/uranus-fudge-factory-st-robert-mo.html">Uranus Fudge Factory</a></h4>
+<p>St. Robert, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_028" aria-label="Show Uranus Fudge Factory on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_025"><h4><a href="route-66/landmarks/meramec-caverns-stanton-mo.html">Meramec Caverns</a></h4>
+<p>Stanton, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_025" aria-label="Show Meramec Caverns on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H005"><h4><a href="route-66/landmarks/times-beach-townsite-times-beach-eureka-mo.html">Times Beach townsite</a></h4>
+<p>Times Beach / Eureka, Missouri</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished in cleanup</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H005" aria-label="Show Times Beach townsite on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_029"><h4><a href="route-66/landmarks/old-pulaski-county-courthouse-waynesville-mo.html">Old Pulaski County Courthouse</a></h4>
+<p>Waynesville, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_029" aria-label="Show Old Pulaski County Courthouse on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_023"><h4><a href="route-66/landmarks/big-chief-roadhouse-wildwood-mo.html">Big Chief Roadhouse</a></h4>
+<p>Wildwood, Missouri</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_023" aria-label="Show Big Chief Roadhouse on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_036"><h4><a href="route-66/landmarks/baxter-springs-route-66-visitor-center-baxter-springs-ks.html">Baxter Springs Route 66 Visitor Center</a></h4>
+<p>Baxter Springs, Kansas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_036" aria-label="Show Baxter Springs Route 66 Visitor Center on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_037"><h4><a href="route-66/landmarks/rainbow-bridge-brush-creek-bridge-baxter-springs-ks.html">Rainbow Bridge (Brush Creek Bridge)</a></h4>
+<p>Baxter Springs, Kansas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_037" aria-label="Show Rainbow Bridge (Brush Creek Bridge) on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_033"><h4><a href="route-66/landmarks/cars-on-the-route-galena-ks.html">Cars on the Route</a></h4>
+<p>Galena, Kansas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_033" aria-label="Show Cars on the Route on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_034"><h4><a href="route-66/landmarks/gearhead-curios-galena-ks.html">Gearhead Curios</a></h4>
+<p>Galena, Kansas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_034" aria-label="Show Gearhead Curios on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_035"><h4><a href="route-66/landmarks/nelson-s-old-riverton-store-riverton-ks.html">Nelson&#x27;s Old Riverton Store</a></h4>
+<p>Riverton, Kansas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_035" aria-label="Show Nelson&#x27;s Old Riverton Store on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_050"><h4><a href="route-66/landmarks/arcadia-round-barn-arcadia-ok.html">Arcadia Round Barn</a></h4>
+<p>Arcadia, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_050" aria-label="Show Arcadia Round Barn on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_051"><h4><a href="route-66/landmarks/pops-66-arcadia-ok.html">POPS 66</a></h4>
+<p>Arcadia, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_051" aria-label="Show POPS 66 on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_053"><h4><a href="route-66/landmarks/lake-overholser-bridge-bethany-ok.html">Lake Overholser Bridge</a></h4>
+<p>Bethany, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_053" aria-label="Show Lake Overholser Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H008"><h4><a href="route-66/landmarks/bird-creek-bridge-1956-span-catoosa-ok.html">Bird Creek Bridge - 1956 span</a></h4>
+<p>Catoosa, Oklahoma</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H008" aria-label="Show Bird Creek Bridge - 1956 span on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_040"><h4><a href="route-66/landmarks/blue-whale-of-catoosa-catoosa-ok.html">Blue Whale of Catoosa</a></h4>
+<p>Catoosa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_040" aria-label="Show Blue Whale of Catoosa on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H009"><h4><a href="route-66/landmarks/molly-s-landing-catoosa-ok.html">Molly&#x27;s Landing</a></h4>
+<p>Catoosa, Oklahoma</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Destroyed by fire</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H009" aria-label="Show Molly&#x27;s Landing on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_047"><h4><a href="route-66/landmarks/chandler-route-66-interpretive-center-chandler-ok.html">Chandler Route 66 Interpretive Center</a></h4>
+<p>Chandler, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_047" aria-label="Show Chandler Route 66 Interpretive Center on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H011"><h4><a href="route-66/landmarks/glancy-motor-hotel-clinton-ok.html">Glancy Motor Hotel</a></h4>
+<p>Clinton, Oklahoma</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H011" aria-label="Show Glancy Motor Hotel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_056"><h4><a href="route-66/landmarks/oklahoma-route-66-museum-clinton-ok.html">Oklahoma Route 66 Museum</a></h4>
+<p>Clinton, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_056" aria-label="Show Oklahoma Route 66 Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H010"><h4><a href="route-66/landmarks/big-8-motel-beacon-motel-el-reno-ok.html">Big 8 Motel / Beacon Motel</a></h4>
+<p>El Reno, Oklahoma</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H010" aria-label="Show Big 8 Motel / Beacon Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_054"><h4><a href="route-66/landmarks/historic-fort-reno-el-reno-ok.html">Historic Fort Reno</a></h4>
+<p>El Reno, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_054" aria-label="Show Historic Fort Reno on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_057"><h4><a href="route-66/landmarks/national-route-66-and-transportation-museum-elk-city-ok.html">National Route 66 and Transportation Museum</a></h4>
+<p>Elk City, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_057" aria-label="Show National Route 66 and Transportation Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_039"><h4><a href="route-66/landmarks/ed-galloway-s-totem-pole-park-foyil-ok.html">Ed Galloway&#x27;s Totem Pole Park</a></h4>
+<p>Foyil, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_039" aria-label="Show Ed Galloway&#x27;s Totem Pole Park on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_055"><h4><a href="route-66/landmarks/lucille-s-service-station-hydro-ok.html">Lucille&#x27;s Service Station</a></h4>
+<p>Hydro, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_055" aria-label="Show Lucille&#x27;s Service Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_049"><h4><a href="route-66/landmarks/threatt-filling-station-luther-ok.html">Threatt Filling Station</a></h4>
+<p>Luther, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_049" aria-label="Show Threatt Filling Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_038"><h4><a href="route-66/landmarks/coleman-theatre-miami-ok.html">Coleman Theatre</a></h4>
+<p>Miami, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_038" aria-label="Show Coleman Theatre on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_052"><h4><a href="route-66/landmarks/milk-bottle-grocery-oklahoma-city-ok.html">Milk Bottle Grocery</a></h4>
+<p>Oklahoma City, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_052" aria-label="Show Milk Bottle Grocery on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_045"><h4><a href="route-66/landmarks/rock-creek-bridge-sapulpa-ok.html">Rock Creek Bridge</a></h4>
+<p>Sapulpa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_045" aria-label="Show Rock Creek Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_058"><h4><a href="route-66/landmarks/beckham-county-courthouse-sayre-ok.html">Beckham County Courthouse</a></h4>
+<p>Sayre, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_058" aria-label="Show Beckham County Courthouse on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_046"><h4><a href="route-66/landmarks/rock-cafe-stroud-ok.html">Rock Cafe</a></h4>
+<p>Stroud, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_046" aria-label="Show Rock Cafe on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_042"><h4><a href="route-66/landmarks/circle-cinema-tulsa-ok.html">Circle Cinema</a></h4>
+<p>Tulsa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_042" aria-label="Show Circle Cinema on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_043"><h4><a href="route-66/landmarks/cyrus-avery-centennial-plaza-tulsa-ok.html">Cyrus Avery Centennial Plaza</a></h4>
+<p>Tulsa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_043" aria-label="Show Cyrus Avery Centennial Plaza on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_041"><h4><a href="route-66/landmarks/golden-driller-tulsa-ok.html">Golden Driller</a></h4>
+<p>Tulsa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_041" aria-label="Show Golden Driller on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_044"><h4><a href="route-66/landmarks/route-66-historical-village-tulsa-ok.html">Route 66 Historical Village</a></h4>
+<p>Tulsa, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_044" aria-label="Show Route 66 Historical Village on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_048"><h4><a href="route-66/landmarks/seaba-station-motorcycle-museum-warwick-ok.html">Seaba Station Motorcycle Museum</a></h4>
+<p>Warwick, Oklahoma</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_048" aria-label="Show Seaba Station Motorcycle Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_064"><h4><a href="route-66/landmarks/midpoint-cafe-adrian-tx.html">Midpoint Cafe</a></h4>
+<p>Adrian, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_064" aria-label="Show Midpoint Cafe on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_063"><h4><a href="route-66/landmarks/cadillac-ranch-amarillo-tx.html">Cadillac Ranch</a></h4>
+<p>Amarillo, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_063" aria-label="Show Cadillac Ranch on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_062"><h4><a href="route-66/landmarks/the-big-texan-steak-ranch-amarillo-tx.html">The Big Texan Steak Ranch</a></h4>
+<p>Amarillo, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_062" aria-label="Show The Big Texan Steak Ranch on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H021"><h4><a href="route-66/landmarks/slug-bug-ranch-former-conway-site-conway-tx.html">Slug Bug Ranch - former Conway site</a></h4>
+<p>Conway, Texas</p><p class="card-status"><span class="map-key relocated" aria-hidden="true">↗</span>Relocated</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H021" aria-label="Show Slug Bug Ranch - former Conway site on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_065"><h4><a href="route-66/landmarks/glenrio-historic-district-glenrio-tx.html">Glenrio Historic District</a></h4>
+<p>Glenrio, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_065" aria-label="Show Glenrio Historic District on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_060"><h4><a href="route-66/landmarks/devil-s-rope-museum-mclean-tx.html">Devil&#x27;s Rope Museum</a></h4>
+<p>McLean, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_060" aria-label="Show Devil&#x27;s Rope Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_061"><h4><a href="route-66/landmarks/mclean-commercial-historic-district-mclean-tx.html">McLean Commercial Historic District</a></h4>
+<p>McLean, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_061" aria-label="Show McLean Commercial Historic District on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_059"><h4><a href="route-66/landmarks/u-drop-inn-and-tower-station-shamrock-tx.html">U-Drop Inn and Tower Station</a></h4>
+<p>Shamrock, Texas</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_059" aria-label="Show U-Drop Inn and Tower Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H016"><h4><a href="route-66/landmarks/alvarado-hotel-albuquerque-nm.html">Alvarado Hotel</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H016" aria-label="Show Alvarado Hotel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H014"><h4><a href="route-66/landmarks/aztec-motel-albuquerque-nm.html">Aztec Motel</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H014" aria-label="Show Aztec Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H013"><h4><a href="route-66/landmarks/desert-sands-motor-hotel-albuquerque-nm.html">Desert Sands Motor Hotel</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished after fires</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H013" aria-label="Show Desert Sands Motor Hotel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_075"><h4><a href="route-66/landmarks/el-vado-motel-albuquerque-nm.html">El Vado Motel</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_075" aria-label="Show El Vado Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H015"><h4><a href="route-66/landmarks/hiway-house-motel-nob-hill-albuquerque-nm.html">Hiway House Motel - Nob Hill</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H015" aria-label="Show Hiway House Motel - Nob Hill on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_073"><h4><a href="route-66/landmarks/kimo-theatre-albuquerque-nm.html">KiMo Theatre</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_073" aria-label="Show KiMo Theatre on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_072"><h4><a href="route-66/landmarks/madonna-of-the-trail-albuquerque-nm.html">Madonna of the Trail</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_072" aria-label="Show Madonna of the Trail on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_071"><h4><a href="route-66/landmarks/nob-hill-shopping-center-albuquerque-nm.html">Nob Hill Shopping Center</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_071" aria-label="Show Nob Hill Shopping Center on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_074"><h4><a href="route-66/landmarks/old-town-plaza-albuquerque-nm.html">Old Town Plaza</a></h4>
+<p>Albuquerque, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_074" aria-label="Show Old Town Plaza on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_077"><h4><a href="route-66/landmarks/el-rancho-hotel-gallup-nm.html">El Rancho Hotel</a></h4>
+<p>Gallup, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_077" aria-label="Show El Rancho Hotel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_076"><h4><a href="route-66/landmarks/rio-puerco-bridge-rio-puerco-nm.html">Rio Puerco Bridge</a></h4>
+<p>Rio Puerco, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_076" aria-label="Show Rio Puerco Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_070"><h4><a href="route-66/landmarks/santa-fe-plaza-santa-fe-nm.html">Santa Fe Plaza</a></h4>
+<p>Santa Fe, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_070" aria-label="Show Santa Fe Plaza on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_068"><h4><a href="route-66/landmarks/blue-hole-santa-rosa-nm.html">Blue Hole</a></h4>
+<p>Santa Rosa, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_068" aria-label="Show Blue Hole on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H012"><h4><a href="route-66/landmarks/club-cafe-santa-rosa-nm.html">Club Cafe</a></h4>
+<p>Santa Rosa, New Mexico</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H012" aria-label="Show Club Cafe on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_069"><h4><a href="route-66/landmarks/park-lake-historic-district-santa-rosa-nm.html">Park Lake Historic District</a></h4>
+<p>Santa Rosa, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_069" aria-label="Show Park Lake Historic District on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_067"><h4><a href="route-66/landmarks/route-66-auto-museum-santa-rosa-nm.html">Route 66 Auto Museum</a></h4>
+<p>Santa Rosa, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_067" aria-label="Show Route 66 Auto Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_066"><h4><a href="route-66/landmarks/blue-swallow-motel-tucumcari-nm.html">Blue Swallow Motel</a></h4>
+<p>Tucumcari, New Mexico</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_066" aria-label="Show Blue Swallow Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H017"><h4><a href="route-66/landmarks/hi-line-motel-ash-fork-az.html">Hi-Line Motel</a></h4>
+<p>Ash Fork, Arizona</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Demolished</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H017" aria-label="Show Hi-Line Motel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_084"><h4><a href="route-66/landmarks/lowell-observatory-flagstaff-az.html">Lowell Observatory</a></h4>
+<p>Flagstaff, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_084" aria-label="Show Lowell Observatory on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_087"><h4><a href="route-66/landmarks/hackberry-general-store-hackberry-az.html">Hackberry General Store</a></h4>
+<p>Hackberry, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_087" aria-label="Show Hackberry General Store on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_080"><h4><a href="route-66/landmarks/wigwam-motel-holbrook-holbrook-az.html">Wigwam Motel (Holbrook)</a></h4>
+<p>Holbrook, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_080" aria-label="Show Wigwam Motel (Holbrook) on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_078"><h4><a href="route-66/landmarks/querino-canyon-bridge-houck-az.html">Querino Canyon Bridge</a></h4>
+<p>Houck, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_078" aria-label="Show Querino Canyon Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_088"><h4><a href="route-66/landmarks/arizona-route-66-museum-kingman-az.html">Arizona Route 66 Museum</a></h4>
+<p>Kingman, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_088" aria-label="Show Arizona Route 66 Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_089"><h4><a href="route-66/landmarks/oatman-hotel-durlin-hotel-oatman-az.html">Oatman Hotel (Durlin Hotel)</a></h4>
+<p>Oatman, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_089" aria-label="Show Oatman Hotel (Durlin Hotel) on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_079"><h4><a href="route-66/landmarks/painted-desert-inn-petrified-forest-national-park-az.html">Painted Desert Inn</a></h4>
+<p>Petrified Forest National Park, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_079" aria-label="Show Painted Desert Inn on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_086"><h4><a href="route-66/landmarks/delgadillo-s-snow-cap-drive-in-seligman-az.html">Delgadillo&#x27;s Snow Cap Drive-In</a></h4>
+<p>Seligman, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_086" aria-label="Show Delgadillo&#x27;s Snow Cap Drive-In on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_085"><h4><a href="route-66/landmarks/grand-canyon-railway-depot-williams-az.html">Grand Canyon Railway Depot</a></h4>
+<p>Williams, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_085" aria-label="Show Grand Canyon Railway Depot on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_081"><h4><a href="route-66/landmarks/la-posada-hotel-winslow-az.html">La Posada Hotel</a></h4>
+<p>Winslow, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_081" aria-label="Show La Posada Hotel on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_083"><h4><a href="route-66/landmarks/meteor-crater-winslow-az.html">Meteor Crater</a></h4>
+<p>Winslow, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_083" aria-label="Show Meteor Crater on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_082"><h4><a href="route-66/landmarks/standin-on-the-corner-park-winslow-az.html">Standin&#x27; on the Corner Park</a></h4>
+<p>Winslow, Arizona</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_082" aria-label="Show Standin&#x27; on the Corner Park on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_092"><h4><a href="route-66/landmarks/amboy-crater-visitor-area-amboy-ca.html">Amboy Crater Visitor Area</a></h4>
+<p>Amboy, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_092" aria-label="Show Amboy Crater Visitor Area on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_091"><h4><a href="route-66/landmarks/roy-s-motel-and-cafe-amboy-ca.html">Roy&#x27;s Motel and Cafe</a></h4>
+<p>Amboy, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_091" aria-label="Show Roy&#x27;s Motel and Cafe on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H018"><h4><a href="route-66/landmarks/bagdad-cafe-and-former-townsite-bagdad-ca.html">Bagdad Cafe and former townsite</a></h4>
+<p>Bagdad, California</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Removed</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H018" aria-label="Show Bagdad Cafe and former townsite on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_094"><h4><a href="route-66/landmarks/casa-del-desierto-harvey-house-barstow-ca.html">Casa del Desierto (Harvey House)</a></h4>
+<p>Barstow, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_094" aria-label="Show Casa del Desierto (Harvey House) on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_090"><h4><a href="route-66/landmarks/el-garces-historic-depot-needles-ca.html">El Garces Historic Depot</a></h4>
+<p>Needles, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_090" aria-label="Show El Garces Historic Depot on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66H019"><h4><a href="route-66/landmarks/summit-inn-final-location-oak-hills-cajon-pass-ca.html">Summit Inn - final location</a></h4>
+<p>Oak Hills / Cajon Pass, California</p><p class="card-status"><span class="map-key lost" aria-hidden="true">×</span>Destroyed by fire</p>
+<button type="button" class="show-landmark" data-show-landmark="R66H019" aria-label="Show Summit Inn - final location on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_096"><h4><a href="route-66/landmarks/elmer-s-bottle-tree-ranch-oro-grande-ca.html">Elmer&#x27;s Bottle Tree Ranch</a></h4>
+<p>Oro Grande, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_096" aria-label="Show Elmer&#x27;s Bottle Tree Ranch on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_099"><h4><a href="route-66/landmarks/colorado-street-bridge-pasadena-ca.html">Colorado Street Bridge</a></h4>
+<p>Pasadena, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_099" aria-label="Show Colorado Street Bridge on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_098"><h4><a href="route-66/landmarks/cucamonga-service-station-rancho-cucamonga-ca.html">Cucamonga Service Station</a></h4>
+<p>Rancho Cucamonga, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_098" aria-label="Show Cucamonga Service Station on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_097"><h4><a href="route-66/landmarks/wigwam-motel-san-bernardino-san-bernardino-ca.html">Wigwam Motel (San Bernardino)</a></h4>
+<p>San Bernardino, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_097" aria-label="Show Wigwam Motel (San Bernardino) on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_100"><h4><a href="route-66/landmarks/santa-monica-pier-santa-monica-ca.html">Santa Monica Pier</a></h4>
+<p>Santa Monica, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_100" aria-label="Show Santa Monica Pier on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_095"><h4><a href="route-66/landmarks/california-route-66-museum-victorville-ca.html">California Route 66 Museum</a></h4>
+<p>Victorville, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_095" aria-label="Show California Route 66 Museum on map" hidden>Show on map</button></li><li class="landmark-card" data-id="R66_093"><h4><a href="route-66/landmarks/calico-ghost-town-yermo-ca.html">Calico Ghost Town</a></h4>
+<p>Yermo, California</p><p class="card-status"><span class="map-key attraction" aria-hidden="true">●</span>Attraction / heritage site</p>
+<button type="button" class="show-landmark" data-show-landmark="R66_093" aria-label="Show Calico Ghost Town on map" hidden>Show on map</button></li></ul></aside></div>
+<p class="map-message" id="map-message" role="status" aria-live="polite"></p>
+<noscript><p>Enable JavaScript to use the map. All landmark detail links remain available in the list above.</p></noscript>
+<p class="map-caption" id="map-help">Use + / − or pinch to zoom; drag to explore. Markers can also be selected with the keyboard, or use the place list. Former locations are approximate. An attraction marker does not confirm current opening hours or public access.</p>
+<p class="map-caption">The historic trace includes alternate alignments and gaps; it is an exploration reference, not driving directions. Research checked November 8, 2026. Sources are listed on each landmark page. <a href="https://www.openstreetmap.org/fixthemap">Report a base map issue</a>.</p>
+</section>
+<!-- ROUTE66 EXPLORER END -->
+
     <article class="thumbnail">
      <figure class="article-figure">
       <img alt="Schematic illustration of Route 66" class="cards" height="400" src="../images/route-66.svg" width="800"/>

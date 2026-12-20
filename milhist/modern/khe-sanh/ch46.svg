@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="144" viewBox="-56 -24 112 48" stroke-linejoin="round" stroke="#192925" stroke-width="2">
+  <title>CH-46 Sea Knight</title>
+  <defs>
+    <linearGradient id="skin" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#c5c6a4"/><stop offset=".48" stop-color="#7c875d"/><stop offset="1" stop-color="#354428"/>
+    </linearGradient>
+    <g id="engine">
+      <path d="M-38 -5L-41 -11L-33 -14L-8 -11L-3 -8V-4Z" fill="url(#skin)"/>
+      <rect x="-47" y="-12" width="16" height="5" rx="2" fill="#4a5344"/>
+      <path d="M-41 -6Q-27 -12 -15 -7" fill="none" stroke="#2c3627" stroke-width="3"/>
+    </g>
+  </defs>
+  <use href="#engine"/><use href="#engine" transform="scale(1 -1)"/>
+  <path d="M-40 -5L-12 -9L32 -9Q50 -9 51 0Q50 9 32 9L-12 9L-40 5Z" fill="url(#skin)"/>
+  <path d="M38 -8L43 -7Q53 0 43 7L38 8Z" fill="#213b45"/>
+  <path d="M37 0H50M-13 0L27 0" stroke-width="1.5" stroke="#bec2a2"/>
+  <path d="M-41 -4L-18 -6L-21 6L-41 4Z" fill="url(#skin)"/>
+  <path d="M19 -4L34 -5L34 5L19 4Z" stroke="#465037" fill="url(#skin)"/>
+  <circle cx="-32" r="4" fill="#c4b391"/><circle cx="30" r="4" fill="#c4b391"/>
+</svg>

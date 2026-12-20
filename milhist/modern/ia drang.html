@@ -1,40 +1,237 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Battle of Ia Drang</title>
-<link href="../../css/singlev2.css" rel="stylesheet" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Battle of Ia Drang</title>
+  <link href="../../css/singlev2.css" rel="stylesheet">
+  <link href="ia-drang/battle.css" rel="stylesheet">
+  <script defer src="ia-drang/atlas.js"></script>
+  <script defer src="ia-drang/battle.js"></script>
 </head>
 <body>
-<div class="container"> 
-  <header class="header">
-    <h4 class="logo">The Battle of Ia Drang (1965)</h4>
-  </header>
-  <div class="gallery">
-    <div class="thumbnail"> 
-      <a href="#"><img src="../images/placeholder.png" alt="The Battle of Ia Drang" class="cards"/></a>
-      <p class="tag">Vietnam War, Air Mobility, United States, North Vietnam</p>
-      <p class="text_column">The Battle of Ia Drang in November 1965 was the first major clash between U.S. Army units and North Vietnamese regular forces. It revealed the strengths and weaknesses of the new American air-mobile concept and set patterns that would echo through the Vietnam War.</p>
-      <p class="text_column">U.S. strategy relied heavily on helicopter mobility, rapid insertion, artillery support, and air power to bring enemy main forces to battle. Ia Drang became the first large test of whether that approach could dominate jungle warfare.</p>
-      <p class="text_column">At Landing Zone X-Ray, troops from the 1st Cavalry Division were inserted into contested ground and quickly found themselves fighting large, aggressive North Vietnamese formations. The battle was intense almost immediately.</p>
-      <p class="text_column">Helicopters provided flexibility, reinforcement, evacuation, and resupply, but they also meant units could be inserted into dangerous situations before the full tactical picture was clear. Modern mobility could create vulnerability as easily as opportunity.</p>
-      <p class="text_column">American fire support was formidable. Artillery and air strikes repeatedly prevented local collapse, and disciplined small-unit defense held the perimeter under sustained attacks.</p>
-      <p class="text_column">North Vietnamese forces, however, adapted by fighting at close quarters whenever possible, reducing the effectiveness of some American firepower and demonstrating a willingness to absorb high casualties for tactical advantage.</p>
-      <p class="text_column">The companion fighting at Landing Zone Albany showed the danger of movement through unsecured terrain. There, a U.S. battalion was ambushed and suffered severe losses in one of the war's worst single actions for American ground forces.</p>
-      <p class="text_column">Ia Drang mattered because both sides believed they had learned validating lessons. The United States emphasized mobility and firepower, while North Vietnam saw the value of fighting close and prolonging the conflict.</p>
-      <p class="text_column">The battle therefore mattered less as a simple victory or defeat than as a preview of a long war of adaptation. Technology offered powerful tools, but it did not eliminate terrain, surprise, or political context.</p>
-      <p class="text_column">For military historians, Ia Drang remains a foundational engagement in the study of helicopter warfare, close combat in jungle conditions, and the translation of technological doctrine into battlefield reality.</p>
-      <h3>Sources</h3>
-      <ul>
-        <li>Moore, Harold G., and Joseph L. Galloway. <em>We Were Soldiers Once... and Young</em>. Random House, 1992.</li>
-        <li>Stanton, Shelby. <em>Anatomy of a Battle</em>. Presidio, 1985.</li>
-        <li>Davidson, Phillip B. <em>Vietnam at War</em>. Oxford University Press, 1988.</li>
-        <li>Prados, John. <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
-      </ul>
+<main class="container">
+  <section class="replay" aria-label="Interactive battle map">
+    <div class="masthead">
+      <div>
+        <p class="dateline">Vietnam War <span>14–18 November 1965</span> Central Highlands</p>
+        <h1>The Battle of Ia Drang</h1>
+      </div>
+      <div class="legend" aria-label="Map key">
+        <span><img src="ia-drang/1-7.png" alt="">U.S. 1st Cavalry Division</span>
+        <span><img src="ia-drang/66.png" alt="">North Vietnam</span>
+      </div>
     </div>
-  </div>
-</div>
+
+    <div class="player">
+      <div class="locations" role="group" aria-label="Choose a map">
+        <button type="button" data-map="0" aria-pressed="true"><span>01</span>LZ X-Ray</button>
+        <button type="button" data-map="1" aria-pressed="false"><span>02</span>The march</button>
+        <button type="button" data-map="2" aria-pressed="false"><span>03</span>LZ Albany</button>
+        <button type="button" class="compare" aria-pressed="false">
+          <svg viewBox="0 0 24 20" aria-hidden="true"><path d="M1 2h9v16H1ZM14 2h9v16h-9Z"/></svg>
+          Compare
+        </button>
+      </div>
+
+      <div class="stage">
+        <div class="scene">
+          <canvas id="chart" role="img" aria-label="The approach to X-Ray, the march northeast across the valley, and the ambush on the approach to Albany. North is up on all maps."></canvas>
+          <div class="map-key">
+            <span>U.S. movement</span><span>North Vietnamese attack</span>
+          </div>
+        </div>
+        <div class="journal">
+          <div class="entry" aria-live="polite" aria-atomic="true">
+            <div class="stamp"><span id="date">14 November 1965</span> <time id="clock">10:48</time></div>
+            <div class="story">
+              <h2>First lift into X-Ray</h2>
+              <p>Lt. Col. Hal Moore lands with the first men of B Company, 1st Battalion, 7th Cavalry. The helicopters must return for the rest of the battalion.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>A platoon cut off</h2>
+              <p>B Company comes under fire beyond the dry creek. Its 2nd Platoon loses contact with the company and is surrounded northwest of the clearing.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Closing the perimeter</h2>
+              <p>A and B Companies push toward the isolated platoon but have to turn back. B Company of the 2nd Battalion, 7th Cavalry flies in to help hold the northern edge.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Pressure from the south</h2>
+              <p>North Vietnamese troops press C Company along the southern edge. Fighting spreads east to D Company. Reinforcements arrive from the 2nd Battalion, 7th Cavalry.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Reaching the platoon</h2>
+              <p>After marching from LZ Victor, A and C Companies of 2/5 join B/1-7 to reach the isolated platoon. B/2-5 holds at X-Ray. The rescuers return that afternoon.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>The handover</h2>
+              <p>B/2-7 turns back attacks from the south before dawn. Later, Moore’s battalion flies out along with B/2-7. The rest of 2/7 and the men of 2/5 remain overnight.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Leaving X-Ray</h2>
+              <p>Two battalions leave the clearing on foot ahead of planned air strikes. Lt. Col. Robert Tully’s 2/5 leads, with Lt. Col. Robert McDade’s 2/7 following.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>The column divides</h2>
+              <p>After about three kilometers, 2/5 turns east toward LZ Columbus. McDade’s men continue north, then curve northwest toward LZ Albany.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>A halt in the trees</h2>
+              <p>Scouts take two prisoners. The battalion stops during the questioning. When the march resumes, the men are spread out along a narrow path through tall grass.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>The head reaches Albany</h2>
+              <p>The scouts and A/2-7 enter the clearing. McDade calls his company commanders forward. A/1-5, the last company in the column, is still several hundred meters away.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>The column breaks</h2>
+              <p>Fire strikes the clearing and the right flank of the column. Soldiers from the 66th Regiment close in from the northeast. C and D Companies are caught in the middle.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>Relief by land and air</h2>
+              <p>B/1-5 reaches the rear company from Columbus. The two companies move toward Albany but stop under fire. Near dusk, helicopters bring B/2-7 into the clearing.</p>
+            </div>
+            <div class="story" hidden>
+              <h2>The positions reconnect</h2>
+              <p>After the North Vietnamese pull back overnight, A and B Companies of 1/5 reach the main perimeter. Soldiers search the broken column for the wounded and recover the dead.</p>
+            </div>
+          </div>
+          <div class="events" role="group" aria-label="Jump to an event at this location">
+            <h3 id="sequence">LZ X-Ray</h3>
+            <button type="button" data-second="0" data-day="14" aria-current="step"><time>10:48</time>First lift into X-Ray</button>
+            <button type="button" data-second="8" data-day="14"><time>12:45</time>A platoon cut off</button>
+            <button type="button" data-second="16" data-day="14"><time>16:20</time>Closing the perimeter</button>
+            <button type="button" data-second="24" data-day="15"><time>06:50</time>Pressure from the south</button>
+            <button type="button" data-second="32" data-day="15"><time>13:15</time>Reaching the platoon</button>
+            <button type="button" data-second="40" data-day="16"><time>04:00</time>The handover</button>
+            <button type="button" data-second="48" data-day="17" hidden><time>09:00</time>Leaving X-Ray</button>
+            <button type="button" data-second="55" data-day="17" hidden><time>11:00</time>The column divides</button>
+            <button type="button" data-second="62" data-day="17" hidden><time>12:00</time>A halt in the trees</button>
+            <button type="button" data-second="68" data-day="17" hidden><time>13:07</time>The head reaches Albany</button>
+            <button type="button" data-second="75" data-day="17" hidden><time>13:15</time>The column breaks</button>
+            <button type="button" data-second="83" data-day="17" hidden><time>16:40</time>Relief by land and air</button>
+            <button type="button" data-second="91" data-day="18" hidden><time>Morning</time>The positions reconnect</button>
+          </div>
+        </div>
+      </div>
+      <div class="comparison" hidden>
+        <figure>
+          <div class="pair"><canvas id="perimeter" role="img" aria-label="Companies form a defensive ring around X-Ray, with one platoon isolated to the northwest."></canvas></div>
+          <figcaption>
+            <p>14 November · Evening</p>
+            <h2>X-Ray <span>A perimeter around the clearing</span></h2>
+            <p>The companies cover adjacent sectors. Helicopters can land inside the ring, but B Company’s isolated platoon has to hold through the night beyond the creek.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div class="pair"><canvas id="column" role="img" aria-label="A Company enters Albany. The rest of the column stretches to the southeast, exposed on its right flank."></canvas></div>
+          <figcaption>
+            <p>17 November · Early afternoon</p>
+            <h2>Albany <span>A column between clearings</span></h2>
+            <p>Only the lead troops have reached Albany. The long flank of the column faces the woods to the northeast. The men in the middle have no continuous perimeter to fall back on.</p>
+          </figcaption>
+        </figure>
+        <button type="button" class="back">Return to replay</button>
+      </div>
+
+      <div class="controls" hidden>
+        <div class="transport">
+          <button type="button" data-map-prev aria-label="Previous event" title="Previous event" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 4h3v16H4zm16 0L8 12l12 8z"/></svg>
+          </button>
+          <button type="button" data-map-play aria-label="Play" title="Play">
+            <svg viewBox="0 0 24 24">
+              <path class="play" d="M6 3v18l15-9z"/>
+              <path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/>
+              <path class="restart" d="M3 3v7h7L7 7a7 7 0 1 1-2 7H2a10 10 0 1 0 3-9Z"/>
+            </svg>
+          </button>
+          <button type="button" data-map-next aria-label="Next event" title="Next event">
+            <svg viewBox="0 0 24 24"><path d="M20 4h-3v16h3zM4 4l12 8-12 8z"/></svg>
+          </button>
+        </div>
+        <div class="timeline">
+          <div class="track">
+            <input type="range" min="0" max="98" step="0.05" value="0" aria-label="Battle playback position">
+          </div>
+          <div class="ticks" aria-hidden="true"><span>14 Nov</span><span>15 Nov</span><span>16 Nov</span><span>17 Nov</span><span>18 Nov</span></div>
+        </div>
+        <select class="speed" aria-label="Playback speed" title="Playback speed">
+          <option value="0.5">0.5×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.5">1.5×</option>
+          <option value="2">2×</option>
+        </select>
+        <button type="button" class="fullscreen" aria-label="Full screen" title="Full screen" hidden>
+          <svg viewBox="0 0 24 24">
+            <path class="expand" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="shrink" d="M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <p class="map-note">Choose a map or an event to jump through the battle. <strong>Compare</strong> puts the two landing zones side by side. The maps use different scales. Times are local, and the replay compresses the intervals between events.</p>
+    <p class="map-note">The terrain, positions, paths and number of aircraft are illustrative. B/1-7 means B Company, 1st Battalion, 7th Cavalry. The 2/B marker tracks its isolated 2nd Platoon.</p>
+    <details class="units">
+      <summary>Unit guide</summary>
+      <dl>
+        <div>
+          <dt><img src="ia-drang/1-7.png" alt="">1/7 · 1st Battalion, 7th Cavalry</dt>
+          <dd>Moore’s battalion lands at X-Ray on 14 November. Its companies defend the clearing while one platoon holds out beyond the creek.</dd>
+        </div>
+        <div>
+          <dt><img src="ia-drang/2-7.png" alt="">2/7 · 2nd Battalion, 7th Cavalry</dt>
+          <dd>McDade’s men reinforce X-Ray. B Company flies out before the march and returns by helicopter at Albany.</dd>
+        </div>
+        <div>
+          <dt><img src="ia-drang/2-5.png" alt="">2/5 · 2nd Battalion, 5th Cavalry</dt>
+          <dd>Tully’s battalion marches to X-Ray from LZ Victor. A and C Companies help reach the isolated platoon. On 17 November the battalion heads for Columbus.</dd>
+        </div>
+        <div>
+          <dt><img src="ia-drang/1-5.png" alt="">1/5 · 1st Battalion, 5th Cavalry</dt>
+          <dd>Two companies appear at Albany. A Company brings up the rear of McDade’s column. B Company marches from Columbus to reach it.</dd>
+        </div>
+        <div>
+          <dt><img src="ia-drang/33.png" alt="">33rd Regiment · North Vietnam</dt>
+          <dd>Elements of the regiment fight at X-Ray and attack the head of the U.S. column at Albany.</dd>
+        </div>
+        <div>
+          <dt><img src="ia-drang/66.png" alt="">66th Regiment · North Vietnam</dt>
+          <dd>Elements of the regiment attack X-Ray. At Albany its 8th Battalion strikes the column from the northeast.</dd>
+        </div>
+      </dl>
+    </details>
+  </section>
+
+  <article class="account">
+    <h2>Battle overview</h2>
+    <p>In November 1965, the U.S. 1st Cavalry Division was pursuing North Vietnamese forces west of the Plei Me camp in South Vietnam’s Central Highlands. In the Ia Drang Valley, near the Cambodian border, the division faced its first major test of moving infantry into battle by helicopter against North Vietnamese regulars.</p>
+    <h3>Landing Zone X-Ray</h3>
+    <p>On 14 November, Lt. Col. Harold G. Moore chose a clearing at the foot of the Chu Pong massif. He wanted his battalion together, but it took repeated flights to bring the men in. The first companies were already in combat while others were still waiting for a lift.</p>
+    <p>Beyond a dry creek northwest of the clearing, 2nd Lt. Henry Herrick’s platoon lost contact with the rest of B Company. After Herrick was killed, Sgt. Ernie Savage took command and directed artillery fire around the position. The survivors held out until a relief force reached them the following afternoon.</p>
+    <p>At X-Ray, reinforcements, ammunition and medical evacuation depended on keeping the clearing open. Artillery at Landing Zone Falcon and aircraft overhead helped the infantry hold the perimeter. The support came at a risk. On 15 November, a U.S. aircraft dropped napalm inside the American lines.</p>
+    <h3>The march to Albany</h3>
+    <p>After Moore’s men flew out, two battalions remained at X-Ray. On 17 November they marched northeast together before separating. The 2nd Battalion, 5th Cavalry went to Columbus. The 2nd Battalion, 7th Cavalry, with a company of the 5th Cavalry attached, headed for Albany.</p>
+    <p>When the scouts reached Albany, much of the column was still in the woods. North Vietnamese troops struck the head and flank. Companies broke into small groups. Close fighting and uncertainty about where the survivors were made it difficult to direct supporting fire.</p>
+    <p>Relief came from two directions. One company marched from Columbus to the rear of the column, while another flew into Albany. The two American positions remained separated overnight. They linked up on 18 November.</p>
+    <p>The same division had fought two very different battles within a few kilometers. At X-Ray the clearing gave reinforcements a place to land and the companies a common line to defend. At Albany, the distance between the front and rear of the column left soldiers fighting separate actions before they could form that line.</p>
+
+    <h3>Maps and accounts</h3>
+    <ul>
+      <li>Carland, John M. <a href="https://www.daktomemories.com/uploads/1/3/4/7/134791198/cmh_pub_91-5-b.pdf#page=143"><em>Combat Operations: Stemming the Tide, May 1965 to October 1966</em></a>. U.S. Army Center of Military History, 2000, chapter 6. Maps 9 and 10 show the X-Ray perimeter. <a href="https://www.daktomemories.com/uploads/1/3/4/7/134791198/cmh_pub_91-5-b.pdf#page=160">Map 11</a> shows the column at Albany.</li>
+      <li>Jones, Frank L. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo58680/pdf/GOVPUB-D114-PURL-gpo58680.pdf#page=30"><em>Buying Time, 1965–1966</em></a>. U.S. Army Center of Military History, 2015, pp. 29–37. Map 7 shows the valley and landing zones.</li>
+      <li>Cash, John A. <a href="https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/vietnam/7-ff/ch1.htm">“Fight at Ia Drang.”</a> In <em>Seven Firefights in Vietnam</em>, U.S. Army. See the <a href="https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/vietnam/7-ff/map03-sf.jpg">first night’s perimeter</a> and the <a href="https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/vietnam/7-ff/map04-sf.jpg">march from LZ Victor</a>.</li>
+      <li>1st Cavalry Division (Airmobile). <a href="https://vva.vietnam.ttu.edu/images.php?img=%2Fimages%2F2499%2F24990309001.pdf#page=92"><em>Pleiku Campaign</em></a>, after-action report, pp. 60–61. The Albany column follows the order in this account and Carland’s map 11.</li>
+    </ul>
+    <h3>Further reading</h3>
+    <ul>
+      <li>Moore, Harold G., and Joseph L. Galloway. <em>We Were Soldiers Once… and Young</em>. Random House, 1992.</li>
+      <li>Stanton, Shelby L. <a href="https://books.google.com/books/about/Anatomy_of_a_Division.html?id=n3UJAAAAIAAJ"><em>Anatomy of a Division: The 1st Cav in Vietnam</em></a>. Presidio Press, 1987.</li>
+      <li>Davidson, Phillip B. <em>Vietnam at War</em>. Oxford University Press, 1988.</li>
+      <li>Prados, John. <em>Vietnam: The History of an Unwinnable War</em>. University Press of Kansas, 2009.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>

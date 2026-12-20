@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="-150 -200 300 400">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="0.18" y1="0" y2="1">
+      <stop stop-color="#454b48"/><stop offset=".26" stop-color="#b0b4a1"/>
+      <stop offset=".55" stop-color="#e6e5cb"/><stop offset=".72" stop-color="#b4b69d"/><stop offset="1" stop-color="#545b55"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#f0ead4"/><stop offset=".28" stop-color="#c5cabd"/>
+      <stop offset=".75" stop-color="#999d91"/><stop offset="1" stop-color="#606b67"/>
+    </linearGradient>
+    <g id="half">
+      <path fill="url(#wing)" d="M-94 -8 -63 -183Q-62 -193 -48 -194L-37 -194Q-28 -193 -27 -183L3 -8Z"/>
+      <path fill="none" stroke="#424c4c" stroke-width="2" d="M-37 -187 -22 -74M-66 -168 -24 -168M-76 -112 -16 -112M-79 -76 -11 -76M-89 -35 -3 -35"/>
+      <path fill="url(#wing)" d="M75 -10 103 -69Q107 -77 121 -74L134 -66 133 -3Z"/>
+      <path fill="none" stroke-width="2" d="M116 -72 110 -16"/>
+      <circle cx="-50" cy="-140" r="16" stroke="none" fill="#bb392b"/>
+      <circle cx="-50" cy="-140" r="11" stroke="none" fill="#ffffec"/>
+      <circle cx="-50" cy="-140" r="6" stroke="none" fill="#263e6c"/>
+      <path fill="url(#skin)" d="M-100 -64H-69Q-18 -63 -18 -51T-69 -38H-99Z"/>
+      <path fill="#374445" d="M-102 -64H-86V-38H-102Z"/>
+      <path stroke="#eff0de" stroke-width="4" d="M-83 -64V-38"/>
+      <path fill="#152022" d="M-107 -92L-105 -54 -108 -12 -111 -12 -112 -58 -110 -92Z"/>
+      <path stroke="#bca97f" stroke-width="4" d="M-109 -91V-84M-109 -13V-20"/>
+      <circle cx="-106" cy="-51" r="5" fill="#36413b"/>
+    </g>
+  </defs>
+  <g stroke="#293235" stroke-width="2.8" stroke-linejoin="round">
+    <use href="#half"/><use href="#half" transform="scale(1 -1)"/>
+    <path fill="url(#skin)" d="M-138 0Q-138 -15 -105 -18L14 -17 127 -6Q144 0 127 6L14 17 -105 18Q-138 15 -138 0Z"/>
+    <path fill="#1e343b" d="M-114 -14Q-125 0 -114 14L-103 15Q-110 0 -103 -15Z"/>
+    <path stroke="#cfd2bf" d="M-119 0H-106"/>
+    <path stroke-width="1" fill="#71817b" d="M83 0 139 -3 144 0 136 3Z"/>
+    <path stroke-width="7" stroke="#284374" d="M111 -2V2"/>
+    <path stroke-width="7" stroke="#e1dfc8" d="M118 -2V2"/>
+    <path stroke-width="7" stroke="#bf493c" d="M125 -2V2"/>
+  </g>
+</svg>
