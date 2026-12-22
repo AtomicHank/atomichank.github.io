@@ -7,7 +7,7 @@
       name="description"
       content="Reference index for independent U.S. Army artillery battalion symbols."
     >
-    <title>US Artillery Independent Battalions - Modern Era</title>
+    <title>US Artillery Independent Battalions - Unit Indexes</title>
     <link rel="stylesheet" href="../subsection.css">
     <style>
       .hero.hero-artillery .hero-image img {
@@ -43,9 +43,6 @@
       }
 
       .battalion-grid {
-        display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-        gap: 20px;
         margin-top: 18px;
       }
 
@@ -80,31 +77,9 @@
         color: #fff4cf;
       }
 
-      @media (max-width: 1280px) {
-        .battalion-grid {
-          grid-template-columns: repeat(4, minmax(0, 1fr));
-        }
-      }
-
-      @media (max-width: 980px) {
-        .battalion-grid {
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-        }
-      }
-
       @media (max-width: 720px) {
-        .battalion-grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-
         .section-card {
           padding: 24px;
-        }
-      }
-
-      @media (max-width: 520px) {
-        .battalion-grid {
-          grid-template-columns: 1fr;
         }
       }
     </style>
@@ -113,10 +88,10 @@
     <div class="site-shell">
       <header class="hero hero-artillery">
         <div class="hero-image">
-          <img src="BLU USA 1 FA BN.png" alt="1st Field Artillery Battalion symbol">
+          <img src="battalions/BLU USA 1 FA BN.png" alt="1st Field Artillery Battalion symbol">
         </div>
         <div class="hero-copy">
-          <p class="eyebrow">Modern Era Reference</p>
+          <p class="eyebrow">Unit Indexes</p>
           <h1>US Artillery Independent Battalions</h1>
           <p class="hero-text">
             A symbol index for the independent U.S. Army artillery battalions in the current modern reference set.
@@ -132,9 +107,11 @@
               <li><span class="nav-link-active">Battalion Index</span></li>
               <li><a class="nav-link" href="rgt_index.html">Regiment Index</a></li>
               <li><a class="nav-link" href="#independent-battalions">Independent Battalions</a></li>
-              <li><a class="nav-link" href="../modern.html">Back to Modern Era</a></li>
+              <li><a class="nav-link" href="index.html">US Artillery Regiments</a></li>
+              <li><a class="nav-link" href="../index.html">Unit Indexes</a></li>
+              <li><a class="nav-link" href="../../modern/modern.html">Back to Modern Era</a></li>
               <li><a class="nav-link" href="../../milhist_v2.html">Back to Military History</a></li>
-              <li><a class="nav-link" href="../../../indexmain.html">Back to Home</a></li>
+              <li><a class="nav-link" href="../../../index.html">Back to Home</a></li>
             </ul>
           </div>
         </aside>
@@ -241,7 +218,7 @@
       independentNumbers.forEach((battalionNumber) => {
         independentRoot.append(
           createCard({
-            imageName: `BLU USA ${battalionNumber} FA BN.png`,
+            imageName: `battalions/BLU USA ${battalionNumber} FA BN.png`,
             tagText: "Independent Battalion",
             titleText: `${ordinal(battalionNumber)} Field Artillery Battalion`,
             altText: `${ordinal(battalionNumber)} Field Artillery Battalion symbol`,

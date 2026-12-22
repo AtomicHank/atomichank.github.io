@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the 101st Airborne Division in December 1989, with orders of battle and diagrams of air assault infantry, helicopter companies, cavalry troops, batteries and support units.">
+    <title>101st Airborne Division – 1980s Order of Battle</title>
+    <link rel="stylesheet" href="1980s-division-board.css">
+    <link rel="stylesheet" href="1980s-company.css">
+    <link rel="icon" href="../US%20Infantry%20Regiments/images/division-patches/101st-airborne.svg">
+    <style>
+      .short-name {
+        display: none;
+      }
+
+      @container (max-width: 122px) {
+        .company-card .long-name {
+          display: none;
+        }
+
+        .company-card .short-name {
+          display: inline;
+        }
+
+        .company-card {
+          gap: 5px;
+        }
+
+        .command .company-card img {
+          width: 32px;
+        }
+      }
+
+      /* Keep the two branches of the Aviation Brigade under one headquarters. */
+      @media (min-width: 1220px) {
+        .commands {
+          --columns: 7;
+        }
+
+        .aviation {
+          grid-column: span 2;
+        }
+      }
+
+      @media (min-width: 741px) and (max-width: 1219px) {
+        .commands {
+          --columns: 12;
+        }
+
+        .command {
+          grid-column: span 4;
+        }
+
+        .aviation {
+          grid-column: span 6;
+        }
+
+        .aviation ~ .command {
+          grid-column: span 3;
+        }
+      }
+
+      @media (min-width: 741px) {
+        .aviation-units {
+          display: grid;
+          position: relative;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          column-gap: 12px;
+        }
+
+        .aviation-units::before {
+          content: "";
+          position: absolute;
+          inset: -9px calc(50% - 12px) 100% 4px;
+          border-top: var(--branch);
+          border-right: var(--branch);
+        }
+      }
+
+      @media (max-width: 740px) {
+        .aviation-units > ul:first-child > li:last-child::before {
+          display: block;
+          bottom: 0;
+        }
+
+        .aviation-units > ul:first-child > li:last-child > .unit::after {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-compact">
+        <div class="hero-copy">
+          <p class="eyebrow">1980s · Air assault</p>
+          <h1>101st Airborne Division</h1>
+          <p>At Fort Campbell, the 101st Airborne Division trained nine infantry battalions for helicopter assault. By December 1989, each of its three infantry brigades could train with a dedicated Black Hawk battalion.</p>
+          <nav class="top-nav" aria-label="Division history">
+            <a href="division.html?unit=101ID">101st Division history</a>
+            <a href="div_index.html#infantry">Back to Division Index</a>
+            <a href="index.html#1980s">All 1980s divisions</a>
+          </nav>
+        </div>
+        <img class="patch" src="../US%20Infantry%20Regiments/images/division-patches/101st-airborne.svg" alt="101st Airborne Division shoulder sleeve insignia">
+      </header>
+
+      <main>
+        <section class="board-shell" aria-labelledby="chart-title">
+          <div class="board-header">
+            <h2 id="chart-title">Order of battle · December 1989</h2>
+            <a href="#companies">Company diagrams</a>
+            <a href="#troops">Division troops</a>
+            <a href="#references">Regiments and sources</a>
+          </div>
+          <nav class="command-links" aria-label="Jump to a command">
+            <a href="#brigade-1">1st Brigade</a>
+            <a href="#brigade-2">2nd Brigade</a>
+            <a href="#brigade-3">3rd Brigade</a>
+            <a href="#aviation">Aviation</a>
+            <a href="#divarty">Artillery</a>
+            <a href="#discom">Support</a>
+          </nav>
+          <div class="unit-board" id="companies">
+            <div class="headquarters">
+              <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20HQ%20101ID%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20HQ%20101ID%20short%20v1.png" width="140" height="140" alt=""><span>Division headquarters</span></a>
+              <p>Fort Campbell, Kentucky</p>
+            </div>
+            <div class="commands">
+              <section class="command">
+                <h3 id="brigade-1"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-101ID%20IBCT%20short%20v2.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-101ID%20IBCT%20short%20v2.png" width="114" height="114" alt=""><span>1st Brigade</span></a></h3>
+                <ul>
+                  <li class="has-company" id="1-327-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-327%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-327%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>1st Battalion, 327th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-1-327-hhc" href="1989/mod8/101ID/1-327-hhc.png"
+                           aria-label="1-327 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/1-327-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-327-a" href="1989/mod8/101ID/1-327-a.png"
+                           aria-label="1-327 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-327-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-327-b" href="1989/mod8/101ID/1-327-b.png"
+                           aria-label="1-327 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-327-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-327-c" href="1989/mod8/101ID/1-327-c.png"
+                           aria-label="1-327 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-327-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-327-d" href="1989/mod8/101ID/1-327-d.png"
+                           aria-label="1-327 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/1-327-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-327-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-327%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-327%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Battalion, 327th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-2-327-hhc" href="1989/mod8/101ID/2-327-hhc.png"
+                           aria-label="2-327 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/2-327-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-327-a" href="1989/mod8/101ID/2-327-a.png"
+                           aria-label="2-327 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-327-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-327-b" href="1989/mod8/101ID/2-327-b.png"
+                           aria-label="2-327 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-327-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-327-c" href="1989/mod8/101ID/2-327-c.png"
+                           aria-label="2-327 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-327-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-327-d" href="1989/mod8/101ID/2-327-d.png"
+                           aria-label="2-327 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/2-327-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-327-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-327%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-327%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>3rd Battalion, 327th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-3-327-hhc" href="1989/mod8/101ID/3-327-hhc.png"
+                           aria-label="3-327 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/3-327-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-327-a" href="1989/mod8/101ID/3-327-a.png"
+                           aria-label="3-327 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-327-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-327-b" href="1989/mod8/101ID/3-327-b.png"
+                           aria-label="3-327 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-327-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-327-c" href="1989/mod8/101ID/3-327-c.png"
+                           aria-label="3-327 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-327-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-327-d" href="1989/mod8/101ID/3-327-d.png"
+                           aria-label="3-327 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/3-327-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="brigade-2"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-101ID%20IBCT%20short%20v2.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-101ID%20IBCT%20short%20v2.png" width="114" height="114" alt=""><span>2nd Brigade</span></a></h3>
+                <ul>
+                  <li class="has-company" id="1-502-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-502%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-502%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>1st Battalion, 502nd Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-1-502-hhc" href="1989/mod8/101ID/1-502-hhc.png"
+                           aria-label="1-502 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/1-502-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-502-a" href="1989/mod8/101ID/1-502-a.png"
+                           aria-label="1-502 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-502-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-502-b" href="1989/mod8/101ID/1-502-b.png"
+                           aria-label="1-502 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-502-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-502-c" href="1989/mod8/101ID/1-502-c.png"
+                           aria-label="1-502 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-502-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-502-d" href="1989/mod8/101ID/1-502-d.png"
+                           aria-label="1-502 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/1-502-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-502-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-502%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-502%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Battalion, 502nd Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-2-502-hhc" href="1989/mod8/101ID/2-502-hhc.png"
+                           aria-label="2-502 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/2-502-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-502-a" href="1989/mod8/101ID/2-502-a.png"
+                           aria-label="2-502 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-502-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-502-b" href="1989/mod8/101ID/2-502-b.png"
+                           aria-label="2-502 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-502-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-502-c" href="1989/mod8/101ID/2-502-c.png"
+                           aria-label="2-502 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-502-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-502-d" href="1989/mod8/101ID/2-502-d.png"
+                           aria-label="2-502 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/2-502-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-502-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-502%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-502%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>3rd Battalion, 502nd Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-3-502-hhc" href="1989/mod8/101ID/3-502-hhc.png"
+                           aria-label="3-502 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/3-502-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-502-a" href="1989/mod8/101ID/3-502-a.png"
+                           aria-label="3-502 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-502-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-502-b" href="1989/mod8/101ID/3-502-b.png"
+                           aria-label="3-502 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-502-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-502-c" href="1989/mod8/101ID/3-502-c.png"
+                           aria-label="3-502 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-502-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-502-d" href="1989/mod8/101ID/3-502-d.png"
+                           aria-label="3-502 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/3-502-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="brigade-3"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-101ID%20IBCT%20short%20v2.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-101ID%20IBCT%20short%20v2.png" width="114" height="114" alt=""><span>3rd Brigade</span></a></h3>
+                <ul>
+                  <li class="has-company" id="1-187-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-187%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-187%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>1st Battalion, 187th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-1-187-hhc" href="1989/mod8/101ID/1-187-hhc.png"
+                           aria-label="1-187 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/1-187-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-187-a" href="1989/mod8/101ID/1-187-a.png"
+                           aria-label="1-187 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-187-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-187-b" href="1989/mod8/101ID/1-187-b.png"
+                           aria-label="1-187 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-187-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-187-c" href="1989/mod8/101ID/1-187-c.png"
+                           aria-label="1-187 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/1-187-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-187-d" href="1989/mod8/101ID/1-187-d.png"
+                           aria-label="1-187 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/1-187-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-187-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-187%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-187%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Battalion, 187th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-2-187-hhc" href="1989/mod8/101ID/2-187-hhc.png"
+                           aria-label="2-187 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/2-187-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-187-a" href="1989/mod8/101ID/2-187-a.png"
+                           aria-label="2-187 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-187-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-187-b" href="1989/mod8/101ID/2-187-b.png"
+                           aria-label="2-187 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-187-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-187-c" href="1989/mod8/101ID/2-187-c.png"
+                           aria-label="2-187 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/2-187-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-187-d" href="1989/mod8/101ID/2-187-d.png"
+                           aria-label="2-187 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/2-187-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-187-infantry">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-187%20IN%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-187%20IN%20v1.png" width="72" height="72" alt="" loading="lazy"><span>3rd Battalion, 187th Infantry</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-3-187-hhc" href="1989/mod8/101ID/3-187-hhc.png"
+                           aria-label="3-187 Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battalion command, staff vehicles, scouts, six ambulances and a mortar platoon. The last two panels show transport and gun crews for the same four 81 mm mortars.">
+                          <img src="1989/mod8/101ID/3-187-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-187-a" href="1989/mod8/101ID/3-187-a.png"
+                           aria-label="3-187 Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-187-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-187-b" href="1989/mod8/101ID/3-187-b.png"
+                           aria-label="3-187 Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-187-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-187-c" href="1989/mod8/101ID/3-187-c.png"
+                           aria-label="3-187 Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Company headquarters and two 60 mm mortar teams. Each of three platoons has a command group, three nine-soldier rifle squads with two M249s each and a nine-soldier weapons squad with two M60s and two Dragons.">
+                          <img src="1989/mod8/101ID/3-187-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-187-d" href="1989/mod8/101ID/3-187-d.png"
+                           aria-label="3-187 Infantry · Antiarmor Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and five antitank platoons. Each platoon has a command vehicle and two sections of two TOW-equipped HMMWVs.">
+                          <img src="1989/mod8/101ID/3-187-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command aviation">
+                <h3 id="aviation"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20CAB-101ID%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20CAB-101ID%20short%20v1.png" width="114" height="114" alt=""><span>Aviation Brigade</span></a></h3>
+                <div class="aviation-units">
+                  <ul>
+                    <li class="has-company" id="2-17-cav">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-17%20CAV%20%28R%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-17%20CAV%20%28R%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Squadron, 17th Cavalry</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-hht" href="1989/mod8/101ID/2-17-cav-hht.png"
+                             aria-label="2-17 Cavalry · Headquarters Troop" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Squadron headquarters, command and staff HMMWVs, six ambulances, maintenance and ten UH-60A helicopters in two display groups.">
+                            <img src="1989/mod8/101ID/2-17-cav-hht.png" width="48" height="48" alt="" loading="lazy"><span>HHT</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-a" href="1989/mod8/101ID/2-17-cav-a.png"
+                             aria-label="2-17 Cavalry · Air Cavalry Troop A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Six OH-58C scouts in two groups and four AH-1F attack helicopters. Ground support includes a radio team and a fuel truck.">
+                            <img src="1989/mod8/101ID/2-17-cav-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Troop A</span><span class="short-name">Trp. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-b" href="1989/mod8/101ID/2-17-cav-b.png"
+                             aria-label="2-17 Cavalry · Air Cavalry Troop B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Six OH-58C scouts in two groups and four AH-1F attack helicopters. Ground support includes a radio team and a fuel truck.">
+                            <img src="1989/mod8/101ID/2-17-cav-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Troop B</span><span class="short-name">Trp. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-c" href="1989/mod8/101ID/2-17-cav-c.png"
+                             aria-label="2-17 Cavalry · Air Cavalry Troop C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Six OH-58C scouts in two groups and four AH-1F attack helicopters. Ground support includes a radio team and a fuel truck.">
+                            <img src="1989/mod8/101ID/2-17-cav-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Troop C</span><span class="short-name">Trp. C</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-d" href="1989/mod8/101ID/2-17-cav-d.png"
+                             aria-label="2-17 Cavalry · Air Cavalry Troop D" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Six OH-58C scouts in two groups and four AH-1F attack helicopters. Ground support includes a radio team and a fuel truck.">
+                            <img src="1989/mod8/101ID/2-17-cav-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Troop D</span><span class="short-name">Trp. D</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-17-cav-lrs" href="1989/mod8/101ID/2-17-cav-lrs.png"
+                             aria-label="2-17 Cavalry · Long Range Surveillance Det." aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Long range surveillance detachment with two base radio stations and six patrols in three sections.">
+                            <img src="1989/mod8/101ID/2-17-cav-lrs.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">LRS Detachment</span><span class="short-name">LRS Det.</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="1-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-101%20AV%20%28ATK%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-101%20AV%20%28ATK%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>1st Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-1-101-av-hhsc" href="1989/mod8/101ID/1-101-av-hhsc.png"
+                             aria-label="1-101 Aviation · HQ and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Command, operations, aviation, fuel, ammunition and maintenance. One OH-58C and three UH-60As support the attack companies.">
+                            <img src="1989/mod8/101ID/1-101-av-hhsc.png" width="48" height="48" alt="" loading="lazy"><span>HHSC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-1-101-av-a" href="1989/mod8/101ID/1-101-av-a.png"
+                             aria-label="1-101 Aviation · Attack Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/1-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-1-101-av-b" href="1989/mod8/101ID/1-101-av-b.png"
+                             aria-label="1-101 Aviation · Attack Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/1-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-1-101-av-c" href="1989/mod8/101ID/1-101-av-c.png"
+                             aria-label="1-101 Aviation · Attack Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/1-101-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="3-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-101%20AV%20%28ATK%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-101%20AV%20%28ATK%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>3rd Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-3-101-av-hhsc" href="1989/mod8/101ID/3-101-av-hhsc.png"
+                             aria-label="3-101 Aviation · HQ and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Command, operations, aviation, fuel, ammunition and maintenance. One OH-58C and three UH-60As support the attack companies.">
+                            <img src="1989/mod8/101ID/3-101-av-hhsc.png" width="48" height="48" alt="" loading="lazy"><span>HHSC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-3-101-av-a" href="1989/mod8/101ID/3-101-av-a.png"
+                             aria-label="3-101 Aviation · Attack Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with seven AH-1F Cobras in two sections.">
+                            <img src="1989/mod8/101ID/3-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-3-101-av-b" href="1989/mod8/101ID/3-101-av-b.png"
+                             aria-label="3-101 Aviation · Attack Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with seven AH-1F Cobras in two sections.">
+                            <img src="1989/mod8/101ID/3-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-3-101-av-c" href="1989/mod8/101ID/3-101-av-c.png"
+                             aria-label="3-101 Aviation · Attack Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with seven AH-1F Cobras in two sections.">
+                            <img src="1989/mod8/101ID/3-101-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="2-229-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-229%20AV%20%28ATK%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-229%20AV%20%28ATK%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Battalion, 229th Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-2-229-av-hhsc" href="1989/mod8/101ID/2-229-av-hhsc.png"
+                             aria-label="2-229 Aviation · HQ and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Command, operations, aviation, fuel, ammunition and maintenance. One OH-58C and three UH-60As support the attack companies.">
+                            <img src="1989/mod8/101ID/2-229-av-hhsc.png" width="48" height="48" alt="" loading="lazy"><span>HHSC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-229-av-a" href="1989/mod8/101ID/2-229-av-a.png"
+                             aria-label="2-229 Aviation · Attack Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/2-229-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-229-av-b" href="1989/mod8/101ID/2-229-av-b.png"
+                             aria-label="2-229 Aviation · Attack Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/2-229-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-2-229-av-c" href="1989/mod8/101ID/2-229-av-c.png"
+                             aria-label="2-229 Aviation · Attack Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="A scout platoon with four OH-58C Kiowas and an attack platoon with six AH-64A Apaches in two sections.">
+                            <img src="1989/mod8/101ID/2-229-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                  <ul>
+                    <li class="has-company" id="4-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%204-101%20AV%20%28ASLT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%204-101%20AV%20%28ASLT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>4th Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-4-101-av-hhc" href="1989/mod8/101ID/4-101-av-hhc.png"
+                             aria-label="4-101 Aviation · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Battalion command and flight operations with supply, aircraft servicing and maintenance teams.">
+                            <img src="1989/mod8/101ID/4-101-av-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-4-101-av-a" href="1989/mod8/101ID/4-101-av-a.png"
+                             aria-label="4-101 Aviation · Assault Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/4-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-4-101-av-b" href="1989/mod8/101ID/4-101-av-b.png"
+                             aria-label="4-101 Aviation · Assault Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/4-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="5-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%205-101%20AV%20%28ASLT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%205-101%20AV%20%28ASLT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>5th Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-5-101-av-hhc" href="1989/mod8/101ID/5-101-av-hhc.png"
+                             aria-label="5-101 Aviation · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Battalion command and flight operations with supply, aircraft servicing and maintenance teams.">
+                            <img src="1989/mod8/101ID/5-101-av-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-5-101-av-b" href="1989/mod8/101ID/5-101-av-b.png"
+                             aria-label="5-101 Aviation · Assault Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/5-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-5-101-av-c" href="1989/mod8/101ID/5-101-av-c.png"
+                             aria-label="5-101 Aviation · Assault Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/5-101-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="6-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%206-101%20AV%20%28ASLT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%206-101%20AV%20%28ASLT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>6th Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-6-101-av-hhc" href="1989/mod8/101ID/6-101-av-hhc.png"
+                             aria-label="6-101 Aviation · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Command aviation headquarters with operations and support sections. Six OH-58D observation helicopters and three EH-60 electronic warfare aircraft are grouped here for display.">
+                            <img src="1989/mod8/101ID/6-101-av-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-6-101-av-a" href="1989/mod8/101ID/6-101-av-a.png"
+                             aria-label="6-101 Aviation · Command Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-1H helicopters each.">
+                            <img src="1989/mod8/101ID/6-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-6-101-av-b" href="1989/mod8/101ID/6-101-av-b.png"
+                             aria-label="6-101 Aviation · Command Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-1H helicopters each.">
+                            <img src="1989/mod8/101ID/6-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-6-101-av-c" href="1989/mod8/101ID/6-101-av-c.png"
+                             aria-label="6-101 Aviation · Observation Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five OH-58A helicopters each.">
+                            <img src="1989/mod8/101ID/6-101-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="7-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%207-101%20AV%20%28ASLT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%207-101%20AV%20%28ASLT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>7th Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-7-101-av-hhc" href="1989/mod8/101ID/7-101-av-hhc.png"
+                             aria-label="7-101 Aviation · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Battalion command and flight operations with supply, aircraft servicing and maintenance teams.">
+                            <img src="1989/mod8/101ID/7-101-av-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-7-101-av-a" href="1989/mod8/101ID/7-101-av-a.png"
+                             aria-label="7-101 Aviation · Medium Lift Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Headquarters, services and two groups of four CH-47D Chinooks. Company allocations are estimates.">
+                            <img src="1989/mod8/101ID/7-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-7-101-av-b" href="1989/mod8/101ID/7-101-av-b.png"
+                             aria-label="7-101 Aviation · Medium Lift Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Headquarters, services and two groups of four CH-47D Chinooks. Company allocations are estimates.">
+                            <img src="1989/mod8/101ID/7-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-7-101-av-c" href="1989/mod8/101ID/7-101-av-c.png"
+                             aria-label="7-101 Aviation · Medium Lift Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Headquarters, services and two groups of four CH-47D Chinooks. Company allocations are estimates.">
+                            <img src="1989/mod8/101ID/7-101-av-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="has-company" id="9-101-av">
+                      <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%209-101%20AV%20%28ASLT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%209-101%20AV%20%28ASLT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>9th Battalion, 101st Aviation</span></a>
+                      <ul>
+                        <li>
+                          <a class="company-card" id="card-9-101-av-hhc" href="1989/mod8/101ID/9-101-av-hhc.png"
+                             aria-label="9-101 Aviation · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Battalion command and flight operations with supply, aircraft servicing and maintenance teams.">
+                            <img src="1989/mod8/101ID/9-101-av-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-9-101-av-a" href="1989/mod8/101ID/9-101-av-a.png"
+                             aria-label="9-101 Aviation · Assault Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/9-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="company-card" id="card-9-101-av-b" href="1989/mod8/101ID/9-101-av-b.png"
+                             aria-label="9-101 Aviation · Assault Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                             data-description="Flight operations and three platoons with five UH-60A helicopters each.">
+                            <img src="1989/mod8/101ID/9-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </div>
+              </section>
+              <section class="command">
+                <h3 id="divarty"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20FAB-101ID%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20FAB-101ID%20short%20v1.png" width="114" height="114" alt=""><span>Division Artillery</span></a></h3>
+                <ul>
+                  <li class="has-company" id="1-320-fa">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-320%20FA%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%201-320%20FA%20v1.png" width="72" height="72" alt="" loading="lazy"><span>1st Battalion, 320th Field Artillery</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-1-320-hhsb" href="1989/mod8/101ID/1-320-hhsb.png"
+                           aria-label="1-320 Field Artillery · HQ and Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Combined headquarters and service battery with operations, signals, target acquisition, medical and logistical elements.">
+                          <img src="1989/mod8/101ID/1-320-hhsb.png" width="48" height="48" alt="" loading="lazy"><span>HHSB</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-320-a" href="1989/mod8/101ID/1-320-a.png"
+                           aria-label="1-320 Field Artillery · Howitzer Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/1-320-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery A</span><span class="short-name">Btry. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-320-b" href="1989/mod8/101ID/1-320-b.png"
+                           aria-label="1-320 Field Artillery · Howitzer Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/1-320-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery B</span><span class="short-name">Btry. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-1-320-c" href="1989/mod8/101ID/1-320-c.png"
+                           aria-label="1-320 Field Artillery · Howitzer Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/1-320-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery C</span><span class="short-name">Btry. C</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-320-fa">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-320%20FA%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-320%20FA%20v1.png" width="72" height="72" alt="" loading="lazy"><span>2nd Battalion, 320th Field Artillery</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-2-320-hhsb" href="1989/mod8/101ID/2-320-hhsb.png"
+                           aria-label="2-320 Field Artillery · HQ and Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Combined headquarters and service battery with operations, signals, target acquisition, medical and logistical elements.">
+                          <img src="1989/mod8/101ID/2-320-hhsb.png" width="48" height="48" alt="" loading="lazy"><span>HHSB</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-320-a" href="1989/mod8/101ID/2-320-a.png"
+                           aria-label="2-320 Field Artillery · Howitzer Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/2-320-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery A</span><span class="short-name">Btry. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-320-b" href="1989/mod8/101ID/2-320-b.png"
+                           aria-label="2-320 Field Artillery · Howitzer Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/2-320-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery B</span><span class="short-name">Btry. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-2-320-c" href="1989/mod8/101ID/2-320-c.png"
+                           aria-label="2-320 Field Artillery · Howitzer Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/2-320-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery C</span><span class="short-name">Btry. C</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-320-fa">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-320%20FA%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%203-320%20FA%20v1.png" width="72" height="72" alt="" loading="lazy"><span>3rd Battalion, 320th Field Artillery</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-3-320-hhsb" href="1989/mod8/101ID/3-320-hhsb.png"
+                           aria-label="3-320 Field Artillery · HQ and Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Combined headquarters and service battery with operations, signals, target acquisition, medical and logistical elements.">
+                          <img src="1989/mod8/101ID/3-320-hhsb.png" width="48" height="48" alt="" loading="lazy"><span>HHSB</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-320-a" href="1989/mod8/101ID/3-320-a.png"
+                           aria-label="3-320 Field Artillery · Howitzer Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/3-320-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery A</span><span class="short-name">Btry. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-320-b" href="1989/mod8/101ID/3-320-b.png"
+                           aria-label="3-320 Field Artillery · Howitzer Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/3-320-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery B</span><span class="short-name">Btry. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-3-320-c" href="1989/mod8/101ID/3-320-c.png"
+                           aria-label="3-320 Field Artillery · Howitzer Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="A battery command group, fire direction center, six M102 105 mm gun sections in two display groups, six prime movers and ammunition trucks.">
+                          <img src="1989/mod8/101ID/3-320-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery C</span><span class="short-name">Btry. C</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="discom"><a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20SB-101ID%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20SB-101ID%20short%20v1.png" width="114" height="114" alt=""><span>Division Support Command</span></a></h3>
+                <ul>
+                  <li class="has-company" id="326-med">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20326%20MED%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20326%20MED%20BN%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>326th Medical Battalion</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-326-med-hsc" href="1989/mod8/101ID/326-med-hsc.png"
+                           aria-label="326th Medical · HQ and Support Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Medical battalion headquarters, supply, treatment, dental support and six ground ambulances.">
+                          <img src="1989/mod8/101ID/326-med-hsc.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">HQ &amp; Support</span><span class="short-name">HQ &amp; Spt.</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-326-med-a" href="1989/mod8/101ID/326-med-a.png"
+                           aria-label="326th Medical · Forward Medical Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward treatment and patient holding with two evacuation sections of three HMMWV ambulances each.">
+                          <img src="1989/mod8/101ID/326-med-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-326-med-b" href="1989/mod8/101ID/326-med-b.png"
+                           aria-label="326th Medical · Forward Medical Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward treatment and patient holding with two evacuation sections of three HMMWV ambulances each.">
+                          <img src="1989/mod8/101ID/326-med-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-326-med-c" href="1989/mod8/101ID/326-med-c.png"
+                           aria-label="326th Medical · Forward Medical Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward treatment and patient holding with two evacuation sections of three HMMWV ambulances each.">
+                          <img src="1989/mod8/101ID/326-med-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-326-med-d" href="1989/mod8/101ID/326-med-d.png"
+                           aria-label="326th Medical · Air Ambulance Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Eagle Dustoff. Three evacuation sections of four UH-60A Black Hawks with headquarters and aviation support.">
+                          <img src="1989/mod8/101ID/326-med-d.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company D</span><span class="short-name">Co. D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="426-st">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20426%20S%26T%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20426%20S%26T%20BN%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>426th Supply and Transport Battalion</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-426-st-hsc" href="1989/mod8/101ID/426-st-hsc.png"
+                           aria-label="426th Supply &amp; Transport · HQ and Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Supply and transport headquarters, operations, general supply, water, fuel and maintenance.">
+                          <img src="1989/mod8/101ID/426-st-hsc.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">HQ &amp; Supply</span><span class="short-name">HQ &amp; Sup.</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-426-st-a" href="1989/mod8/101ID/426-st-a.png"
+                           aria-label="426th Supply &amp; Transport · Forward Supply Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward supply headquarters and sections for cargo, water, ammunition and petroleum.">
+                          <img src="1989/mod8/101ID/426-st-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-426-st-b" href="1989/mod8/101ID/426-st-b.png"
+                           aria-label="426th Supply &amp; Transport · Forward Supply Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward supply headquarters and sections for cargo, water, ammunition and petroleum.">
+                          <img src="1989/mod8/101ID/426-st-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-426-st-c" href="1989/mod8/101ID/426-st-c.png"
+                           aria-label="426th Supply &amp; Transport · Forward Supply Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward supply headquarters and sections for cargo, water, ammunition and petroleum.">
+                          <img src="1989/mod8/101ID/426-st-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-426-st-mt" href="1989/mod8/101ID/426-st-mt.png"
+                           aria-label="426th Supply &amp; Transport · Motor Transport Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Thirty five-ton cargo trucks shown in three groups, seven tractor trucks and a maintenance section. Med identifies medium transport.">
+                          <img src="1989/mod8/101ID/426-st-mt.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Motor Transport</span><span class="short-name">Motor Tpt.</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="801-mnt">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20801%20MAINT%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20801%20MAINT%20BN%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>801st Maintenance Battalion</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-801-mnt-hq" href="1989/mod8/101ID/801-mnt-hq.png"
+                           aria-label="801st Maintenance · HQ and Light Maintenance" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Maintenance headquarters, light repair, electronics, missile testing and parts supply.">
+                          <img src="1989/mod8/101ID/801-mnt-hq.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">HQ &amp; Light Maintenance</span><span class="short-name">HQ &amp; Light Maint.</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-801-mnt-a" href="1989/mod8/101ID/801-mnt-a.png"
+                           aria-label="801st Maintenance · Forward Maintenance A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward maintenance headquarters, repair shop, electronics and a recovery team.">
+                          <img src="1989/mod8/101ID/801-mnt-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-801-mnt-b" href="1989/mod8/101ID/801-mnt-b.png"
+                           aria-label="801st Maintenance · Forward Maintenance B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward maintenance headquarters, repair shop, electronics and a recovery team.">
+                          <img src="1989/mod8/101ID/801-mnt-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-801-mnt-c" href="1989/mod8/101ID/801-mnt-c.png"
+                           aria-label="801st Maintenance · Forward Maintenance C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Forward maintenance headquarters, repair shop, electronics and a recovery team.">
+                          <img src="1989/mod8/101ID/801-mnt-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-801-mnt-hvy" href="1989/mod8/101ID/801-mnt-hvy.png"
+                           aria-label="801st Maintenance · Heavy Maintenance" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Heavy maintenance with recovery, engine repair, wheeled vehicles, armament and parts supply.">
+                          <img src="1989/mod8/101ID/801-mnt-hvy.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Heavy Maintenance</span><span class="short-name">Heavy Maint.</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="8-101-av">
+                    <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%208-101%20AV%20%28MAINT%29%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%208-101%20AV%20%28MAINT%29%20short%20v1.png" width="72" height="72" alt="" loading="lazy"><span>8th Battalion, 101st Aviation (Maintenance)</span></a>
+                    <ul>
+                      <li>
+                        <a class="company-card" id="card-8-101-av-hhsc" href="1989/mod8/101ID/8-101-av-hhsc.png"
+                           aria-label="8-101 Aviation · HQ and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Aviation intermediate maintenance headquarters with operations, supply and quality control.">
+                          <img src="1989/mod8/101ID/8-101-av-hhsc.png" width="48" height="48" alt="" loading="lazy"><span>HHSC</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-8-101-av-a" href="1989/mod8/101ID/8-101-av-a.png"
+                           aria-label="8-101 Aviation · Aircraft Maintenance A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Aircraft and component repair, avionics, parts, armament support and two UH-60A utility helicopters.">
+                          <img src="1989/mod8/101ID/8-101-av-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                        </a>
+                      </li>
+                      <li>
+                        <a class="company-card" id="card-8-101-av-b" href="1989/mod8/101ID/8-101-av-b.png"
+                           aria-label="8-101 Aviation · Aircraft Maintenance B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Aircraft and component repair, avionics, parts, armament support and two UH-60A utility helicopters.">
+                          <img src="1989/mod8/101ID/8-101-av-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+          <section id="troops" aria-labelledby="troops-title">
+            <h2 id="troops-title">Division troops</h2>
+            <ul class="troops">
+              <li class="has-company" id="326-eng">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20326%20ENG%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20326%20ENG%20BN%20short%20v1.png" width="88" height="88" alt="" loading="lazy"><span>326th Engineer Battalion</span></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-326-eng-hhc" href="1989/mod8/101ID/326-eng-hhc.png"
+                       aria-label="326th Engineers · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Engineer headquarters and equipment elements with four dozers and six backhoes. Supply and maintenance vehicles are representative.">
+                      <img src="1989/mod8/101ID/326-eng-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-326-eng-a" href="1989/mod8/101ID/326-eng-a.png"
+                       aria-label="326th Engineers · Combat Engineer Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons, each shown with three squads in dump trucks and two backhoes. Crew allocation is illustrative.">
+                      <img src="1989/mod8/101ID/326-eng-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-326-eng-b" href="1989/mod8/101ID/326-eng-b.png"
+                       aria-label="326th Engineers · Combat Engineer Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons, each shown with three squads in dump trucks and two backhoes. Crew allocation is illustrative.">
+                      <img src="1989/mod8/101ID/326-eng-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-326-eng-c" href="1989/mod8/101ID/326-eng-c.png"
+                       aria-label="326th Engineers · Combat Engineer Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons, each shown with three squads in dump trucks and two backhoes. Crew allocation is illustrative.">
+                      <img src="1989/mod8/101ID/326-eng-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="2-44-ada">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-44%20ADA%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%202-44%20ADA%20short%20v1.png" width="88" height="88" alt="" loading="lazy"><span>2nd Battalion, 44th Air Defense Artillery</span></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-2-44-ada-hhb" href="1989/mod8/101ID/2-44-ada-hhb.png"
+                       aria-label="2-44 Air Defense · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Headquarters and operations, four forward area alerting radars and support vehicles.">
+                      <img src="1989/mod8/101ID/2-44-ada-hhb.png" width="48" height="48" alt="" loading="lazy"><span>HHB</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-2-44-ada-a" href="1989/mod8/101ID/2-44-ada-a.png"
+                       aria-label="2-44 Air Defense · Vulcan / Stinger Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Battery headquarters, six trucks, six towed M167 Vulcan guns and four sections of four Stinger teams.">
+                      <img src="1989/mod8/101ID/2-44-ada-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery A</span><span class="short-name">Btry. A</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-2-44-ada-b" href="1989/mod8/101ID/2-44-ada-b.png"
+                       aria-label="2-44 Air Defense · Vulcan / Stinger Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Battery headquarters, six trucks, six towed M167 Vulcan guns and four sections of four Stinger teams.">
+                      <img src="1989/mod8/101ID/2-44-ada-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery B</span><span class="short-name">Btry. B</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-2-44-ada-c" href="1989/mod8/101ID/2-44-ada-c.png"
+                       aria-label="2-44 Air Defense · Vulcan / Stinger Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Battery headquarters, six trucks, six towed M167 Vulcan guns and four sections of four Stinger teams.">
+                      <img src="1989/mod8/101ID/2-44-ada-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Battery C</span><span class="short-name">Btry. C</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="311-mi">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20311%20MI%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20311%20MI%20BN%20short%20v1.png" width="88" height="88" alt="" loading="lazy"><span>311th Military Intelligence Battalion</span></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-311-mi-hhoc" href="1989/mod8/101ID/311-mi-hhoc.png"
+                       aria-label="311th Military Intelligence · HQ and Operations Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Military intelligence headquarters, operations, communications and analysis. The electronic warfare aircraft appear only with 6-101 Aviation.">
+                      <img src="1989/mod8/101ID/311-mi-hhoc.png" width="48" height="48" alt="" loading="lazy"><span>HHOC</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-311-mi-a" href="1989/mod8/101ID/311-mi-a.png"
+                       aria-label="311th Military Intelligence · Collection and Jamming A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Company headquarters and three collection platoons with representative radio intercept, jamming and analysis equipment.">
+                      <img src="1989/mod8/101ID/311-mi-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-311-mi-b" href="1989/mod8/101ID/311-mi-b.png"
+                       aria-label="311th Military Intelligence · Intelligence and Surveillance B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Intelligence operations with counterintelligence, interrogation and three ground surveillance squads.">
+                      <img src="1989/mod8/101ID/311-mi-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-311-mi-c" href="1989/mod8/101ID/311-mi-c.png"
+                       aria-label="311th Military Intelligence · Service Support Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Service support teams for communications, electronics repair and ground maintenance.">
+                      <img src="1989/mod8/101ID/311-mi-c.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company C</span><span class="short-name">Co. C</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="501-sig">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20501%20SIG%20BN%20short%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20501%20SIG%20BN%20short%20v1.png" width="88" height="88" alt="" loading="lazy"><span>501st Signal Battalion</span></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-501-sig-hhc" href="1989/mod8/101ID/501-sig-hhc.png"
+                       aria-label="501st Signal · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Signal headquarters with operational, supply and electronic maintenance sections.">
+                      <img src="1989/mod8/101ID/501-sig-hhc.png" width="48" height="48" alt="" loading="lazy"><span>HHC</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-501-sig-a" href="1989/mod8/101ID/501-sig-a.png"
+                       aria-label="501st Signal · Command Communications A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command communications with main, rear, support and tactical command post teams and the main radio section.">
+                      <img src="1989/mod8/101ID/501-sig-a.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company A</span><span class="short-name">Co. A</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a class="company-card" id="card-501-sig-b" href="1989/mod8/101ID/501-sig-b.png"
+                       aria-label="501st Signal · Signal Support Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three forward area signal platoons, a general support platoon and illustrative repair vehicles.">
+                      <img src="1989/mod8/101ID/501-sig-b.png" width="48" height="48" alt="" loading="lazy"><span class="long-name">Company B</span><span class="short-name">Co. B</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="101-mp">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%20101%20MP%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%20101%20MP%20v1.png" width="88" height="88" alt="101st Military Police Company symbol" loading="lazy"></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-101-mp-101" href="1989/mod8/101ID/101-mp-101.png"
+                       aria-label="101st Military Police · Military Police Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Headquarters and four platoons. Each platoon has three squads, each with two three-person patrol teams.">
+                      <img src="1989/mod8/101ID/101-mp-101.png" width="48" height="48" alt="" loading="lazy"><span>101st Military Police Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="63-chem">
+                <a class="unit" href="../../modern/US%20Army%20OOB%201989/101ID/BLU%2063%20CHEM%20v1.png"><img src="../../modern/US%20Army%20OOB%201989/101ID/BLU%2063%20CHEM%20v1.png" width="88" height="88" alt="63rd Chemical Company symbol" loading="lazy"></a>
+                <ul>
+                  <li>
+                    <a class="company-card" id="card-63-chem-63" href="1989/mod8/101ID/63-chem-63.png"
+                       aria-label="63rd Chemical · Chemical Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Chemical company headquarters, NBC center, maintenance and three smoke and decontamination platoons. Each platoon shows two squads with fuel and water support.">
+                      <img src="1989/mod8/101ID/63-chem-63.png" width="48" height="48" alt="" loading="lazy"><span>63rd Chemical Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </section>
+        </section>
+
+        <section id="references" class="board-shell" aria-labelledby="notes-title">
+          <h2 id="notes-title">Organization and sources</h2>
+          <p>Choose a company, troop or battery to open its diagram. The chart shows the division in late December 1989, after the 9th Battalion, 101st Aviation joined the helicopter force. The roster follows Mod 8, with changes where Army records identify a different organization.</p>
+          <h3>Infantry brigades</h3>
+          <p>The 1st Brigade drew its three battalions from the 327th Infantry, the 2nd from the 502nd and the 3rd from the 187th. Each battalion had a headquarters company, three rifle companies and an antiarmor company. The chevron inside the infantry symbol identifies air assault units.</p>
+          <p>Mod 8 groups several types of infantry under one light infantry table. For Companies A–C, the diagrams use the Army’s <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=620">air assault equipment tables</a> and the <a href="https://www.benning.army.mil/infantry/magazine/issues/1988/SEP-OCT/pdfs/SEP-OCT1988.pdf#page=3">Infantry School’s 1988 account</a>. Each platoon has three nine-soldier rifle squads and a nine-soldier weapons squad. Each company has two 60 mm mortars. The battalion’s four 81 mm mortars appear in HHC.</p>
+          <p>Mod 8 lists 18 TOW vehicles beside each brigade and 12 in its generic battalion table. The <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=501">air assault company chart</a> and <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=620">equipment table</a> specify five platoons and 20 launchers per battalion. Company D therefore shows four TOW HMMWVs per platoon. The chart counts these vehicles only in Company D.</p>
+          <h3>Aviation and cavalry</h3>
+          <p>The <a href="https://armyaviationmagazine.com/images/archive/backissues/1989/89_05.pdf#page=44">Apache Training Brigade commander</a> recorded that 2-101 Aviation became 2-229 Aviation on 16 November 1988. Mod 8 lists both. The chart shows <a href="#2-229-av">2-229</a> once, with its Apaches at <a href="https://armyaviationmagazine.com/images/archive/backissues/1989/89_08_09.pdf#page=55">Fort Rucker, Alabama</a>. The other attack battalions were 1-101 with Apaches and 3-101 with Cobras.</p>
+          <p><a href="https://vva.vietnam.ttu.edu/images.php?img=%2Fimages%2F069%2F0690604040.pdf#page=1">Permanent Orders 179-1</a> activated 9-101 on 15 December. Its <a href="https://vva.vietnam.ttu.edu/images.php?img=%2Fimages%2F069%2F0690604038.pdf#page=4">battalion history</a> describes how C/4-101 and A/5-101 transferred during the reorganization. Each infantry brigade could then train with its own assault helicopter battalion. The diagrams divide Mod 8’s 30 Black Hawks per battalion between two companies. The 24 Chinooks in 7-101 appear in three companies of eight. These company allocations and the placement of observation and electronic warfare flights in 6-101 are estimates.</p>
+          <p>Each of the four air troops in <a href="#2-17-cav">2-17 Cavalry</a> had six Kiowas and four Cobras. The headquarters troop shows ten Black Hawks, following the division roster and the <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=601">Army table</a>. Mod 8’s example gives it eight. The <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=459">squadron chart</a> places the long range surveillance detachment with the cavalry. It appears only once here.</p>
+          <h3>Artillery, air defense and engineers</h3>
+          <p>Each of the three battalions of the 320th Field Artillery had a combined headquarters and service battery and <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=489">three six-gun batteries</a>. The <a href="https://tradocfcoeccafcoepfwprod.blob.core.usgovcloudapi.net/fires-bulletin-archive/1989/DEC_1989/DEC_1989_FULL_EDITION.pdf#page=35">division’s 1989 artillery report</a> describes how 1-320 flew into a firing position. The M102 diagrams split the six gun sections into two groups for display.</p>
+          <p>The 2nd Battalion, 44th Air Defense Artillery had 18 towed Vulcans and 48 Stinger teams in Mod 8. The diagrams divide those totals evenly among <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=561">three batteries</a>. The 326th Engineers show the four dozers in Mod 8. The <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=612">Army’s air assault tables</a> do not confirm its 12 mobile assault bridges, so those vehicles are omitted.</p>
+          <h3>Division support</h3>
+          <p>The <a href="https://armyaviationmagazine.com/images/archive/backissues/1989/89_08_09.pdf#page=66">1989 Fort Campbell directory</a> places 8-101 Aviation under Division Support Command for intermediate aircraft maintenance. Company D of the 326th Medical Battalion, <a href="https://medcoeckapwstorprd01.blob.core.usgovcloudapi.net/pfw-images/borden/dustoff/Dustoffch5.pdf#page=13">Eagle Dustoff</a>, provided air evacuation. Its <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=513">three sections</a> share 12 Black Hawks. The red crosses identify ground ambulances.</p>
+          <p>Each silhouette represents one person or item of equipment. Rifle companies show the Army’s authorized strength of 132. Headquarters and support diagrams show selected teams. The crew sizes, company letters and assignment of equipment within those units are illustrative where the sources give only totals or roles. The HMMWVs follow Mod 8, including six ambulances in each infantry HHC.</p>
+          <h3>Regimental histories</h3>
+          <div class="regiments">
+            <a href="../US%20Infantry%20Regiments/187RGT.html">187th Infantry</a>
+            <a href="https://history.army.mil/Portals/143/LineageAndHonorsDocuments/InfantryIncludingRangers/327th%20Infantry%20Regiment.pdf?ver=TjQCpxzXa694GD8rF6srVw%3D%3D">327th Infantry</a>
+            <a href="https://history.army.mil/Portals/143/LineageAndHonorsDocuments/InfantryIncludingRangers/502d%20Infantry%20Regiment.pdf?ver=8hoWJtuJ9ZVSHpUT2FMkcw%3D%3D">502nd Infantry</a>
+          </div>
+          <h3>Sources</h3>
+          <ul>
+            <li><a href="../../modern/US%20Army%20OOB%201989/101ID.html">AGIH 1989 division chart</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-14.pdf#page=426">U.S. Army, Maneuver and Firepower, chapter 14, table 37</a></li>
+            <li><a href="https://studylib.net/doc/27872854/nato-order-of-battle-mod-8">Johnson and Callahan, <cite>NATO Order of Battle 1989</cite>, draft 8.6 (Mod 8)</a>. Division roster and U.S. Army unit tables, pp. 48–54.</li>
+            <li>U.S. Army, <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=436">FM 101-10-1/1, October 1987, chapter 3</a>. Air assault division organization, <a href="https://bits.de/NRANEU/others/amd-us-archive/FM101-10-11%2887%29.pdf#page=585">personnel and equipment tables</a>.</li>
+            <li>U.S. Army, <a href="https://www.globalsecurity.org/military/library/policy/army/fm/7-91/F791_7.htm">FM 7-91, appendix A, figure A-4</a>. Air assault antiarmor company.</li>
+            <li>U.S. Army, <a href="https://home.army.mil/campbell/units/history">Fort Campbell unit histories</a> and <a href="https://www.hrc.army.mil/wcmt-api/sites/default/wcmtfiles/files/16333_0.pdf#page=18">unit awards register</a>. The 1990–91 entries help identify support companies.</li>
+            <li>Equipment illustrations from the Unit Markers collection, the Army’s <a href="https://www.liberatedmanuals.com/TM-9-1015-234-10.pdf#page=25">M102 howitzer manual</a> and the <a href="https://man.fas.org/dod-101/sys/land/m167.htm">M167 Vulcan profile</a>.</li>
+          </ul>
+        </section>
+      </main>
+
+      <nav class="top-nav adjacent" aria-label="Other 1980s orders of battle">
+        <a href="82ID_1980s.html">← 82nd Airborne Division</a>
+        <a href="1AD_1980s.html">1st Armored Division →</a>
+      </nav>
+    </div>
+    <dialog id="company-viewer" class="company-viewer" aria-label="Company diagram">
+      <form method="dialog">
+        <button aria-label="Close" title="Close" autofocus>×</button>
+      </form>
+    </dialog>
+    <script>
+      const companyViewer = document.getElementById("company-viewer");
+      if (companyViewer.showModal) {
+        const diagram = new Image();
+
+        for (const card of document.querySelectorAll(".company-card")) {
+          card.addEventListener("click", event => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            companyViewer.setAttribute("aria-label", card.getAttribute("aria-label"));
+            diagram.alt = card.dataset.description || card.getAttribute("aria-label");
+            diagram.src = card.href;
+            companyViewer.append(diagram);
+            companyViewer.showModal();
+          });
+        }
+
+        companyViewer.addEventListener("click", event => {
+          if (event.target === companyViewer) companyViewer.close();
+        });
+      }
+    </script>
+  </body>
+</html>

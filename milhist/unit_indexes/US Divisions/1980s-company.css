@@ -1,0 +1,253 @@
+/* The brigade branch joins the battalion symbol, above its company list. */
+.command .has-company {
+  --branch-offset: clamp(26px, 2.25vw, 36px);
+  padding-bottom: 0;
+  scroll-margin-top: 6rem;
+}
+
+.command .has-company::after {
+  display: none;
+}
+
+.command .has-company > :first-child {
+  position: relative;
+}
+
+.command .has-company > :first-child::before {
+  content: "";
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  width: 16px;
+  border-top: var(--branch);
+}
+
+.command .has-company ul {
+  margin-left: var(--branch-offset);
+}
+
+.command .has-company li {
+  container-type: inline-size;
+  padding: 5px 0 5px 12px;
+}
+
+.command .has-company li::after {
+  width: 12px;
+}
+
+.company-card {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  gap: 10px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: zoom-in;
+  scroll-margin-top: 1.5rem;
+}
+
+.company-card:hover,
+.company-card:focus-visible,
+.company-card:target {
+  color: #fff4cf;
+}
+
+:is(.command, .troops) .company-card img {
+  flex: none;
+  width: 48px;
+  height: auto;
+}
+
+@container (max-width: 145px) {
+  .company-card {
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+
+  :is(.command, .troops) .company-card img {
+    width: 36px;
+  }
+}
+
+@media (max-width: 740px) {
+  .command .has-company > :first-child::before {
+    width: 22px;
+  }
+}
+
+.command-links {
+  display: none;
+}
+
+@media (max-width: 1219px) {
+  .command-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+    margin: 18px 16px 0;
+    font-size: 0.94rem;
+  }
+
+  .command-links a {
+    color: var(--accent);
+    text-underline-offset: 3px;
+  }
+
+  .command h3 {
+    scroll-margin-top: 20px;
+  }
+}
+
+/* The last vertical line stops at the battalion, above its subordinate units. */
+.command .has-company:last-child::before {
+  display: none;
+}
+
+.command .has-company:last-child > .unit::after {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: -9px;
+  bottom: 50%;
+  border-left: var(--branch);
+}
+
+.troops .has-company {
+  min-width: 0;
+  scroll-margin-top: 1.5rem;
+}
+
+.troops .has-company .unit span {
+  min-height: 2.7em;
+}
+
+.troops .has-company ul {
+  margin: 6px auto 0;
+  list-style: none;
+  padding: 0;
+  max-width: 166px;
+  text-align: left;
+}
+
+.troops .has-company li {
+  container-type: inline-size;
+  position: relative;
+  padding: 5px 0 5px 12px;
+}
+
+.troops .has-company li::before {
+  position: absolute;
+  content: "";
+  inset: 0 auto 0 0;
+  border-left: var(--branch);
+}
+
+.troops .has-company li:last-child::before {
+  bottom: 50%;
+}
+
+.troops .has-company li::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50%;
+  width: 12px;
+  border-top: var(--branch);
+}
+
+.troops .has-company li:only-child::before,
+.troops .has-company li:only-child::after {
+  display: none;
+}
+
+.troops .has-company li:only-child {
+  padding-left: 0;
+}
+
+.troops .has-company li:only-child .company-card {
+  margin: 0 auto;
+}
+
+.company-card span,
+.unit span,
+#references a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 740px) {
+  .command .has-company:last-child > .unit::after {
+    left: -22px;
+  }
+}
+
+@media (max-width: 410px) {
+  .troops {
+    grid-template-columns: 1fr;
+  }
+}
+
+html:has(.company-viewer[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+  background-color: var(--bg);
+}
+
+.company-viewer {
+  /* Leave room for the close button outside the square image. */
+  width: min(1500px, 100vw - 20px, 100dvh - 112px);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: transparent;
+  box-shadow: var(--shadow);
+}
+
+.company-viewer::backdrop {
+  background: rgb(2 10 17 / 88%);
+}
+
+.company-viewer img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.company-viewer button {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 6px);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: #0a2336;
+  color: var(--text);
+  font: 1.65rem/1 "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+.company-viewer button:hover,
+.company-viewer button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (orientation: landscape) {
+  .company-viewer {
+    width: min(1500px, 100vw - 112px, 100dvh - 20px);
+  }
+
+  .company-viewer button {
+    top: 0;
+    right: -46px;
+  }
+}

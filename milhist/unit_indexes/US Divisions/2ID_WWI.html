@@ -1,364 +1,1232 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2nd Infantry Division ~WWI</title>
-<link href="../US Army OOB 1989/division-detail.css" rel="stylesheet" type="text/css">
-<style>
-  :root {
-    --board-columns: 5;
-    --sec2-row-height: 248px;
-    --sec3-row-height: 188px;
-    --regiment-child-indent: 28px;
-  }
-
-  .unit-board {
-    grid-template-columns: repeat(var(--board-columns), var(--board-column));
-    width: fit-content;
-    min-width: calc(var(--board-columns) * var(--board-column) + (var(--board-columns) - 1) * var(--board-gap));
-    margin: 0 auto;
-  }
-
-  .wwi-board.has-top-hierarchy > section:nth-child(n + 2)::before,
-  .wwi-board.has-left-ticks > section:has(img)::after {
-    display: none;
-  }
-
-  .wwi-board.has-top-hierarchy > section:nth-child(n + 2):nth-child(-n + 6)::before {
-    display: block;
-  }
-
-  .unit-board.wwi-board.has-top-hierarchy > section:nth-child(n + 2):nth-child(-n + 6) img {
-    margin: var(--top-row-icon-offset) auto 0;
-  }
-
-  .unit-board.wwi-board.has-top-hierarchy > section:nth-child(n + 7) img {
-    margin: 0 auto;
-  }
-
-  .wwi-board #sec2,
-  .wwi-board #sec3 {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .wwi-board #sec2 .unit-label,
-  .wwi-board #sec3 .unit-label {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 0.8rem;
-    line-height: 1.35;
-    max-width: 142px;
-    text-align: center;
-  }
-
-  .wwi-board #sec3 .unit-label {
-    margin-top: 8px;
-    font-size: 0.76rem;
-    max-width: 132px;
-  }
-
-  .unit-subnote {
-    display: block;
-    margin-top: 3px;
-    color: var(--muted);
-    font-size: 0.68rem;
-    line-height: 1.3;
-  }
-
-  .nested-stack-line {
-    position: absolute;
-    top: calc(var(--sec3-tick-center) - 2px);
-    left: var(--left-stack-offset);
-    width: var(--connector-width);
-    height: calc((var(--sec3-row-height) - var(--sec3-tick-center)) + var(--board-gap) + (var(--nested-depth) * var(--sec3-step)) + var(--sec3-tick-center));
-    background: var(--connector-color);
-    pointer-events: none;
-    z-index: 1;
-  }
-
-  .wwi-board.has-top-hierarchy::before,
-  .wwi-board.has-top-hierarchy > section:first-child::after,
-  .wwi-board.has-top-hierarchy > section:nth-child(n + 2):nth-child(-n + 6)::before,
-  .wwi-board.has-left-ticks > section[id="sec2"]:has(.stack-line)::after,
-  .wwi-board.has-left-ticks > section[id="sec3"]:has(img)::after,
-  .wwi-board .stack-line {
-    z-index: 1;
-  }
-
-  .wwi-board #sec1 img,
-  .wwi-board #sec2 img,
-  .wwi-board #sec3 img {
-    position: relative;
-    z-index: 3;
-  }
-
-  .wwi-board #sec3.regiment-child {
-    align-items: flex-start;
-  }
-
-  .wwi-board #sec3.regiment-child img {
-    margin-left: var(--regiment-child-indent) !important;
-    margin-right: auto !important;
-  }
-
-  .wwi-board #sec3.regiment-child .unit-label {
-    margin-left: var(--regiment-child-indent);
-    max-width: 96px;
-    text-align: left;
-  }
-
-  .wwi-board.has-left-ticks > section[id="sec3"].regiment-child:has(img)::after {
-    width: calc(var(--left-tick-length-lower) + var(--regiment-child-indent));
-  }
-
-  .wwi-board.has-left-ticks > section[id="sec2"]:has(.stack-line)::after {
-    content: "";
-    position: absolute;
-    display: block;
-    top: calc(var(--top-row-icon-offset) + 75px);
-    left: -7px;
-    width: var(--left-tick-length);
-    height: var(--connector-width);
-    background: var(--connector-color);
-    z-index: 2;
-    transform: translateY(-50%);
-  }
-
-  .wwi-board.has-left-ticks > section[id="sec3"]:has(img)::after {
-    content: "";
-    position: absolute;
-    display: block;
-    top: var(--sec3-tick-center);
-    left: var(--left-stack-offset);
-    width: var(--left-tick-length-lower);
-    height: var(--connector-width);
-    background: var(--connector-color);
-    z-index: 2;
-    transform: translateY(-50%);
-  }
-
-  .board-caption {
-    margin-top: 18px;
-    color: var(--muted);
-    line-height: 1.7;
-  }
-
-  .board-caption a {
-    color: #fff4cf;
-    font-weight: 600;
-    text-decoration: none;
-  }
-
-  .board-caption a:hover,
-  .board-caption a:focus-visible {
-    text-decoration: underline;
-  }
-</style>
-</head>
-
-<body>
-  <div class="page-shell">
-    <header class="hero-compact">
-      <div class="hero-copy">
-        <p class="eyebrow">Modern Era Reference</p>
-        <h1>2nd Infantry Division</h1>
-        <p>
-          This World War I page follows the same connected block-chart format as the 1st Division board, but rebuilds it for the 2nd Division using the composition text you provided. Army and Marine infantry, artillery, engineer, machine-gun, signal, troop, and train formations now use exact local markers where available in the current folder set.
-        </p>
-        <div class="top-nav">
-          <a href="../US Army OOB 1989/2ID.html">1989 OOB</a>
-          <a href="div_index.html">Back to Division Index</a>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="2nd Infantry Division in 1918. Explore the brigades and regiments and open illustrated company diagrams for each battalion.">
+    <title>2nd Infantry Division – World War I Order of Battle</title>
+    <link rel="stylesheet" href="wwi-division-board.css">
+    <link rel="stylesheet" href="1980s-company.css">
+    <link rel="stylesheet" href="1918/1ID/board.css">
+    <link rel="icon" href="../US%20Infantry%20Regiments/images/division-patches/2d-infantry.svg">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-compact">
+        <div class="hero-copy">
+          <p class="eyebrow">World War I · Infantry</p>
+          <h1>2nd Infantry Division</h1>
+          <p>The 2nd Division paired the Army’s 3rd Infantry Brigade with the 4th Marine Brigade. The 5th and 6th Marines fought at Belleau Wood in June 1918.</p>
+          <nav class="top-nav" aria-label="Division history">
+            <a href="div_index.html#infantry">Back to Division Index</a>
+            <a href="index.html#wwi">All WWI divisions</a>
+            <a href="division.html?unit=2ID">2nd Division history</a>
+            <a href="2ID_1980s.html">1980s OOB</a>
+          </nav>
         </div>
-      </div>
-    </header>
+        <img class="patch" src="../US%20Infantry%20Regiments/images/division-patches/2d-infantry.svg" alt="2nd Infantry Division shoulder sleeve insignia">
+      </header>
 
-    <section class="board-shell">
-      <div class="board-header">
-        <p>The board below translates the 2d Division WWI composition extract into the same older line-and-block layout already used for 1ID. The 9th and 23rd Infantry columns extend down to their 1st and 2nd battalions. Exact unit markers are used for the 3rd Infantry Brigade, 4th Marine Brigade, the 2d Field Artillery Brigade, divisional troops, division trains, those infantry and marine regiments, their battalions, the 12th through 17th Field Artillery regiments listed here, 2d Engineers, the 1st Field Signal Battalion, the 4th through 6th Machine Gun Battalions, Headquarters Troop, and the 2d Trench Mortar Battery.</p>
-      </div>
-      <div class="board-scroll">
-        <div class="unit-board wwi-board has-top-hierarchy has-left-ticks">
-          <section id="sec1">
-            <img src="BLU 2ID short v1.png" alt="2nd Infantry Division symbol" width="200" height="200">
+      <main>
+        <section class="board-shell" aria-labelledby="chart-title">
+          <div class="board-header">
+            <h2 id="chart-title">Order of battle · 1918</h2>
+            <a href="#companies">Company diagrams</a>
+            <a href="#troops">Division troops</a>
+            <a href="#references">Regiments and sources</a>
+          </div>
+          <nav class="command-links" aria-label="Jump to a command">
+            <a href="#brigade-1">3rd Infantry Brigade</a>
+            <a href="#brigade-2">4th Marine Brigade</a>
+            <a href="#artillery">2nd Field Artillery Brigade</a>
+            <a href="#trains">Division trains</a>
+          </nav>
+          <div class="unit-board" id="companies">
+            <div class="headquarters">
+              <a class="unit" href="BLU%202ID%20short%20v1.png"><img src="BLU%202ID%20short%20v1.png" width="140" height="140" alt=""><span>Division headquarters</span></a>
+              <p>Bourmont, Haute-Marne, France · 26 October 1917</p>
+            </div>
+            <div class="commands">
+              <section class="command">
+                <h3 id="brigade-1"><a class="unit" href="../US%20Infantry%20Brigades/WWI%20Brigades/BLU%20USA%203%20IN%20BDE%202ID%201918.png"><img src="../US%20Infantry%20Brigades/WWI%20Brigades/BLU%20USA%203%20IN%20BDE%202ID%201918.png" width="114" height="114" alt=""><span>3rd Infantry Brigade</span></a></h3>
+                <ul>
+                  <li class="regiment" id="9-inf">
+                    <a class="unit" href="../US%20Infantry%20Regiments/images/BLU%20USA%209%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/BLU%20USA%209%20IN%20RGT.png" width="72" height="72" alt="" loading="lazy"><span>9th Infantry</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-9-inf-hq" href="1918/2ID/9-inf-hq.png"
+                           aria-label="9th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters, signals, sappers and bombers, pioneers and the one-pounder platoon. The six Stokes mortars of the sappers and bombers appear separately. Three 37 mm guns equip the one-pounder platoon.">
+                          <img src="1918/2ID/9-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-9-inf-mg" href="1918/2ID/9-inf-mg.png"
+                           aria-label="9th Infantry · Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/9-inf-mg.png" width="48" height="48" alt="" loading="lazy"><span>Machine Gun Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-9-inf-supply" href="1918/2ID/9-inf-supply.png"
+                           aria-label="9th Infantry · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental supply with detachments for the headquarters, machine gun company and three infantry battalions. Wagons and crews are representative.">
+                          <img src="1918/2ID/9-inf-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-9">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%201%20BN%209%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%201%20BN%209%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 9th Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-9-a" href="1918/2ID/1-9-a.png"
+                               aria-label="1st Bn · 9th Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-9-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-9-b" href="1918/2ID/1-9-b.png"
+                               aria-label="1st Bn · 9th Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-9-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-9-c" href="1918/2ID/1-9-c.png"
+                               aria-label="1st Bn · 9th Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-9-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-9-d" href="1918/2ID/1-9-d.png"
+                               aria-label="1st Bn · 9th Infantry · Rifle Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-9-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-9">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%202%20BN%209%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%202%20BN%209%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 9th Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-9-e" href="1918/2ID/2-9-e.png"
+                               aria-label="2nd Bn · 9th Infantry · Rifle Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-9-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-9-f" href="1918/2ID/2-9-f.png"
+                               aria-label="2nd Bn · 9th Infantry · Rifle Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-9-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-9-g" href="1918/2ID/2-9-g.png"
+                               aria-label="2nd Bn · 9th Infantry · Rifle Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-9-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-9-h" href="1918/2ID/2-9-h.png"
+                               aria-label="2nd Bn · 9th Infantry · Rifle Company H" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-9-h.png" width="48" height="48" alt="" loading="lazy"><span>Company H</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="3-9">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%203%20BN%209%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%203%20BN%209%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>3rd Battalion, 9th Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-9-i" href="1918/2ID/3-9-i.png"
+                               aria-label="3rd Bn · 9th Infantry · Rifle Company I" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-9-i.png" width="48" height="48" alt="" loading="lazy"><span>Company I</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-9-k" href="1918/2ID/3-9-k.png"
+                               aria-label="3rd Bn · 9th Infantry · Rifle Company K" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-9-k.png" width="48" height="48" alt="" loading="lazy"><span>Company K</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-9-l" href="1918/2ID/3-9-l.png"
+                               aria-label="3rd Bn · 9th Infantry · Rifle Company L" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-9-l.png" width="48" height="48" alt="" loading="lazy"><span>Company L</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-9-m" href="1918/2ID/3-9-m.png"
+                               aria-label="3rd Bn · 9th Infantry · Rifle Company M" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-9-m.png" width="48" height="48" alt="" loading="lazy"><span>Company M</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="regiment" id="23-inf">
+                    <a class="unit" href="../US%20Infantry%20Regiments/images/BLU%20USA%2023%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/BLU%20USA%2023%20IN%20RGT.png" width="72" height="72" alt="" loading="lazy"><span>23rd Infantry</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-23-inf-hq" href="1918/2ID/23-inf-hq.png"
+                           aria-label="23rd Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters, signals, sappers and bombers, pioneers and the one-pounder platoon. The six Stokes mortars of the sappers and bombers appear separately. Three 37 mm guns equip the one-pounder platoon.">
+                          <img src="1918/2ID/23-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-23-inf-mg" href="1918/2ID/23-inf-mg.png"
+                           aria-label="23rd Infantry · Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/23-inf-mg.png" width="48" height="48" alt="" loading="lazy"><span>Machine Gun Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-23-inf-supply" href="1918/2ID/23-inf-supply.png"
+                           aria-label="23rd Infantry · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental supply with detachments for the headquarters, machine gun company and three infantry battalions. Wagons and crews are representative.">
+                          <img src="1918/2ID/23-inf-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-23">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%201%20BN%2023%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%201%20BN%2023%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 23rd Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-23-a" href="1918/2ID/1-23-a.png"
+                               aria-label="1st Bn · 23rd Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-23-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-23-b" href="1918/2ID/1-23-b.png"
+                               aria-label="1st Bn · 23rd Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-23-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-23-c" href="1918/2ID/1-23-c.png"
+                               aria-label="1st Bn · 23rd Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-23-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-23-d" href="1918/2ID/1-23-d.png"
+                               aria-label="1st Bn · 23rd Infantry · Rifle Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-23-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-23">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%202%20BN%2023%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%202%20BN%2023%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 23rd Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-23-e" href="1918/2ID/2-23-e.png"
+                               aria-label="2nd Bn · 23rd Infantry · Rifle Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-23-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-23-f" href="1918/2ID/2-23-f.png"
+                               aria-label="2nd Bn · 23rd Infantry · Rifle Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-23-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-23-g" href="1918/2ID/2-23-g.png"
+                               aria-label="2nd Bn · 23rd Infantry · Rifle Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-23-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-23-h" href="1918/2ID/2-23-h.png"
+                               aria-label="2nd Bn · 23rd Infantry · Rifle Company H" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-23-h.png" width="48" height="48" alt="" loading="lazy"><span>Company H</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="3-23">
+                        <a class="unit" href="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%203%20BN%2023%20IN%20RGT.png"><img src="../US%20Infantry%20Regiments/images/battalion%20images/BLU%20USA%203%20BN%2023%20IN%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>3rd Battalion, 23rd Infantry</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-23-i" href="1918/2ID/3-23-i.png"
+                               aria-label="3rd Bn · 23rd Infantry · Rifle Company I" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-23-i.png" width="48" height="48" alt="" loading="lazy"><span>Company I</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-23-k" href="1918/2ID/3-23-k.png"
+                               aria-label="3rd Bn · 23rd Infantry · Rifle Company K" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-23-k.png" width="48" height="48" alt="" loading="lazy"><span>Company K</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-23-l" href="1918/2ID/3-23-l.png"
+                               aria-label="3rd Bn · 23rd Infantry · Rifle Company L" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-23-l.png" width="48" height="48" alt="" loading="lazy"><span>Company L</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-23-m" href="1918/2ID/3-23-m.png"
+                               aria-label="3rd Bn · 23rd Infantry · Rifle Company M" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-23-m.png" width="48" height="48" alt="" loading="lazy"><span>Company M</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="5-mg">
+                    <a class="unit" href="../US%20Machine%20Gun%20Battalions/BLU%20USA%205%20MG%20BN%202D%201918.png"><img src="../US%20Machine%20Gun%20Battalions/BLU%20USA%205%20MG%20BN%202D%201918.png" width="72" height="72" alt="" loading="lazy"><span>5th Machine Gun Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-mg-a" href="1918/2ID/5-mg-a.png"
+                           aria-label="5th Machine Gun Bn · Machine Gun Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/5-mg-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-mg-b" href="1918/2ID/5-mg-b.png"
+                           aria-label="5th Machine Gun Bn · Machine Gun Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/5-mg-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-mg-c" href="1918/2ID/5-mg-c.png"
+                           aria-label="5th Machine Gun Bn · Machine Gun Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/5-mg-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-mg-d" href="1918/2ID/5-mg-d.png"
+                           aria-label="5th Machine Gun Bn · Machine Gun Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/5-mg-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="brigade-2"><a class="unit" href="../US%20Marines/Brigades/BLU%20USA%204%20MAR%20BDE%202ID%201918.png"><img src="../US%20Marines/Brigades/BLU%20USA%204%20MAR%20BDE%202ID%201918.png" width="114" height="114" alt=""><span>4th Marine Brigade (Infantry)</span></a></h3>
+                <ul>
+                  <li class="regiment" id="5-inf">
+                    <a class="unit" href="../US%20Marines/Regiments/BLU%20USA%205%20MAR%20RGT%201918.png"><img src="../US%20Marines/Regiments/BLU%20USA%205%20MAR%20RGT%201918.png" width="72" height="72" alt="" loading="lazy"><span>5th Marines</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-inf-hq" href="1918/2ID/5-inf-hq.png"
+                           aria-label="5th Marines · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters, signals, sappers and bombers, pioneers and the one-pounder platoon. The six Stokes mortars of the sappers and bombers appear separately. Three 37 mm guns equip the one-pounder platoon.">
+                          <img src="1918/2ID/5-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-inf-8" href="1918/2ID/5-inf-8.png"
+                           aria-label="5th Marines · 8th Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/5-inf-8.png" width="48" height="48" alt="" loading="lazy"><span>8th MG Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-inf-supply" href="1918/2ID/5-inf-supply.png"
+                           aria-label="5th Marines · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental supply with detachments for the headquarters, machine gun company and three infantry battalions. Wagons and crews are representative.">
+                          <img src="1918/2ID/5-inf-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-5">
+                        <a class="unit" href="../US%20Marines/Battalions/BLU%20USA%201%20BN%205%20MAR%20RGT%201918.png"><img src="../US%20Marines/Battalions/BLU%20USA%201%20BN%205%20MAR%20RGT%201918.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 5th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-5-17" href="1918/2ID/1-5-17.png"
+                               aria-label="1st Bn · 5th Marines · 17th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-5-17.png" width="48" height="48" alt="" loading="lazy"><span>17th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-5-49" href="1918/2ID/1-5-49.png"
+                               aria-label="1st Bn · 5th Marines · 49th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-5-49.png" width="48" height="48" alt="" loading="lazy"><span>49th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-5-66" href="1918/2ID/1-5-66.png"
+                               aria-label="1st Bn · 5th Marines · 66th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-5-66.png" width="48" height="48" alt="" loading="lazy"><span>66th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-5-67" href="1918/2ID/1-5-67.png"
+                               aria-label="1st Bn · 5th Marines · 67th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-5-67.png" width="48" height="48" alt="" loading="lazy"><span>67th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-5">
+                        <a class="unit" href="../US%20Marines/Battalions/BLU%20USA%202%20BN%205%20MAR%20RGT%201918.png"><img src="../US%20Marines/Battalions/BLU%20USA%202%20BN%205%20MAR%20RGT%201918.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 5th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-5-18" href="1918/2ID/2-5-18.png"
+                               aria-label="2nd Bn · 5th Marines · 18th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-5-18.png" width="48" height="48" alt="" loading="lazy"><span>18th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-5-43" href="1918/2ID/2-5-43.png"
+                               aria-label="2nd Bn · 5th Marines · 43rd Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-5-43.png" width="48" height="48" alt="" loading="lazy"><span>43rd Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-5-51" href="1918/2ID/2-5-51.png"
+                               aria-label="2nd Bn · 5th Marines · 51st Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-5-51.png" width="48" height="48" alt="" loading="lazy"><span>51st Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-5-55" href="1918/2ID/2-5-55.png"
+                               aria-label="2nd Bn · 5th Marines · 55th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-5-55.png" width="48" height="48" alt="" loading="lazy"><span>55th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="3-5">
+                        <a class="unit" href="1918/2ID/units/3-5.png"><img src="1918/2ID/units/3-5.png" width="60" height="60" alt="" loading="lazy"><span>3rd Battalion, 5th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-5-16" href="1918/2ID/3-5-16.png"
+                               aria-label="3rd Bn · 5th Marines · 16th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-5-16.png" width="48" height="48" alt="" loading="lazy"><span>16th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-5-20" href="1918/2ID/3-5-20.png"
+                               aria-label="3rd Bn · 5th Marines · 20th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-5-20.png" width="48" height="48" alt="" loading="lazy"><span>20th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-5-45" href="1918/2ID/3-5-45.png"
+                               aria-label="3rd Bn · 5th Marines · 45th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-5-45.png" width="48" height="48" alt="" loading="lazy"><span>45th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-5-47" href="1918/2ID/3-5-47.png"
+                               aria-label="3rd Bn · 5th Marines · 47th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-5-47.png" width="48" height="48" alt="" loading="lazy"><span>47th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="regiment" id="6-inf">
+                    <a class="unit" href="../US%20Marines/Regiments/BLU%20USA%206%20MAR%20RGT%201918.png"><img src="../US%20Marines/Regiments/BLU%20USA%206%20MAR%20RGT%201918.png" width="72" height="72" alt="" loading="lazy"><span>6th Marines</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-inf-hq" href="1918/2ID/6-inf-hq.png"
+                           aria-label="6th Marines · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters, signals, sappers and bombers, pioneers and the one-pounder platoon. The six Stokes mortars of the sappers and bombers appear separately. Three 37 mm guns equip the one-pounder platoon.">
+                          <img src="1918/2ID/6-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-inf-73" href="1918/2ID/6-inf-73.png"
+                           aria-label="6th Marines · 73rd Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/6-inf-73.png" width="48" height="48" alt="" loading="lazy"><span>73rd MG Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-inf-supply" href="1918/2ID/6-inf-supply.png"
+                           aria-label="6th Marines · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental supply with detachments for the headquarters, machine gun company and three infantry battalions. Wagons and crews are representative.">
+                          <img src="1918/2ID/6-inf-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-6">
+                        <a class="unit" href="../US%20Marines/Battalions/BLU%20USA%201%20BN%206%20MAR%20RGT%201918.png"><img src="../US%20Marines/Battalions/BLU%20USA%201%20BN%206%20MAR%20RGT%201918.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 6th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-6-74" href="1918/2ID/1-6-74.png"
+                               aria-label="1st Bn · 6th Marines · 74th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-6-74.png" width="48" height="48" alt="" loading="lazy"><span>74th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-6-75" href="1918/2ID/1-6-75.png"
+                               aria-label="1st Bn · 6th Marines · 75th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-6-75.png" width="48" height="48" alt="" loading="lazy"><span>75th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-6-76" href="1918/2ID/1-6-76.png"
+                               aria-label="1st Bn · 6th Marines · 76th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-6-76.png" width="48" height="48" alt="" loading="lazy"><span>76th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-6-95" href="1918/2ID/1-6-95.png"
+                               aria-label="1st Bn · 6th Marines · 95th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/1-6-95.png" width="48" height="48" alt="" loading="lazy"><span>95th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-6">
+                        <a class="unit" href="../US%20Marines/Battalions/BLU%20USA%202%20BN%206%20MAR%20RGT%201918.png"><img src="../US%20Marines/Battalions/BLU%20USA%202%20BN%206%20MAR%20RGT%201918.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 6th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-6-78" href="1918/2ID/2-6-78.png"
+                               aria-label="2nd Bn · 6th Marines · 78th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-6-78.png" width="48" height="48" alt="" loading="lazy"><span>78th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-6-79" href="1918/2ID/2-6-79.png"
+                               aria-label="2nd Bn · 6th Marines · 79th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-6-79.png" width="48" height="48" alt="" loading="lazy"><span>79th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-6-80" href="1918/2ID/2-6-80.png"
+                               aria-label="2nd Bn · 6th Marines · 80th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-6-80.png" width="48" height="48" alt="" loading="lazy"><span>80th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-6-96" href="1918/2ID/2-6-96.png"
+                               aria-label="2nd Bn · 6th Marines · 96th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/2-6-96.png" width="48" height="48" alt="" loading="lazy"><span>96th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="3-6">
+                        <a class="unit" href="1918/2ID/units/3-6.png"><img src="1918/2ID/units/3-6.png" width="60" height="60" alt="" loading="lazy"><span>3rd Battalion, 6th Marines</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-6-82" href="1918/2ID/3-6-82.png"
+                               aria-label="3rd Bn · 6th Marines · 82nd Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-6-82.png" width="48" height="48" alt="" loading="lazy"><span>82nd Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-6-83" href="1918/2ID/3-6-83.png"
+                               aria-label="3rd Bn · 6th Marines · 83rd Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-6-83.png" width="48" height="48" alt="" loading="lazy"><span>83rd Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-6-84" href="1918/2ID/3-6-84.png"
+                               aria-label="3rd Bn · 6th Marines · 84th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-6-84.png" width="48" height="48" alt="" loading="lazy"><span>84th Company</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-6-97" href="1918/2ID/3-6-97.png"
+                               aria-label="3rd Bn · 6th Marines · 97th Rifle Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="The captain’s group of eight and the service group of twelve form company headquarters. Each of four platoons has six at headquarters, twelve hand bombers, nine rifle grenadiers, seventeen riflemen and fifteen automatic riflemen and assistants with four automatic rifles.">
+                              <img src="1918/2ID/3-6-97.png" width="48" height="48" alt="" loading="lazy"><span>97th Company</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="6-mg">
+                    <a class="unit" href="../US%20Machine%20Gun%20Battalions/BLU%20USA%206%20MG%20BN%202ID%201918.png"><img src="../US%20Machine%20Gun%20Battalions/BLU%20USA%206%20MG%20BN%202ID%201918.png" width="72" height="72" alt="" loading="lazy"><span>6th Machine Gun Battalion (Marines)</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-mg-15" href="1918/2ID/6-mg-15.png"
+                           aria-label="6th Marine MG Bn · 15th Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/6-mg-15.png" width="48" height="48" alt="" loading="lazy"><span>15th Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-mg-23" href="1918/2ID/6-mg-23.png"
+                           aria-label="6th Marine MG Bn · 23rd Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/6-mg-23.png" width="48" height="48" alt="" loading="lazy"><span>23rd Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-mg-77" href="1918/2ID/6-mg-77.png"
+                           aria-label="6th Marine MG Bn · 77th Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/6-mg-77.png" width="48" height="48" alt="" loading="lazy"><span>77th Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-6-mg-81" href="1918/2ID/6-mg-81.png"
+                           aria-label="6th Marine MG Bn · 81st Machine Gun Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. Gun carts carried the weapons. Transport is omitted.">
+                          <img src="1918/2ID/6-mg-81.png" width="48" height="48" alt="" loading="lazy"><span>81st Company</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="artillery"><a class="unit" href="../US%20Artillery%20Brigades/BLU%20USA%202%20FA%20BDE%202ID%201918.png"><img src="../US%20Artillery%20Brigades/BLU%20USA%202%20FA%20BDE%202ID%201918.png" width="114" height="114" alt=""><span>2nd Field Artillery Brigade</span></a></h3>
+                <ul>
+                  <li class="regiment" id="12-fa">
+                    <a class="unit" href="../US%20Artillery%20Regiments/BLU%20USA%2012%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/BLU%20USA%2012%20FA%20RGT.png" width="72" height="72" alt="" loading="lazy"><span>12th Field Artillery<small>75 mm guns</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-12-fa-hq" href="1918/2ID/12-fa-hq.png"
+                           aria-label="12th Field Artillery · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters with representative communications, observation, transport and maintenance personnel.">
+                          <img src="1918/2ID/12-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-12-fa-supply" href="1918/2ID/12-fa-supply.png"
+                           aria-label="12th Field Artillery · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and three display groups illustrate the work of the regimental supply company. The number of vehicles and men is illustrative.">
+                          <img src="1918/2ID/12-fa-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-12-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2012%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2012%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 12th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-12-fa-a" href="1918/2ID/1-12-fa-a.png"
+                               aria-label="1st Bn · 12th FA · Battery A · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-12-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-12-fa-b" href="1918/2ID/1-12-fa-b.png"
+                               aria-label="1st Bn · 12th FA · Battery B · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-12-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-12-fa-c" href="1918/2ID/1-12-fa-c.png"
+                               aria-label="1st Bn · 12th FA · Battery C · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-12-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-12-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2012%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2012%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 12th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-12-fa-d" href="1918/2ID/2-12-fa-d.png"
+                               aria-label="2nd Bn · 12th FA · Battery D · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-12-fa-d.png" width="48" height="48" alt="" loading="lazy"><span>Battery D</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-12-fa-e" href="1918/2ID/2-12-fa-e.png"
+                               aria-label="2nd Bn · 12th FA · Battery E · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-12-fa-e.png" width="48" height="48" alt="" loading="lazy"><span>Battery E</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-12-fa-f" href="1918/2ID/2-12-fa-f.png"
+                               aria-label="2nd Bn · 12th FA · Battery F · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-12-fa-f.png" width="48" height="48" alt="" loading="lazy"><span>Battery F</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="regiment" id="15-fa">
+                    <a class="unit" href="../US%20Artillery%20Regiments/BLU%20USA%2015%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/BLU%20USA%2015%20FA%20RGT.png" width="72" height="72" alt="" loading="lazy"><span>15th Field Artillery<small>75 mm guns</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-15-fa-hq" href="1918/2ID/15-fa-hq.png"
+                           aria-label="15th Field Artillery · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters with representative communications, observation, transport and maintenance personnel.">
+                          <img src="1918/2ID/15-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-15-fa-supply" href="1918/2ID/15-fa-supply.png"
+                           aria-label="15th Field Artillery · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and three display groups illustrate the work of the regimental supply company. The number of vehicles and men is illustrative.">
+                          <img src="1918/2ID/15-fa-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-15-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2015%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2015%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 15th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-15-fa-a" href="1918/2ID/1-15-fa-a.png"
+                               aria-label="1st Bn · 15th FA · Battery A · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-15-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-15-fa-b" href="1918/2ID/1-15-fa-b.png"
+                               aria-label="1st Bn · 15th FA · Battery B · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-15-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-15-fa-c" href="1918/2ID/1-15-fa-c.png"
+                               aria-label="1st Bn · 15th FA · Battery C · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-15-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-15-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2015%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2015%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 15th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-15-fa-d" href="1918/2ID/2-15-fa-d.png"
+                               aria-label="2nd Bn · 15th FA · Battery D · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-15-fa-d.png" width="48" height="48" alt="" loading="lazy"><span>Battery D</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-15-fa-e" href="1918/2ID/2-15-fa-e.png"
+                               aria-label="2nd Bn · 15th FA · Battery E · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-15-fa-e.png" width="48" height="48" alt="" loading="lazy"><span>Battery E</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-15-fa-f" href="1918/2ID/2-15-fa-f.png"
+                               aria-label="2nd Bn · 15th FA · Battery F · 75 mm guns" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 75 mm guns each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-15-fa-f.png" width="48" height="48" alt="" loading="lazy"><span>Battery F</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="regiment" id="17-fa">
+                    <a class="unit" href="../US%20Artillery%20Regiments/BLU%20USA%2017%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/BLU%20USA%2017%20FA%20RGT.png" width="72" height="72" alt="" loading="lazy"><span>17th Field Artillery<small>155 mm howitzers</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-17-fa-hq" href="1918/2ID/17-fa-hq.png"
+                           aria-label="17th Field Artillery · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Regimental headquarters with representative communications, observation, transport and maintenance personnel.">
+                          <img src="1918/2ID/17-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-17-fa-supply" href="1918/2ID/17-fa-supply.png"
+                           aria-label="17th Field Artillery · Supply Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters and three display groups illustrate the work of the regimental supply company. The number of vehicles and men is illustrative.">
+                          <img src="1918/2ID/17-fa-supply.png" width="48" height="48" alt="" loading="lazy"><span>Supply Company</span>
+                        </a>
+                      </li>
+                      <li class="has-company" id="1-17-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2017%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%201%20BN%2017%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion, 17th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-17-fa-a" href="1918/2ID/1-17-fa-a.png"
+                               aria-label="1st Bn · 17th FA · Battery A · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-17-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-1-17-fa-b" href="1918/2ID/1-17-fa-b.png"
+                               aria-label="1st Bn · 17th FA · Battery B · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/1-17-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="2-17-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2017%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%202%20BN%2017%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion, 17th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-17-fa-c" href="1918/2ID/2-17-fa-c.png"
+                               aria-label="2nd Bn · 17th FA · Battery C · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-17-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-2-17-fa-d" href="1918/2ID/2-17-fa-d.png"
+                               aria-label="2nd Bn · 17th FA · Battery D · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/2-17-fa-d.png" width="48" height="48" alt="" loading="lazy"><span>Battery D</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li class="has-company" id="3-17-fa">
+                        <a class="unit" href="../US%20Artillery%20Regiments/battalions/BLU%20USA%203%20BN%2017%20FA%20RGT.png"><img src="../US%20Artillery%20Regiments/battalions/BLU%20USA%203%20BN%2017%20FA%20RGT.png" width="60" height="60" alt="" loading="lazy"><span>3rd Battalion, 17th Field Artillery</span></a>
+                        <ul>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-17-fa-e" href="1918/2ID/3-17-fa-e.png"
+                               aria-label="3rd Bn · 17th FA · Battery E · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/3-17-fa-e.png" width="48" height="48" alt="" loading="lazy"><span>Battery E</span>
+                            </a>
+                          </li>
+                          <li class="company-row">
+                            <a class="company-card" id="card-3-17-fa-f" href="1918/2ID/3-17-fa-f.png"
+                               aria-label="3rd Bn · 17th FA · Battery F · 155 mm howitzers" aria-haspopup="dialog" aria-controls="company-viewer"
+                               data-description="Battery headquarters, special details, two firing platoons with two 155 mm howitzers each, and a combat train. Ammunition vehicles and crews are representative.">
+                              <img src="1918/2ID/3-17-fa-f.png" width="48" height="48" alt="" loading="lazy"><span>Battery F</span>
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-mortar">
+                    <a class="unit" href="../US%20Mortar%20Batteries/BLU%20USA%202%20MORT%20BTY%202ID%201918.png"><img src="../US%20Mortar%20Batteries/BLU%20USA%202%20MORT%20BTY%202ID%201918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Trench Mortar Battery</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-mortar-battery" href="1918/2ID/2-mortar-battery.png"
+                           aria-label="2nd Trench Mortar Bty · 6-inch Newton mortars" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="The 1918 table calls for twelve 6-inch Newton mortars, four in each platoon. Headquarters, support and gun crews are illustrative.">
+                          <img src="1918/2ID/2-mortar-battery.png" width="48" height="48" alt="" loading="lazy"><span>Mortar Battery</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="trains"><a class="unit" href="../US%20Sustainment%20Brigades/BLU%20SB-2ID%20short%20v1.png"><img src="../US%20Sustainment%20Brigades/BLU%20SB-2ID%20short%20v1.png" width="114" height="114" alt=""><span>Division trains</span></a></h3>
+                <ul>
+                  <li class="has-company" id="2-mp">
+                    <a class="unit" href="../US%20Sustainment%20Brigades/BLU%20USA%202%20TRAIN%20HQ%20and%20MP%20CO%201918.png"><img src="../US%20Sustainment%20Brigades/BLU%20USA%202%20TRAIN%20HQ%20and%20MP%20CO%201918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Train Headquarters and Military Police</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-mp-1" href="1918/2ID/2-mp-1.png"
+                           aria-label="2nd Train HQ and MP · 1st Military Police Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Mounted military police teams for route control, patrol and escort duties. The diagram follows the two-company table, with representative details.">
+                          <img src="1918/2ID/2-mp-1.png" width="48" height="48" alt="" loading="lazy"><span>1st MP Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-mp-2" href="1918/2ID/2-mp-2.png"
+                           aria-label="2nd Train HQ and MP · 2nd Military Police Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Mounted military police teams for route control, patrol and escort duties. The diagram follows the two-company table, with representative details.">
+                          <img src="1918/2ID/2-mp-2.png" width="48" height="48" alt="" loading="lazy"><span>2nd MP Company</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-ammo">
+                    <a class="unit" href="../US%20Sustainment%20Brigades/BLU%20USA%202%20AMMO%20TRAIN%201918.png"><img src="../US%20Sustainment%20Brigades/BLU%20USA%202%20AMMO%20TRAIN%201918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Ammunition Train</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-a" href="1918/2ID/2-ammo-a.png"
+                           aria-label="2nd Ammunition Train · Truck Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven ammunition trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-b" href="1918/2ID/2-ammo-b.png"
+                           aria-label="2nd Ammunition Train · Truck Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven ammunition trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-c" href="1918/2ID/2-ammo-c.png"
+                           aria-label="2nd Ammunition Train · Truck Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven ammunition trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-d" href="1918/2ID/2-ammo-d.png"
+                           aria-label="2nd Ammunition Train · Truck Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven ammunition trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-e" href="1918/2ID/2-ammo-e.png"
+                           aria-label="2nd Ammunition Train · Caisson Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Eighteen ammunition caissons and one spare French 75 mm gun. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-f" href="1918/2ID/2-ammo-f.png"
+                           aria-label="2nd Ammunition Train · Caisson Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Eighteen ammunition caissons and one spare French 75 mm gun. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-ammo-g" href="1918/2ID/2-ammo-g.png"
+                           aria-label="2nd Ammunition Train · Wagon Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Thirty-three combat wagons in three display groups. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-ammo-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-ord-shop" href="1918/2ID/ord-shop.png"
+                           aria-label="2nd Division Trains · Mobile Ordnance Repair Shop" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Model for the repair shop attached to an ammunition train. Headquarters, equipment and machinery sections have six repair trucks, six supply trucks and three ammunition trucks. The ammunition detail appears separately from its machinery section.">
+                          <img src="1918/2ID/ord-shop.png" width="48" height="48" alt="" loading="lazy"><span>Mobile Ordnance Repair Shop</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-supply">
+                    <a class="unit" href="../US%20Sustainment%20Brigades/BLU%20USA%202%20SPT%20TRAIN%201918.png"><img src="../US%20Sustainment%20Brigades/BLU%20USA%202%20SPT%20TRAIN%201918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Supply Train</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-a" href="1918/2ID/2-supply-a.png"
+                           aria-label="2nd Supply Train · Truck Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-b" href="1918/2ID/2-supply-b.png"
+                           aria-label="2nd Supply Train · Truck Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-c" href="1918/2ID/2-supply-c.png"
+                           aria-label="2nd Supply Train · Truck Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-d" href="1918/2ID/2-supply-d.png"
+                           aria-label="2nd Supply Train · Truck Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-e" href="1918/2ID/2-supply-e.png"
+                           aria-label="2nd Supply Train · Truck Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-supply-f" href="1918/2ID/2-supply-f.png"
+                           aria-label="2nd Supply Train · Truck Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Twenty-seven cargo trucks in three groups of nine. Support personnel and drivers are illustrative.">
+                          <img src="1918/2ID/2-supply-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-eng-train">
+                    <a class="unit" href="../US%20Sustainment%20Brigades/BLU%20USA%202%20ENG%20TRAIN%201918.png"><img src="../US%20Sustainment%20Brigades/BLU%20USA%202%20ENG%20TRAIN%201918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Engineer Train</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-eng-train-train" href="1918/2ID/2-eng-train-train.png"
+                           aria-label="2nd Engineer Train · Engineer transport" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Six ammunition vehicles, thirteen tool wagons, four technical wagons and twelve trucks. Draft animals and some crews are omitted.">
+                          <img src="1918/2ID/2-eng-train-train.png" width="48" height="48" alt="" loading="lazy"><span>Engineer Train</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-san">
+                    <a class="unit" href="../US%20Sustainment%20Brigades/BLU-USA-2-SANITARY-BN-1918.png"><img src="../US%20Sustainment%20Brigades/BLU-USA-2-SANITARY-BN-1918.png" width="72" height="72" alt="" loading="lazy"><span>2nd Sanitary Train</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-san-amb-1" href="1918/2ID/2-san-amb-1.png"
+                           aria-label="2nd Sanitary Train · Ambulance Company 1" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Dressing station and litter bearers with twelve motor ambulances. The three vehicle groups and crews are illustrative.">
+                          <img src="1918/2ID/2-san-amb-1.png" width="48" height="48" alt="" loading="lazy"><span>Ambulance Co. 1</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-san-amb-15" href="1918/2ID/2-san-amb-15.png"
+                           aria-label="2nd Sanitary Train · Ambulance Company 15" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Dressing station and litter bearers with twelve motor ambulances. The three vehicle groups and crews are illustrative.">
+                          <img src="1918/2ID/2-san-amb-15.png" width="48" height="48" alt="" loading="lazy"><span>Ambulance Co. 15</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-san-amb-16" href="1918/2ID/2-san-amb-16.png"
+                           aria-label="2nd Sanitary Train · Ambulance Company 16" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Dressing station and litter bearers with twelve horse-drawn ambulances, represented by wagons. The three vehicle groups and crews are illustrative.">
+                          <img src="1918/2ID/2-san-amb-16.png" width="48" height="48" alt="" loading="lazy"><span>Ambulance Co. 16</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-san-amb-23" href="1918/2ID/2-san-amb-23.png"
+                           aria-label="2nd Sanitary Train · Ambulance Company 23" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Dressing station and litter bearers with twelve motor ambulances. The three vehicle groups and crews are illustrative.">
+                          <img src="1918/2ID/2-san-amb-23.png" width="48" height="48" alt="" loading="lazy"><span>Ambulance Co. 23</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-hosp-fh-1" href="1918/2ID/2-hosp-fh-1.png"
+                           aria-label="2nd Sanitary Train · Field Hospital 1" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Representative field hospital staff, receiving and treatment tents, wards and motor transport. Tent and personnel counts are illustrative.">
+                          <img src="1918/2ID/2-hosp-fh-1.png" width="48" height="48" alt="" loading="lazy"><span>Field Hospital 1</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-hosp-fh-15" href="1918/2ID/2-hosp-fh-15.png"
+                           aria-label="2nd Sanitary Train · Field Hospital 15" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Representative field hospital staff, receiving and treatment tents, wards and motor transport. Tent and personnel counts are illustrative.">
+                          <img src="1918/2ID/2-hosp-fh-15.png" width="48" height="48" alt="" loading="lazy"><span>Field Hospital 15</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-hosp-fh-16" href="1918/2ID/2-hosp-fh-16.png"
+                           aria-label="2nd Sanitary Train · Field Hospital 16" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Representative field hospital staff, receiving and treatment tents, wards and wagon transport. Tent and personnel counts are illustrative.">
+                          <img src="1918/2ID/2-hosp-fh-16.png" width="48" height="48" alt="" loading="lazy"><span>Field Hospital 16</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-hosp-fh-23" href="1918/2ID/2-hosp-fh-23.png"
+                           aria-label="2nd Sanitary Train · Field Hospital 23" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Representative field hospital staff, receiving and treatment tents, wards and motor transport. Tent and personnel counts are illustrative.">
+                          <img src="1918/2ID/2-hosp-fh-23.png" width="48" height="48" alt="" loading="lazy"><span>Field Hospital 23</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+          <section id="troops" aria-labelledby="troops-title">
+            <h2 id="troops-title"><a class="unit" href="../US%20Special%20Troops/BLU%20USA%20HQ%20TROOPS%20BDE%202ID%201918.png"><img src="../US%20Special%20Troops/BLU%20USA%20HQ%20TROOPS%20BDE%202ID%201918.png" width="56" height="56" alt="" loading="lazy"><span>Division troops</span></a></h2>
+            <ul class="troops">
+              <li class="has-company" id="4-mg">
+                <a class="unit" href="../US%20Machine%20Gun%20Battalions/BLU%20USA%204%20MG%20BN%202ID%201918.png"><img src="../US%20Machine%20Gun%20Battalions/BLU%20USA%204%20MG%20BN%202ID%201918.png" width="88" height="88" alt="" loading="lazy"><span>4th Machine Gun Battalion</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-4-mg-a" href="1918/2ID/4-mg-a.png"
+                       aria-label="4th Machine Gun Bn · Motorized MG Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. The motorized battalion used special cars. Transport is omitted.">
+                      <img src="1918/2ID/4-mg-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-4-mg-b" href="1918/2ID/4-mg-b.png"
+                       aria-label="4th Machine Gun Bn · Motorized MG Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Headquarters has 24 men. The two train rows show 13 men and four spare guns. Each of three platoons has a headquarters and two sections of two Hotchkiss guns. Section leaders appear in the first row of each pair. The motorized battalion used special cars. Transport is omitted.">
+                      <img src="1918/2ID/4-mg-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="engineers" id="2-eng">
+                <a class="unit" href="../US%20Engineer%20Regiments/BLU%202%20ENG%20RGT.png"><img src="../US%20Engineer%20Regiments/BLU%202%20ENG%20RGT.png" width="88" height="88" alt="" loading="lazy"><span>2nd Engineers</span></a>
+                <ul class="engineer-battalions">
+                  <li class="has-company" id="1-2-eng">
+                    <a class="unit" href="1918/2ID/units/1-2-eng.png"><img src="1918/2ID/units/1-2-eng.png" width="60" height="60" alt="" loading="lazy"><span>1st Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-2-eng-a" href="1918/2ID/1-2-eng-a.png"
+                           aria-label="1st Bn · 2nd Engineers · Engineer Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/1-2-eng-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-2-eng-b" href="1918/2ID/1-2-eng-b.png"
+                           aria-label="1st Bn · 2nd Engineers · Engineer Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/1-2-eng-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-2-eng-c" href="1918/2ID/1-2-eng-c.png"
+                           aria-label="1st Bn · 2nd Engineers · Engineer Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/1-2-eng-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-2-eng">
+                    <a class="unit" href="1918/2ID/units/2-2-eng.png"><img src="1918/2ID/units/2-2-eng.png" width="60" height="60" alt="" loading="lazy"><span>2nd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-2-eng-d" href="1918/2ID/2-2-eng-d.png"
+                           aria-label="2nd Bn · 2nd Engineers · Engineer Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/2-2-eng-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-2-eng-e" href="1918/2ID/2-2-eng-e.png"
+                           aria-label="2nd Bn · 2nd Engineers · Engineer Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/2-2-eng-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-2-eng-f" href="1918/2ID/2-2-eng-f.png"
+                           aria-label="2nd Bn · 2nd Engineers · Engineer Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Engineer headquarters and representative teams with pioneer tools. The four wagons illustrate the company’s four tool wagons. The crews are illustrative.">
+                          <img src="1918/2ID/2-2-eng-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="1-sig">
+                <a class="unit" href="../US%20Signal%20Battalions/BLU%20USA%201%20SIG%20BN%201918.png"><img src="../US%20Signal%20Battalions/BLU%20USA%201%20SIG%20BN%201918.png" width="88" height="88" alt="" loading="lazy"><span>1st Field Signal Battalion</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-1-sig-a" href="1918/2ID/1-sig-a.png"
+                       aria-label="1st Field Signal Bn · Radio Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Radio company with illustrative wireless sets and messengers.">
+                      <img src="1918/2ID/1-sig-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-1-sig-b" href="1918/2ID/1-sig-b.png"
+                       aria-label="1st Field Signal Bn · Wire Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Wire company with representative cable reels, line crews and transport.">
+                      <img src="1918/2ID/1-sig-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-1-sig-c" href="1918/2ID/1-sig-c.png"
+                       aria-label="1st Field Signal Bn · Outpost Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Outpost company with four platoons for the infantry regiments. Telephone and wireless teams are illustrative.">
+                      <img src="1918/2ID/1-sig-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="hq-troop">
+                <a class="unit" href="../US%20C2%20Units/BLU%20USA%20HQ%20CO%202ID%201918.png"><img src="../US%20C2%20Units/BLU%20USA%20HQ%20CO%202ID%201918.png" width="88" height="88" alt="" loading="lazy"><span>Headquarters Troop</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-hq-troop-troop" href="1918/2ID/hq-troop-troop.png"
+                       aria-label="2nd Division · Headquarters Troop" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Headquarters Troop provided messengers and services for division headquarters. Mounted orderlies, runners and transport are representative.">
+                      <img src="1918/2ID/hq-troop-troop.png" width="48" height="48" alt="" loading="lazy"><span>HQ Troop</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
           </section>
+        </section>
 
-          <section id="sec2">
-            <img src="../US Infantry Brigades/WWI Brigades/BLU USA 3 IN BDE 2ID 1918.png" alt="3rd Infantry Brigade symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 6;" aria-hidden="true"></span>
-            <p class="unit-label">3rd Infantry Brigade</p>
-          </section>
-          <section id="sec2">
-            <img src="../US Marines/Brigades/BLU USA 4 MAR BDE 2ID 1918.png" alt="4th Marine Brigade (Infantry) symbol" title="4th Marine Brigade (Infantry)" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 6;" aria-hidden="true"></span>
-            <p class="unit-label">4th Marine Brigade (Infantry)</p>
-          </section>
-          <section id="sec2">
-            <img src="../US Artillery Brigades/BLU USA 2 FA BDE 2ID 1918.png" alt="2d Field Artillery Brigade symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 3;" aria-hidden="true"></span>
-            <p class="unit-label">2d Field Artillery Brigade</p>
-          </section>
-          <section id="sec2">
-            <img src="../US Special Troops/BLU USA HQ TROOPS BDE 2ID 1918.png" alt="Divisional Troops symbol" title="Divisional Troops" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 3;" aria-hidden="true"></span>
-            <p class="unit-label">Divisional Troops</p>
-          </section>
-          <section id="sec2">
-            <img src="../US Sustainment Brigades/BLU SB-2ID short v1.png" alt="Trains symbol" title="Trains" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 4;" aria-hidden="true"></span>
-            <p class="unit-label">Trains</p>
-          </section>
+        <section id="references" class="board-shell" aria-labelledby="notes-title">
+          <h2 id="notes-title">Organization and sources</h2>
+          <p>The 5th Marines had the 8th Machine Gun Company, and the 6th Marines had the 73rd. The brigade’s 6th Machine Gun Battalion comprised the 15th, 23rd, 77th and 81st Companies.</p>
+          <p>Marine companies retained their numbers. For example, the 17th, 49th, 66th and 67th Companies made up the 1st Battalion of the 5th Marines.</p>
+          <p>Each Army infantry regiment had three battalions. Companies A–D served in the 1st, E–H in the 2nd and I, K, L and M in the 3rd. Headquarters, machine gun and supply companies served the regiment.</p>
+          <p>The rifle company diagrams show the captain’s group (HQ), service group (Svc) and four platoons. Each platoon had a headquarters and four sections. HB marks hand bombers, RG rifle grenadiers, R riflemen and AR automatic riflemen.</p>
+          <p>The diagrams use the Army’s 1918 maximum strengths of 256 men per rifle company and 178 per machine gun company. Actual strength and equipment varied. The silhouettes show period equipment, including the Chauchat automatic rifle and Hotchkiss machine gun.</p>
+          <p>The chart follows assigned units. Attachments and detachments changed during the year. The artillery and train diagrams use representative crews and transport. The two military police companies, ammunition train, attached repair shop and support sections follow the 1918 organization tables.</p>
+          <p>The sanitary train tables provide for one animal-drawn ambulance company and one animal-drawn field hospital. Ambulance Company 16 and Field Hospital 16 used animal transport.</p>
+          <h3>Regimental histories</h3>
+          <div class="regiments">
+            <a href="../US%20Infantry%20Regiments/9RGT.html">9th Infantry</a>
+            <a href="../US%20Infantry%20Regiments/23RGT.html">23rd Infantry</a>
+            <a href="../US%20Marines/index.html#brigade">5th and 6th Marines</a>
+            <a href="../US%20Artillery%20Regiments/12RGT.html">12th Field Artillery</a>
+            <a href="../US%20Artillery%20Regiments/15RGT.html">15th Field Artillery</a>
+            <a href="../US%20Artillery%20Regiments/17RGT.html">17th Field Artillery</a>
+          </div>
+          <h3>Sources</h3>
+          <ul>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/23-2.pdf#page=34">Army War College, American Expeditionary Forces, volume 2, Divisions, p. 22 (OOB WWI Divisions, p. 2)</a></li>
+            <li><a href="https://www.marines.mil/Portals/1/Publications/The%20United%20States%20Marine%20Corps%20in%20the%20World%20War%20%20PCN%2019000411300.pdf#page=37">U.S. Marine Corps, The United States Marine Corps in the World War, chapter VII, organization of the 4th Brigade</a></li>
+            <li><a href="https://www.marines.mil/Portals/1/Publications/The%202D%20Marine%20Division%20and%20its%20Regiments%20%20PCN%2019000319300.pdf#page=36">U.S. Marine Corps, The 2d Marine Division and Its Regiments, Belleau Wood</a></li>
+            <li>American Expeditionary Forces, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo113323/pdf/GOVPUB-D114-PURL-gpo113323.pdf#page=373">Tables of Organization, Series A, corrected to 26 June 1918</a>. <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo113323/pdf/GOVPUB-D114-PURL-gpo113323.pdf#page=382">Infantry and machine guns</a>, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo113323/pdf/GOVPUB-D114-PURL-gpo113323.pdf#page=391">artillery and mortars</a>, <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo113323/pdf/GOVPUB-D114-PURL-gpo113323.pdf#page=400">signals, trains and engineers</a> and <a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo113323/pdf/GOVPUB-D114-PURL-gpo113323.pdf#page=417">mobile ordnance repair shop</a>.</li>
+            <li><a href="https://achh.army.mil/history/book-wwi-divisionalmedsrvc-chapter4/">U.S. Army Medical Department, divisional medical service, chapter IV. Organization of the sanitary train.</a></li>
+            <li><a href="https://achh.army.mil/history/book-wwi-fieldoperations-chapter10/">U.S. Army Medical Department, Field Operations, medical units of the 2nd Division.</a></li>
+            <li>Silhouette references include <a href="https://commons.wikimedia.org/wiki/File:American_Troops_-_Uniform_and_Equipment_during_the_First_World_War_Q42554.jpg">a U.S. infantryman in fighting kit, June 1918</a> and <a href="https://www.thehenryford.org/collections/explore/artifact/146658">a 1917 Ford ambulance</a>.</li>
+          </ul>
+        </section>
+      </main>
 
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/BLU USA 9 IN RGT.png" alt="9th Infantry marker" width="125" height="125">
-            <span class="nested-stack-line" style="--nested-depth: 1;" aria-hidden="true"></span>
-            <p class="unit-label">9th Infantry</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Marines/Regiments/BLU USA 5 MAR RGT 1918.png" alt="5th Marines marker" title="5th Marines" width="125" height="125">
-            <span class="nested-stack-line" style="--nested-depth: 1;" aria-hidden="true"></span>
-            <p class="unit-label">5th Marines</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Artillery Regiments/BLU USA 17 FA RGT.png" alt="17th Field Artillery marker" width="125" height="125">
-            <p class="unit-label">17th Field Artillery<span class="unit-subnote">(155)</span></p>
-          </section>
-          <section id="sec3">
-            <img src="../US Machine Gun Battalions/BLU USA 4 MG BN 2ID 1918.png" alt="4th Machine Gun Battalion marker" width="125" height="125">
-            <p class="unit-label">4th Machine Gun Battalion</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Sustainment Brigades/BLU USA 2 TRAIN HQ and MP CO 1918.png" alt="2d Train Headquarters and Military Police marker" title="2d Train Headquarters and Military Police" width="125" height="125">
-            <p class="unit-label">2d Train Headquarters and Military Police</p>
-          </section>
-
-          <section id="sec3" class="regiment-child">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 1 BN 9 IN RGT.png" alt="1st Battalion, 9th Infantry marker" width="125" height="125">
-            <p class="unit-label">1st Battalion, 9th Infantry</p>
-          </section>
-          <section id="sec3" class="regiment-child">
-            <img src="../US Marines/Battalions/BLU USA 1 BN 5 MAR RGT 1918.png" alt="1st Battalion, 5th Marines marker" title="1st Battalion, 5th Marines" width="125" height="125">
-            <p class="unit-label">1st Battalion, 5th Marines</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Artillery Regiments/BLU USA 15 FA RGT.png" alt="15th Field Artillery marker" width="125" height="125">
-            <p class="unit-label">15th Field Artillery<span class="unit-subnote">(75)</span></p>
-          </section>
-          <section id="sec3">
-            <img src="../US Engineer Regiments/BLU 2 ENG RGT.png" alt="2d Engineers marker" width="125" height="125">
-            <p class="unit-label">2d Engineers</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Sustainment Brigades/BLU USA 2 AMMO TRAIN 1918.png" alt="2d Ammunition Train marker" title="2d Ammunition Train" width="125" height="125">
-            <p class="unit-label">2d Ammunition Train</p>
-          </section>
-
-          <section id="sec3" class="regiment-child">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 2 BN 9 IN RGT.png" alt="2nd Battalion, 9th Infantry marker" width="125" height="125">
-            <p class="unit-label">2nd Battalion, 9th Infantry</p>
-          </section>
-          <section id="sec3" class="regiment-child">
-            <img src="../US Marines/Battalions/BLU USA 2 BN 5 MAR RGT 1918.png" alt="2nd Battalion, 5th Marines marker" title="2nd Battalion, 5th Marines" width="125" height="125">
-            <p class="unit-label">2nd Battalion, 5th Marines</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Artillery Regiments/BLU USA 12 FA RGT.png" alt="12th Field Artillery marker" width="125" height="125">
-            <p class="unit-label">12th Field Artillery<span class="unit-subnote">(75)</span></p>
-          </section>
-          <section id="sec3">
-            <img src="../US Signal Battalions/BLU USA 1 SIG BN 1918.png" alt="1st Field Signal Battalion marker" title="1st Field Signal Battalion" width="125" height="125">
-            <p class="unit-label">1st Field Signal Battalion</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Sustainment Brigades/BLU USA 2 SPT TRAIN 1918.png" alt="2d Supply Train marker" title="2d Supply Train" width="125" height="125">
-            <p class="unit-label">2d Supply Train</p>
-          </section>
-
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/BLU USA 23 IN RGT.png" alt="23rd Infantry marker" width="125" height="125">
-            <span class="nested-stack-line" style="--nested-depth: 1;" aria-hidden="true"></span>
-            <p class="unit-label">23rd Infantry</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Marines/Regiments/BLU USA 6 MAR RGT 1918.png" alt="6th Marines marker" title="6th Marines" width="125" height="125">
-            <span class="nested-stack-line" style="--nested-depth: 1;" aria-hidden="true"></span>
-            <p class="unit-label">6th Marines</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Mortar Batteries/BLU USA 2 MORT BTY 2ID 1918.png" alt="2d Trench Mortar Battery marker" width="125" height="125">
-            <p class="unit-label">2d Trench Mortar Battery</p>
-          </section>
-          <section id="sec3">
-            <img src="../US C2 Units/BLU USA HQ CO 2ID 1918.png" alt="Headquarters Troop marker" title="Headquarters Troop" width="125" height="125">
-            <p class="unit-label">Headquarters Troop</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Sustainment Brigades/BLU USA 2 ENG TRAIN 1918.png" alt="2d Engineer Train marker" title="2d Engineer Train" width="125" height="125">
-            <p class="unit-label">2d Engineer Train</p>
-          </section>
-
-          <section id="sec3" class="regiment-child">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 1 BN 23 IN RGT.png" alt="1st Battalion, 23rd Infantry marker" width="125" height="125">
-            <p class="unit-label">1st Battalion, 23rd Infantry</p>
-          </section>
-          <section id="sec3" class="regiment-child">
-            <img src="../US Marines/Battalions/BLU USA 1 BN 6 MAR RGT 1918.png" alt="1st Battalion, 6th Marines marker" title="1st Battalion, 6th Marines" width="125" height="125">
-            <p class="unit-label">1st Battalion, 6th Marines</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../US Sustainment Brigades/BLU-USA-2-SANITARY-BN-1918.png" alt="2d Sanitary Train marker" title="2d Sanitary Train" width="125" height="125">
-            <p class="unit-label">2d Sanitary Train<span class="unit-subnote">Ambulance Cos. and Field Hospitals 1, 15, 16, 23</span></p>
-          </section>
-
-          <section id="sec3" class="regiment-child">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 2 BN 23 IN RGT.png" alt="2nd Battalion, 23rd Infantry marker" width="125" height="125">
-            <p class="unit-label">2nd Battalion, 23rd Infantry</p>
-          </section>
-          <section id="sec3" class="regiment-child">
-            <img src="../US Marines/Battalions/BLU USA 2 BN 6 MAR RGT 1918.png" alt="2nd Battalion, 6th Marines marker" title="2nd Battalion, 6th Marines" width="125" height="125">
-            <p class="unit-label">2nd Battalion, 6th Marines</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../US Machine Gun Battalions/BLU USA 5 MG BN 2D 1918.png" alt="5th Machine Gun Battalion marker" width="125" height="125">
-            <p class="unit-label">5th Machine Gun Battalion</p>
-          </section>
-          <section id="sec3">
-            <img src="../US Machine Gun Battalions/BLU USA 6 MG BN 2ID 1918.png" alt="6th Machine Gun Battalion (Marines) marker" width="125" height="125">
-            <p class="unit-label">6th Machine Gun Battalion (Marines)</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-        </div>
-
-        <p class="board-caption">
-          Reference pages:
-          <a href="../US Infantry Regiments/9RGT.html">9th Infantry Regiment</a>,
-          <a href="../US Infantry Regiments/23RGT.html">23rd Infantry Regiment</a>,
-          <a href="../US Artillery Regiments/12RGT.html">12th Field Artillery Regiment</a>,
-          <a href="../US Artillery Regiments/15RGT.html">15th Field Artillery Regiment</a>,
-          <a href="../US Artillery Regiments/17RGT.html">17th Field Artillery Regiment</a>.
-        </p>
-        <p class="board-caption">
-          Placeholders are still used only where no exact local marker exists in the current folder set.
-        </p>
-      </div>
-    </section>
-  </div>
-</body>
+      <nav class="top-nav adjacent" aria-label="Other World War I orders of battle">
+        <a href="1ID_WWI.html">← 1st Infantry Division</a>
+        <a href="3ID_WWI.html">3rd Infantry Division →</a>
+      </nav>
+    </div>
+    <dialog id="company-viewer" class="company-viewer" aria-label="Company diagram">
+      <form method="dialog">
+        <button aria-label="Close" title="Close" autofocus>×</button>
+      </form>
+    </dialog>
+    <script src="1918/company-viewer.js"></script>
+  </body>
 </html>

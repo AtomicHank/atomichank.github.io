@@ -1,0 +1,122 @@
+/* Connect the 1918 regimental companies and battalions to the same branch. */
+.command .regiment > ul > .has-company {
+  --branch-offset: clamp(22px, 1.875vw, 30px);
+  --stem: 16px;
+  padding: 9px 0 0 var(--stem);
+}
+
+.command .company-row {
+  container-type: inline-size;
+  padding: 5px 0 5px 12px;
+}
+
+.command .company-row::after {
+  width: 12px;
+}
+
+.command li .company-card img {
+  width: 48px;
+}
+
+@container (max-width: 165px) {
+  .command li .company-card img {
+    width: 36px;
+  }
+}
+
+.command .regiment > ul > .has-company::after {
+  display: none;
+}
+
+.command .regiment > ul > .has-company > .unit::before {
+  width: var(--stem);
+}
+
+.command .regiment > ul > .has-company:last-child > .unit::after {
+  left: calc(-1 * var(--stem));
+}
+
+/* The engineers have two battalions under one regimental headquarters. */
+.troops {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.engineers {
+  grid-column: span 2;
+}
+
+.engineer-battalions {
+  list-style: none;
+  display: grid;
+  padding: 18px 0 0;
+  margin: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  position: relative;
+}
+
+.engineer-battalions::before,
+.engineer-battalions::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 17px;
+  border-left: var(--branch);
+}
+
+.engineer-battalions::after {
+  inset: 17px 25% auto;
+  border: var(--branch);
+  border-bottom: none;
+}
+
+.engineer-battalions .has-company {
+  padding-top: 18px;
+}
+
+.engineer-battalions .unit img {
+  width: 60px;
+}
+
+@media (max-width: 1000px) {
+  .troops {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  .command .regiment > ul > .has-company {
+    --stem: 22px;
+  }
+
+  .troops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .engineers {
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 460px) {
+  .command > ul {
+    margin-left: 18px;
+  }
+
+  .command .regiment > ul > .has-company {
+    --stem: 12px;
+  }
+
+  .troops {
+    gap: 18px 10px;
+  }
+
+  .troops .company-card {
+    font-size: .83rem;
+    gap: 6px;
+  }
+
+  .troops .company-card img {
+    width: 34px;
+  }
+}

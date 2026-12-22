@@ -1,0 +1,317 @@
+@charset "utf-8";
+@import url("../modern/subsection.css");
+
+/* Division links can jump past more than a hundred unit cards. */
+html {
+  scroll-behavior: auto;
+}
+
+/* Keep symbols intact, including the designations along their edges. */
+.hero-image img {
+  min-height: 0;
+  object-fit: contain;
+  object-position: right center;
+  padding: 24px;
+}
+
+.unit-hero .hero-image img {
+  padding: 0;
+  object-fit: cover;
+  object-position: 60% 36%;
+}
+
+.unit-hero .hero-image::after {
+  background: linear-gradient(90deg, #07141ffa 0%, #07141fd9 38%, #07141f26 82%);
+}
+
+.hero-copy h1 {
+  max-width: none;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.hero-text {
+  max-width: 54ch;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.unit-section {
+  scroll-margin-top: 20px;
+}
+
+.menu-panel {
+  max-height: calc(100svh - 40px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.unit-section + .unit-section {
+  margin-top: 32px;
+}
+
+.unit-section > h2 {
+  margin: 0 0 16px;
+  color: #f4f7f8;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+}
+
+.reference-grid,
+.gallery-grid,
+.symbol-grid,
+.division-grid,
+.battalion-grid,
+.regiment-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.reference-grid {
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.unit-card,
+.collection-card {
+  padding: 0;
+}
+
+.unit-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 16px;
+  padding: 22px;
+  text-decoration: none;
+  border-radius: inherit;
+}
+
+.unit-link::after {
+  content: "";
+  position: absolute;
+  top: 26px;
+  right: 24px;
+  width: 10px;
+  height: 10px;
+  border: solid var(--accent);
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+
+.unit-card {
+  position: relative;
+}
+
+.unit-link img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.unit-link h3 {
+  margin: 0 0 6px;
+  color: #f4f7f8;
+  font: 700 1.22rem/1.25 "ff-tisa-sans-web-pro", "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.unit-link p {
+  line-height: 1.5;
+}
+
+.gallery-grid .unit-link {
+  flex-direction: row;
+  align-items: center;
+  padding: 18px 38px 18px 18px;
+}
+
+.gallery-grid .unit-link::after {
+  top: calc(50% - 5px);
+}
+
+.gallery-grid img {
+  width: 64px;
+  height: 64px;
+  flex: none;
+}
+
+.symbol-grid,
+.division-grid,
+.battalion-grid,
+.regiment-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 178px), 1fr));
+}
+
+.symbol {
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.symbol img {
+  width: 100%;
+  height: 148px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+.symbol span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+#division-sections,
+.regiment-grid {
+  margin-top: 24px;
+}
+
+.collection-image {
+  height: 176px;
+}
+
+.collection-content {
+  padding: 16px;
+}
+
+.collection-content h2 {
+  font-size: 1.05rem;
+}
+
+.era-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.unit-numbers {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+}
+
+.number-index summary {
+  padding: 14px 0;
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 700;
+  border-top: 1px solid var(--line);
+}
+
+.number-index details[open] {
+  padding-bottom: 18px;
+}
+
+.unit-numbers a {
+  padding: 12px 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  text-align: center;
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.unit-numbers a:hover,
+.unit-link:hover h3,
+.symbol:hover strong {
+  color: var(--accent);
+}
+
+.main :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.collection-card:focus-within {
+  border-color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .sidebar {
+    order: 1;
+  }
+
+  .menu-panel {
+    max-height: none;
+  }
+
+  .nav-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+    gap: 8px;
+  }
+
+  .nav-menu li + li {
+    margin-top: 0;
+  }
+
+  .hero .hero-image::after {
+    background: rgba(7, 20, 31, 0.76);
+  }
+}
+
+@media (max-width: 740px) {
+  .reference-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .unit-link,
+  .gallery-grid .unit-link {
+    flex-direction: row;
+    align-items: center;
+    padding: 16px 32px 16px 14px;
+    gap: 12px;
+  }
+
+  .unit-link::after {
+    top: calc(50% - 5px);
+    right: 16px;
+  }
+
+  .unit-link img {
+    width: 56px;
+    height: 56px;
+    flex: none;
+  }
+
+  .unit-link h3 {
+    font-size: 1.1rem;
+  }
+
+  .unit-link p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 580px) {
+  .unit-numbers {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .symbol-grid,
+  .division-grid,
+  .regiment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .symbol,
+  .collection-image,
+  .collection-content {
+    padding: 10px;
+  }
+
+  .symbol img,
+  .collection-image {
+    height: 34vw;
+  }
+}

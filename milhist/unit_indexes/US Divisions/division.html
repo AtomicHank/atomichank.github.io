@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Division History - US Divisions</title>
+    <link rel="stylesheet" href="../subsection.css">
+    <style>
+      .content-grid[hidden] {
+        display: none;
+      }
+
+      .history-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        margin-top: 24px;
+      }
+
+      .history-grid .collection-link {
+        height: 100%;
+      }
+
+      .history-grid .unavailable {
+        transform: none;
+        background: var(--panel);
+        border-color: var(--line);
+      }
+
+      .unavailable .collection-image {
+        opacity: 0.48;
+      }
+
+      .unavailable .collection-content h2 {
+        color: var(--muted);
+      }
+
+      @media (max-width: 1200px) {
+        .history-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 700px) {
+        .history-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="hero">
+        <div class="hero-image"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Modern Era Reference</p>
+          <h1>US Divisions</h1>
+          <p class="hero-text">Select a unit in the <a href="div_index.html">Division Index</a> to see its history.</p>
+        </div>
+      </header>
+
+      <div class="content-grid" hidden>
+        <nav class="sidebar" aria-label="Division navigation">
+          <div class="menu-panel">
+            <p class="menu-title">Navigation</p>
+            <ul class="nav-menu">
+              <li><span class="nav-link-active" aria-current="page"></span></li>
+              <li><a class="nav-link" id="symbol" href="#">Full-size division symbol</a></li>
+              <li><a class="nav-link" id="back" href="div_index.html">Back to Division Index</a></li>
+              <li><a class="nav-link" href="../../modern/modern.html">Back to Modern Era</a></li>
+              <li><a class="nav-link" href="../../milhist_v2.html">Back to Military History</a></li>
+              <li><a class="nav-link" href="../../../index.html">Back to Home</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <main class="main">
+          <section class="intro-card">
+            <h2>Overview</h2>
+            <p id="overview"></p>
+          </section>
+          <section class="history-grid" aria-label="Division era pages"></section>
+        </main>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-panel">
+          <p class="footer-title">Maintained by AGIH</p>
+          <p>Submit corrections to <a href="mailto:atomicgihank@gmail.com">Hank</a></p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="division-catalog.js"></script>
+    <script>
+      (function () {
+        const unit = new URLSearchParams(location.search).get("unit");
+        const division = divisionCatalog.divisions.get(unit);
+        if (!division) return;
+
+        const { key, title, symbol, entries, headquarters } = division;
+        const available = entries.filter((era) => era.href);
+        const grid = document.querySelector(".history-grid");
+        const symbolLink = document.getElementById("symbol");
+
+        document.title = title + " - History Index";
+        document.querySelector("h1").textContent = title;
+        document.querySelector(".hero-image").innerHTML = `<img src="${symbol}" alt="${title} symbol">`;
+        document.querySelector(".sidebar").setAttribute("aria-label", title + " navigation");
+        document.querySelector(".nav-link-active").textContent = title + " History";
+        document.getElementById("back").href = "div_index.html#unit-" + key;
+        symbolLink.href = symbol;
+
+        const intro = document.querySelector(".hero-text");
+        const overview = document.getElementById("overview");
+        if (entries.length) {
+          const periods = available.map((era) => era.period);
+          intro.textContent = periods.length > 1
+            ? "Compare the division’s orders of battle in " + new Intl.ListFormat("en").format(periods) + "."
+            : "Explore the division’s organization in " + periods[0] + ".";
+          overview.textContent = headquarters
+            ? "In 1989, the division had its headquarters " + headquarters + "."
+            : "Select an era to see the division’s order of battle.";
+
+          if (available.length < entries.length) {
+            overview.textContent += " Gray cards mark eras without an order of battle.";
+          }
+          grid.setAttribute("aria-label", title + " era pages");
+        } else {
+          intro.textContent = key + " · Division symbol";
+          overview.textContent = "This division has no orders of battle in the index yet.";
+          grid.setAttribute("aria-label", title + " symbol");
+          grid.innerHTML = `
+            <article class="topic-card collection-card">
+              <a class="collection-link" href="${symbol}">
+                <img class="collection-image" src="${symbol}" alt="">
+                <div class="collection-content">
+                  <h2>Full-size division symbol</h2>
+                  <p class="collection-tag">${key} | PNG</p>
+                </div>
+              </a>
+            </article>`;
+        }
+
+        for (const era of entries) {
+          const content = `
+            <img class="collection-image" src="${era.symbol || symbol}" alt="">
+            <div class="collection-content">
+              <h2>${era.title}</h2>
+              <p class="collection-tag">${key} | ${era.tag}${era.href ? " | OOB" : ""}</p>
+              <p>${era.description || "Order of battle unavailable."}</p>
+            </div>`;
+          const card = document.createElement("article");
+          card.className = "topic-card collection-card";
+          if (era.href) {
+            symbolLink.parentElement.insertAdjacentHTML("beforebegin",
+              `<li><a class="nav-link" href="${era.href}">${era.label} OOB</a></li>`);
+            card.innerHTML = `<a class="collection-link" href="${era.href}">${content}</a>`;
+          } else {
+            card.classList.add("unavailable");
+            card.innerHTML = content;
+          }
+          grid.appendChild(card);
+        }
+        document.querySelector(".content-grid").hidden = false;
+      })();
+    </script>
+  </body>
+</html>
