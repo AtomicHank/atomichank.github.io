@@ -1,0 +1,38 @@
+h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .3em; }
+p { color: var(--muted); }
+.forces {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.75rem 0;
+}
+.panel { display: flex; flex-direction: column; padding: clamp(1rem, 2vw, 1.75rem); }
+.panel p { margin: .4rem 0 1.2rem; }
+h3, thead { font-size: .85rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+ul { padding: .5rem 0 1rem; list-style: none; }
+li a { display: inline-block; padding: .32rem 0; }
+.more { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; border-top: 1px solid var(--line); padding-top: 1rem; margin-top: auto; }
+table { border-collapse: collapse; width: 100%; margin-bottom: .75rem; }
+td, th { text-align: center; padding: .45rem .15rem; }
+th:nth-child(2) { text-align: left; }
+tbody tr { border-top: 1px solid var(--line); }
+tbody a { display: block; padding: .65rem 0; }
+
+/* The six division counters share the top row of sheet 1A. */
+.piece {
+  display: block;
+  margin: auto;
+  width: 53px;
+  height: 52px;
+  background: url("counters/1a-front.jpg") calc(-.75px * var(--x)) -59px / 1226.25px auto no-repeat;
+}
+@media (max-width: 860px) {
+  .forces { grid-template-columns: 1fr; }
+}
+@media (max-width: 475px) {
+  .panel { padding: .9rem; }
+  table { font-size: .9rem; }
+  thead { font-size: .68rem; letter-spacing: 0; }
+  tbody a { min-width: 42px; }
+  th:nth-child(2) { padding-left: .35rem; }
+}

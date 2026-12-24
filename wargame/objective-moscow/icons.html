@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Icons | Objective: Moscow</title>
+  <link rel="stylesheet" href="moscow.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script src="viewer.js" defer></script>
+</head>
+<body class="viewer">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../games.html#objective-moscow">Games</a>
+    <a href="index.html">Objective: Moscow</a>
+  </nav>
+  <header class="tools">
+    <h1>Icons</h1>
+    <select id="sheet" aria-label="Counter sheet and section">
+      <option value="1a">1A · U.S., Turkey, Japan</option>
+      <option value="1b">1B · Europe, Iran, South Korea</option>
+      <option value="2a">2A · Soviet Union</option>
+      <option value="2b">2B · Soviet Union</option>
+      <option value="3a">3A · Warsaw Pact, North Korea, markers</option>
+      <option value="3b">3B · China</option>
+    </select>
+    <div class="sides" role="group" aria-label="Side of counter sheet">
+      <button value="front" aria-pressed="true">Front</button>
+      <button value="rear" aria-pressed="false">Back</button>
+    </div>
+    <div class="zoom" role="group" aria-label="Counter zoom">
+      <button id="minus" aria-label="Zoom out">−</button>
+      <button id="plus" aria-label="Zoom in">+</button>
+      <button id="fit">Fit</button>
+      <a id="original" href="counters/1a-front.jpg">Open original</a>
+    </div>
+  </header>
+  <main class="stage" tabindex="0" aria-label="Counter sheet viewer">
+    <img src="counters/1a-front.jpg" alt="Counter sheet 1A, front" draggable="false">
+  </main>
+  <p class="hint">Double-click to zoom in. Drag to move around the sheet.</p>
+</body>
+</html>

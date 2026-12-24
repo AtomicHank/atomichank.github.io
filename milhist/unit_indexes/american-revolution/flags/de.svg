@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722.8793 576" width="722.9px" height="576px">
+  <clipPath id="g3438d06ff6b_0_77.0">
+    <path d="m0 0l722.8793 0l0 576.0l-722.8793 0l0 -576.0z" clip-rule="nonzero"/>
+  </clipPath>
+  <path d="m0 0l722.8793 0l0 576.0l-722.8793 0l0 -576.0z" clip-rule="nonzero"/>
+  <g clip-path="url(#g3438d06ff6b_0_77.0)">
+    <path fill="#144e14" d="m0 0l722.8793 0l0 576.0l-722.8793 0z" fill-rule="evenodd"/>
+    <path fill="#bf0a30" d="m0 0l229.00787 0l0 221.98425l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 17.116331l229.00787 0l0 17.03937l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 51.27523l229.00787 0l0 17.039368l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 85.434135l229.00787 0l0 17.039368l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 119.59303l229.00787 0l0 17.039368l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 153.75194l229.00787 0l0 17.039368l-229.00787 0z" fill-rule="evenodd"/>
+    <path fill="#ffffff" d="m0 187.91083l229.00787 0l0 17.039368l-229.00787 0z" fill-rule="evenodd"/>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title description">
+  <title id="title">Second New Hampshire Regiment, 1777</title>
+  <desc id="description">Reconstruction of the buff silk flag with a small red and blue union at the upper right and thirteen interlocking links around a sun marked We Are One. The hoist is on the right.</desc>
+  <defs>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="-34" y1="-168" x2="32" y2="-88">
+      <stop stop-color="#f8d07d"/>
+      <stop offset=".45" stop-color="#e7ae56"/>
+      <stop offset=".7" stop-color="#ffe39b"/>
+      <stop offset="1" stop-color="#c3853c"/>
+    </linearGradient>
+    <g id="link" fill="none">
+      <circle cy="-127" r="37" stroke="#743e21" stroke-width="19"/>
+      <circle cy="-127" r="37" stroke="url(#gold)" stroke-width="15"/>
+    </g>
+    <g id="crossing" fill="none">
+      <path d="M25 -154.28 A37 37 0 0 1 36.83 -123.5 M-11 -91.67 A37 37 0 0 1 -33.2 -110.67" stroke="#743e21" stroke-width="19"/>
+      <path d="M24 -155.16 A37 37 0 0 1 36.65 -121.9 M-10 -91.38 A37 37 0 0 1 -33.67 -111.66" stroke="url(#gold)" stroke-width="15"/>
+    </g>
+    <path id="lettering" d="M-31.5 -127 A31.5 31.5 0 0 1 31.5 -127" fill="none"/>
+    <g id="ray">
+      <path d="M-10 -38 L0 -66 10 -38Z" fill="#ca8333" stroke="#8e5027" stroke-width="2"/>
+      <path d="M-8 -39 L0 -62 0 -39Z" fill="#ffe18b"/>
+    </g>
+    <path id="beam" d="M0 -40V-80" stroke="#8e5027" stroke-width="2.6"/>
+  </defs>
+  <rect width="1000" height="1000" fill="#efd5a1"/>
+  <g transform="translate(800 0)">
+    <path fill="#90a5ba" d="M0 0V80H80ZM200 0H120V80ZM200 200V120H120ZM0 200H80V120Z"/>
+    <path fill="#b32633" d="M0 0H80V80ZM200 0V80H120ZM200 200H120V120ZM0 200V120H80Z"/>
+  </g>
+  <g transform="translate(450 495)">
+    <use href="#beam" transform="rotate(0)"/>
+    <use href="#beam" transform="rotate(27.6923)"/>
+    <use href="#beam" transform="rotate(55.3846)"/>
+    <use href="#beam" transform="rotate(83.0769)"/>
+    <use href="#beam" transform="rotate(110.7692)"/>
+    <use href="#beam" transform="rotate(138.4615)"/>
+    <use href="#beam" transform="rotate(166.1538)"/>
+    <use href="#beam" transform="rotate(193.8462)"/>
+    <use href="#beam" transform="rotate(221.5385)"/>
+    <use href="#beam" transform="rotate(249.2308)"/>
+    <use href="#beam" transform="rotate(276.9231)"/>
+    <use href="#beam" transform="rotate(304.6154)"/>
+    <use href="#beam" transform="rotate(332.3077)"/>
+    <use href="#ray" transform="rotate(13.8462)"/>
+    <use href="#ray" transform="rotate(41.5385)"/>
+    <use href="#ray" transform="rotate(69.2308)"/>
+    <use href="#ray" transform="rotate(96.9231)"/>
+    <use href="#ray" transform="rotate(124.6154)"/>
+    <use href="#ray" transform="rotate(152.3077)"/>
+    <use href="#ray" transform="rotate(180)"/>
+    <use href="#ray" transform="rotate(207.6923)"/>
+    <use href="#ray" transform="rotate(235.3846)"/>
+    <use href="#ray" transform="rotate(263.0769)"/>
+    <use href="#ray" transform="rotate(290.7692)"/>
+    <use href="#ray" transform="rotate(318.4615)"/>
+    <use href="#ray" transform="rotate(346.1538)"/>
+    <circle r="41" fill="#ffe099" stroke="#a96028" stroke-width="3"/>
+    <g font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="19" letter-spacing="1.5" text-anchor="middle" fill="#3c2119">
+      <text y="-12">WE</text>
+      <text y="7">ARE</text>
+      <text y="26">ONE.</text>
+    </g>
+    <use href="#link" transform="rotate(0)"/>
+    <use href="#link" transform="rotate(27.6923)"/>
+    <use href="#link" transform="rotate(55.3846)"/>
+    <use href="#link" transform="rotate(83.0769)"/>
+    <use href="#link" transform="rotate(110.7692)"/>
+    <use href="#link" transform="rotate(138.4615)"/>
+    <use href="#link" transform="rotate(166.1538)"/>
+    <use href="#link" transform="rotate(193.8462)"/>
+    <use href="#link" transform="rotate(221.5385)"/>
+    <use href="#link" transform="rotate(249.2308)"/>
+    <use href="#link" transform="rotate(276.9231)"/>
+    <use href="#link" transform="rotate(304.6154)"/>
+    <use href="#link" transform="rotate(332.3077)"/>
+    <use href="#crossing" transform="rotate(0)"/>
+    <use href="#crossing" transform="rotate(27.6923)"/>
+    <use href="#crossing" transform="rotate(55.3846)"/>
+    <use href="#crossing" transform="rotate(83.0769)"/>
+    <use href="#crossing" transform="rotate(110.7692)"/>
+    <use href="#crossing" transform="rotate(138.4615)"/>
+    <use href="#crossing" transform="rotate(166.1538)"/>
+    <use href="#crossing" transform="rotate(193.8462)"/>
+    <use href="#crossing" transform="rotate(221.5385)"/>
+    <use href="#crossing" transform="rotate(249.2308)"/>
+    <use href="#crossing" transform="rotate(276.9231)"/>
+    <use href="#crossing" transform="rotate(304.6154)"/>
+    <use href="#crossing" transform="rotate(332.3077)"/>
+    <g font-family="'Times New Roman', serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#381e15">
+      <text transform="rotate(0)"><textPath href="#lettering" startOffset="50%">N·HAMPˢ</textPath></text>
+      <text transform="rotate(27.6923)"><textPath href="#lettering" startOffset="50%">MASSACHˢ</textPath></text>
+      <text transform="rotate(55.3846)"><textPath href="#lettering" startOffset="50%">CONNECTᵗ</textPath></text>
+      <text transform="rotate(83.0769)"><textPath href="#lettering" startOffset="50%">R·ISLAND</textPath></text>
+      <text transform="rotate(110.7692)"><textPath href="#lettering" startOffset="50%">N·YORK</textPath></text>
+      <text transform="rotate(138.4615)"><textPath href="#lettering" startOffset="50%">N·JERSEY</textPath></text>
+      <text transform="rotate(166.1538)"><textPath href="#lettering" startOffset="50%">PENNSYLVᵃ</textPath></text>
+      <text transform="rotate(193.8462)"><textPath href="#lettering" startOffset="50%">DELAWARE</textPath></text>
+      <text transform="rotate(221.5385)"><textPath href="#lettering" startOffset="50%">MARYLAND</textPath></text>
+      <text transform="rotate(249.2308)"><textPath href="#lettering" startOffset="50%">VIRGINIA</textPath></text>
+      <text transform="rotate(276.9231)"><textPath href="#lettering" startOffset="50%">N·CAROLᵃ</textPath></text>
+      <text transform="rotate(304.6154)"><textPath href="#lettering" startOffset="50%">S·CAROLᵃ</textPath></text>
+      <text transform="rotate(332.3077)"><textPath href="#lettering" startOffset="50%">GEORGIA</textPath></text>
+    </g>
+  </g>
+</svg>

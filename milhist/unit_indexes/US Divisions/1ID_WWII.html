@@ -1,360 +1,925 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1st Infantry Division ~WWII</title>
-<link href="../../modern/US Army OOB 1989/division-detail.css" rel="stylesheet" type="text/css">
-<style>
-  :root {
-    --board-columns: 9;
-  }
-
-  .unit-board {
-    grid-template-columns: repeat(var(--board-columns), var(--board-column));
-    width: fit-content;
-    min-width: calc(var(--board-columns) * var(--board-column) + (var(--board-columns) - 1) * var(--board-gap));
-    margin: 0 auto;
-  }
-
-  .wwii-board.has-top-hierarchy > section:nth-child(n + 2)::before,
-  .wwii-board.has-left-ticks > section:has(img)::after {
-    display: none;
-  }
-
-  .wwii-board.has-top-hierarchy > section:nth-child(n + 2):nth-child(-n + 10)::before {
-    display: block;
-  }
-
-  .wwii-board.has-top-hierarchy > section:first-child::after {
-    content: "";
-    position: absolute;
-    display: block;
-    top: var(--hq-icon-size);
-    left: 50%;
-    width: var(--connector-width);
-    height: calc((var(--hq-row-height) - var(--hq-icon-size)) + var(--board-gap) - var(--connector-branch-offset));
-    background: var(--connector-color);
-    pointer-events: none;
-    z-index: 2;
-    transform: translateX(-50%);
-  }
-
-  .unit-board.wwii-board.has-top-hierarchy > section:nth-child(n + 2):nth-child(-n + 10) img {
-    margin: var(--top-row-icon-offset) auto 0;
-  }
-
-  .unit-board.wwii-board.has-top-hierarchy > section:nth-child(n + 11) img {
-    margin: 0 auto;
-  }
-
-  .wwii-board.has-left-ticks > section[id="sec2"]:has(.stack-line)::after {
-    content: "";
-    position: absolute;
-    display: block;
-    top: calc(var(--top-row-icon-offset) + 75px);
-    left: -7px;
-    width: var(--left-tick-length);
-    height: var(--connector-width);
-    background: var(--connector-color);
-    z-index: 2;
-    transform: translateY(-50%);
-  }
-
-  .wwii-board.has-left-ticks > section[id="sec3"]:has(img)::after {
-    content: "";
-    position: absolute;
-    display: block;
-    top: var(--sec3-tick-center);
-    left: var(--left-stack-offset);
-    width: var(--left-tick-length-lower);
-    height: var(--connector-width);
-    background: var(--connector-color);
-    z-index: 2;
-    transform: translateY(-50%);
-  }
-
-  .board-caption {
-    margin-top: 18px;
-    color: var(--muted);
-    line-height: 1.7;
-  }
-
-  .board-caption a {
-    color: #fff4cf;
-    font-weight: 600;
-    text-decoration: none;
-  }
-
-  .board-caption a:hover,
-  .board-caption a:focus-visible {
-    text-decoration: underline;
-  }
-
-  .wwii-board #sec2,
-  .wwii-board #sec3 {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .wwii-board .unit-label {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 0.78rem;
-    line-height: 1.35;
-    max-width: 144px;
-    text-align: center;
-  }
-
-  .wwii-board #sec3 .unit-label {
-    margin-top: 8px;
-    font-size: 0.74rem;
-    max-width: 132px;
-  }
-</style>
-</head>
-
-<body>
-  <div class="page-shell">
-    <header class="hero-compact">
-      <div class="hero-copy">
-        <p class="eyebrow">Modern Era Reference</p>
-        <h1>1st Infantry Division</h1>
-        <p>
-          A World War II order of battle page styled to match the 1989 division boards. The layout keeps the division symbol at the top, the major subordinate units beneath it, and the infantry, artillery, and division support elements arranged in the rows below.
-        </p>
-        <div class="top-nav">
-          <a href="1ID.html">Back to 1ID History</a>
-          <a href="1ID_WWI.html">WWI OOB</a>
-          <a href="1ID_Vietnam.html">1960s / Vietnam OOB</a>
-          <a href="div_index.html">Back to Division Index</a>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="1st Infantry Division order of battle in World War II, 1944–45. Explore the division’s units and open illustrated company and battery diagrams.">
+    <title>1st Infantry Division – World War II Order of Battle</title>
+    <link rel="stylesheet" href="wwi-division-board.css">
+    <link rel="stylesheet" href="1980s-company.css">
+    <link rel="stylesheet" href="1945/board.css">
+    <link rel="icon" href="../US%20Infantry%20Regiments/images/division-patches/1st-infantry.svg">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero-compact">
+        <div class="hero-copy">
+          <p class="eyebrow">World War II · Infantry</p>
+          <h1>1st Infantry Division</h1>
+          <p>The Big Red One landed near Oran in November 1942, fought in Sicily and sent the 16th Infantry ashore in the first wave at Omaha Beach on 6 June 1944.</p>
+          <nav class="top-nav" aria-label="Division history">
+            <a href="div_index.html#infantry">Back to Division Index</a>
+            <a href="index.html#wwii">All WWII divisions</a>
+            <a href="1ID.html">1st Division history</a>
+            <a href="1ID_WWI.html">WWI OOB</a>
+            <a href="1ID_1960s.html">1960s OOB</a>
+            <a href="1ID_Vietnam.html">Vietnam OOB</a>
+            <a href="1ID_1970s.html">1970s OOB</a>
+            <a href="1ID_1980s.html">1980s OOB</a>
+          </nav>
         </div>
-      </div>
-    </header>
+        <img class="patch" src="../US%20Infantry%20Regiments/images/division-patches/1st-infantry.svg" alt="1st Infantry Division shoulder sleeve insignia">
+      </header>
 
-    <section class="board-shell">
-      <div class="board-header">
-        <p>The icon board below uses the 1989 OOB page style while expanding the 1st Infantry Division's World War II order of battle beyond the infantry chain to include reconnaissance, divisional artillery, engineers, medical, special troops, and attached anti-aircraft artillery. Units without dedicated local artwork use the shared placeholder symbol from the repo root.</p>
-      </div>
-      <div class="board-scroll">
-        <div class="unit-board wwii-board has-top-hierarchy has-left-ticks">
-          <section id="sec1">
-            <img src="BLU 1ID short v1.png" alt="1st Infantry Division symbol" width="200" height="200">
+      <main>
+        <section class="board-shell" aria-labelledby="chart-title">
+          <div class="board-header">
+            <h2 id="chart-title">Order of battle · 1944–45</h2>
+            <a href="#companies">Company diagrams</a>
+            <a href="#troops">Division troops</a>
+            <a href="#references">Organization and sources</a>
+          </div>
+          <nav class="command-links" aria-label="Jump to a command">
+            <a href="#16-inf">16th Infantry</a>
+            <a href="#18-inf">18th Infantry</a>
+            <a href="#26-inf">26th Infantry</a>
+            <a href="#artillery">Division Artillery</a>
+          </nav>
+          <div class="unit-board" id="companies">
+            <div class="headquarters">
+              <a class="unit" href="1945/1ID/units/hq.png"><img src="1945/1ID/units/hq.png" width="140" height="140" alt=""><span>1st Infantry Division</span></a>
+              <p>United States Army · Infantry division</p>
+            </div>
+            <div class="commands count-4">
+              <section class="command">
+                <h3 id="16-inf"><a class="unit" href="1945/1ID/units/16-inf.png"><img src="1945/1ID/units/16-inf.png" width="114" height="114" alt=""><span>16th Infantry</span></a></h3>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-16-inf-hq" href="1945/1ID/16-inf-hq.png"
+                       aria-label="16th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/16-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-16-inf-cannon" href="1945/1ID/16-inf-cannon.png"
+                       aria-label="16th Infantry · Cannon Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons each have two short 105 mm M3 howitzers.">
+                      <img src="1945/1ID/16-inf-cannon.png" width="48" height="48" alt="" loading="lazy"><span>Cannon Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-16-inf-at" href="1945/1ID/16-inf-at.png"
+                       aria-label="16th Infantry · Antitank Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons of three 57 mm guns and an antitank mine platoon.">
+                      <img src="1945/1ID/16-inf-at.png" width="48" height="48" alt="" loading="lazy"><span>Antitank Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-16-inf-svc" href="1945/1ID/16-inf-svc.png"
+                       aria-label="16th Infantry · Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Supply, transport, maintenance and ammunition details.">
+                      <img src="1945/1ID/16-inf-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Company</span>
+                    </a>
+                  </li>
+                  <li class="has-company" id="1-16">
+                    <a class="unit" href="1945/1ID/units/1-16.png"><img src="1945/1ID/units/1-16.png" width="62" height="62" alt="" loading="lazy"><span>1st Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-16-hq" href="1945/1ID/1-16-hq.png"
+                           aria-label="1st Bn · 16th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/1-16-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-16-a" href="1945/1ID/1-16-a.png"
+                           aria-label="1st Bn · 16th Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-16-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-16-b" href="1945/1ID/1-16-b.png"
+                           aria-label="1st Bn · 16th Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-16-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-16-c" href="1945/1ID/1-16-c.png"
+                           aria-label="1st Bn · 16th Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-16-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-16-d" href="1945/1ID/1-16-d.png"
+                           aria-label="1st Bn · 16th Infantry · Heavy Weapons Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/1-16-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-16">
+                    <a class="unit" href="1945/1ID/units/2-16.png"><img src="1945/1ID/units/2-16.png" width="62" height="62" alt="" loading="lazy"><span>2nd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-16-hq" href="1945/1ID/2-16-hq.png"
+                           aria-label="2nd Bn · 16th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/2-16-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-16-e" href="1945/1ID/2-16-e.png"
+                           aria-label="2nd Bn · 16th Infantry · Rifle Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-16-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-16-f" href="1945/1ID/2-16-f.png"
+                           aria-label="2nd Bn · 16th Infantry · Rifle Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-16-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-16-g" href="1945/1ID/2-16-g.png"
+                           aria-label="2nd Bn · 16th Infantry · Rifle Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-16-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-16-h" href="1945/1ID/2-16-h.png"
+                           aria-label="2nd Bn · 16th Infantry · Heavy Weapons Company H" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/2-16-h.png" width="48" height="48" alt="" loading="lazy"><span>Company H</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-16">
+                    <a class="unit" href="1945/1ID/units/3-16.png"><img src="1945/1ID/units/3-16.png" width="62" height="62" alt="" loading="lazy"><span>3rd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-16-hq" href="1945/1ID/3-16-hq.png"
+                           aria-label="3rd Bn · 16th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/3-16-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-16-i" href="1945/1ID/3-16-i.png"
+                           aria-label="3rd Bn · 16th Infantry · Rifle Company I" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-16-i.png" width="48" height="48" alt="" loading="lazy"><span>Company I</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-16-k" href="1945/1ID/3-16-k.png"
+                           aria-label="3rd Bn · 16th Infantry · Rifle Company K" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-16-k.png" width="48" height="48" alt="" loading="lazy"><span>Company K</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-16-l" href="1945/1ID/3-16-l.png"
+                           aria-label="3rd Bn · 16th Infantry · Rifle Company L" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-16-l.png" width="48" height="48" alt="" loading="lazy"><span>Company L</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-16-m" href="1945/1ID/3-16-m.png"
+                           aria-label="3rd Bn · 16th Infantry · Heavy Weapons Company M" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/3-16-m.png" width="48" height="48" alt="" loading="lazy"><span>Company M</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="18-inf"><a class="unit" href="1945/1ID/units/18-inf.png"><img src="1945/1ID/units/18-inf.png" width="114" height="114" alt=""><span>18th Infantry</span></a></h3>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-18-inf-hq" href="1945/1ID/18-inf-hq.png"
+                       aria-label="18th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/18-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-18-inf-cannon" href="1945/1ID/18-inf-cannon.png"
+                       aria-label="18th Infantry · Cannon Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons each have two short 105 mm M3 howitzers.">
+                      <img src="1945/1ID/18-inf-cannon.png" width="48" height="48" alt="" loading="lazy"><span>Cannon Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-18-inf-at" href="1945/1ID/18-inf-at.png"
+                       aria-label="18th Infantry · Antitank Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons of three 57 mm guns and an antitank mine platoon.">
+                      <img src="1945/1ID/18-inf-at.png" width="48" height="48" alt="" loading="lazy"><span>Antitank Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-18-inf-svc" href="1945/1ID/18-inf-svc.png"
+                       aria-label="18th Infantry · Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Supply, transport, maintenance and ammunition details.">
+                      <img src="1945/1ID/18-inf-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Company</span>
+                    </a>
+                  </li>
+                  <li class="has-company" id="1-18">
+                    <a class="unit" href="1945/1ID/units/1-18.png"><img src="1945/1ID/units/1-18.png" width="62" height="62" alt="" loading="lazy"><span>1st Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-18-hq" href="1945/1ID/1-18-hq.png"
+                           aria-label="1st Bn · 18th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/1-18-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-18-a" href="1945/1ID/1-18-a.png"
+                           aria-label="1st Bn · 18th Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-18-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-18-b" href="1945/1ID/1-18-b.png"
+                           aria-label="1st Bn · 18th Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-18-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-18-c" href="1945/1ID/1-18-c.png"
+                           aria-label="1st Bn · 18th Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-18-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-18-d" href="1945/1ID/1-18-d.png"
+                           aria-label="1st Bn · 18th Infantry · Heavy Weapons Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/1-18-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-18">
+                    <a class="unit" href="1945/1ID/units/2-18.png"><img src="1945/1ID/units/2-18.png" width="62" height="62" alt="" loading="lazy"><span>2nd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-18-hq" href="1945/1ID/2-18-hq.png"
+                           aria-label="2nd Bn · 18th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/2-18-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-18-e" href="1945/1ID/2-18-e.png"
+                           aria-label="2nd Bn · 18th Infantry · Rifle Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-18-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-18-f" href="1945/1ID/2-18-f.png"
+                           aria-label="2nd Bn · 18th Infantry · Rifle Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-18-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-18-g" href="1945/1ID/2-18-g.png"
+                           aria-label="2nd Bn · 18th Infantry · Rifle Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-18-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-18-h" href="1945/1ID/2-18-h.png"
+                           aria-label="2nd Bn · 18th Infantry · Heavy Weapons Company H" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/2-18-h.png" width="48" height="48" alt="" loading="lazy"><span>Company H</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-18">
+                    <a class="unit" href="1945/1ID/units/3-18.png"><img src="1945/1ID/units/3-18.png" width="62" height="62" alt="" loading="lazy"><span>3rd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-18-hq" href="1945/1ID/3-18-hq.png"
+                           aria-label="3rd Bn · 18th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/3-18-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-18-i" href="1945/1ID/3-18-i.png"
+                           aria-label="3rd Bn · 18th Infantry · Rifle Company I" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-18-i.png" width="48" height="48" alt="" loading="lazy"><span>Company I</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-18-k" href="1945/1ID/3-18-k.png"
+                           aria-label="3rd Bn · 18th Infantry · Rifle Company K" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-18-k.png" width="48" height="48" alt="" loading="lazy"><span>Company K</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-18-l" href="1945/1ID/3-18-l.png"
+                           aria-label="3rd Bn · 18th Infantry · Rifle Company L" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-18-l.png" width="48" height="48" alt="" loading="lazy"><span>Company L</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-18-m" href="1945/1ID/3-18-m.png"
+                           aria-label="3rd Bn · 18th Infantry · Heavy Weapons Company M" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/3-18-m.png" width="48" height="48" alt="" loading="lazy"><span>Company M</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="26-inf"><a class="unit" href="1945/1ID/units/26-inf.png"><img src="1945/1ID/units/26-inf.png" width="114" height="114" alt=""><span>26th Infantry</span></a></h3>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-26-inf-hq" href="1945/1ID/26-inf-hq.png"
+                       aria-label="26th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/26-inf-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-26-inf-cannon" href="1945/1ID/26-inf-cannon.png"
+                       aria-label="26th Infantry · Cannon Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons each have two short 105 mm M3 howitzers.">
+                      <img src="1945/1ID/26-inf-cannon.png" width="48" height="48" alt="" loading="lazy"><span>Cannon Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-26-inf-at" href="1945/1ID/26-inf-at.png"
+                       aria-label="26th Infantry · Antitank Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three platoons of three 57 mm guns and an antitank mine platoon.">
+                      <img src="1945/1ID/26-inf-at.png" width="48" height="48" alt="" loading="lazy"><span>Antitank Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-26-inf-svc" href="1945/1ID/26-inf-svc.png"
+                       aria-label="26th Infantry · Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Supply, transport, maintenance and ammunition details.">
+                      <img src="1945/1ID/26-inf-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Company</span>
+                    </a>
+                  </li>
+                  <li class="has-company" id="1-26">
+                    <a class="unit" href="1945/1ID/units/1-26.png"><img src="1945/1ID/units/1-26.png" width="62" height="62" alt="" loading="lazy"><span>1st Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-26-hq" href="1945/1ID/1-26-hq.png"
+                           aria-label="1st Bn · 26th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/1-26-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-26-a" href="1945/1ID/1-26-a.png"
+                           aria-label="1st Bn · 26th Infantry · Rifle Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-26-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-26-b" href="1945/1ID/1-26-b.png"
+                           aria-label="1st Bn · 26th Infantry · Rifle Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-26-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-26-c" href="1945/1ID/1-26-c.png"
+                           aria-label="1st Bn · 26th Infantry · Rifle Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/1-26-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-1-26-d" href="1945/1ID/1-26-d.png"
+                           aria-label="1st Bn · 26th Infantry · Heavy Weapons Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/1-26-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="2-26">
+                    <a class="unit" href="1945/1ID/units/2-26.png"><img src="1945/1ID/units/2-26.png" width="62" height="62" alt="" loading="lazy"><span>2nd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-26-hq" href="1945/1ID/2-26-hq.png"
+                           aria-label="2nd Bn · 26th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/2-26-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-26-e" href="1945/1ID/2-26-e.png"
+                           aria-label="2nd Bn · 26th Infantry · Rifle Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-26-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-26-f" href="1945/1ID/2-26-f.png"
+                           aria-label="2nd Bn · 26th Infantry · Rifle Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-26-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-26-g" href="1945/1ID/2-26-g.png"
+                           aria-label="2nd Bn · 26th Infantry · Rifle Company G" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/2-26-g.png" width="48" height="48" alt="" loading="lazy"><span>Company G</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-2-26-h" href="1945/1ID/2-26-h.png"
+                           aria-label="2nd Bn · 26th Infantry · Heavy Weapons Company H" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/2-26-h.png" width="48" height="48" alt="" loading="lazy"><span>Company H</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="3-26">
+                    <a class="unit" href="1945/1ID/units/3-26.png"><img src="1945/1ID/units/3-26.png" width="62" height="62" alt="" loading="lazy"><span>3rd Battalion</span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-26-hq" href="1945/1ID/3-26-hq.png"
+                           aria-label="3rd Bn · 26th Infantry · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Headquarters with communications, ammunition and pioneer teams, and three 57 mm guns.">
+                          <img src="1945/1ID/3-26-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-26-i" href="1945/1ID/3-26-i.png"
+                           aria-label="3rd Bn · 26th Infantry · Rifle Company I" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-26-i.png" width="48" height="48" alt="" loading="lazy"><span>Company I</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-26-k" href="1945/1ID/3-26-k.png"
+                           aria-label="3rd Bn · 26th Infantry · Rifle Company K" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-26-k.png" width="48" height="48" alt="" loading="lazy"><span>Company K</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-26-l" href="1945/1ID/3-26-l.png"
+                           aria-label="3rd Bn · 26th Infantry · Rifle Company L" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Three rifle platoons each have three 12-man squads. The weapons platoon has two light machine guns and three 60 mm mortars.">
+                          <img src="1945/1ID/3-26-l.png" width="48" height="48" alt="" loading="lazy"><span>Company L</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-3-26-m" href="1945/1ID/3-26-m.png"
+                           aria-label="3rd Bn · 26th Infantry · Heavy Weapons Company M" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Two machine-gun platoons with four M1917A1s each and one platoon of six 81 mm mortars.">
+                          <img src="1945/1ID/3-26-m.png" width="48" height="48" alt="" loading="lazy"><span>Company M</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+              <section class="command">
+                <h3 id="artillery"><a class="unit" href="1945/1ID/units/artillery.png"><img src="1945/1ID/units/artillery.png" width="114" height="114" alt=""><span>Division Artillery</span></a></h3>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-artillery-hq" href="1945/1ID/artillery-hq.png"
+                       aria-label="1st Infantry Div Artillery · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/artillery-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                    </a>
+                  </li>
+                  <li class="has-company" id="5-fa">
+                    <a class="unit" href="1945/1ID/units/5-fa.png"><img src="1945/1ID/units/5-fa.png" width="62" height="62" alt="" loading="lazy"><span>5th Field Artillery Battalion<small>155 mm howitzers</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-fa-hq" href="1945/1ID/5-fa-hq.png"
+                           aria-label="5th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battery headquarters, observers, communications and battalion fire direction.">
+                          <img src="1945/1ID/5-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-fa-a" href="1945/1ID/5-fa-a.png"
+                           aria-label="5th FA Bn · Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 155 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/5-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-fa-b" href="1945/1ID/5-fa-b.png"
+                           aria-label="5th FA Bn · Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 155 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/5-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-fa-c" href="1945/1ID/5-fa-c.png"
+                           aria-label="5th FA Bn · Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 155 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/5-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-5-fa-svc" href="1945/1ID/5-fa-svc.png"
+                           aria-label="5th FA Bn · Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Supply, transport, maintenance and ammunition details.">
+                          <img src="1945/1ID/5-fa-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Battery</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="7-fa">
+                    <a class="unit" href="1945/1ID/units/7-fa.png"><img src="1945/1ID/units/7-fa.png" width="62" height="62" alt="" loading="lazy"><span>7th Field Artillery Battalion<small>105 mm howitzers</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-7-fa-hq" href="1945/1ID/7-fa-hq.png"
+                           aria-label="7th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battery headquarters, observers, communications and battalion fire direction.">
+                          <img src="1945/1ID/7-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-7-fa-a" href="1945/1ID/7-fa-a.png"
+                           aria-label="7th FA Bn · Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/7-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-7-fa-b" href="1945/1ID/7-fa-b.png"
+                           aria-label="7th FA Bn · Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/7-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-7-fa-c" href="1945/1ID/7-fa-c.png"
+                           aria-label="7th FA Bn · Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/7-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-7-fa-svc" href="1945/1ID/7-fa-svc.png"
+                           aria-label="7th FA Bn · Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Supply, transport, maintenance and ammunition details.">
+                          <img src="1945/1ID/7-fa-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Battery</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="32-fa">
+                    <a class="unit" href="1945/1ID/units/32-fa.png"><img src="1945/1ID/units/32-fa.png" width="62" height="62" alt="" loading="lazy"><span>32nd Field Artillery Battalion<small>105 mm howitzers</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-32-fa-hq" href="1945/1ID/32-fa-hq.png"
+                           aria-label="32nd FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battery headquarters, observers, communications and battalion fire direction.">
+                          <img src="1945/1ID/32-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-32-fa-a" href="1945/1ID/32-fa-a.png"
+                           aria-label="32nd FA Bn · Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/32-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-32-fa-b" href="1945/1ID/32-fa-b.png"
+                           aria-label="32nd FA Bn · Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/32-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-32-fa-c" href="1945/1ID/32-fa-c.png"
+                           aria-label="32nd FA Bn · Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/32-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-32-fa-svc" href="1945/1ID/32-fa-svc.png"
+                           aria-label="32nd FA Bn · Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Supply, transport, maintenance and ammunition details.">
+                          <img src="1945/1ID/32-fa-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Battery</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="has-company" id="33-fa">
+                    <a class="unit" href="1945/1ID/units/33-fa.png"><img src="1945/1ID/units/33-fa.png" width="62" height="62" alt="" loading="lazy"><span>33rd Field Artillery Battalion<small>105 mm howitzers</small></span></a>
+                    <ul>
+                      <li class="company-row">
+                        <a class="company-card" id="card-33-fa-hq" href="1945/1ID/33-fa-hq.png"
+                           aria-label="33rd FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Battery headquarters, observers, communications and battalion fire direction.">
+                          <img src="1945/1ID/33-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-33-fa-a" href="1945/1ID/33-fa-a.png"
+                           aria-label="33rd FA Bn · Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/33-fa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-33-fa-b" href="1945/1ID/33-fa-b.png"
+                           aria-label="33rd FA Bn · Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/33-fa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-33-fa-c" href="1945/1ID/33-fa-c.png"
+                           aria-label="33rd FA Bn · Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Four 105 mm howitzers with representative crews and supporting teams.">
+                          <img src="1945/1ID/33-fa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                        </a>
+                      </li>
+                      <li class="company-row">
+                        <a class="company-card" id="card-33-fa-svc" href="1945/1ID/33-fa-svc.png"
+                           aria-label="33rd FA Bn · Service Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                           data-description="Supply, transport, maintenance and ammunition details.">
+                          <img src="1945/1ID/33-fa-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Battery</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </section>
+            </div>
+          </div>
+          <section id="troops" aria-labelledby="troops-title">
+            <h2 id="troops-title">Division troops</h2>
+            <ul class="troops">
+              <li class="has-company" id="unit-engineer">
+                <a class="unit" href="1945/1ID/units/engineer.png"><img src="1945/1ID/units/engineer.png" width="82" height="82" alt="" loading="lazy"><span>1st Engineer Combat Battalion</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-engineer-hq" href="1945/1ID/engineer-hq.png"
+                       aria-label="1st Engineers · Headquarters and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/engineer-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ and Service Company</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-engineer-a" href="1945/1ID/engineer-a.png"
+                       aria-label="1st Engineers · Engineer Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons with headquarters and pioneer equipment.">
+                      <img src="1945/1ID/engineer-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-engineer-b" href="1945/1ID/engineer-b.png"
+                       aria-label="1st Engineers · Engineer Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons with headquarters and pioneer equipment.">
+                      <img src="1945/1ID/engineer-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-engineer-c" href="1945/1ID/engineer-c.png"
+                       aria-label="1st Engineers · Engineer Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three engineer platoons with headquarters and pioneer equipment.">
+                      <img src="1945/1ID/engineer-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-medical">
+                <a class="unit" href="1945/1ID/units/medical.png"><img src="1945/1ID/units/medical.png" width="82" height="82" alt="" loading="lazy"><span>1st Medical Battalion</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-medical-hq" href="1945/1ID/medical-hq.png"
+                       aria-label="1st Medical Bn · Headquarters Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/medical-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Detachment</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-medical-a" href="1945/1ID/medical-a.png"
+                       aria-label="1st Medical Bn · Collecting Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Litter bearers, ambulance crews and collecting station teams.">
+                      <img src="1945/1ID/medical-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-medical-b" href="1945/1ID/medical-b.png"
+                       aria-label="1st Medical Bn · Collecting Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Litter bearers, ambulance crews and collecting station teams.">
+                      <img src="1945/1ID/medical-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-medical-c" href="1945/1ID/medical-c.png"
+                       aria-label="1st Medical Bn · Collecting Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Litter bearers, ambulance crews and collecting station teams.">
+                      <img src="1945/1ID/medical-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-medical-d" href="1945/1ID/medical-d.png"
+                       aria-label="1st Medical Bn · Clearing Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Two clearing platoons with treatment tents and ambulances.">
+                      <img src="1945/1ID/medical-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-aaa">
+                <a class="unit" href="1945/1ID/units/aaa.png"><img src="1945/1ID/units/aaa.png" width="82" height="82" alt="" loading="lazy"><span>103rd Antiaircraft Artillery Battalion<small>Automatic weapons · Attached</small></span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-aaa-hq" href="1945/1ID/aaa-hq.png"
+                       aria-label="103rd AAA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Command, communications and supporting sections.">
+                      <img src="1945/1ID/aaa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-aaa-a" href="1945/1ID/aaa-a.png"
+                       aria-label="103rd AAA Bn · Automatic Weapons Battery A" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Two platoons, each with four 40 mm Bofors guns and four quadruple .50-caliber mounts.">
+                      <img src="1945/1ID/aaa-a.png" width="48" height="48" alt="" loading="lazy"><span>Battery A</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-aaa-b" href="1945/1ID/aaa-b.png"
+                       aria-label="103rd AAA Bn · Automatic Weapons Battery B" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Two platoons, each with four 40 mm Bofors guns and four quadruple .50-caliber mounts.">
+                      <img src="1945/1ID/aaa-b.png" width="48" height="48" alt="" loading="lazy"><span>Battery B</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-aaa-c" href="1945/1ID/aaa-c.png"
+                       aria-label="103rd AAA Bn · Automatic Weapons Battery C" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Two platoons, each with four 40 mm Bofors guns and four quadruple .50-caliber mounts.">
+                      <img src="1945/1ID/aaa-c.png" width="48" height="48" alt="" loading="lazy"><span>Battery C</span>
+                    </a>
+                  </li>
+                  <li class="company-row">
+                    <a class="company-card" id="card-aaa-d" href="1945/1ID/aaa-d.png"
+                       aria-label="103rd AAA Bn · Automatic Weapons Battery D" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Two platoons, each with four 40 mm Bofors guns and four quadruple .50-caliber mounts.">
+                      <img src="1945/1ID/aaa-d.png" width="48" height="48" alt="" loading="lazy"><span>Battery D</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-recon">
+                <a class="unit" href="1945/1ID/units/recon.png"><img src="1945/1ID/units/recon.png" width="82" height="82" alt="" loading="lazy"><span>1st Cavalry Reconnaissance Troop</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-recon-recon" href="1945/1ID/recon-recon.png"
+                       aria-label="1st Infantry Div · Reconnaissance Troop" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Three reconnaissance platoons of M8 armored cars, jeeps and 60 mm mortar teams.">
+                      <img src="1945/1ID/recon-recon.png" width="48" height="48" alt="" loading="lazy"><span>Recon Troop</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li id="unit-special">
+                <a class="unit" href="1945/1ID/units/special.png"><img src="1945/1ID/units/special.png" width="82" height="82" alt="" loading="lazy"><span>Headquarters, Special Troops</span></a>
+              </li>
+              <li class="has-company" id="unit-hqco">
+                <a class="unit" href="1945/1ID/units/hqco.png"><img src="1945/1ID/units/hqco.png" width="82" height="82" alt="" loading="lazy"><span>Division Headquarters Company</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-hqco-hqco" href="1945/1ID/hqco-hqco.png"
+                       aria-label="1st Infantry Div · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Division command post, communications and security.">
+                      <img src="1945/1ID/hqco-hqco.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-sig">
+                <a class="unit" href="1945/1ID/units/sig.png"><img src="1945/1ID/units/sig.png" width="82" height="82" alt="" loading="lazy"><span>1st Signal Company</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-sig-sig" href="1945/1ID/sig-sig.png"
+                       aria-label="1st Infantry Div · Signal Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Radio and wire teams maintain the division communications network.">
+                      <img src="1945/1ID/sig-sig.png" width="48" height="48" alt="" loading="lazy"><span>Signal Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-qm">
+                <a class="unit" href="1945/1ID/units/qm.png"><img src="1945/1ID/units/qm.png" width="82" height="82" alt="" loading="lazy"><span>1st Quartermaster Company</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-qm-qm" href="1945/1ID/qm-qm.png"
+                       aria-label="1st Infantry Div · Quartermaster Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Motor transport, distribution and vehicle maintenance.">
+                      <img src="1945/1ID/qm-qm.png" width="48" height="48" alt="" loading="lazy"><span>Quartermaster Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-ord">
+                <a class="unit" href="1945/1ID/units/ord.png"><img src="1945/1ID/units/ord.png" width="82" height="82" alt="" loading="lazy"><span>701st Ordnance Light Maintenance Company</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-ord-ord" href="1945/1ID/ord-ord.png"
+                       aria-label="1st Infantry Div · Ordnance Light Maintenance Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Equipment repair, mobile workshops and replacement parts.">
+                      <img src="1945/1ID/ord-ord.png" width="48" height="48" alt="" loading="lazy"><span>Ordnance Company</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="has-company" id="unit-mp">
+                <a class="unit" href="1945/1ID/units/mp.png"><img src="1945/1ID/units/mp.png" width="82" height="82" alt="" loading="lazy"><span>Military Police Platoon</span></a>
+                <ul>
+                  <li class="company-row">
+                    <a class="company-card" id="card-mp-mp" href="1945/1ID/mp-mp.png"
+                       aria-label="1st Infantry Div · Military Police Platoon" aria-haspopup="dialog" aria-controls="company-viewer"
+                       data-description="Traffic control and security details.">
+                      <img src="1945/1ID/mp-mp.png" width="48" height="48" alt="" loading="lazy"><span>MP Platoon</span>
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li id="unit-band">
+                <a class="unit" href="1945/1ID/units/band.png"><img src="1945/1ID/units/band.png" width="82" height="82" alt="" loading="lazy"><span>Division Band</span></a>
+              </li>
+              <li id="unit-cic">
+                <a class="unit" href="1945/1ID/units/cic.png"><img src="1945/1ID/units/cic.png" width="82" height="82" alt="" loading="lazy"><span>1st Counterintelligence Corps Detachment</span></a>
+              </li>
+            </ul>
           </section>
+        </section>
 
-          <section id="sec2">
-            <img src="../US Infantry Regiments/images/BLU USA 16 IN RGT.png" alt="16th Infantry Regiment symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 2;" aria-hidden="true"></span>
-          </section>
-          <section id="sec2">
-            <img src="../US Infantry Regiments/images/BLU USA 18 IN RGT.png" alt="18th Infantry Regiment symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 2;" aria-hidden="true"></span>
-          </section>
-          <section id="sec2">
-            <img src="../US Infantry Regiments/images/BLU USA 26 IN RGT.png" alt="26th Infantry Regiment symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 2;" aria-hidden="true"></span>
-          </section>
-          <section id="sec2">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Cavalry Reconnaissance Troop (Mechanized) placeholder symbol" title="1st Cavalry Reconnaissance Troop (Mechanized)" width="150" height="150">
-            <p class="unit-label">1st Cavalry Reconnaissance Troop (Mechanized)</p>
-          </section>
-          <section id="sec2">
-            <img src="../../industrial/1ID/BLU FAB-1ID short v1.png" alt="1st Infantry Division Artillery symbol" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 3;" aria-hidden="true"></span>
-          </section>
-          <section id="sec2">
-            <img src="../../industrial/1ID/BLU 1 ENG BN short v1.png" alt="1st Engineer Combat Battalion symbol" width="150" height="150">
-          </section>
-          <section id="sec2">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Medical Battalion placeholder symbol" title="1st Medical Battalion" width="150" height="150">
-            <p class="unit-label">1st Medical Battalion</p>
-          </section>
-          <section id="sec2">
-            <img src="../../BLU Unit Placeholder.png" alt="Headquarters, Special Troops, 1st Infantry Division placeholder symbol" title="Headquarters, Special Troops, 1st Infantry Division" width="150" height="150">
-            <span class="stack-line" style="--stack-depth: 6;" aria-hidden="true"></span>
-            <p class="unit-label">Headquarters, Special Troops, 1st Infantry Division</p>
-          </section>
-          <section id="sec2">
-            <img src="../../BLU Unit Placeholder.png" alt="103rd Anti-Aircraft Artillery Battalion placeholder symbol" title="103rd Anti-Aircraft Artillery Battalion (Automatic Weapons)" width="150" height="150">
-            <p class="unit-label">103rd Anti-Aircraft Artillery Battalion (Automatic Weapons)</p>
-          </section>
+        <section id="references" class="board-shell" aria-labelledby="notes-title">
+          <h2 id="notes-title">Organization and sources</h2>
+          <p>The 103rd Antiaircraft Artillery Automatic Weapons Battalion (mobile) served on attachment from 16 June 1944 to 7 February 1945 and again from 24 February to 8 May 1945. Battery B served separately with the division from 12 to 15 June 1944.</p>
+          <p>Companies A–D belonged to the 1st Battalion, E–H to the 2nd and I, K, L and M to the 3rd. Companies D, H and M supplied heavy machine guns and 81 mm mortars.</p>
+          <p>The February 1944 table authorized 193 soldiers per rifle company. Its three rifle platoons each had a five-man headquarters and three 12-man squads. The MG and 60 sections belonged to the weapons platoon. The automatic rifle beside each squad represents its Browning automatic rifle.</p>
+          <p>The heavy weapons company had 160 soldiers, eight water-cooled Browning machine guns and six 81 mm mortars. The diagrams group headquarters personnel by function.</p>
+          <p>The roster covers the principal units for this period. Attachments changed during operations. The diagrams use representative crews, support sections and vehicle types. Actual strengths and equipment varied in the field.</p>
+          <h3>Regimental histories</h3>
+          <div class="regiments">
+            <a href="../US%20Infantry%20Regiments/16RGT.html">16th Infantry</a>
+            <a href="../US%20Infantry%20Regiments/18RGT.html">18th Infantry</a>
+            <a href="../US%20Infantry%20Regiments/26RGT.html">26th Infantry</a>
+          </div>
+          <h3>Sources</h3>
+          <ul>
+            <li><a href="https://www.ibiblio.org/45wwiiresources/wwiiorderffbattle/wwiiorderoffbattle.pdf#page=25">Office of the Theater Historian, Order of Battle of the United States Army, European Theater, 1st Infantry Division</a></li>
+            <li><a href="https://armydivs.com/1st-infantry-division.html">US Army Divisions in World War II, 1st Infantry Division</a></li>
+            <li>War Department, Tables of Organization and Equipment 7-11 through 7-19 (26 February 1944) and 5-17 (13 March 1944). See also 2-27 (15 July 1943), 6-27 and 6-337 (27 September 1944).</li>
+            <li><a href="https://www.niehorster.org/013_usa/44_org/div-inf/div-inf.html">Leo Niehorster, U.S. infantry division organization, 1 June 1944</a></li>
+            <li>War Department, Table of Organization and Equipment 44-27, Antiaircraft Artillery Automatic Weapons Battery, Mobile.</li>
+            <li><a href="https://www.med-dept.com/articles/organization-medical-department-units-personnel-vehicles/">WWII U.S. Medical Research Centre, Medical Department units, personnel and vehicles</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-16.pdf#page=184">U.S. Army Center of Military History, The Organizational History of Field Artillery</a></li>
+          </ul>
+        </section>
+      </main>
 
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 1 BN 16 IN RGT.png" alt="1st Battalion, 16th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 1 BN 18 IN RGT.png" alt="1st Battalion, 18th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 1 BN 26 IN RGT.png" alt="1st Battalion, 26th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="5th Field Artillery Battalion placeholder symbol" title="5th Field Artillery Battalion (155mm)" width="125" height="125">
-            <p class="unit-label">5th Field Artillery Battalion (155mm)</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="Headquarters Company, 1st Infantry Division placeholder symbol" title="Headquarters Company, 1st Infantry Division" width="125" height="125">
-            <p class="unit-label">Headquarters Company, 1st Infantry Division</p>
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 2 BN 16 IN RGT.png" alt="2nd Battalion, 16th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 2 BN 18 IN RGT.png" alt="2nd Battalion, 18th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 2 BN 26 IN RGT.png" alt="2nd Battalion, 26th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="7th Field Artillery Battalion placeholder symbol" title="7th Field Artillery Battalion (105mm)" width="125" height="125">
-            <p class="unit-label">7th Field Artillery Battalion (105mm)</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="701st Ordnance Light Maintenance Company placeholder symbol" title="701st Ordnance Light Maintenance Company" width="125" height="125">
-            <p class="unit-label">701st Ordnance Light Maintenance Company</p>
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 3 BN 16 IN RGT.png" alt="3rd Battalion, 16th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 3 BN 18 IN RGT.png" alt="3rd Battalion, 18th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-            <img src="../US Infantry Regiments/images/battalion images/BLU USA 3 BN 26 IN RGT.png" alt="3rd Battalion, 26th Infantry Regiment symbol" width="125" height="125">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="32nd Field Artillery Battalion placeholder symbol" title="32nd Field Artillery Battalion (105mm)" width="125" height="125">
-            <p class="unit-label">32nd Field Artillery Battalion (105mm)</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Quartermaster Company placeholder symbol" title="1st Quartermaster Company" width="125" height="125">
-            <p class="unit-label">1st Quartermaster Company</p>
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="33rd Field Artillery Battalion placeholder symbol" title="33rd Field Artillery Battalion (105mm)" width="125" height="125">
-            <p class="unit-label">33rd Field Artillery Battalion (105mm)</p>
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Signal Company placeholder symbol" title="1st Signal Company" width="125" height="125">
-            <p class="unit-label">1st Signal Company</p>
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../industrial/1ID/BLU 1 MP v1.png" alt="Military Police Platoon symbol" title="Military Police Platoon" width="125" height="125">
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Infantry Division Band placeholder symbol" title="Band" width="125" height="125">
-            <p class="unit-label">1st Infantry Division Band</p>
-          </section>
-          <section id="sec3">
-          </section>
-
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-          </section>
-          <section id="sec3">
-            <img src="../../BLU Unit Placeholder.png" alt="1st Counterintelligence Corps Detachment placeholder symbol" title="1st Counterintelligence Corps Detachment" width="125" height="125">
-            <p class="unit-label">1st Counterintelligence Corps Detachment</p>
-          </section>
-          <section id="sec3">
-          </section>
-        </div>
-
-        <p class="board-caption">
-          Regiment reference pages:
-          <a href="../US Infantry Regiments/16RGT.html">16th Infantry Regiment</a>,
-          <a href="../US Infantry Regiments/18RGT.html">18th Infantry Regiment</a>,
-          <a href="../US Infantry Regiments/26RGT.html">26th Infantry Regiment</a>.
-        </p>
-        <p class="board-caption">
-          Units shown with the root placeholder icon because no dedicated local symbol was found: 1st Cavalry Reconnaissance Troop (Mechanized), 1st Medical Battalion, Headquarters, Special Troops, 1st Infantry Division, 103rd Anti-Aircraft Artillery Battalion, the 5th/7th/32nd/33rd Field Artillery Battalions, Headquarters Company, 701st Ordnance Light Maintenance Company, 1st Quartermaster Company, 1st Signal Company, Band, and the 1st Counterintelligence Corps Detachment. The 1st Engineer Combat Battalion, Division Artillery, and Military Police Platoon use the closest matching 1ID unit art already present in the repo.
-        </p>
-      </div>
-    </section>
-  </div>
-</body>
+      <nav class="top-nav adjacent" aria-label="Other World War II orders of battle">
+        <a href="2ID_WWII.html">2nd Infantry Division →</a>
+      </nav>
+    </div>
+    <dialog id="company-viewer" class="company-viewer" aria-label="Company diagram">
+      <form method="dialog">
+        <button aria-label="Close" title="Close" autofocus>×</button>
+      </form>
+    </dialog>
+    <script src="1918/company-viewer.js"></script>
+  </body>
 </html>

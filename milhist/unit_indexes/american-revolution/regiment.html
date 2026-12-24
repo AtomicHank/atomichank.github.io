@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home Station MTOE | American Revolution</title>
+    <link rel="icon" type="image/png" href="markers/US-inf-reg.png">
+    <link rel="stylesheet" href="../US%20Divisions/1980s-division-board.css">
+    <link rel="stylesheet" href="../US%20Divisions/1980s-company.css">
+    <link rel="stylesheet" href="regiment.css">
+    <script defer src="../us-orders/states/american-revolution.js"></script>
+    <script defer src="1775-figures.js"></script>
+    <script defer src="1775-company.js"></script>
+    <script defer src="war-links.js"></script>
+    <script defer src="regiment.js"></script>
+  </head>
+  <body class="colonial-unit">
+    <div class="page-shell">
+      <header class="hero-compact">
+        <div class="hero-copy">
+          <p class="eyebrow">United States · American Revolution</p>
+          <h1 id="unit-name">Home Station MTOE</h1>
+          <p id="summary"></p>
+          <nav class="top-nav" aria-label="Return to the unit index">
+            <a id="annual" href="../us-orders.html?era=american-revolution&amp;year=1775#state-regiments">State units</a>
+            <a href="../united-states.html#american-revolution">American Revolution</a>
+            <a href="#references">Sources</a>
+          </nav>
+        </div>
+        <img class="patch" src="../flags/united-states-13.png" alt="Thirteen-star United States flag">
+      </header>
+      <main class="board-shell">
+        <noscript>Enable JavaScript to view the companies or <a href="../us-orders.html?era=american-revolution&amp;year=1775">open the annual index</a>.</noscript>
+        <div class="board-header">
+          <h2 id="board-title">Home Station MTOE</h2>
+          <nav id="unit-nav" aria-label="Other units from this state">
+            <a id="previous">← Previous</a>
+            <select id="choose-unit" aria-label="Choose another unit"></select>
+            <a id="next">Next →</a>
+          </nav>
+        </div>
+        <section id="return" hidden aria-label="Field record"></section>
+        <div class="regiment-board">
+          <section aria-labelledby="regiment-title">
+            <h3 id="regiment-title">
+              <a class="unit" id="unit-link" aria-haspopup="dialog">
+                <img id="unit-marker" width="82" height="82" alt="">
+                <span><span id="unit-label"></span><small id="strength"></small></span>
+              </a>
+            </h3>
+            <ul id="companies" aria-label="Company diagrams"></ul>
+          </section>
+          <div class="establishment">
+            <section aria-labelledby="staff-title">
+              <h3 id="staff-title">
+                <a class="unit" id="hq-link" aria-haspopup="dialog">
+                  <img id="hq-marker" width="52" height="52" alt=""><span id="staff-heading">Headquarters and staff</span>
+                </a>
+              </h3>
+              <dl id="staff"></dl>
+            </section>
+            <section aria-labelledby="company-title">
+              <h3 id="company-title"></h3>
+              <dl id="roles"></dl>
+              <p id="company-note"></p>
+            </section>
+          </div>
+        </div>
+        <section id="references">
+          <h2>Organization and sources</h2>
+          <p id="lineage"></p>
+          <p id="notes"></p>
+          <ul id="sources"></ul>
+        </section>
+      </main>
+    </div>
+    <dialog class="company-viewer" aria-label="Unit diagram">
+      <form method="dialog"><button aria-label="Close diagram">×</button></form>
+      <img alt="">
+    </dialog>
+  </body>
+</html>

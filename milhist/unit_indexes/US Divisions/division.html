@@ -143,10 +143,12 @@
         }
 
         for (const era of entries) {
+          const showPeriodName = era.unitName !== title;
           const content = `
             <img class="collection-image" src="${era.symbol || symbol}" alt="">
             <div class="collection-content">
               <h2>${era.title}</h2>
+              ${showPeriodName ? "<p>" + era.unitName + "</p>" : ""}
               <p class="collection-tag">${key} | ${era.tag}${era.href ? " | OOB" : ""}</p>
               <p>${era.description || "Order of battle unavailable."}</p>
             </div>`;

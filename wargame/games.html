@@ -6,6 +6,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games</title>
 <link href="../css/grid.css" rel="stylesheet" type="text/css">
+<style>
+  .game-card {
+    color: inherit;
+    text-decoration: none;
+  }
+  .game-card:hover, .game-card:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+  }
+  .game-cover {
+    display: block;
+    width: calc(100% - 40px);
+    max-width: 240px;
+    height: auto;
+    margin: 0 auto 15px;
+  }
+  .game-card .text_column {
+    box-sizing: border-box;
+    width: 100%;
+    float: none;
+    padding: 0 20px;
+  }
+</style>
 </head>
 <body>
 <!-- Main Container -->
@@ -21,11 +44,12 @@
   </section>
   <!-- Stats Gallery Section -->
   <div class="gallery">
-    <div class="thumbnail"> <a href="#"><img src="images/placeholder.png" alt="" width="2000" class="cards"/></a>
-      <h4>Game (Date)</h4>
-      <p class="tag">Tag, Tag, Tag, Tag</p>
-      <p class="text_column">Synopsis</p>
-    </div>
+    <a class="thumbnail game-card" id="objective-moscow" href="objective-moscow/index.html" aria-labelledby="moscow-title">
+      <img class="game-cover" src="images/Objective-Moscow-cover-flatpack-front.jpg" alt="" width="1650" height="2085">
+      <h4 id="moscow-title">Objective: Moscow (1978)</h4>
+      <p class="tag">SPI, Cold War, Hypothetical, Strategic</p>
+      <p class="text_column">A hypothetical invasion of the Soviet Union from three fronts. NATO advances from Europe, China attacks through Siberia, and Iran pushes north through the Middle East. Players can fight individual campaigns or conduct a war across the entire Soviet Union.</p>
+    </a>
     <div class="thumbnail"> <a href="#"><img src="images/placeholder.png" alt="" width="2000" class="cards"/></a>
       <h4>Game (Date)</h4>
       <p class="tag">Tag, Tag, Tag, Tag</p>

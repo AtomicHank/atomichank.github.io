@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore U.S. Army and Marine Corps units through orders of battle, regimental histories, and unit symbols.">
+    <meta name="description" content="Browse military units by country and historical period, with period flags, regimental histories, battle maps and orders of battle.">
     <title>Unit Indexes - Military History</title>
     <link rel="stylesheet" href="subsection.css">
     <link rel="icon" type="image/svg+xml" href="../modern/battle-player/compass.svg">
@@ -17,7 +17,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><a class="home-link" href="../milhist_v2.html">Military History</a></p>
           <h1>Unit Indexes</h1>
-          <p class="hero-text">Explore U.S. Army and Marine Corps units through orders of battle, regimental histories, and unit symbols.</p>
+          <p class="hero-text">Explore unit histories, military symbols and orders of battle by country and period.</p>
         </div>
       </header>
 
@@ -40,134 +40,156 @@
         </nav>
 
         <main class="main">
-          <section id="references" class="unit-section" aria-labelledby="references-title">
-            <h2 id="references-title">Histories and orders of battle</h2>
-            <div class="reference-grid">
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Divisions/index.html">
-                  <img src="US%20Divisions/BLU%203AD%20short%20v1.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Divisions</h3>
-                    <p>Orders of battle and symbols for infantry, armored, and cavalry divisions.</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Infantry%20Regiments/index.html">
-                  <img src="US%20Infantry%20Regiments/images/BLU%20USA%2026%20IN%20RGT.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Infantry Regiments</h3>
-                    <p>Unit histories and timelines of battalion assignments.</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Artillery%20Regiments/index.html">
-                  <img src="US%20Artillery%20Regiments/BLU%20USA%207%20FA%20RGT.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Artillery Regiments</h3>
-                    <p>Field artillery regiments, their battalions, and independent units.</p>
-                  </div>
-                </a>
-              </article>
+          <section class="unit-section" id="countries" aria-labelledby="countries-title">
+            <h2 id="countries-title">Countries</h2>
+            <div class="countries">
+              <a class="topic-card country" id="australia" href="australia.html" aria-label="Australia">
+                <img src="flags/australia-national.svg" alt="Australian flag with the seven-pointed Commonwealth Star and Southern Cross">
+                <h3>Australia</h3>
+              </a>
+              <a class="topic-card country" id="austria-hungary" href="austria-hungary.html" aria-label="Austro-Hungarian Empire">
+                <img src="flags/austria-hungary-civil.png" alt="Austro-Hungarian civil ensign introduced in 1869">
+                <h3>Austro-Hungarian Empire</h3>
+              </a>
+              <a class="topic-card country" id="canada" href="canada.html" aria-label="Canada">
+                <img src="flags/canada-national.svg" alt="Canadian flag with a red maple leaf between two red bars">
+                <h3>Canada</h3>
+              </a>
+              <a class="topic-card country" id="china" href="china.html" aria-label="China">
+                <img src="flags/china-modern.svg" alt="Red flag of the People’s Republic of China with five yellow stars">
+                <h3>China</h3>
+              </a>
+              <a class="topic-card country" id="egypt" href="egypt.html" aria-label="Egypt">
+                <img src="flags/egypt-national.svg" alt="Egyptian tricolor with the Eagle of Saladin">
+                <h3>Egypt</h3>
+              </a>
+              <a class="topic-card country" id="finland" href="finland.html" aria-label="Finland">
+                <img src="flags/finland-national.svg" alt="Finnish flag with a blue cross on white">
+                <h3>Finland</h3>
+              </a>
+              <a class="topic-card country" id="france" href="france.html" aria-label="France">
+                <img src="flags/france.svg" alt="French blue, white and red tricolor">
+                <h3>France</h3>
+              </a>
+              <a class="topic-card country" id="germany" href="germany.html" aria-label="Germany">
+                <img src="flags/germany.svg" alt="Black, red and gold flag of the Federal Republic from 1949">
+                <h3>Germany</h3>
+              </a>
+              <a class="topic-card country" id="india" href="india.html" aria-label="India">
+                <img loading="lazy" src="flags/india-national.svg" alt="Indian tricolour with the navy blue Ashoka Chakra">
+                <h3>India</h3>
+              </a>
+              <a class="topic-card country" id="iran" href="iran.html" aria-label="Iran">
+                <img loading="lazy" src="flags/iran.svg" alt="Flag of the Islamic Republic of Iran adopted in 1980">
+                <h3>Iran</h3>
+              </a>
+              <a class="topic-card country" id="israel" href="israel.html" aria-label="Israel">
+                <img loading="lazy" src="flags/israel-national.svg" alt="Israeli flag with a blue Star of David between two blue stripes">
+                <h3>Israel</h3>
+              </a>
+              <a class="topic-card country" id="italy" href="italy.html" aria-label="Italy">
+                <img loading="lazy" src="flags/italy-modern.svg" alt="Italian green, white and red tricolor">
+                <h3>Italy</h3>
+              </a>
+              <a class="topic-card country" id="japan" href="japan.html" aria-label="Japan">
+                <img loading="lazy" src="flags/japan-modern.svg" alt="Japanese flag with a centered red sun on white">
+                <h3>Japan</h3>
+              </a>
+              <a class="topic-card country" id="jordan" href="jordan.html" aria-label="Jordan">
+                <img loading="lazy" src="flags/jordan-national.svg" alt="Jordanian flag with a white seven-pointed star on a red triangle and black, white and green stripes">
+                <h3>Jordan</h3>
+              </a>
+              <a class="topic-card country" id="mexico" href="mexico.html" aria-label="Mexico">
+                <img loading="lazy" src="flags/mexico-national.svg" alt="Mexican tricolour with the national arms adopted in 1968">
+                <h3>Mexico</h3>
+              </a>
+              <a class="topic-card country" id="norway" href="norway.html" aria-label="Norway">
+                <img loading="lazy" src="flags/norway-national.svg" alt="Norwegian flag with a blue cross edged in white on red">
+                <h3>Norway</h3>
+              </a>
+              <a class="topic-card country" id="poland" href="poland.html" aria-label="Poland">
+                <img loading="lazy" src="flags/poland.svg" alt="National flag of the Republic of Poland">
+                <h3>Poland</h3>
+              </a>
+              <a class="topic-card country" id="russia" href="russia.html" aria-label="Russia">
+                <img loading="lazy" src="flags/russia.svg" alt="Russian Federation tricolor in the proportions adopted in 1993">
+                <h3>Russia</h3>
+              </a>
+              <a class="topic-card country" id="soviet-union" href="soviet-union.html" aria-label="Soviet Union">
+                <img loading="lazy" src="flags/soviet-union.png" alt="Flag of the Soviet Union in 1989">
+                <h3>Soviet Union</h3>
+              </a>
+              <a class="topic-card country" id="spain" href="spain.html" aria-label="Spain">
+                <img loading="lazy" src="flags/spain-modern.svg" alt="Spanish national flag with the coat of arms adopted in 1981">
+                <h3>Spain</h3>
+              </a>
+              <a class="topic-card country" id="sweden" href="sweden.html" aria-label="Sweden">
+                <img loading="lazy" src="flags/sweden-national.svg" alt="Swedish flag with a yellow cross on blue">
+                <h3>Sweden</h3>
+              </a>
+              <a class="topic-card country" id="syria" href="syria.html" aria-label="Syria">
+                <img loading="lazy" src="flags/syria-national.svg" alt="Modern Syrian flag with three red stars on green, white and black stripes">
+                <h3>Syria</h3>
+              </a>
+              <a class="topic-card country" id="united-kingdom" href="united-kingdom.html" aria-label="United Kingdom">
+                <img loading="lazy" src="flags/uk-union.svg" alt="Union Flag with the crosses of St George, St Andrew and St Patrick">
+                <h3>United Kingdom</h3>
+              </a>
+              <a class="topic-card country" id="united-states" href="united-states.html" aria-label="United States">
+                <img loading="lazy" src="flags/united-states.png" alt="50-star United States flag">
+                <h3>United States</h3>
+              </a>
+              <a class="topic-card country" id="vietnam" href="vietnam.html" aria-label="Vietnam">
+                <img loading="lazy" src="flags/vietnam-modern.svg" alt="North Vietnamese flag with the straight-sided yellow star adopted in 1955">
+                <h3>Vietnam</h3>
+              </a>
+              <a class="topic-card country" id="yugoslavia" href="yugoslavia.html" aria-label="Yugoslavia">
+                <img loading="lazy" src="flags/yugoslavia-socialist.svg" alt="Flag of socialist Yugoslavia with a large gold-edged red star, adopted in 1946">
+                <h3>Yugoslavia</h3>
+              </a>
             </div>
           </section>
 
-          <section id="galleries" class="unit-section" aria-labelledby="galleries-title">
-            <h2 id="galleries-title">Unit symbol galleries</h2>
-            <div class="gallery-grid">
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Artillery%20Brigades/index.html">
-                  <img src="US%20Artillery%20Brigades/BLU%20USA%201%20FA%20BDE%201ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Artillery Brigades</h3>
-                    <p>Field artillery brigades in 1918</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20C2%20Units/index.html">
-                  <img src="US%20C2%20Units/BLU%20USA%20HQ%20CO%205ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US C2 Units</h3>
-                    <p>Command and control units</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Engineer%20Regiments/index.html">
-                  <img src="US%20Engineer%20Regiments/BLU%202%20ENG%20RGT.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Engineer Regiments</h3>
-                    <p>Divisional engineer regiments</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Infantry%20Brigades/index.html">
-                  <img src="US%20Infantry%20Brigades/BLU%20USA%202%20IN%20BDE%203ID.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Infantry Brigades</h3>
-                    <p>Division and World War I symbols</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Machine%20Gun%20Battalions/index.html">
-                  <img src="US%20Machine%20Gun%20Battalions/BLU%20USA%2011%20MG%20BN%204ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Machine Gun Battalions</h3>
-                    <p>1st through 24th battalions</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Marines/index.html">
-                  <img src="US%20Marines/Brigades/BLU%20USA%204%20MAR%20BDE%202ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Marines</h3>
-                    <p>4th Marine Brigade and its units</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Mortar%20Batteries/index.html">
-                  <img src="US%20Mortar%20Batteries/BLU%20USA%206%20MORT%20BTY%206ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Mortar Batteries</h3>
-                    <p>Trench mortar batteries in 1918</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Signal%20Battalions/index.html">
-                  <img src="US%20Signal%20Battalions/BLU%20USA%20320%20SIG%20BN%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Signal Battalions</h3>
-                    <p>Field signal battalions</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Special%20Troops/index.html">
-                  <img src="US%20Special%20Troops/BLU%20USA%20HQ%20TROOPS%20BDE%207ID%201918.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Special Troops</h3>
-                    <p>Divisional troops in 1918</p>
-                  </div>
-                </a>
-              </article>
-              <article class="topic-card unit-card">
-                <a class="unit-link" href="US%20Sustainment%20Brigades/index.html">
-                  <img src="US%20Sustainment%20Brigades/BLU%20SB-1ID%20short%20v1.png" alt="" loading="lazy">
-                  <div>
-                    <h3>US Sustainment Brigades</h3>
-                    <p>Sustainment brigades and division trains</p>
-                  </div>
-                </a>
-              </article>
-            </div>
-          </section>
+          <details class="flag-sources">
+            <summary>Historical flags and sources</summary>
+            <p>Some periods predate national flags. The cards use a royal standard, military flag or ensign from the period in those cases. Austria-Hungary’s cards show the civil and naval ensigns.</p>
+            <ul class="country-credits">
+              <li><a href="australia.html#flag-credits">Australia</a></li>
+              <li><a href="austria-hungary.html#flag-credits">Austro-Hungarian Empire</a></li>
+              <li><a href="canada.html#flag-credits">Canada</a></li>
+              <li><a href="china.html#flag-credits">China</a></li>
+              <li><a href="egypt.html#flag-credits">Egypt</a></li>
+              <li><a href="finland.html#flag-credits">Finland</a></li>
+              <li><a href="india.html#flag-credits">India</a></li>
+              <li><a href="iran.html#flag-credits">Iran</a></li>
+              <li><a href="israel.html#flag-credits">Israel</a></li>
+              <li><a href="italy.html#flag-credits">Italy</a></li>
+              <li><a href="japan.html#flag-credits">Japan</a></li>
+              <li><a href="jordan.html#flag-credits">Jordan</a></li>
+              <li><a href="mexico.html#flag-credits">Mexico</a></li>
+              <li><a href="norway.html#flag-credits">Norway</a></li>
+              <li><a href="poland.html#flag-credits">Poland</a></li>
+              <li><a href="russia.html#flag-credits">Russia</a></li>
+              <li><a href="spain.html#flag-credits">Spain</a></li>
+              <li><a href="sweden.html#flag-credits">Sweden</a></li>
+              <li><a href="syria.html#flag-credits">Syria</a></li>
+              <li><a href="united-kingdom.html#flag-credits">United Kingdom</a></li>
+              <li><a href="vietnam.html#flag-credits">Vietnam</a></li>
+              <li><a href="yugoslavia.html#flag-credits">Yugoslavia</a></li>
+            </ul>
+            <p>The earliest French cards use royal banners from within each period. The two Bourbon Restorations used a plain white flag. Free French forces added the Cross of Lorraine to the tricolor.</p>
+            <ul>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Flag_of_France_(XII-XIII).svg">Capetian banner</a> by F l a n k e r and <a href="https://commons.wikimedia.org/wiki/File:Flag_of_France_(XIV-XVI).svg">Valois banner</a> by Himasaram, both public domain.</li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Royal_Standard_of_King_Louis_XIV.svg">Royal standard of Louis XIV</a> by Sodacan. Unchanged under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+              <li><a href="https://www.elysee.fr/en/french-presidency/the-french-flag">The Élysée on the tricolor</a>, <a href="https://commons.wikimedia.org/wiki/File:Flag_of_France_(1814%E2%80%931830).svg">Restoration flag</a> and <a href="https://commons.wikimedia.org/wiki/File:Flag_of_Free_France_(1940-1944).svg">Free French flag</a>.</li>
+            </ul>
+            <p>The First Reich card shows a later imperial banner. The two German cards beginning in 1945 include the occupation years. Both states formed in 1949. East Germany added its emblem in 1959.</p>
+            <ul>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Banner_of_the_Holy_Roman_Emperor_with_haloes_(1430-1806).svg">Holy Roman Emperor’s banner</a> by David Liuzzo, eagle by N3MO. Unchanged under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+              <li><a href="https://www.bundestag.de/en/parliament/symbols/flag/flag-199494">German Bundestag on the federal flag</a> and <a href="https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/das-hakenkreuz">German Historical Museum on the Nazi flag</a>.</li>
+              <li><a href="https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg">48-star U.S. flag</a> by Jacobolus, public domain. The <a href="https://stories.state.gov/us-flag-history/">U.S. flag history</a> records the change to 50 stars in 1960.</li>
+            </ul>
+          </details>
         </main>
       </div>
 

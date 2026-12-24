@@ -1,0 +1,207 @@
+/* United States annual establishments, field rosters and their shared navigation. */
+.us-catalog, #us-record {
+  --catalog-border: #355165;
+  --catalog-copy: #bbceda;
+  color: #f3f7fa;
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+}
+.us-catalog { clear: both; padding: 2px 0 12px; }
+.us-jump, .us-controls, .us-filters, .us-related, .us-trail {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.us-jump, .us-controls { justify-content: space-between; }
+.us-jump, .us-related, .us-trail, .us-division-index { font-weight: 600; font-size: .96rem; }
+.us-trail { padding: 2px 0 18px; }
+.us-trail a + a::before { content: "/"; margin-right: 14px; color: #91aabb; display: inline-block; }
+.us-record-shell a, .us-record-shell summary, .us-returns summary { color: var(--accent); text-underline-offset: .2em; }
+.us-record-shell a:hover, .us-catalog summary:hover { color: white; }
+.us-catalog :focus-visible, .us-record-shell :focus-visible { outline: 2px solid #ffca60; outline-offset: 3px; }
+.us-catalog p.us-guide { color: var(--catalog-copy); margin: 12px 0 16px; font-size: .96rem; line-height: 1.5; }
+.us-controls { margin: 8px 0 20px; }
+.us-filters { gap: 6px; }
+.us-controls :is(select,button,input), .us-modal button {
+  appearance: auto;
+  border: 1px solid #446275;
+  background: #051722;
+  color: #e9f2f7;
+  border-radius: 9px;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: .91rem;
+  font-weight: 600;
+  min-height: 40px;
+  cursor: pointer;
+  color-scheme: dark;
+}
+.us-controls button[aria-pressed=true] {
+  border-color: var(--accent);
+  background: #302f26;
+  color: var(--accent);
+}
+.us-controls :is(button,select):hover, .us-modal button:hover { border-color: var(--accent); }
+.us-year {
+  margin-bottom: 20px;
+  display: grid;
+  gap: 10px 18px;
+  grid-template-columns: 58px minmax(0,1fr);
+  border-top: 1px solid var(--catalog-border);
+  padding-top: 17px;
+}
+.us-year h3 { margin: 0; color: var(--accent); font-size: 1.36rem; font-variant-numeric: tabular-nums; }
+.us-cards, .us-return-links { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 286px), 1fr)); }
+.us-year .us-returns { grid-column: 2; }
+.us-annual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 305px), 1fr)); gap: 12px; }
+.us-annual-grid .us-year { display: block; border: 0; padding: 0; margin: 0; }
+.us-annual-grid .us-year h3 { display: none; }
+.us-annual-grid .us-cards { height: 100%; grid-template-columns: 1fr; }
+.us-annual-grid .us-copy small { font-size: .99rem; font-weight: 600; }
+.us-returns { font-size: .92rem; line-height: 1.5; }
+.us-returns summary { cursor: pointer; width: fit-content; }
+.us-returns[open] summary { margin-bottom: 10px; }
+.us-return-links { gap: 8px 14px; }
+.us-cards .us-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border: 1px solid var(--catalog-border);
+  border-radius: 12px;
+  background: #071a28;
+  color: #f5f8fa;
+  text-decoration: none;
+  min-width: 0;
+  min-height: 108px;
+}
+.us-cards .us-card:hover, .us-units .us-unit:hover { border-color: var(--accent); background: #16344a; color: white; }
+.us-cards .us-annual { background: #112e42; }
+.us-cards .us-card::after { content: "›"; font-size: 1.55rem; margin-left: auto; line-height: 1; color: var(--accent); }
+.us-cards .us-card img { object-fit: contain; width: min(74px, 27%); aspect-ratio: 1; float: none; margin: 0; }
+.us-copy { display: grid; gap: 4px; min-width: 0; line-height: 1.27; }
+.us-copy small { color: var(--accent); font-size: .85rem; font-variant-numeric: tabular-nums; }
+.us-copy strong { font-size: 1.06rem; }
+.us-copy span, .us-unit span { font-size: .9rem; color: var(--catalog-copy); }
+.us-division-index { display: inline-block; }
+.us-record-shell { max-width: 1120px; }
+#us-record { border-color: #9c824d; }
+.us-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.us-heading img { width: min(140px, 23%); height: auto; }
+#us-record .us-heading .dates { color: var(--accent); font-weight: 600; line-height: 1.3; }
+.us-heading h1 { max-width: none; font-size: clamp(1.48rem, 3.2vw, 2.25rem); margin: 6px 0 0; line-height: 1.15; }
+#us-record .oob-search { border-top: 0; }
+#us-record .oob-search .oob-controls { margin-top: 0; }
+.us-related { padding: 16px 0; border-bottom: 1px solid var(--catalog-border); margin-bottom: 18px; gap: 10px 22px; }
+#us-record > a { display: inline-block; margin-top: 20px; }
+#us-record h2 { font-size: 1.28rem; margin: 8px 0; }
+#us-record .us-summary p, #us-record .us-modal p { margin: 7px 0 12px; color: var(--catalog-copy); line-height: 1.55; }
+.us-summary .us-returns > a, .us-field > a { display: block; width: fit-content; padding: 3px 0; }
+.us-command { margin-top: 22px; }
+.us-command h3 { margin: 0 0 10px; color: var(--accent); font-size: 1.06rem; }
+.us-units { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 180px), 1fr)); gap: 12px; }
+@container (min-width: 760px) {
+  .us-units:has(> .us-regiment-link:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.us-unit {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 14px 10px;
+  gap: 6px;
+  border: 1px solid var(--catalog-border);
+  color: white;
+  font: inherit;
+  line-height: 1.3;
+  background: #071a28;
+  border-radius: 12px;
+  min-width: 0;
+  cursor: pointer;
+}
+.us-unit img { width: min(110px, 100%); aspect-ratio: 1; object-fit: contain; margin: 0 0 6px; }
+.us-unit strong { font-size: .97rem; }
+#us-record .us-regiment-link { text-align: center; color: white; text-decoration: none; }
+.us-regiment-link small { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+#companies { scroll-margin-top: 18px; }
+#companies .us-units { grid-template-columns: repeat(auto-fill, minmax(min(100%, 286px), 1fr)); }
+#companies .us-unit img { width: min(100%, 220px); }
+#us-record .us-modal .us-company-caption { color: var(--accent); margin: 12px 0 0; font-size: .94rem; }
+.us-field { scroll-margin-top: 18px; margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--catalog-border); }
+#us-record .us-field h2 { margin-bottom: 14px; }
+.us-modal {
+  color: white;
+  background: #092132;
+  border: 1px solid var(--accent);
+  width: min(92vw, 646px);
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+  padding: 22px;
+  border-radius: 14px;
+}
+.us-modal::backdrop { background: #010912cf; }
+.us-modal button { float: right; margin-left: 12px; }
+.us-modal h3 { margin: 6px 0; font-size: 1.24rem; }
+.us-modal img { display: block; clear: both; width: min(100%, 57dvh, 600px); max-height: 57dvh; object-fit: contain; margin: 16px auto; }
+.us-unit-source { display: block; margin-top: 10px; }
+.us-states > p { line-height: 1.5; color: var(--catalog-copy); }
+.us-states .us-controls { margin: 16px 0 8px; justify-content: flex-start; gap: 8px; }
+.us-states .us-controls input { flex: 1 1 210px; cursor: text; }
+.us-states .us-controls :is(input, select) { min-width: 0; max-width: 100%; }
+.us-states .us-controls input::placeholder { color: #a6bdca; }
+.us-state-count { margin: 8px 0 16px; font-size: .92rem; }
+.us-state { border-top: 1px solid var(--catalog-border); }
+.us-state summary { padding: 13px 4px; cursor: pointer; font-weight: 600; }
+.us-state summary span { float: right; color: var(--catalog-copy); font-variant-numeric: tabular-nums; }
+.us-state .us-units { margin: 0 0 16px; }
+.us-colonies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(138px, 1fr));
+  gap: 10px;
+  margin: 14px 0 18px;
+}
+.us-colonies a {
+  display: grid;
+  justify-items: center;
+  background: #071d2c;
+  border: 1px solid var(--catalog-border);
+  border-radius: 12px;
+  padding: 14px 5px;
+  gap: 5px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: .95rem;
+}
+.us-colonies img { width: 76px; height: 44px; margin: 0 0 5px; object-fit: contain; }
+.us-colonies small { color: var(--catalog-copy); }
+.us-colonies a:hover, .us-colonies a[aria-current] { border-color: var(--accent); background: #17364b; }
+@container (max-width: 470px) {
+  .us-colonies { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .us-colonies a { font-size: .88rem; padding: 11px 4px; }
+}
+@container (max-width: 650px) {
+  .us-states select { flex: 1 1 165px; }
+  .us-year { grid-template-columns: minmax(0,1fr); }
+  .us-year .us-returns { grid-column: 1; }
+  .us-filters { gap: 4px; }
+  .us-filters button { padding: 7px 8px; font-size: .87rem; }
+  .us-units { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .us-unit { padding: 10px 6px; }
+  .us-unit strong, .us-unit span { font-size: .87rem; }
+  .us-heading img { max-width: 90px; }
+  .us-cards .us-card { padding: 10px; gap: 10px; min-height: 96px; }
+}
+@media print {
+  .us-controls, .us-trail, .us-related { display: none; }
+  .us-card, .us-unit { break-inside: avoid; }
+}
+.us-related select {
+  font: inherit;
+  color-scheme: dark;
+  background: #061926;
+  color: white;
+  border: 1px solid #446275;
+  border-radius: 6px;
+  padding: 5px 8px;
+}

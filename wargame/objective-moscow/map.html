@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map | Objective: Moscow</title>
+  <link rel="stylesheet" href="moscow.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script src="viewer.js" defer></script>
+</head>
+<body class="viewer">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../games.html#objective-moscow">Games</a>
+    <a href="index.html">Objective: Moscow</a>
+  </nav>
+  <header class="tools">
+    <h1>Map</h1>
+    <div class="zoom" role="group" aria-label="Map zoom">
+      <button id="minus" aria-label="Zoom out">−</button>
+      <button id="plus" aria-label="Zoom in">+</button>
+      <button id="fit">Fit</button>
+      <a id="original" href="Objective-Moscow-map.jpg">Open original</a>
+    </div>
+  </header>
+  <main class="stage" tabindex="0" aria-label="Map viewer">
+    <img src="Objective-Moscow-map.jpg" alt="All four Objective: Moscow map sheets joined together" draggable="false">
+  </main>
+  <p class="hint">Double-click to zoom in. Drag to move around the map.</p>
+</body>
+</html>

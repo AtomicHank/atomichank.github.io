@@ -35,13 +35,13 @@
       .card-subnav {
         display: flex;
         flex-wrap: wrap;
-        gap: 6px;
+        gap: 6px 4px;
         margin-bottom: 14px;
       }
 
       .card-subnav-link {
         display: inline-block;
-        padding: 6px 9px;
+        padding: 6px;
         border: 1px solid rgba(255, 212, 120, 0.24);
         border-radius: 999px;
         background: rgba(255, 255, 255, 0.03);
@@ -60,7 +60,7 @@
 
       .card-subnav-tag {
         display: inline-block;
-        padding: 6px 9px;
+        padding: 6px;
         border: 1px solid rgba(177, 179, 179, 0.24);
         border-radius: 999px;
         background: rgba(255, 255, 255, 0.02);
@@ -92,6 +92,12 @@
             <p class="menu-title">Navigation</p>
             <ul class="nav-menu">
               <li><span class="nav-link-active">Division Index</span></li>
+              <li><a class="nav-link" href="index.html#wwi">WWI orders of battle</a></li>
+              <li><a class="nav-link" href="index.html#wwii">WWII orders of battle</a></li>
+              <li><a class="nav-link" href="index.html#korea">Korean War orders of battle</a></li>
+              <li><a class="nav-link" href="index.html#1960s">1960s orders of battle</a></li>
+              <li><a class="nav-link" href="index.html#vietnam">Vietnam orders of battle</a></li>
+              <li><a class="nav-link" href="index.html#1970s">1970s orders of battle</a></li>
               <li><a class="nav-link" href="index.html#1980s">1980s orders of battle</a></li>
               <li><a class="nav-link" href="#infantry">Infantry Divisions</a></li>
               <li><a class="nav-link" href="#armored">Armored Divisions</a></li>
@@ -109,7 +115,10 @@
           <section class="intro-card">
             <h2>Overview</h2>
             <p>
-              Gray labels mark eras without an order of battle. Browse <a href="index.html#wwi">all 43 World War I orders of battle</a> or <a href="index.html#1980s">all 40 orders of battle for 1989</a>. The 1989 collection covers 18 Regular Army divisions, 10 Army National Guard divisions, and 12 Army Reserve training divisions.
+              The <a href="index.html#1960s">1960s collection (69)</a> covers units outside Vietnam. The <a href="index.html#vietnam">Vietnam collection (9)</a> covers deployed divisions and brigades. The <a href="index.html#1970s">1970s collection (39)</a> follows the Army after Vietnam through 1979.
+            </p>
+            <p>
+              Browse orders of battle for <a href="index.html#wwi">World War I (43)</a>, <a href="index.html#wwii">World War II (91)</a>, <a href="index.html#korea">the Korean War (8)</a>, or <a href="index.html#1980s">1989 (40)</a>. The 1989 collection covers 18 Regular Army divisions, 10 Army National Guard divisions, and 12 Army Reserve training divisions.
             </p>
           </section>
 
@@ -155,9 +164,7 @@
           const section = document.createElement("section");
           section.className = "division-section";
           section.id = group.sectionId;
-          const cards = group.numbers.map((number) =>
-            buildCardMarkup(divisionCatalog.divisions.get(number + group.code))
-          );
+          const cards = group.keys.map((key) => buildCardMarkup(divisionCatalog.divisions.get(key)));
 
           section.innerHTML = `
             <div class="intro-card section-card">

@@ -1,0 +1,64 @@
+/* The two eras share the division board and the full-size unit viewer. */
+@media (min-width: 1220px) {
+  .commands { --columns: var(--groups); }
+}
+@media (min-width: 741px) and (max-width: 1219px) {
+  .commands { --columns: 3; }
+  .commands:has(> :nth-child(4):last-child) { --columns: 2; }
+}
+@media (min-width: 741px) and (max-width: 900px) {
+  .commands { --columns: 2; }
+}
+@media (min-width: 1220px) and (max-width: 1499px) {
+  .commands:has(> :nth-child(7)) .command li { font-size: .83rem; }
+  .commands:has(> :nth-child(7)) li .unit { gap: 6px; }
+  .commands:has(> :nth-child(7)) li img { width: 44px; }
+}
+@media (min-width: 1400px) and (max-width: 1499px) {
+  .commands:has(> :nth-child(7)) li img { width: 54px; }
+}
+@media (max-width: 740px) {
+  .hero-compact .eyebrow { padding-right: 60px; }
+}
+#troops { margin-top: 20px; padding-bottom: 4px; }
+#troops h3 { margin: 0; }
+#troops h3 .unit { width: fit-content; gap: 16px; }
+@media (min-width: 741px) {
+  .troops { grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); }
+}
+@media (max-width: 390px) {
+  .command ul { margin-left: 18px; }
+}
+.unit small {
+  display: block;
+  font-size: .93em;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+.command h3:not(:has(+ ul))::before { display: none; }
+.unit { cursor: zoom-in; }
+.symbol-viewer {
+  width: min(660px, 94vw);
+  max-height: 96dvh;
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+.symbol-viewer form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.symbol-viewer h2 { margin: 0; font-size: 1rem; text-wrap: balance; }
+.symbol-viewer img {
+  display: block;
+  width: min(100%, 74dvh, 600px);
+  height: auto;
+  margin: 0 auto;
+}
+@media (max-height: 480px) {
+  .symbol-viewer img { width: min(100%, 62dvh); }
+}

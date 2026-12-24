@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <title>American Liberty</title>
+  <desc>Reconstruction of the Georgia schooner Liberty’s 1775 flag. The lettering and proportions are illustrative.</desc>
+  <rect width="900" height="600" fill="#af2028"/>
+  <rect x="36" y="36" width="828" height="528" fill="#fff"/>
+  <g fill="#af2028" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">
+    <text x="450" y="262" font-size="124" textLength="732" lengthAdjust="spacingAndGlyphs">AMERICAN</text>
+    <text x="450" y="428" font-size="144" textLength="712" lengthAdjust="spacingAndGlyphs">LIBERTY</text>
+  </g>
+</svg>

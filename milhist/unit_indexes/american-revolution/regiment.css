@@ -1,0 +1,125 @@
+.page-shell { max-width: 1080px; }
+.hero-copy { padding: 26px 30px; }
+.hero-compact p { line-height: 1.45; }
+.hero-compact .patch { width: 15%; height: auto; margin: 0 5% 0 0; }
+.hero-compact .top-nav a { padding: 7px 12px; font-size: .94rem; }
+#years { display: flex; flex-wrap: wrap; gap: 4px; }
+#years a {
+  padding: 7px 10px;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  border-radius: 6px;
+}
+#years a:hover { background: #19374b; }
+#years [aria-current] { background: var(--accent); color: var(--bg); font-weight: bold; }
+#return { border-bottom: 1px solid var(--line); padding: 12px 24px; line-height: 1.6; }
+#return a { color: var(--accent); }
+.regiment-board {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0 36px;
+  padding: 24px 30px;
+}
+.regiment-board h3 { margin: 0; font-size: 1.14rem; color: white; }
+.regiment-board .unit { gap: 16px; }
+#regiment-title img { align-self: flex-end; }
+#regiment-title small {
+  display: block;
+  font-size: .91rem;
+  font-weight: 400;
+  margin-top: 5px;
+  color: #b6c8d3;
+}
+#companies { margin: 0 0 0 40px; padding: 0; list-style: none; }
+#companies li { position: relative; padding: 6px 0 6px 22px; }
+#companies li::before, #companies li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  pointer-events: none;
+}
+#companies li::before { top: 0; bottom: 0; border-left: var(--branch); }
+#companies li:last-child::before { bottom: 50%; }
+#companies li::after { top: 50%; width: 22px; border-top: var(--branch); }
+#companies img { width: 48px; height: auto; flex: none; }
+#companies .company-card { font-size: 1rem; text-decoration: none; }
+#companies .company-card span { text-decoration: underline; text-underline-offset: 3px; }
+#companies .company-card small {
+  display: block;
+  font-size: .9rem;
+  margin-top: 2px;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.establishment { padding-left: 32px; border-left: 1px solid var(--line); }
+.establishment section + section { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+.establishment dl { margin: 12px 0 0; }
+.establishment dl div {
+  padding: 6px 0;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  line-height: 1.3;
+}
+.establishment dt { color: #bcd0da; }
+.establishment dd { text-align: right; margin: 0; font-variant-numeric: tabular-nums; }
+#company-note { font-size: .94rem; line-height: 1.45; margin: 14px 0 0; color: #bcd0da; }
+#references ul { margin-top: 12px; }
+#references a { overflow-wrap: anywhere; }
+#officers summary, #field-returns summary { cursor: pointer; color: var(--accent); }
+#field-returns { margin: 12px 0; line-height: 1.55; }
+#field-returns li { margin: 8px 0; }
+.colonial-unit #return { overflow-wrap: anywhere; }
+#officers ol { padding-left: 1.8rem; }
+#officers li { margin: 6px 0; line-height: 1.45; }
+.colonial-unit .hero-copy { min-width: 0; }
+.colonial-unit button.company-card {
+  background: none;
+  padding: 0;
+  border: 0;
+  max-width: 100%;
+  font-family: inherit;
+  text-align: left;
+}
+.colonial-unit h1 { font-size: clamp(1.7rem, 3.2vw, 2.65rem); overflow-wrap: anywhere; }
+.colonial-unit .regiment-board { overflow-wrap: anywhere; }
+.colonial-unit #staff dd { max-width: 64%; }
+.colonial-unit #staff a { color: var(--accent); }
+.colonial-unit #companies li::before { top: -1px; }
+.colonial-unit #company-note:empty, .colonial-unit #notes:empty { display: none; }
+.colonial-unit #officers li { padding: 3px 0; }
+#unit-nav { display: flex; gap: 12px; align-items: center; max-width: 100%; }
+#unit-nav[hidden] { display: none; }
+#unit-nav a { color: var(--accent); text-underline-offset: 3px; font-size: .95rem; }
+.top-nav select, #unit-nav select {
+  font: inherit; font-size: .93rem; padding: 7px; color-scheme: dark;
+  background: #061926; color: white; border: 1px solid #446275; border-radius: 6px;
+  min-width: 0;
+}
+#unit-nav select { width: min(280px, 100%); }
+.colonial-unit :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) {
+  #unit-nav { width: 100%; flex-wrap: wrap; justify-content: space-between; }
+  #unit-nav select { order: -1; width: 100%; }
+  .colonial-unit .hero-compact h1 { padding-right: 58px; }
+}
+@media (max-width: 800px) {
+  .regiment-board { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 18px; }
+  .establishment { border: 0; border-top: 1px solid var(--line); padding: 18px 0 0; }
+  .hero-copy { padding: 20px 18px; }
+  .hero-compact .patch { margin: 0; }
+  #companies { margin-left: 30px; }
+  #regiment-title img { width: 62px; }
+  #years a { padding: 7px 8px; }
+  .regiment-board .unit { gap: 12px; }
+}
+@media (max-width: 520px) {
+  .hero-compact .patch { width: 54px; top: 66px; }
+  .hero-compact .eyebrow { font-size: .69rem; letter-spacing: .1em; }
+  #years { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; }
+  #years:has(a:nth-child(4):last-child) { grid-template-columns: repeat(4, 1fr); }
+  #years a { text-align: center; padding: 7px 0; font-size: .93rem; }
+  #companies li { padding-left: 16px; }
+  #companies li::after { width: 16px; }
+  .establishment dl div { font-size: .94rem; }
+}
