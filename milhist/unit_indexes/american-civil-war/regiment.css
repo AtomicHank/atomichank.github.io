@@ -1,0 +1,89 @@
+/* Match the regimental tree and staff column used on the Revolutionary pages. */
+.cw-board {
+  --stem: #88a6b8;
+  --regiment-size: 84px;
+  --indent: 22px;
+}
+#us-record .cw-board p {
+  margin: 0 0 10px;
+  font-size: .96rem;
+  color: var(--catalog-copy);
+  line-height: 1.5;
+}
+#us-record .cw-board .cw-service { color: #fff; }
+.cw-tree {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  margin: 20px 0 24px;
+  align-items: start;
+}
+#us-record .cw-tree h2, #us-record .cw-tree h3 { margin: 0; color: white; font-size: 1.14rem; }
+.cw-tree #companies .us-unit {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  column-gap: 14px;
+  row-gap: 2px;
+  justify-items: start;
+  align-content: center;
+  align-items: center;
+  text-align: left;
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  max-width: 100%;
+  width: 100%;
+  font-size: 1rem;
+}
+.cw-tree #companies .cw-parent { grid-template-columns: var(--regiment-size) minmax(0, 1fr); }
+.cw-tree #companies .us-unit img {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  align-self: center;
+  float: none;
+}
+.cw-tree .us-unit strong {
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.cw-tree .cw-parent strong { color: white; font-size: 1.1rem; text-decoration: none; font-weight: 700; }
+.cw-tree .us-unit:hover strong { color: white; }
+.cw-tree .us-unit:hover img { outline: 1px solid var(--accent); }
+.cw-tree .us-unit:has(span) strong { align-self: end; }
+.cw-tree .us-unit span { align-self: start; font-weight: 400; }
+.cw-tree .us-unit:not(:has(span)) strong { grid-row: 1 / 3; }
+.cw-branches { margin: 0 0 0 calc(var(--regiment-size) / 2 - 1px); padding: 0; list-style: none; }
+.cw-branches li { position: relative; margin: 0; padding: 5px 0 5px var(--indent); }
+.cw-branches li::before, .cw-branches li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  pointer-events: none;
+}
+.cw-branches li::before { top: 0; bottom: 0; border-left: 2px solid var(--stem); }
+.cw-branches li:last-child::before { bottom: 50%; }
+.cw-branches li::after { top: 50%; width: var(--indent); border-top: 2px solid var(--stem); }
+.cw-details { padding-left: 28px; border-left: 1px solid var(--catalog-border); }
+.cw-details section + section, .cw-sources { border-top: 1px solid var(--catalog-border); margin-top: 18px; padding-top: 18px; }
+#us-record .cw-details h3 { margin-bottom: 10px; }
+.cw-details dl { margin: 0 0 10px; }
+.cw-details dl div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 15px; padding: 5px 0; line-height: 1.4; font-size: .95rem; }
+.cw-details dt { color: var(--catalog-copy); }
+.cw-details dd { text-align: right; margin: 0; }
+.cw-reports a, .cw-sources > a { display: block; width: fit-content; padding: 4px 0; line-height: 1.45; }
+.cw-sources { font-size: .92rem; }
+.cw-sources details { margin-top: 10px; }
+@container (max-width: 740px) {
+  .cw-tree { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .cw-board { --regiment-size: 68px; --indent: 18px; }
+  .cw-details { padding: 18px 0 0; border-left: 0; border-top: 1px solid var(--catalog-border); }
+  .cw-details dl div { font-size: .9rem; }
+}

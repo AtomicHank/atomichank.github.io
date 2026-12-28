@@ -20,6 +20,7 @@
           <nav class="top-nav" aria-label="Division history">
             <a href="div_index.html#infantry">Back to Division Index</a>
             <a href="index.html#wwii">All WWII divisions</a>
+            <a href="../interwar/100ID.html">Interwar unit lineages</a>
             <a href="division.html?unit=100ID">100th Division history</a>
             <a href="100ID_1980s.html">1980s OOB</a>
           </nav>
@@ -41,6 +42,7 @@
             <a href="#399-inf">399th Infantry</a>
             <a href="#artillery">Division Artillery</a>
           </nav>
+          <p class="roster-hint">Select a unit to see its organization. Select a company, battery or troop to enlarge its diagram.</p>
           <div class="unit-board" id="companies">
             <div class="headquarters">
               <a class="unit" href="1945/100ID/units/hq.png"><img src="1945/100ID/units/hq.png" width="140" height="140" alt=""><span>100th Infantry Division</span></a>
@@ -768,8 +770,17 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-special">
+              <li class="has-company" id="unit-special">
                 <a class="unit" href="1945/100ID/units/special.png"><img src="1945/100ID/units/special.png" width="82" height="82" alt="" loading="lazy"><span>Headquarters, Special Troops</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-special-hq" href="1945/100ID/special-hq.png"
+                         aria-label="100th Infantry Div · Special Troops HQ" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Two officers, three noncommissioned officers and four other enlisted men. Three jeeps and two trailers.">
+                        <img src="1945/100ID/special-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ detail</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
               <li class="has-company" id="unit-hqco">
                 <a class="unit" href="1945/100ID/units/hqco.png"><img src="1945/100ID/units/hqco.png" width="82" height="82" alt="" loading="lazy"><span>Division Headquarters Company</span></a>
@@ -831,11 +842,29 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-band">
+              <li class="has-company" id="unit-band">
                 <a class="unit" href="1945/100ID/units/band.png"><img src="1945/100ID/units/band.png" width="82" height="82" alt="" loading="lazy"><span>Division Band</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-band-band" href="1945/100ID/band-band.png"
+                         aria-label="100th Infantry Div · Division Band" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Two warrant officers and 56 enlisted musicians, grouped by grade. Instruments are illustrative.">
+                        <img src="1945/100ID/band-band.png" width="48" height="48" alt="" loading="lazy"><span>Band</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-cic">
+              <li class="has-company" id="unit-cic">
                 <a class="unit" href="1945/100ID/units/cic.png"><img src="1945/100ID/units/cic.png" width="82" height="82" alt="" loading="lazy"><span>100th Counterintelligence Corps Detachment</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-cic-cic" href="1945/100ID/cic-cic.png"
+                         aria-label="100th Infantry Div · Counterintelligence Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative European theater model with 17 personnel in administration and two operations teams. Jeeps represent transport.">
+                        <img src="1945/100ID/cic-cic.png" width="48" height="48" alt="" loading="lazy"><span>Detachment</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
             </ul>
           </section>
@@ -847,6 +876,9 @@
           <p>The February 1944 table authorized 193 soldiers per rifle company. Its three rifle platoons each had a five-man headquarters and three 12-man squads. The MG and 60 sections belonged to the weapons platoon. The automatic rifle beside each squad represents its Browning automatic rifle.</p>
           <p>The heavy weapons company had 160 soldiers, eight water-cooled Browning machine guns and six 81 mm mortars. The diagrams group headquarters personnel by function.</p>
           <p>The roster covers the principal units for this period. Attachments changed during operations. The diagrams use representative crews, support sections and vehicle types. Actual strengths and equipment varied in the field.</p>
+          <p>The band follows T/O 20-107. Two warrant officers and four sergeants led 52 technicians. The instruments illustrate the band’s work. The table gives grades without assigning instruments.</p>
+          <p>The counterintelligence diagram uses a 17-person European theater example. The split between administration and two operations teams is illustrative. Field strengths and transport varied by theater.</p>
+          <p>The Special Troops diagram shows the headquarters staff under the 1945 infantry table. It assigns two officers, seven enlisted men, three jeeps and two trailers. The staff panels group personnel by grade.</p>
           <h3>Sources</h3>
           <ul>
             <li><a href="https://www.lonesentry.com/usdivisions/components/infantry/division/100th_infantry_division.html">Lone Sentry, 100th Infantry Division Components</a></li>
@@ -855,6 +887,9 @@
             <li><a href="https://www.niehorster.org/013_usa/44_org/div-inf/div-inf.html">Leo Niehorster, U.S. infantry division organization, 1 June 1944</a></li>
             <li><a href="https://www.med-dept.com/articles/organization-medical-department-units-personnel-vehicles/">WWII U.S. Medical Research Centre, Medical Department units, personnel and vehicles</a></li>
             <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-16.pdf#page=184">U.S. Army Center of Military History, The Organizational History of Field Artillery</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqia.pdf#page=4">Division band, T/O 20-107, personnel by grade</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-13.pdf#page=120">U.S. Army Center of Military History, Military Intelligence, divisional counterintelligence detachments</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqib.pdf#page=1">Headquarters, Special Troops, T/O 7-3</a></li>
           </ul>
         </section>
       </main>
@@ -870,5 +905,6 @@
       </form>
     </dialog>
     <script src="1918/company-viewer.js"></script>
+    <script src="1945/viewer.js"></script>
   </body>
 </html>

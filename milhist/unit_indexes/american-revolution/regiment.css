@@ -73,7 +73,7 @@
 #officers ol { padding-left: 1.8rem; }
 #officers li { margin: 6px 0; line-height: 1.45; }
 .colonial-unit .hero-copy { min-width: 0; }
-.colonial-unit button.company-card {
+#companies button.company-card {
   background: none;
   padding: 0;
   border: 0;
@@ -81,6 +81,10 @@
   font-family: inherit;
   text-align: left;
 }
+.company-record { margin-top: 16px; }
+.company-record summary { cursor: pointer; color: var(--accent); }
+.company-record h3 { margin-top: 14px; font-size: 1rem; }
+.establishment dd { max-width: 64%; overflow-wrap: anywhere; }
 .colonial-unit h1 { font-size: clamp(1.7rem, 3.2vw, 2.65rem); overflow-wrap: anywhere; }
 .colonial-unit .regiment-board { overflow-wrap: anywhere; }
 .colonial-unit #staff dd { max-width: 64%; }

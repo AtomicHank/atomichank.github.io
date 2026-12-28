@@ -1,4 +1,4 @@
-(() => {
+(async () => {
   "use strict";
   const $ = id => document.getElementById(id);
   const el = (tag, text) => {
@@ -57,8 +57,8 @@
   };
   document.title = name + " · " + year + " Home Station MTOE";
   $("summary").textContent = summary[year];
-  $("annual").href = annual + "&state=NY#state-regiments";
-  $("annual").textContent = "← New York units · " + year;
+  $("annual").href = annual + "#force-US";
+  $("annual").textContent = "← Continental Army · " + year;
   $("board-title").textContent = "Home Station MTOE · " + year;
   if (regiment === 1) {
     for (let y = 1775; y <= 1783; y++) {
@@ -96,7 +96,7 @@
   entry(roles, "Musicians", "1 drummer, 1 fifer");
   entry(roles, "Privates", model.privates);
   $("company-note").textContent = {
-    75: "The 4 August 1775 roster lists captains by seniority. The company numbers here follow that order. Select a company to see its three officers and 72 enlisted men.",
+    75: "The 4 August 1775 roster lists captains by seniority. The company numbers follow that order. The officer roster below names each captain and both lieutenants.",
     90: "A lieutenant led each of the two platoons. Each platoon had two squads of 21 men, including a sergeant and a corporal.",
     64: "The three field officers each commanded a line company. Captains led the other five line companies and the light infantry company. Each officer counts once in the regiment’s strength.",
     78: "The light infantry company had the same authorized strength as a line company. It could serve separately from its regiment."
@@ -125,45 +125,46 @@
     }
   }
 
+  const cards = window.company1775;
+  cards.showFormation(year);
+  const viewer = document.querySelector(".company-viewer");
+  const diagram = viewer.querySelector("img");
   const companyList = $("companies");
+  await cards.ready;
   for (let i = 1; i <= count; i++) {
     const light = i === 9 && count === 9;
     const companyNumber = i + (["th", "st", "nd", "rd"][i] || "th");
     const title = light ? "Light Infantry Company" : companyNumber + " Company";
-    const path = ordinal + "-new-york/ny" + regiment + "-" + size + "-" + (light ? "light" : i) + ".png";
-    const a = link("", path);
-    a.className = "company-card";
-    a.setAttribute("aria-haspopup", "dialog");
+    const spec = {name, title, arm:light ? "light" : "inf", number:i, parent:regiment, lines:[]};
+    const button = el("button");
+    button.type = "button";
+    button.className = "company-card";
+    button.setAttribute("aria-haspopup", "dialog");
     const img = el("img");
-    img.src = path;
+    img.src = cards.draw(spec, 108);
     img.width = img.height = 48;
     img.alt = "";
     const caption = el("div");
     caption.append(el("span", title));
-    let description = title + " · " + year + ". ";
-    if (year === 1775) {
-      const [captain, first, second] = officers[i - 1];
-      caption.append(el("small", "Capt. " + captain));
-      description += "Captain " + captain + ", First Lieutenant " + first + " and Second Lieutenant " + second + ". ";
-    } else {
-      description += model.officers + ". ";
-    }
-    a.dataset.description = description + (size === 78 ? "One first sergeant, " : "") +
-      model.pairs + " sergeants, " + model.pairs + " corporals, a drummer, a fifer and " + model.privates + " privates.";
-    a.append(img, caption);
+    if (year === 1775) caption.append(el("small", "Capt. " + officers[i - 1][0]));
+    button.append(img, caption);
+    button.onclick = () => {
+      viewer.setAttribute("aria-label", title);
+      diagram.alt = [name, title, cards.description].join(" · ");
+      diagram.src = cards.draw(spec, 1500);
+      viewer.showModal();
+    };
     const li = el("li");
-    li.append(a);
+    li.append(button);
     companyList.append(li);
   }
 
-  const viewer = document.querySelector(".company-viewer");
-  const diagram = viewer.querySelector("img");
-  for (const card of document.querySelectorAll(".company-card, a.unit")) {
+  for (const card of document.querySelectorAll("a.unit")) {
     card.addEventListener("click", event => {
       if (!viewer.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      viewer.setAttribute("aria-label", card.querySelector("div span")?.textContent || card.getAttribute("aria-label"));
-      diagram.alt = card.dataset.description || card.getAttribute("aria-label");
+      viewer.setAttribute("aria-label", card.getAttribute("aria-label"));
+      diagram.alt = card.getAttribute("aria-label");
       diagram.src = card.href;
       viewer.showModal();
     });
@@ -180,7 +181,7 @@
       ? "The strength follows the New York establishment. The August roster leaves the chaplain’s name blank and lists an additional unnamed mate. The roster prints Captain Ledyard’s surname as Ledger."
       : "The New York establishment authorized one surgeon’s mate. The August roster has space for two mates and a chaplain but leaves all three names blank.";
   } else {
-    $("notes").textContent = "The diagram shows authorized posts. The numbers identify company positions in the chart. Field returns report the men present at a particular date.";
+    $("notes").textContent = "The numbers identify company positions in the chart. Field returns report the men present at a particular date.";
   }
   const wright = "https://history.army.mil/portals/143/Images/Publications/catalog/60-4-1.pdf#page=";
   function source(label, href) {

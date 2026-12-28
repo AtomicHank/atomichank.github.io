@@ -318,7 +318,7 @@
       count: null,
       exampleTitle: "64-man trainband · example",
       roles: {Captain: 1, Lieutenant: 1, Ensign: 1, Sergeants: 4, "Other members": 57},
-      companyNote: "The trainband diagrams illustrate the minimum of 64 members for a local company with these seven leaders. Actual strength varied. A 32-man company could have a lieutenant and an ensign without a captain. Special companies and horse troops show only the officers named in the commissions.",
+      companyNote: "A local trainband needed at least 64 members for these seven leadership posts. Actual strength varied. A 32-man company could have a lieutenant and an ensign without a captain. The roster lists only commissioned officers for special companies and horse troops.",
       staff: successor ? [["Colonel", colonel], ["Successor", successor]] : [["Colonel", colonel]],
       companies: [],
       sources: [["John K. Robertson, militia districts at the outbreak of war, map 3", "https://allthingsliberty.com/wp-content/uploads/2016/07/Map-3-full.jpg"]]

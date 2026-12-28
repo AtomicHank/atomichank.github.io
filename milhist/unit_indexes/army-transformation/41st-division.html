@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>41st Division · Army Transformation</title>
+    <meta
+      name="description"
+      content="Follow the 41st Division’s World War I units from their origins through 1918. Explore company and battery diagrams, later designations and historical sources."
+    />
+    <link rel="icon" href="../US%20Infantry%20Regiments/images/division-patches/d41-division.svg" />
+    <link rel="stylesheet" href="lineages.css" />
+    <script defer src="../us-orders/origin-flags.js"></script>
+    <script defer src="41st.js"></script>
+    <script defer src="flags.js"></script>
+    <script defer src="markers.js"></script>
+    <script defer src="lineages.js"></script>
+  </head>
+  <body>
+    <main id="atlas">
+      <p>Loading unit lineages…</p>
+      <noscript>
+        Enable JavaScript to follow unit histories, or open the
+        <a href="../US%20Divisions/41ID_WWI.html">1918 order of battle</a>.
+      </noscript>
+    </main>
+    <dialog id="viewer" aria-labelledby="unit-title">
+      <form method="dialog"><button autofocus>Close ×</button></form>
+      <span class="eyebrow" id="period"></span>
+      <h2 id="unit-title"></h2>
+      <nav id="downloads" aria-label="Unit files"></nav>
+      <img id="symbol" alt="" />
+      <p id="history"></p>
+    </dialog>
+  </body>
+</html>

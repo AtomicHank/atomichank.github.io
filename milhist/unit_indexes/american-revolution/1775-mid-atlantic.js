@@ -37,7 +37,7 @@
       strength: "Independent militia", count: 1, staff: [["Commander", "Mordecai Gist"], ["Station", "Baltimore"]],
       companies: [{ title: "Independent Cadets", captain: "Mordecai Gist" }],
       roles: { "Charter members": 60 },
-      companyNote: "The silhouettes represent the 60 founding members, including Gist. The charter gives no separate 1775 muster strength.",
+      companyNote: "The company had 60 founding members, including Gist. The charter gives no separate 1775 muster strength.",
       sources: [["Maryland Military Department · Articles of Incorporation of the Baltimore Independent Cadets",
         "https://military.maryland.gov/Documents/250th%20pamphlet%20final%20%281%29.pdf#page=7"]]
     }
@@ -45,7 +45,7 @@
 
   const jersey = {
     count: 8, roles: october, sources: [congress, register],
-    companyNote: "The chart follows Congress’s 9 October establishment. New Jersey also commissioned second lieutenants during recruitment.",
+    companyNote: "The roster follows Congress’s 9 October establishment. New Jersey also commissioned second lieutenants during recruitment.",
     note: "The captains appear in order of their 1775 commission dates in the New Jersey register."
   };
   units.NJ = {

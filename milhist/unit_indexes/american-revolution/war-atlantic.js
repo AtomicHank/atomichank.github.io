@@ -57,7 +57,7 @@
           count:9, companies, staff:[["Battalion command",commander],["Brigade","Beall"]],
           summary:"Maryland raised four battalions and one additional company for the Flying Camp. The September return places this battalion under " + commander + ".",
           roles:{Captain:1,Lieutenants:2,Ensign:1}, partialRoles:true,
-          companyNote:"The convention’s warrants assigned recruiting quotas to each officer. The chart shows the officer complement only.",
+          companyNote:"The convention’s warrants assigned recruiting quotas to each officer. The record lists only the officers.",
           note:"The convention authorized nine companies per battalion on 25 June. Service extended through 1 December unless Congress released the men earlier.",
           sources:[["Maryland Convention, Flying Camp resolves",maryland + "29.html"],["Maryland muster rolls, officer appointments",maryland + "30.html"]]
         });
@@ -70,7 +70,7 @@
         companies:["Joseph Stidham","Nathan Adams","Samuel Smith","Charles Pope","Jonathan Caldwell","Henry Darby","Joseph Vaughan","David Hall"],
         roles:{Captain:1,Lieutenants:3,Sergeants:4,Corporals:4,"Drummer or trumpeter":1,Privates:68},
         summary:"John Haslet’s eight companies drew recruits from Kent, Sussex and New Castle Counties. The regiment joined Washington’s army in New York in August.",
-        companyNote:"The diagram follows Delaware’s December 1775 authorization. The captains received commissions in January 1776.",
+        companyNote:"These figures follow Delaware’s December 1775 authorization. The captains received commissions in January 1776.",
         note:"The Delaware Public Archives names the eight captains in its account of the campaign.",
         sources:[["Delaware Archives, Military Records, vol. 1","https://archivesfiles.delaware.gov/ebooks/Military_Records_Vol_1.pdf#page=19"],
           ["Delaware Public Archives, Delaware Troops with Washington","https://archivesfiles.delaware.gov/markers/pdfs/NCC-045-03.pdf#page=1"]]
@@ -104,8 +104,9 @@
       return;
     }
     if (code === "GA" && name === "Georgia State Legion") {
-      Object.assign(unit, {count:2,countLabel:"2 arms · 200 authorized",staff:[["Command","James Jackson"]],
-        companies:[{title:"Mounted contingent",arm:"cav",roles:{"Mounted men":100},number:""},{title:"Infantry contingent",arm:"inf",roles:{Infantry:100},number:""}],
+      Object.assign(unit, {count:2,countLabel:"2 arms · 200 authorized",rosterOnly:true,staff:[["Command","James Jackson"]],
+        companies:[{title:"Mounted contingent",arm:"cav",roles:{"Mounted men":100},number:"",contingent:true},
+          {title:"Infantry contingent",arm:"inf",roles:{Infantry:100},number:"",contingent:true,dismounted:true}],
         roles:{"Mounted men":100,Infantry:100},companyTitle:"Legion · 200 personnel",
         companyNote:"The two cards show the authorized arms of the legion. Company subdivisions are unknown.", notes:"",note:detail});
       return;
@@ -117,7 +118,7 @@
         summary:"The regiment guarded prisoners at Albemarle Barracks near Charlottesville. It reduced from nine companies to seven on 10 December 1779 and disbanded in spring 1781.",
         staff:[["Duty","Prisoner guard"],["Station","Albemarle Barracks"]],
         roles:{Captain:1,Lieutenant:1,Ensign:1}, partialRoles:true, caption:"Officer model",
-        companyNote:"The guard lineage establishes the company count. The diagrams illustrate a line company’s officer posts because enlisted totals are unavailable.",
+        companyNote:"The guard lineage establishes the company count. The record uses line company officer posts because enlisted totals are unavailable.",
         note:"The guard companies remained separate from the numbered Virginia line.",sources:[["Wright, infantry officer model","https://history.army.mil/portals/143/Images/Publications/catalog/60-4-1.pdf#page=147"]]
       });
       return;
@@ -131,11 +132,11 @@
         count:first ? 10 : null, companies, staff:first ? [["Colonel","George Gibson"]] :
           second ? [["Field officer","William Brent"],["Major","John Lee"]] : [["Command","Charles Dabney"]],
         roles:{Captain:1,Lieutenant:1,Ensign:1}, partialRoles:true, caption:"Officer model",
-        companyNote:"The diagrams illustrate the officer posts of an infantry company. Enlisted strengths are unknown.",
+        companyNote:"The record lists infantry company officer posts. Enlisted strengths are unknown.",
         note:first ? "The ten-company plan included a light company. Virginia sent this state regiment north in 1777. It returned to state service in 1779." :
           second ? (year === 1778 ? "These captains appear in the arrangement through April 1778. The regiment reorganized later that year." :
             "The appointments span September 1778 through 1779. The 10th Company’s captain is recorded only in 1781.") :
-            "Surviving state troops served under Dabney at Yorktown. The chart illustrates one company without assigning a company count to his command.",
+            "Surviving state troops served under Dabney at Yorktown. The records give no company count for his command.",
         sources:[["Virginia Military Organizations, Virginia State Line, pp. 112–113",virginia+"53"],
           [first ? "1st Virginia State Regiment" : "2nd Virginia State Regiment","https://en.wikipedia.org/wiki/" + (first ? "1st" : "2nd") + "_Virginia_State_Regiment"]]
       });
@@ -153,10 +154,10 @@
       roles:nj ? {Privates:78} : {Captain:1,Lieutenants:2,Ensign:1,Sergeants:4,Corporals:4,Clerk:1,Drummer:1,Fifer:1,Privates:68},
       partialRoles:nj, caption:nj ? "Private soldiers only" : "Militia example",
       companyTitle:nj ? "Each company · 78 privates" : "Militia company · example",
-      companyNote:nj ? "The June 1776 levy called for eight companies per battalion. The diagrams show private soldiers only." :
-        "The diagrams use Congress’s July 1775 militia recommendation, including approximately 68 privates. Local company sizes varied.",
+      companyNote:nj ? "The June 1776 levy called for eight companies per battalion. The figure counts privates only." :
+        "Congress recommended approximately 68 privates per militia company in July 1775. Local company sizes varied.",
       note:nj ? "The October return identifies this regiment in Heard’s brigade. The model follows the five-battalion levy for service through 1 December." :
-        "The available sources identify the unit but do not establish its full set of companies. The illustration uses a period model.",
+        "The available sources identify the unit but do not establish its full set of companies.",
       sources:[nj ? ["History of Chatham, New Jersey, 1776 militia levies","https://upload.wikimedia.org/wikipedia/commons/3/35/History_of_Chatham%2C_New_Jersey_%28IA_historyofchatham00vand%29.pdf#page=77"] : militia]
     });
   });

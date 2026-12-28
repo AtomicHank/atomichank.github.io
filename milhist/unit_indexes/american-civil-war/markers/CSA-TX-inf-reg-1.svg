@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1500" height="1500" viewBox="0 0 1500 1500" role="img" aria-labelledby="title description"
+     fill="#231f20" font-family="Arial, sans-serif" font-weight="700">
+  <title id="title">1st Texas Infantry Regiment</title>
+  <desc id="description">Texas flag and TX at upper left, Confederate first national flag at upper right. Three bars above a red infantry diamond with the regimental number 1 on the left.</desc>
+  <rect x="2" y="2" width="1496" height="1496" fill="#a7a9ac" stroke="#231f20" stroke-width="4"/>
+
+  <!-- Texas State Library, https://www.tsl.texas.gov/ref/abouttx/flagdes -->
+  <g id="state" transform="translate(10 10)">
+    <svg width="534" height="356" viewBox="0 0 300 200">
+      <path fill="#fff" d="M0 0H300V200H0Z"/>
+      <path fill="#bf0a30" d="M100 100H300V200H100Z"/>
+      <path fill="#00205b" d="M0 0H100V200H0Z"/>
+      <path fill="#fff" transform="translate(50 100)"
+            d="M0-37.5 8.42-11.59 35.66-11.59 13.62 4.43 22.04 30.34 0 14.32-22.04 30.34-13.62 4.43-35.66-11.59-8.42-11.59Z"/>
+    </svg>
+    <rect width="534" height="356" fill="none" stroke="#231f20" stroke-width="11"/>
+    <text x="267" y="495" text-anchor="middle" font-size="147.5">TX</text>
+  </g>
+
+  <!-- First national flag from ../../flags/confederate-states-13.svg, embedded for offline use. -->
+  <g id="national" transform="translate(791 10)">
+    <svg width="702" height="356" viewBox="0 0 887.36 450">
+      <path fill="#bf0a30" d="M0 0h888v450H0z"/>
+      <path fill="#fff" d="M0 150h888v150H0z"/>
+      <path fill="#00205B" d="M0 0h300v300H0z"/>
+      <g id="star" transform="translate(150 45)" fill="#fff">
+        <g id="point">
+          <path id="half" d="M0-22V0h11" transform="rotate(18 0 -22)"/>
+          <use xlink:href="#half" transform="scale(-1 1)"/>
+        </g>
+        <g id="pair">
+          <use xlink:href="#point" transform="rotate(72)"/>
+          <use xlink:href="#point" transform="rotate(216)"/>
+        </g>
+        <use xlink:href="#pair" transform="rotate(72)"/>
+      </g>
+      <g id="six-stars">
+        <g id="two-stars">
+          <use xlink:href="#star" transform="rotate(27.692308 150 150)"/>
+          <use xlink:href="#star" transform="rotate(55.384615 150 150)"/>
+        </g>
+        <use xlink:href="#two-stars" transform="rotate(55.384615 150 150)"/>
+        <use xlink:href="#two-stars" transform="rotate(110.769231 150 150)"/>
+      </g>
+      <use xlink:href="#six-stars" transform="matrix(-1 0 0 1 300 0)"/>
+    </svg>
+    <rect width="702" height="356" fill="none" stroke="#231f20" stroke-width="11"/>
+  </g>
+
+  <!-- Layout from the Baltic Military District's 9 MRR marker. -->
+  <g id="regiment" transform="translate(655 376)">
+    <rect width="37" height="224"/>
+    <rect x="77" width="36" height="224"/>
+    <rect x="153" width="37" height="224"/>
+  </g>
+  <!-- Unit Markers / Hostile Unit Blank and Infantry-RED -->
+  <g id="infantry" transform="translate(750 1044)" stroke="#231f20">
+    <path fill="#ff8080" stroke-width="22.5" d="M0-428 428 0 0 428-428 0Z"/>
+    <path fill="none" stroke-width="34" d="M-214-214 214 214M-214 214 214-214"/>
+  </g>
+  <text id="number" transform="translate(143 1465) scale(.95 1)" font-size="350">1</text>
+</svg>

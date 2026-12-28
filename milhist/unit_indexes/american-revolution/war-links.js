@@ -11,6 +11,11 @@
     return cache.get(key);
   }
   function lookup(year, [entry, detail, marker], date = "") {
+    if (marker.includes("-art-") || detail === "2 artillery cos")
+      return window.artilleryLookup(year, [entry, detail, marker], date);
+    const mounted = window.revolutionCavalry.lookup(year, [entry, detail, marker]);
+    if (mounted) return mounted;
+    if (marker.includes("-cav-")) return;
     const code = marker.split("-")[0];
     const units = candidates(code, year);
     if (!units.length || year < 1776) return;
@@ -67,7 +72,8 @@
     for (const record of window.revolutionOrders.rosters) {
       if (!record.date.endsWith(String(year))) continue;
       record.groups.forEach((group, groupIndex) => group.units.forEach((row, rowIndex) => {
-        if (row[2].startsWith(code + "-") && lookup(year, row, record.date)?.title === title)
+        const target = lookup(year, row, record.date);
+        if (target?.code === code && target.title === title)
           found.push({record, group, row, groupIndex, rowIndex});
       }));
     }

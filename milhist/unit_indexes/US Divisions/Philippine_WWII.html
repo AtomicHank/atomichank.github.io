@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Philippine Division order of battle in World War II, July 1941. Explore the division’s units and open illustrated company and battery diagrams.">
+    <meta name="description" content="Philippine Division order of battle in World War II, July–December 1941. Explore the division’s units and open illustrated company and battery diagrams.">
     <title>Philippine Division – World War II Order of Battle</title>
     <link rel="stylesheet" href="wwi-division-board.css">
     <link rel="stylesheet" href="1980s-company.css">
@@ -20,6 +20,7 @@
           <nav class="top-nav" aria-label="Division history">
             <a href="div_index.html#infantry">Back to Division Index</a>
             <a href="index.html#wwii">All WWII divisions</a>
+            <a href="../interwar/Philippine.html">Interwar unit lineages</a>
             <a href="division.html?unit=Philippine">Philippine Division history</a>
           </nav>
         </div>
@@ -29,7 +30,7 @@
       <main>
         <section class="board-shell" aria-labelledby="chart-title">
           <div class="board-header">
-            <h2 id="chart-title">Order of battle · July 1941</h2>
+            <h2 id="chart-title">Order of battle · July roster and December 1941 field organization</h2>
             <a href="#companies">Company diagrams</a>
             <a href="#troops">Division troops</a>
             <a href="#references">Organization and sources</a>
@@ -40,6 +41,7 @@
             <a href="#57-inf">57th Infantry</a>
             <a href="#artillery">Division Artillery</a>
           </nav>
+          <p class="roster-hint">Select a unit to see its organization. Select a company, battery or troop to enlarge its diagram.</p>
           <div class="unit-board" id="companies">
             <div class="headquarters">
               <a class="unit" href="1945/Philippine/units/hq.png"><img src="1945/Philippine/units/hq.png" width="140" height="140" alt=""><span>Philippine Division</span></a>
@@ -658,39 +660,55 @@
               </li>
               <li class="has-company" id="unit-medical">
                 <a class="unit" href="1945/Philippine/units/medical.png"><img src="1945/Philippine/units/medical.png" width="82" height="82" alt="" loading="lazy"><span>12th Medical Regiment</span></a>
-                <ul>
-                  <li class="company-row">
-                    <a class="company-card" id="card-medical-hq" href="1945/Philippine/medical-hq.png"
-                       aria-label="12th Medical Regt · Headquarters and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Command, communications and supporting sections.">
-                      <img src="1945/Philippine/medical-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ and Service Company</span>
-                    </a>
-                  </li>
-                  <li class="company-row">
-                    <a class="company-card" id="card-medical-a" href="1945/Philippine/medical-a.png"
-                       aria-label="12th Medical Regt · Clearing Company A" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Litter bearers, ambulance crews and collecting station teams.">
-                      <img src="1945/Philippine/medical-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
-                    </a>
-                  </li>
-                  <li class="company-row">
-                    <a class="company-card" id="card-medical-b" href="1945/Philippine/medical-b.png"
-                       aria-label="12th Medical Regt · Clearing Company B" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Litter bearers, ambulance crews and collecting station teams.">
-                      <img src="1945/Philippine/medical-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
-                    </a>
-                  </li>
-                  <li class="company-row">
-                    <a class="company-card" id="card-medical-c" href="1945/Philippine/medical-c.png"
-                       aria-label="12th Medical Regt · Clearing Company C" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Litter bearers, ambulance crews and collecting station teams.">
-                      <img src="1945/Philippine/medical-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
-                    </a>
-                  </li>
-                </ul>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-medical-hq" href="1945/Philippine/medical-hq.png"
+                         aria-label="12th Medical Regt · Headquarters and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Command, communications and supporting sections.">
+                        <img src="1945/Philippine/medical-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ and Service Company</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-medical-a" href="1945/Philippine/medical-a.png"
+                         aria-label="12th Medical Regt · Collecting Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="December field organization. The 110 men of Company A supported Combat Team 31. Distribution among platoons is illustrative.">
+                        <img src="1945/Philippine/medical-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-medical-b" href="1945/Philippine/medical-b.png"
+                         aria-label="12th Medical Regt · Collecting Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="December field organization. The 110 men of Company B supported Combat Team 45. Distribution among platoons is illustrative.">
+                        <img src="1945/Philippine/medical-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-medical-c" href="1945/Philippine/medical-c.png"
+                         aria-label="12th Medical Regt · Collecting Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="December field organization. The 110 men of Company C supported Combat Team 57. Distribution among platoons is illustrative.">
+                        <img src="1945/Philippine/medical-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-medical-d" href="1945/Philippine/medical-d.png"
+                         aria-label="12th Medical Regt · Clearing Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative clearing station staff and equipment from the December field organization.">
+                        <img src="1945/Philippine/medical-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-special">
+              <li class="has-company" id="unit-special">
                 <a class="unit" href="1945/Philippine/units/special.png"><img src="1945/Philippine/units/special.png" width="82" height="82" alt="" loading="lazy"><span>Headquarters, Special Troops</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-special-hq" href="1945/Philippine/special-hq.png"
+                         aria-label="Philippine Division · Special Troops HQ" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Five officers in the July 1941 return. Duties and equipment are illustrative.">
+                        <img src="1945/Philippine/special-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ detail</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
               <li class="has-company" id="unit-hqco">
                 <a class="unit" href="1945/Philippine/units/hqco.png"><img src="1945/Philippine/units/hqco.png" width="82" height="82" alt="" loading="lazy"><span>Division Headquarters Company</span></a>
@@ -718,15 +736,94 @@
               </li>
               <li class="has-company" id="unit-qm">
                 <a class="unit" href="1945/Philippine/units/qm.png"><img src="1945/Philippine/units/qm.png" width="82" height="82" alt="" loading="lazy"><span>12th Quartermaster Regiment</span></a>
-                <ul>
-                  <li class="company-row">
-                    <a class="company-card" id="card-qm-qm" href="1945/Philippine/qm-qm.png"
-                       aria-label="Philippine Division · Quartermaster Regiment" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Motor transport, distribution and vehicle maintenance.">
-                      <img src="1945/Philippine/qm-qm.png" width="48" height="48" alt="" loading="lazy"><span>Quartermaster Regiment</span>
-                    </a>
-                  </li>
-                </ul>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-qm" href="1945/Philippine/qm-qm.png"
+                         aria-label="12th Quartermaster · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative command, communications, supply and vehicle maintenance details.">
+                        <img src="1945/Philippine/qm-qm.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-svc" href="1945/Philippine/qm-svc.png"
+                         aria-label="12th Quartermaster · Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Supply, transport, maintenance and ammunition details.">
+                        <img src="1945/Philippine/qm-svc.png" width="48" height="48" alt="" loading="lazy"><span>Service Company</span>
+                      </a>
+                    </li>
+                  </ul>
+                <a class="unit" href="1945/Philippine/units/qm-1.png"><img src="1945/Philippine/units/qm-1.png" width="62" height="62" alt="" loading="lazy"><span>1st Battalion</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-1-hq" href="1945/Philippine/qm-1-hq.png"
+                         aria-label="1st Bn · 12th Quartermaster · Headquarters Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative battalion headquarters detachment. Personnel and duties are estimates.">
+                        <img src="1945/Philippine/qm-1-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Detachment</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-1-a" href="1945/Philippine/qm-1-a.png"
+                         aria-label="1st Bn · 12th Quartermaster · Quartermaster Company A" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-1-a.png" width="48" height="48" alt="" loading="lazy"><span>Company A</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-1-b" href="1945/Philippine/qm-1-b.png"
+                         aria-label="1st Bn · 12th Quartermaster · Quartermaster Company B" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-1-b.png" width="48" height="48" alt="" loading="lazy"><span>Company B</span>
+                      </a>
+                    </li>
+                  </ul>
+                <a class="unit" href="1945/Philippine/units/qm-2.png"><img src="1945/Philippine/units/qm-2.png" width="62" height="62" alt="" loading="lazy"><span>2nd Battalion</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-2-hq" href="1945/Philippine/qm-2-hq.png"
+                         aria-label="2nd Bn · 12th Quartermaster · Headquarters Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative battalion headquarters detachment. Personnel and duties are estimates.">
+                        <img src="1945/Philippine/qm-2-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Detachment</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-2-c" href="1945/Philippine/qm-2-c.png"
+                         aria-label="2nd Bn · 12th Quartermaster · Quartermaster Company C" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-2-c.png" width="48" height="48" alt="" loading="lazy"><span>Company C</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-2-d" href="1945/Philippine/qm-2-d.png"
+                         aria-label="2nd Bn · 12th Quartermaster · Quartermaster Company D" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-2-d.png" width="48" height="48" alt="" loading="lazy"><span>Company D</span>
+                      </a>
+                    </li>
+                  </ul>
+                <a class="unit" href="1945/Philippine/units/qm-3.png"><img src="1945/Philippine/units/qm-3.png" width="62" height="62" alt="" loading="lazy"><span>3rd Battalion</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-3-hq" href="1945/Philippine/qm-3-hq.png"
+                         aria-label="3rd Bn · 12th Quartermaster · Headquarters Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative battalion headquarters detachment. Personnel and duties are estimates.">
+                        <img src="1945/Philippine/qm-3-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Detachment</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-3-e" href="1945/Philippine/qm-3-e.png"
+                         aria-label="3rd Bn · 12th Quartermaster · Quartermaster Company E" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-3-e.png" width="48" height="48" alt="" loading="lazy"><span>Company E</span>
+                      </a>
+                    </li>
+                    <li class="company-row">
+                      <a class="company-card" id="card-qm-3-f" href="1945/Philippine/qm-3-f.png"
+                         aria-label="3rd Bn · 12th Quartermaster · Quartermaster Company F" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative quartermaster teams. The letters follow the April 1941 organization.">
+                        <img src="1945/Philippine/qm-3-f.png" width="48" height="48" alt="" loading="lazy"><span>Company F</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
               <li class="has-company" id="unit-ord">
                 <a class="unit" href="1945/Philippine/units/ord.png"><img src="1945/Philippine/units/ord.png" width="82" height="82" alt="" loading="lazy"><span>12th Ordnance Company</span></a>
@@ -774,6 +871,8 @@
           <p>The division’s operations report calls the signal unit a company and lists medical companies A, B and C. A later medical roster lists A, E and G. The report also describes mixed batteries after reinforcement. The artillery diagrams follow Morton’s summary of the original units.</p>
           <p>The unit list follows the July 1941 strength table. The diagrams illustrate likely roles within those units. Company assignments, equipment and crew sizes are estimates. The pack howitzer profile represents the older mountain gun.</p>
           <p>The roster covers the principal units for this period. Attachments changed during operations. The diagrams use representative crews, support sections and vehicle types. Actual strengths and equipment varied in the field.</p>
+          <p>The July return lists five officers for Special Troops headquarters. Duties and equipment are illustrative. The 12th Quartermaster Regiment activated its three battalion headquarters on 19 April 1941. Its companies are grouped by battalion as A and B, C and D, and E and F. The diagrams illustrate quartermaster work.</p>
+          <p>The medical companies follow the December field organization. Collecting Companies A, B and C each had 110 men and supported Combat Teams 31, 45 and 57, respectively. Company D handled clearing. The numbers within each platoon are estimates.</p>
           <h3>Regimental histories</h3>
           <div class="regiments">
             <a href="../US%20Infantry%20Regiments/31RGT.html">31st Infantry</a>
@@ -787,6 +886,9 @@
             <li><a href="https://www.philippinescouts.org/the-scouts/rosters/14th-engineer-roster-1941">Philippine Scouts Heritage Society, 14th Engineers roster, 1941</a></li>
             <li><a href="https://www.philippinescouts.org/the-scouts/rosters/12th-medical-roster-1941">Philippine Scouts Heritage Society, 12th Medical Regiment roster, 1941</a></li>
             <li><a href="https://www.philippinescouts.org/the-scouts/rosters/12th-signal-roster-1941">Philippine Scouts Heritage Society, 12th Signal Company roster, 1941</a></li>
+            <li><a href="https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107806/pdf/GOVPUB-D114-PURL-gpo107806.pdf#page=41">Louis Morton, The Fall of the Philippines, Philippine Division strength, July 1941</a></li>
+            <li><a href="https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/OrderofBattle4.pdf#page=144">Steven E. Clay, U.S. Army Order of Battle, 1919–1941, vol. 4, p. 2042, 12th Quartermaster Regiment</a></li>
+            <li><a href="https://www.philippinescouts.org/the-scouts/units/12th-medical-ps">Philippine Scouts Heritage Society, 12th Medical Regiment, collecting and clearing companies</a></li>
           </ul>
         </section>
       </main>
@@ -802,5 +904,6 @@
       </form>
     </dialog>
     <script src="1918/company-viewer.js"></script>
+    <script src="1945/viewer.js"></script>
   </body>
 </html>

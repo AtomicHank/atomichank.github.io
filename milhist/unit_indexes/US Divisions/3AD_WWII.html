@@ -20,6 +20,7 @@
           <nav class="top-nav" aria-label="Division history">
             <a href="div_index.html#armored">Back to Division Index</a>
             <a href="index.html#wwii">All WWII divisions</a>
+            <a href="../interwar/3AD.html">Interwar unit lineages</a>
             <a href="division.html?unit=3AD">3rd Division history</a>
             <a href="3AD_1980s.html">1980s OOB</a>
           </nav>
@@ -41,6 +42,7 @@
             <a href="#36-ai">36th Armored Infantry Regiment</a>
             <a href="#artillery">Division Artillery</a>
           </nav>
+          <p class="roster-hint">Select a unit to see its organization. Select a company, battery or troop to enlarge its diagram.</p>
           <div class="unit-board" id="companies">
             <div class="headquarters">
               <a class="unit" href="1945/3AD/units/hq.png"><img src="1945/3AD/units/hq.png" width="140" height="140" alt=""><span>3rd Armored Division</span></a>
@@ -334,7 +336,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-1-36-ai-hq" href="1945/3AD/1-36-ai-hq.png"
                            aria-label="1st Bn · 36th Armored Inf · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="Command, communications and supporting sections.">
+                           data-description="Battalion headquarters with scouts, three 105 mm Shermans, three M4A1 half-tracks carrying 81 mm mortars and supporting teams.">
                           <img src="1945/3AD/1-36-ai-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
                         </a>
                       </li>
@@ -367,7 +369,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-2-36-ai-hq" href="1945/3AD/2-36-ai-hq.png"
                            aria-label="2nd Bn · 36th Armored Inf · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="Command, communications and supporting sections.">
+                           data-description="Battalion headquarters with scouts, three 105 mm Shermans, three M4A1 half-tracks carrying 81 mm mortars and supporting teams.">
                           <img src="1945/3AD/2-36-ai-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
                         </a>
                       </li>
@@ -400,7 +402,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-3-36-ai-hq" href="1945/3AD/3-36-ai-hq.png"
                            aria-label="3rd Bn · 36th Armored Inf · Headquarters Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="Command, communications and supporting sections.">
+                           data-description="Battalion headquarters with scouts, three 105 mm Shermans, three M4A1 half-tracks carrying 81 mm mortars and supporting teams.">
                           <img src="1945/3AD/3-36-ai-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
                         </a>
                       </li>
@@ -769,8 +771,17 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-trains">
+              <li class="has-company" id="unit-trains">
                 <a class="unit" href="1945/3AD/units/trains.png"><img src="1945/3AD/units/trains.png" width="82" height="82" alt="" loading="lazy"><span>Division Trains</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-trains-hq" href="1945/3AD/trains-hq.png"
+                         aria-label="3rd Armored Div · Division Trains HQ Company" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Representative heavy division trains headquarters, signal, maintenance and supply details.">
+                        <img src="1945/3AD/trains-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Company</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
               <li class="has-company" id="unit-hqco">
                 <a class="unit" href="1945/3AD/units/hqco.png"><img src="1945/3AD/units/hqco.png" width="82" height="82" alt="" loading="lazy"><span>Division Headquarters Company</span></a>
@@ -820,11 +831,29 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-band">
+              <li class="has-company" id="unit-band">
                 <a class="unit" href="1945/3AD/units/band.png"><img src="1945/3AD/units/band.png" width="82" height="82" alt="" loading="lazy"><span>Division Band</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-band-band" href="1945/3AD/band-band.png"
+                         aria-label="3rd Armored Div · Division Band" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Two warrant officers and 56 enlisted musicians, grouped by grade. Instruments are illustrative.">
+                        <img src="1945/3AD/band-band.png" width="48" height="48" alt="" loading="lazy"><span>Band</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-cic">
+              <li class="has-company" id="unit-cic">
                 <a class="unit" href="1945/3AD/units/cic.png"><img src="1945/3AD/units/cic.png" width="82" height="82" alt="" loading="lazy"><span>503rd Counterintelligence Corps Detachment</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-cic-cic" href="1945/3AD/cic-cic.png"
+                         aria-label="3rd Armored Div · Counterintelligence Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative European theater model with 17 personnel in administration and two operations teams. Jeeps represent transport.">
+                        <img src="1945/3AD/cic-cic.png" width="48" height="48" alt="" loading="lazy"><span>Detachment</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
             </ul>
           </section>
@@ -834,9 +863,13 @@
           <h2 id="notes-title">Organization and sources</h2>
           <p>The division retained its regiments. The tank companies appear under their parent battalions, although commanders often mixed light and medium companies in the field.</p>
           <p>The two armored regiments each had one light and two medium tank battalions. The armored infantry regiment had three battalions. Combat Commands A and B drew forces from these regiments as missions changed.</p>
-          <p>The tank diagrams use the M4 Sherman for medium tanks and the M5 Stuart for light tanks. Each platoon shows five tanks. The short-barreled 105 mm Sherman shares the M4 silhouette. Each armored field artillery battery has six M7 self-propelled howitzers.</p>
+          <p>The tank diagrams use the M4 Sherman for medium tanks and the M5 Stuart for light tanks. Each platoon shows five tanks. Each armored field artillery battery has six M7 self-propelled howitzers.</p>
           <p>The representative armored rifle company follows the September 1943 table. Its 251 soldiers served in a headquarters, three rifle platoons and an antitank platoon. Each rifle platoon had five half-tracks.</p>
           <p>The roster covers the principal units for this period. Attachments changed during operations. The diagrams use representative crews, support sections and vehicle types. Actual strengths and equipment varied in the field.</p>
+          <p>The band follows T/O 20-107. Two warrant officers and four sergeants led 52 technicians. The instruments illustrate the band’s work. The table gives grades without assigning instruments.</p>
+          <p>The counterintelligence diagram uses a 17-person European theater example. The split between administration and two operations teams is illustrative. Field strengths and transport varied by theater.</p>
+          <p>The division retained its heavy armored organization. The trains headquarters diagram illustrates its functions. The staff and vehicle counts are estimates.</p>
+          <p>Battalion diagrams use the M4A1 half-track for the 81 mm mortar carrier and the short-barreled Sherman for the 105 mm assault gun. Specific models varied by unit and date.</p>
           <h3>Sources</h3>
           <ul>
             <li><a href="https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_71801.pdf#page=444">U.S. Army, Order of Battle, European Theater of Operations (1945)</a></li>
@@ -846,6 +879,11 @@
             <li><a href="https://www.med-dept.com/articles/organization-medical-department-units-personnel-vehicles/">WWII U.S. Medical Research Centre, Medical Department units, personnel and vehicles</a></li>
             <li><a href="https://2ndarmoredhellonwheels.com/units/july44/">Heavy armored division organization, July 1944</a></li>
             <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-16.pdf#page=184">U.S. Army Center of Military History, The Organizational History of Field Artillery</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqia.pdf#page=4">Division band, T/O 20-107, personnel by grade</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-13.pdf#page=120">U.S. Army Center of Military History, Military Intelligence, divisional counterintelligence detachments</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1941-1942/941uxra.pdf#page=3">Heavy armored division organization, division trains</a></li>
+            <li><a href="https://bayonetstrength.uk/USArmy/USArmdInfBn/Org%20of%20the%20US%20Armd%20Inf%20Bn%201942-45.pdf#page=19">U.S. armored infantry battalion, 1942–45, headquarters and support weapons</a></li>
+            <li><a href="https://www.90thidpg.us/Reference/Manuals/Standard%20Ordnance%20Items%20Catalog%2C%201944%2C%20Vol%201.pdf#page=62">War Department, Standard Ordnance Items, 1944, vol. 1, mortar carriers</a></li>
           </ul>
         </section>
       </main>
@@ -861,5 +899,6 @@
       </form>
     </dialog>
     <script src="1918/company-viewer.js"></script>
+    <script src="1945/viewer.js"></script>
   </body>
 </html>

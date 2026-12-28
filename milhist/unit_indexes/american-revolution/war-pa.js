@@ -1582,7 +1582,7 @@
       "Only four companies are explicitly identified for 1783." :
       "The 1783 heading names the field officer. The company columns below it cover 1777 and 1780.");
     if (key === "89-1777-5") notes.push("The archives report no surviving 1777 rolls. The captain names are tentative and the district matches uncertain.");
-    if (ref === 95 && [2,4].includes(number)) notes.push("The 2nd and 4th battalions exchanged Companies 5 through 8 before 22 March 1782. The diagram shows the earlier districts.");
+    if (ref === 95 && [2,4].includes(number)) notes.push("The 2nd and 4th battalions exchanged Companies 5 through 8 before 22 March 1782. The roster follows the earlier districts.");
     if (key === "87-1780-7") notes.push("The guide puts John Pitt under 1777 but dates his term to 1780–82. His number is uncertain.");
     if (uncertain) notes.push("The source repeats or questions some company numbers. Each line identifies a recorded entry.");
     if (entries.length && !complete && !uncertain && !notes.length) notes.push("The guide identifies " + entries.length + " companies. The full district total is uncertain.");
@@ -1685,7 +1685,7 @@
         staff:[["Colonel","Edward Hand"],["Lt. Col.","James Chambers"],["Major","Vacant in Hand’s letter"],["Adjutant","David Ziegler"],["Quartermaster","Frederick Hubley"]],
         companies:["Robert Cluggage","Mathew Smith","James Ross","Henry Miller","Charles Craig","James Grier","David Harris","James Parr","James Hamilton"].map(captain => ({captain,arm:"light"})),
         roles:{Captain:1,Lieutenants:3}, partialRoles:true, companyTitle:"Rifle company officers",
-        companyNote:"The rifle rolls distinguish three grades of lieutenant. The chart shows commissioned positions only.",
+        companyNote:"The rifle rolls distinguish three grades of lieutenant. This record lists only commissioned positions.",
         sources:[rolls(615), rolls(21), rolls(633)]
       });
       return;
@@ -1737,7 +1737,7 @@
         staff:[["Colonel","Samuel J. Atlee"],["Lt. Col.","Caleb Parry"],["Major","James Potts (until 11 July)"]],
         count:8, companies:["Patrick Anderson","Peter Z. Lloyd","Francis Murray","Abraham Marshall","Thomas Herbert","Abraham Dehuff","John Nice","Joseph Howell Jr."],
         roles:{Captain:1,Lieutenant:1,Ensign:1,Sergeants:2,Corporals:2,Drummer:1,Fifer:1,Privates:52},
-        companyNote:"The March plan allowed 52 privates per company. The chart distributes the battalion’s officers, noncommissioned officers and musicians equally.",
+        companyNote:"The March plan allowed 52 privates per company. The figures distribute the battalion’s officers, noncommissioned officers and musicians equally.",
         sources:[rolls(257),rolls(472)]
       });
       return;
@@ -1753,7 +1753,7 @@
         staff:[["Colonel","Samuel Miles"],["1st Battalion","Lt. Col. James Piper and Maj. Ennion Williams"],["2nd Battalion","Lt. Col. Daniel Brodhead and Maj. John Patton"],["Chaplain","William Rogers"]],
         count:12, companies:lists.flatMap((list,b) => list.map(captain => ({captain,arm:"light",title:(b ? "2nd" : "1st") + " Battalion · Rifle company"}))),
         roles:{Captain:1,Lieutenants:3,Sergeants:4,Drummer:1,Fifer:1,"Rank and file":72},
-        companyNote:"The March plan specified 72 rank and file in each company. The chart divides the battalion’s other positions equally among the six companies.",
+        companyNote:"The March plan specified 72 rank and file in each company. The figures divide the battalion’s other positions equally among the six companies.",
         sources:[rolls(256),rolls(263),rolls(322),rolls(420),heitman]
       });
       return;

@@ -1,0 +1,178 @@
+/* Shared U.S. index colors and card typography come from catalog.css. */
+#us-record [hidden] { display:none; }
+#us-record { padding:clamp(14px, 3vw, 32px); }
+#us-record p { color:var(--catalog-copy); line-height:1.5; }
+#us-record .us-heading { margin-bottom:20px; gap:18px; }
+#us-record .us-heading p:last-child { margin-top:7px; max-width:78ch; }
+#us-record .us-heading .dates { letter-spacing:.025em; font-size:.94rem; }
+#us-record .us-heading h1 { font-size:clamp(1.65rem,4.1vw,2.7rem); }
+#us-record .flag { width:clamp(70px,14vw,148px); height:auto; flex:none; }
+#us-record a { text-decoration-thickness:1px; }
+#us-record .scope, #us-record .unit-note, #us-record .hint { margin:12px 0 18px; }
+#us-record .scope { font-size:.94rem; }
+#us-record button, .cw-view button {
+  border:0; padding:0; background:transparent; font:inherit; color:inherit; cursor:pointer; text-align:left;
+}
+#us-record .us-heading button { flex:none; }
+#us-record .us-heading .cw-mark { width:clamp(86px,13vw,145px); }
+.cw-mark {
+  width:80px; aspect-ratio:1; flex:none; display:inline-block; position:relative;
+  background:#30338d; overflow:hidden; vertical-align:middle;
+}
+.cw-mark svg { width:100%; height:100%; display:block; }
+#us-record .cw-mark img, .cw-view .cw-mark img {
+  position:absolute; top:1%; margin:0; width:30%; height:30%; object-fit:contain; left:1%;
+}
+#us-record .cw-mark .national, .cw-view .cw-mark .national {
+  left:auto; right:1%; width:50%; height:26.32%; object-fit:fill;
+}
+.eras,.year-cards,.compare > div,.branches { display:grid; gap:14px; }
+.eras { grid-template-columns:repeat(auto-fit,minmax(min(100%,402px),1fr)); }
+.era,.year-card,.compare a,.regiment {
+  border-radius:13px; background:#071a28; border:1px solid var(--catalog-border);
+}
+.era,.compare a { border-left:3px solid var(--accent); }
+.era { display:flex; flex-direction:column; }
+.era-main { display:flex; gap:16px; align-items:center; padding:18px 18px 14px; flex:1; }
+.finder { padding:16px; gap:12px; border-left-color:#87d6f5; }
+#us-record .finder h2 { margin:0 0 4px; }
+.finder .us-controls { margin:0; gap:10px; }
+.finder select { width:100%; min-width:0; text-overflow:ellipsis; }
+.finder .us-controls a { font-weight:bold; }
+.timeline { display:grid; gap:14px; margin-top:18px; }
+.timeline .era { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; padding:16px; gap:16px; }
+.timeline .year-links { padding:10px 0 0; }
+#us-record .timeline h2 { margin:0 0 4px; font-size:1.12rem; }
+.timeline .cw-mark { width:clamp(54px,10cqw,104px); }
+.timeline .era small { display:block; margin-bottom:4px; }
+.era-main .cw-mark { width:clamp(76px,10cqw,104px); }
+#us-record .era-main,#us-record .year-card,#us-record .compare a { text-decoration:none; color:var(--text); }
+.era small,.compare b,.year-card strong { color:var(--accent); font-size:1rem; font-weight:bold; }
+#us-record .era-main h2 { font-size:clamp(1.18rem,2.4cqw,1.42rem); color:white; margin:2px 0 5px; }
+#us-record .era-main p { font-size:.94rem; line-height:1.38; }
+.era-main h2::after { content:" →"; color:var(--accent); }
+.era:has(a:hover),#us-record .year-card:hover,#us-record .compare a:hover,.regiment:hover {
+  border-color:var(--accent); background:#102d41;
+}
+.year-links,.shortcuts,.archives,.adjacent { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.era .year-links { padding:0 16px 16px; }
+#us-record .year-links a {
+  font-weight:650; font-size:.95rem; border-radius:7px; text-decoration:none;
+  background:#13334a; color:#dae8f0; text-align:center; padding:7px 13px; font-variant-numeric:tabular-nums;
+}
+#us-record .year-links a:hover, #us-record .year-links [aria-current] { background:var(--accent); color:#051a28; }
+#us-record .compare h2, #us-record .component h2 { margin-top:28px; }
+.compare > div,.year-cards,.branches { grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr)); }
+.compare a { display:flex; gap:11px; align-items:center; padding:12px; }
+.compare .cw-mark { width:68px; }
+.compare b,.compare span { display:block; }
+.compare b { margin-bottom:4px; }
+.year-card { padding:18px; }
+.year-card > div,.year-card > span {
+  display:flex; align-items:center; justify-content:space-between; gap:6px;
+}
+.year-card > span { border-top:1px solid var(--catalog-border); padding:8px 0; }
+.year-card > div { margin-bottom:12px; }
+#us-record .year-card .flag { width:68px; }
+.year-card strong { font-size:1.8rem; }
+.adjacent { justify-content:space-between; margin:25px 0 8px; }
+.archives,.shortcuts { gap:10px 22px; font-size:.96rem; margin:17px 0 22px; font-weight:600; }
+.archives { justify-content:center; color:var(--accent); }
+.sources { margin:18px 0 0; border-top:1px solid var(--catalog-border); padding-top:13px; }
+.sources summary,.shortcuts summary { width:fit-content; font-weight:600; cursor:pointer; }
+.sources[open] summary,.shortcuts details[open] summary { margin-bottom:10px; }
+.sources li { margin-bottom:6px; }
+.sources ul { padding-left:22px; }
+.us-controls input { min-width:min(100%,335px); max-width:100%; }
+.component h2,.chart h2 { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.component h2 a { margin-left:auto; font-size:.85rem; font-weight:500; }
+.mix { display:flex; align-items:center; flex-wrap:wrap; margin:18px 0; gap:12px 28px; }
+.mix > div:first-child { color:var(--accent); font-weight:650; }
+.mix > div > span { display:block; font-size:.95rem; margin-bottom:5px; }
+.mix .cw-mark { width:clamp(26px,5cqw,41px); height:clamp(18px,3.5cqw,29px); background:transparent; margin-right:1px; }
+.mix .cw-mark svg { transform:translateY(-27%) scale(1.32); }
+#us-record .mix .cw-mark img { display:none; }
+#us-record h2 small { font-size:.84rem; font-weight:500; color:var(--catalog-copy); }
+#us-record .component .us-cards { grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr)); }
+.us-card .cw-mark { width:min(27%,76px); }
+.chart .unit-section { margin:22px 0; padding-top:12px; border-top:1px solid var(--catalog-border); }
+.chart .branches { align-items:start; grid-template-columns:repeat(auto-fill,minmax(min(100%,226px),1fr)); }
+.regiment { grid-column:1/-1; padding:10px 12px; }
+.regiment summary { display:flex; gap:12px; cursor:pointer; align-items:center; }
+.regiment summary strong { color:#fff; }
+.regiment summary span:last-child { font-size:.87rem; margin-left:auto; text-align:right; }
+.regiment[open] summary span:last-child { font-size:0; }
+.regiment[open] summary span:last-child::before { content:"Collapse"; font-size:.87rem; }
+.regiment > .branches { margin:18px 0 6px; }
+.branch button { display:flex; align-items:center; gap:10px; width:100%; }
+#us-record .branch button:hover { color:var(--accent); text-decoration:underline; }
+.branch .cw-mark,.regiment summary .cw-mark { width:68px; }
+.branch > div { display:grid; gap:8px; margin:10px 0 0 13px; padding-left:13px; border-left:1px solid #416179; }
+.branch > div .cw-mark { width:43px; }
+.branch button span:not(.cw-mark) { font-size:.95rem; }
+.cw-view {
+  width:min(94vw,980px); max-height:96dvh; padding:12px; background:#091e2e;
+  color:white; border:1px solid #516e80; border-radius:12px; overflow:auto;
+}
+.cw-view:has(.enlarged) { width:min(90vw,78vh,600px); }
+.cw-view:has(.platoon:nth-child(4)) { width:min(94vw,calc(100dvh - 142px),920px); }
+.cw-view:has(.kit:nth-child(6)) { width:min(94vw,108dvh,960px); }
+.cw-view::backdrop { background:#02070dcf; }
+.cw-view form { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; }
+.cw-view form h2 { margin:0; font-size:clamp(1rem,2.1vw,1.35rem); }
+.cw-view form button { padding:9px 16px; border:1px solid var(--accent); border-radius:8px; color:var(--accent); }
+.cw-view p { margin:10px 0 0; color:#b9cedb; font-size:.93rem; }
+.enlarged .cw-mark { width:100%; }
+.cw-diagram { container-type:inline-size; background:#30338d; padding:2%; }
+.company-head,.hq,.crew,.kit,.platoon > div:first-child { display:flex; align-items:center; justify-content:center; }
+.company-head { justify-content:space-between; gap:2cqw; padding-bottom:2cqw; }
+.company-head strong { font-size:clamp(16px,3.3cqw,32px); display:block; }
+.company-head > div > span { color:#88d7f5; font-weight:600; }
+.company-head > div:not(.hq) { flex:1; }
+.company-head .cw-mark { width:19cqw; }
+.hq { gap:1cqw; }
+.hq > img { width:13cqw; }
+.hq b { font-size:3cqw; }
+.platoons { display:grid; grid-template-columns:repeat(auto-fit,minmax(28%,1fr)); }
+.platoons:has(> :nth-child(4):last-child) { grid-template-columns:1fr 1fr; }
+.platoon + .platoon { border-left:1px solid #6d86bb; }
+.platoons:has(> :nth-child(4):last-child) .platoon:nth-child(3) { border-left:none; }
+.platoon { padding:1.4cqw; border-top:1px solid #6d86bb; }
+.platoon > div:first-child { gap:1.2cqw; margin-bottom:1.6cqw; }
+.platoon .cw-mark { width:9cqw; }
+.platoon strong { font-size:clamp(13px,2cqw,20px); }
+.kit { gap:1.3cqw; margin:1.3cqw 0; }
+.kit > img { width:14cqw; height:6.5cqw; object-fit:contain; }
+.crew { flex-shrink:1; }
+.crew img { height:5.7cqw; width:3cqw; object-fit:contain; }
+@container (max-width:500px) {
+  .platoons { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .company-head { flex-wrap:wrap; }
+  .company-head > div:not(.hq) { min-width:48%; }
+  .platoon .cw-mark { width:13cqw; }
+  .kit > img { width:18cqw; height:7cqw; }
+  .crew img { height:7cqw; width:4.6cqw; }
+}
+@container (max-width:460px) {
+  #us-record .us-heading { align-items:flex-start; gap:10px; }
+  #us-record .us-heading h1 { font-size:1.47rem; }
+  .era-main { gap:10px; padding:13px; }
+  .era .year-links { gap:5px; padding:0 10px 12px; }
+  #us-record .year-links a { padding:7px 9px; }
+  .branch .cw-mark,.regiment summary .cw-mark { width:56px; }
+  .regiment { padding:10px 8px; }
+  .regiment summary { gap:8px; }
+  .regiment summary span:last-child { max-width:70px; }
+  .company-head .hq { margin:auto; }
+  .company-head .hq > img { width:22cqw; }
+  .company-head .hq b { font-size:4.5cqw; }
+  .platoons .platoon:nth-child(odd) { border-left:none; }
+}
+@media (max-height:650px) {
+  .cw-view form { position:sticky; z-index:1; top:-12px; background:#091e2e; }
+  .cw-view:has(.platoon:nth-child(4)) { width:min(94vw,max(365px,78dvh)); }
+}
+@media print {
+  .us-trail,.archives,.adjacent,.shortcuts,.us-controls { display:none; }
+  .branch,.era,.us-card { break-inside:avoid; }
+}

@@ -20,6 +20,7 @@
           <nav class="top-nav" aria-label="Division history">
             <a href="div_index.html#infantry">Back to Division Index</a>
             <a href="index.html#wwii">All WWII divisions</a>
+            <a href="../interwar/17ID.html">Interwar unit lineages</a>
             <a href="division.html?unit=17ID">17th Division history</a>
           </nav>
         </div>
@@ -40,6 +41,7 @@
             <a href="#194-inf">194th Glider Infantry</a>
             <a href="#artillery">Division Artillery</a>
           </nav>
+          <p class="roster-hint">Select a unit to see its organization. Select a company, battery or troop to enlarge its diagram.</p>
           <div class="unit-board" id="companies">
             <div class="headquarters">
               <a class="unit" href="1945/17ID/units/hq.png"><img src="1945/17ID/units/hq.png" width="140" height="140" alt=""><span>17th Airborne Division</span></a>
@@ -688,8 +690,17 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-special">
+              <li class="has-company" id="unit-special">
                 <a class="unit" href="1945/17ID/units/special.png"><img src="1945/17ID/units/special.png" width="82" height="82" alt="" loading="lazy"><span>Headquarters, Special Troops</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-special-hq" href="1945/17ID/special-hq.png"
+                         aria-label="17th Airborne Div · Special Troops HQ" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative infantry headquarters model. Two officers, three noncommissioned officers and four other enlisted men. Three jeeps and two trailers.">
+                        <img src="1945/17ID/special-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ detail</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
               <li class="has-company" id="unit-hqco">
                 <a class="unit" href="1945/17ID/units/hqco.png"><img src="1945/17ID/units/hqco.png" width="82" height="82" alt="" loading="lazy"><span>Division Headquarters Company</span></a>
@@ -733,7 +744,7 @@
                   <li class="company-row">
                     <a class="company-card" id="card-riggers-riggers" href="1945/17ID/riggers-riggers.png"
                        aria-label="17th Airborne Div · Parachute Maintenance Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Parachute inspection, repair, packing and supply details.">
+                       data-description="Parachute maintenance company with sewing machines for repair, canopies for packing and trucks for supply.">
                       <img src="1945/17ID/riggers-riggers.png" width="48" height="48" alt="" loading="lazy"><span>Parachute Maintenance Company</span>
                     </a>
                   </li>
@@ -763,11 +774,29 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-band">
+              <li class="has-company" id="unit-band">
                 <a class="unit" href="1945/17ID/units/band.png"><img src="1945/17ID/units/band.png" width="82" height="82" alt="" loading="lazy"><span>Division Band</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-band-band" href="1945/17ID/band-band.png"
+                         aria-label="17th Airborne Div · Division Band" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Two warrant officers and 56 enlisted musicians, grouped by grade. Instruments are illustrative.">
+                        <img src="1945/17ID/band-band.png" width="48" height="48" alt="" loading="lazy"><span>Band</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-cic">
+              <li class="has-company" id="unit-cic">
                 <a class="unit" href="1945/17ID/units/cic.png"><img src="1945/17ID/units/cic.png" width="82" height="82" alt="" loading="lazy"><span>17th Counterintelligence Corps Detachment</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-cic-cic" href="1945/17ID/cic-cic.png"
+                         aria-label="17th Airborne Div · Counterintelligence Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Illustrative European theater model with 17 personnel in administration and two operations teams. Jeeps represent transport.">
+                        <img src="1945/17ID/cic-cic.png" width="48" height="48" alt="" loading="lazy"><span>Detachment</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
             </ul>
           </section>
@@ -781,6 +810,10 @@
           <p>Parachute field artillery batteries A–C used 75 mm pack howitzers. The standard Battery D provided antiaircraft and antitank defense.</p>
           <p>Glider battalions use the late-war rifle and heavy weapons company layout. The parachute and glider artillery battalions used different battery arrangements.</p>
           <p>The roster covers the principal units for this period. Attachments changed during operations. The diagrams use representative crews, support sections and vehicle types. Actual strengths and equipment varied in the field.</p>
+          <p>The band follows T/O 20-107. Two warrant officers and four sergeants led 52 technicians. The instruments illustrate the band’s work. The table gives grades without assigning instruments.</p>
+          <p>The counterintelligence diagram uses a 17-person European theater example. The split between administration and two operations teams is illustrative. Field strengths and transport varied by theater.</p>
+          <p>For comparison, the diagram uses the infantry division’s Special Troops headquarters. The strength of this division’s staff is uncertain. It assigns two officers, seven enlisted men, three jeeps and two trailers. The staff panels group personnel by grade.</p>
+          <p>The sewing machine marks the parachute repair section. The open canopy marks the packing section. Their numbers illustrate tasks and crews.</p>
           <h3>Regimental histories</h3>
           <div class="regiments">
             <a href="../US%20Infantry%20Regiments/194RGT.html">194th Infantry</a>
@@ -793,6 +826,10 @@
             <li><a href="https://tradocfcoeccafcoepfwprod.blob.core.usgovcloudapi.net/fires-bulletin-archive/1945/FEB_1945/FEB_1945_FULL_EDITION.pdf#page=33">The Field Artillery Journal, February 1945, parachute artillery organization</a></li>
             <li><a href="https://the-military-learning-library.343.s1.nabble.com/file/n310/Army-Marine_Org_Appendix.pdf#page=105">Airborne infantry tables, including T/O 7-37T of 16 December 1944 and T/O 7-57</a></li>
             <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-16.pdf#page=184">U.S. Army Center of Military History, The Organizational History of Field Artillery</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqia.pdf#page=4">Division band, T/O 20-107, personnel by grade</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/60-13.pdf#page=120">U.S. Army Center of Military History, Military Intelligence, divisional counterintelligence detachments</a></li>
+            <li><a href="https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqib.pdf#page=1">Headquarters, Special Troops, T/O 7-3</a></li>
+            <li><a href="https://www.ww2-airborne.us/18corps/13abn/13th_airborne_yearbook.pdf#page=60">13th Airborne Division yearbook, parachute maintenance</a></li>
           </ul>
         </section>
       </main>
@@ -808,5 +845,6 @@
       </form>
     </dialog>
     <script src="1918/company-viewer.js"></script>
+    <script src="1945/viewer.js"></script>
   </body>
 </html>

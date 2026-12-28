@@ -20,6 +20,7 @@
           <nav class="top-nav" aria-label="Division history">
             <a href="div_index.html#infantry">Back to Division Index</a>
             <a href="index.html#korea">All Korean War divisions</a>
+            <a href="../us-orders.html?era=korea&amp;year=1951#companies">1951 infantry division table</a>
             <a href="division.html?unit=25ID">25th Infantry history</a>
             <a href="25ID_WWII.html">WWII OOB</a>
             <a href="25ID_1980s.html">1980s OOB</a>
@@ -42,6 +43,7 @@
             <a href="#35-inf">35th Infantry</a>
             <a href="#artillery">Division Artillery</a>
           </nav>
+          <p class="roster-hint">Select a unit to see its organization. Select a company or battery to enlarge its diagram.</p>
           <div class="unit-board" id="companies">
             <div class="headquarters">
               <a class="unit" href="1953/25ID/units/hq.png"><img src="1953/25ID/units/hq.png" width="140" height="140" alt=""><span>25th Infantry Division</span></a>
@@ -534,7 +536,7 @@
                   <li class="company-row">
                     <a class="company-card" id="card-artillery-hq" href="1953/25ID/artillery-hq.png"
                        aria-label="25th Infantry Div Artillery · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Artillery command post with communications and observer teams.">
+                       data-description="Artillery command post with communications, observers and a liaison aircraft section.">
                       <img src="1953/25ID/artillery-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
                     </a>
                   </li>
@@ -544,7 +546,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-8-fa-hq" href="1953/25ID/8-fa-hq.png"
                            aria-label="8th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="The headquarters battery coordinates fire direction, observation and communications.">
+                           data-description="The headquarters battery coordinates fire direction, ground and air observation, and communications.">
                           <img src="1953/25ID/8-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
                         </a>
                       </li>
@@ -584,7 +586,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-64-fa-hq" href="1953/25ID/64-fa-hq.png"
                            aria-label="64th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="The headquarters battery coordinates fire direction, observation and communications.">
+                           data-description="The headquarters battery coordinates fire direction, ground and air observation, and communications.">
                           <img src="1953/25ID/64-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
                         </a>
                       </li>
@@ -624,7 +626,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-69-fa-hq" href="1953/25ID/69-fa-hq.png"
                            aria-label="69th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="The headquarters battery coordinates fire direction, observation and communications.">
+                           data-description="The headquarters battery coordinates fire direction, ground and air observation, and communications.">
                           <img src="1953/25ID/69-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
                         </a>
                       </li>
@@ -664,7 +666,7 @@
                       <li class="company-row">
                         <a class="company-card" id="card-90-fa-hq" href="1953/25ID/90-fa-hq.png"
                            aria-label="90th FA Bn · Headquarters Battery" aria-haspopup="dialog" aria-controls="company-viewer"
-                           data-description="The headquarters battery coordinates fire direction, observation and communications.">
+                           data-description="The headquarters battery coordinates fire direction, ground and air observation, and communications.">
                           <img src="1953/25ID/90-fa-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ Battery</span>
                         </a>
                       </li>
@@ -784,7 +786,7 @@
                   <li class="company-row">
                     <a class="company-card" id="card-engineer-hq" href="1953/25ID/engineer-hq.png"
                        aria-label="65th Engineers · Headquarters and Service Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Command, communications, bridge, assault, supply and maintenance sections.">
+                       data-description="Command, communications, bridge, earthmoving, supply and maintenance sections.">
                       <img src="1953/25ID/engineer-hq.png" width="48" height="48" alt="" loading="lazy"><span>HQ and Service Company</span>
                     </a>
                   </li>
@@ -850,7 +852,7 @@
                   <li class="company-row">
                     <a class="company-card" id="card-recon-recon" href="1953/25ID/recon-recon.png"
                        aria-label="25th Infantry Div · Recon Company" aria-haspopup="dialog" aria-controls="company-viewer"
-                       data-description="Three platoons with M24 light tanks, jeep scouts, armored rifle squads and mortar teams.">
+                       data-description="One M24 at headquarters and two in each of three platoons. M39s illustrate the armored utility vehicles. The 171 personnel follow the early division model.">
                       <img src="1953/25ID/recon-recon.png" width="48" height="48" alt="" loading="lazy"><span>Recon Company</span>
                     </a>
                   </li>
@@ -940,14 +942,41 @@
                   </li>
                 </ul>
               </li>
-              <li id="unit-trains">
+              <li class="has-company" id="unit-trains">
                 <a class="unit" href="1953/25ID/units/trains.png"><img src="1953/25ID/units/trains.png" width="82" height="82" alt="" loading="lazy"><span>Division Trains</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-trains-hq" href="1953/25ID/trains-hq.png"
+                         aria-label="25th Infantry Div · Division Trains" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="Division trains grouped medical care, maintenance, supply and replacements. Open those units for company diagrams.">
+                        <img src="1953/25ID/trains-hq.png" width="48" height="48" alt="" loading="lazy"><span>Support functions</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-band">
+              <li class="has-company" id="unit-band">
                 <a class="unit" href="1953/25ID/units/band.png"><img src="1953/25ID/units/band.png" width="82" height="82" alt="" loading="lazy"><span>Division Band</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-band-band" href="1953/25ID/band-band.png"
+                         aria-label="25th Infantry Div · Division Band" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="The 1950 division table authorized 70 musicians. The instrument groupings are illustrative.">
+                        <img src="1953/25ID/band-band.png" width="48" height="48" alt="" loading="lazy"><span>Band</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
-              <li id="unit-cic">
+              <li class="has-company" id="unit-cic">
                 <a class="unit" href="1953/25ID/units/cic.png"><img src="1953/25ID/units/cic.png" width="82" height="82" alt="" loading="lazy"><span>25th Counterintelligence Corps Detachment</span></a>
+                  <ul>
+                    <li class="company-row">
+                      <a class="company-card" id="card-cic-cic" href="1953/25ID/cic-cic.png"
+                         aria-label="25th Infantry Div · Counterintelligence Detachment" aria-haspopup="dialog" aria-controls="company-viewer"
+                         data-description="The 1950 model authorized 17 personnel. The distribution of agents among duties is illustrative.">
+                        <img src="1953/25ID/cic-cic.png" width="48" height="48" alt="" loading="lazy"><span>Detachment</span>
+                      </a>
+                    </li>
+                  </ul>
               </li>
             </ul>
           </section>
@@ -957,13 +986,17 @@
           <h2 id="notes-title">Organization and sources</h2>
           <p>The 69th Field Artillery replaced the 159th. On 14 November 1951 the 89th Tank Battalion and the 21st Antiaircraft Artillery Battalion formally joined the division, replacing the 755th Tank and 25th Antiaircraft Artillery Battalions. The 77th Engineer Company stayed with the division after the 24th Infantry left. The Turkish Brigade served on attachment in 1951.</p>
           <p>In November the 89th Tank Battalion shifted from four companies with three platoons each to three companies with four platoons each.</p>
+          <p>The regimental headquarters and support diagrams use the November 1950 organization as a guide. The L-19 Bird Dog illustrates artillery observation. Aircraft assignments varied.</p>
+          <p>The reconnaissance company model has seven M24s, one at headquarters and two in each of three platoons. M39s represent the armored utility vehicles that units used in place of the planned M44s. The divisional headquarters, signal, military police, ordnance, reconnaissance, replacement and quartermaster companies use the 2nd Division’s December 1950 authorized totals. Internal groupings are illustrative.</p>
+          <p>The division trains diagram groups medical, ordnance, supply and replacement functions. Each appears separately under Division troops.</p>
+          <p>The band and counterintelligence diagrams use the 2nd Division’s 1950 authorizations of 70 and 17 people. The instrument groups and assignments illustrate their duties.</p>
           <h3>Reading the diagrams</h3>
           <p>The 1st Battalion had Companies A–D, the 2nd had E–H and the 3rd had I, K, L and M. Companies D, H and M supplied heavy machine guns, 75 mm recoilless rifles and 81 mm mortars.</p>
-          <p>The November 1950 table authorized 211 soldiers in a rifle company. Each rifle platoon had a five-man headquarters, three nine-man rifle squads and a nine-man weapons squad with a light machine gun and a 3.5-inch bazooka.</p>
+          <p>The November 1950 table authorized 211 soldiers in a rifle company. Each rifle platoon had a five-man headquarters, three nine-man rifle squads and a nine-man weapons squad. The diagram shows the 3.5-inch bazooka used in Korea alongside the squad’s light machine gun.</p>
           <p>The bottom two panels show the weapons platoon. Its two sections had three 60 mm mortars and three 57 mm recoilless rifles. The two jeeps belonged to the platoon headquarters. The regiment’s heavy mortar company had twelve 4.2-inch mortars.</p>
           <p>The tank companies show two tanks at headquarters and five in each of four platoons. The regiment and battalion diagrams both show M4A3E8 Shermans.</p>
           <p>Each antiaircraft platoon had four sections. The two vehicles with the same section number are an M19 with twin 40 mm guns and an M16 half-track with four .50-caliber machine guns.</p>
-          <p>The chart follows the division’s main U.S. units and selected attachments. The diagrams use authorized strengths. Actual strengths varied, and crew sizes, support teams and vehicle models are illustrative where records lack detail.</p>
+          <p>The roster covers the principal U.S. units and selected attachments. The diagrams combine authorized organizations with examples of equipment used in Korea. Field strengths varied. Crew sizes and the distribution of support personnel are illustrative.</p>
           <h3>Regimental histories</h3>
           <div class="regiments">
             <a href="../US%20Infantry%20Regiments/14RGT.html">14th Infantry</a>
@@ -991,6 +1024,13 @@
             <li><a href="https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-books/scouts_out.pdf#page=165">John J. McGrath, Scouts Out! The Development of Reconnaissance Units in Modern Armies, pp. 148–149</a></li>
             <li><a href="https://achh.army.mil/history/book-korea-kwuunithistories-7thinfantry-7thidsurg1951/">7th Infantry Division surgeon’s report, 1951, medical battalion and regimental aid stations</a></li>
             <li><a href="https://www.battleorder.org/usarmy-infreg-tankco-1948">Battle Order, U.S. Army infantry regiment tank company, 1948–52</a></li>
+            <li><a href="https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/lineage/in/infantry.htm#10">U.S. Army Center of Military History, Infantry, Part I, chapter 10, changes to the infantry regiment</a></li>
+            <li><a href="https://www.scribd.com/document/792423938/Army-Marine-Org-Appendix">John Sayen, Army and Marine Corps organization tables, appendices 7.1–7.9 and May 1952 tables</a></li>
+            <li><a href="https://history.army.mil/portals/143/Images/Publications/catalog/20-4.pdf#page=147">U.S. Army, Ebb and Flow, 2nd Infantry Division authorized and actual strengths on 1 December 1950</a></li>
+            <li><a href="https://arsof-history.org/articles/v6n1_ivanhoe_page_1.html">U.S. Army Special Operations History, work of the 2nd CIC Detachment</a></li>
+            <li><a href="https://wisvetsmuseum.com/wp-content/uploads/2017/03/Andler-Robert-_OH697.pdf#page=5">Wisconsin Veterans Museum, Robert Andler on aerial observation and division artillery</a></li>
+            <li><a href="https://militarymuseum.org/40thORBAT53.html">California State Military Museum, 40th Division roster and division trains</a></li>
+            <li><a href="https://www.govinfo.gov/content/pkg/GOVPUB-D101-PURL-gpo70922/pdf/GOVPUB-D101-PURL-gpo70922.pdf#page=185">U.S. Army, Early Assessment of Armor in Korea, divisional reconnaissance companies</a></li>
           </ul>
         </section>
       </main>
@@ -1006,5 +1046,6 @@
       </form>
     </dialog>
     <script src="1918/company-viewer.js"></script>
+    <script src="1945/viewer.js"></script>
   </body>
 </html>

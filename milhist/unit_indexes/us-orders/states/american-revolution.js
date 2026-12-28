@@ -2,7 +2,7 @@
 // [first year, last year, unit, service, detail, marker, source]
 window.usOrders ||= {};
 window.usOrders.stateRoster = {
-  note: "Choose a state to see militia, state troops and Continental regiments. These selected records include county battalions and independent companies. A unit that changed its name during the year can appear under both names.",
+  note: "The Continental Army includes units raised by the states for Continental service. Each state lists its own troops and militia. Select a unit to see its companies, troops or batteries.",
   sources: [
     ["R. K. Wright Jr., The Continental Army, p. 241", "https://history.army.mil/portals/143/Images/Publications/catalog/60-4-1.pdf#page=261"],
     ["R. K. Wright Jr., The Continental Army, p. 233", "https://history.army.mil/portals/143/Images/Publications/catalog/60-4-1.pdf#page=253"],
@@ -816,13 +816,14 @@ window.usOrders.stateRoster = {
       [1775, 1782, "1st South Carolina Regiment", "Continental Army", "", "inf-reg-1", 103],
       [1783, 1783, "1st South Carolina Regiment", "Continental Army", "", "inf-reg-1", 103],
       [1775, 1782, "2nd South Carolina Regiment", "Continental Army", "", "inf-reg-2", 103],
-      [1776, 1780, "3rd South Carolina Regiment", "Continental Army", "Rangers raised by South Carolina in 1775. Entered Continental service in 1776.", "light-reg-3", 104],
+      [1777, 1780, "3rd South Carolina Regiment", "Continental Army", "Rangers raised by South Carolina in 1775. Entered Continental service in 1776.", "light-reg-3", 104],
+      [1776, 1776, "3rd South Carolina Regiment", "Continental Army", "Mounted rangers raised by South Carolina in 1775. Entered Continental service in 1776.", "cav-reg-3", 104],
       [1776, 1780, "4th South Carolina Regiment", "Continental Army", "Artillery raised by South Carolina in 1775. Entered Continental service in 1776.", "art-reg-4", 104],
       [1776, 1780, "5th South Carolina Regiment", "Continental Army", "Rifle regiment. Consolidated into the first two regiments in February 1780.", "light-reg-5", 105],
       [1776, 1780, "6th South Carolina Regiment", "Continental Army", "Rifle regiment. Consolidated into the first two regiments in February 1780.", "light-reg-6", 106],
       [1781, 1783, "1st South Carolina Regiment of State Dragoons", "State troops", "State dragoons raised in April 1781.", "cav-reg-1", 107],
       [1781, 1783, "2nd South Carolina Regiment of State Dragoons", "State troops", "State dragoons raised in April 1781.", "cav-reg-2", 107],
-      [1775, 1775, "3rd South Carolina Regiment", "State troops", "Rangers raised by South Carolina in 1775. Entered Continental service in 1776.", "light-reg-3", 104],
+      [1775, 1775, "3rd South Carolina Regiment", "State troops", "Mounted rangers raised by South Carolina in 1775. Entered Continental service in 1776.", "cav-reg-3", 104],
       [1781, 1782, "3rd South Carolina Regiment of State Dragoons", "State troops", "Organized in autumn 1781. The 4th merged into the 3rd in March 1782.", "cav-reg-3", 108],
       [1775, 1775, "4th South Carolina Regiment", "State troops", "Artillery raised by South Carolina in 1775. Entered Continental service in 1776.", "art-reg-4", 104],
       [1781, 1782, "4th South Carolina Regiment of State Dragoons", "State troops", "Organized in autumn 1781. The 4th merged into the 3rd in March 1782.", "cav-reg-4", 108],

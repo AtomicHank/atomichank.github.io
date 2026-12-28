@@ -270,7 +270,7 @@
           return {captain, officers:[["First lieutenant",a],["Second lieutenant",b],["Ensign",c]]};
         }),
         roles:{Captain:1,Lieutenants:2,Ensign:1,Sergeants:4,Corporals:4,Drummers:2,Fifer:1},
-        companyNote:"The 21 November resolution authorized 750 rank and file per battalion. The chart distributes officers, noncommissioned officers and musicians equally across eight companies. The resolution gives no company quotas for rank and file."});
+        companyNote:"The 21 November resolution authorized 750 rank and file per battalion. The company figures divide officers, noncommissioned officers and musicians equally among eight companies. The resolution gives no company quotas for rank and file."});
       return;
     }
     if (key === "NC0" || key === "NC6") {
@@ -348,7 +348,7 @@
       sources.push(["Wright, The Continental Army, South Carolina lineages",wright + 327],
         artillery ? ["Wright, chart 5, South Carolina artillery",wright + 93] : ["Wright, table 3, 1776 establishments",wright + 89],
         ["J. D. Lewis, South Carolina colonels",directories.SCcol],["J. D. Lewis, South Carolina lieutenant colonels",directories.SClt]);
-      Object.assign(unit, {count, staff, summary, companies:names, roles, partialRoles:false,
+      Object.assign(unit, {count, staff, summary, companies:names, roles, partialRoles:false, rosterOnly:key === "SC0",
         note:(year === 1780 && index < 2 ? "The regiment surrendered at Charleston on 12 May. " : "") +
           "Company numbers follow the Army lineage. Captains without numbered assignments appear in alphabetical order.",
         companyTitle:"Company model · " + model, caption:"Authorized model",
@@ -357,6 +357,7 @@
       return;
     }
     if (code === "SC" && index < 12) {
+      unit.companyNote = "The surviving list gives neither a troop count nor individual strengths.";
       const [rank,commander,summary] = [
         ["Colonel","Wade Hampton","Thomas Sumter commissioned Wade Hampton in March 1781. The regiment entered state service in the spring."],
         ["Colonel","Charles Starke Myddleton","Myddleton served in Thomas Sumter’s brigade. He was wounded at Eutaw Springs in September 1781."],
@@ -402,7 +403,7 @@
         strength:(first ? "302" : "485") + " men reported at Charleston", count:first ? 9 : 10,
         companies:first ? ["Peter Bocquet","Archibald Brown","William Fraser","George A. Hall","Thomas Heyward Sr.","William Lee","William Livingston","John Raven Matthews","John McQueen"]
           : ["Francis Kinlock","Richard Lushington","William Mills","Edward North or Worth","Jacob Read","Archibald Scott","Daniel Strobel","Richard Todd","Anthony Toomer",{captain:"Sims White",arm:"art",title:"Artillery Company"}],
-        roles:{Captain:1}, companyNote:"Individual company strengths are unknown. The chart identifies the captain of each reported company."});
+        roles:{Captain:1}, companyNote:"Individual company strengths are unknown. The roster identifies the captain of each reported company."});
       return;
     }
     const change = changes.split("|").filter(s => s && 1700 + Number(s.slice(0,2)) <= year).pop();
@@ -421,7 +422,7 @@
       if (key === "NC12" && year === 1782) unit.note += " The regiment mustered on 1 May at Christopher Irvin’s former plantation.";
       unit.roles = {Captain:1,Lieutenant:1,Ensign:1,Sergeants:2,Corporals:2,Drummer:1,Fifer:1,"Rank and file":50};
       unit.partialRoles = false;
-      unit.companyNote = "The militia rules list at least 50 rank and file and specify two corporals separately. The chart preserves those categories. The number present and the total companies in the regiment are unknown.";
+      unit.companyNote = "The militia rules list at least 50 rank and file and specify two corporals separately. The number present and the total companies in the regiment are unknown.";
     } else {
       const deputy = key === "SC25" || (key === "SC21" && (year === 1777 || year === 1778)) || (key === "SC27" && year === 1778);
       const leader = key === "SC27" && year === 1778 ? "James Williams" : commander;
@@ -434,7 +435,7 @@
         else unit.staff.push(["Lieutenant colonel","Authorized post"]);
         unit.staff.push(["Major","Authorized post"],["Adjutant","Authorized post"]);
         unit.roles = {Captain:1,Subalterns:2,Sergeants:3,Corporals:3,Clerk:1};
-        unit.companyNote = "The 1778 law allowed two subalterns for up to 60 men and three for larger companies. The chart shows the smaller company’s leadership. Up to two drummers and a piper could serve. The company totals and the numbers of privates are unknown.";
+        unit.companyNote = "The 1778 law allowed two subalterns for up to 60 men and three for larger companies. The record lists the smaller company’s leadership. Up to two drummers and a piper could serve. The company totals and the numbers of privates are unknown.";
       }
     }
     // A year can include promotions and departures. Select a few dated examples

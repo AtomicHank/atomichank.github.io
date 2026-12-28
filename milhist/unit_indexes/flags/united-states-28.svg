@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1235" height="650" viewBox="0 0 1235 650">
+  <title>United States, 28 stars, July 1846 to July 1847</title>
+  <defs>
+    <path id="star" fill="#fff" transform="scale(20)" d="M0-1 .588.809-.952-.309H.952L-.588.809Z"/>
+    <g id="row">
+      <use xlink:href="#star" x="37"/>
+      <use xlink:href="#star" x="107"/>
+      <use xlink:href="#star" x="177"/>
+      <use xlink:href="#star" x="247"/>
+      <use xlink:href="#star" x="317"/>
+      <use xlink:href="#star" x="387"/>
+      <use xlink:href="#star" x="457"/>
+    </g>
+  </defs>
+  <path fill="#bf0a30" d="M0 0h1235v650H0z"/>
+  <path stroke="#fff" stroke-width="50" d="M0 75h1235M0 175h1235M0 275h1235M0 375h1235M0 475h1235M0 575h1235"/>
+  <path fill="#00205b" d="M0 0h494v350H0z"/>
+  <use xlink:href="#row" y="43.75"/>
+  <use xlink:href="#row" y="131.25"/>
+  <use xlink:href="#row" y="218.75"/>
+  <use xlink:href="#row" y="306.25"/>
+</svg>

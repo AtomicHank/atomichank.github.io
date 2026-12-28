@@ -28,7 +28,7 @@
   const scCaptains = ["J. D. Lewis, South Carolina captains", "https://www.carolana.com/SC/Revolution/patriot_military_sc_captains.htm"];
   const scOrganization = ["J. D. Lewis, 21 November organization", "https://www.carolana.com/SC/Revolution/revolution_sc_troops_1775_11_21.html"];
   const reference12 = ["J. D. Lewis, South Carolina lieutenants", "https://www.carolana.com/SC/Revolution/patriot_military_sc_lieutenants.htm"];
-  const sharedNote13 = "The diagrams show only officers linked by name to each company in 1775. Service dates may differ. Neither the total company count nor the number of men in each company is known.";
+  const sharedNote13 = "The roster lists the officers associated with each company in 1775. Service dates may differ. Neither the total company count nor the number of men in each company is known.";
   const scLtColonels = ["J. D. Lewis, South Carolina lieutenant colonels", "https://www.carolana.com/SC/Revolution/patriot_military_sc_lt_colonels.htm"];
   const scMajors = ["J. D. Lewis, South Carolina majors", "https://www.carolana.com/SC/Revolution/patriot_military_sc_majors.htm"];
   const reference14 = ["J. D. Lewis, South Carolina ensigns", "https://www.carolana.com/SC/Revolution/patriot_military_sc_ensigns.htm"];
@@ -619,6 +619,7 @@
       ]
     },
     "3rd South Carolina Regiment": {
+      rosterOnly: true,
       summary: "Lieutenant Colonel William Thomson commanded nine companies of mounted rangers in western South Carolina. The regiment received its numbered designation in November.",
       note: "The captains follow the commissions signed on 18 June. Ezekiel Polk resigned in July and later led an independent company. His return as commander of the tenth company dates to 1776.",
       strength: "450 privates authorized",
@@ -1069,7 +1070,7 @@
       ],
       roles: captainOnly,
       partialRoles: true,
-      companyNote: "Six companies have recorded attendance at Ninety-Six on 19 November. The other diagrams show only identified officers. The number of companies in the regiment and their authorized strengths are unknown.",
+      companyNote: "Six companies have recorded attendance at Ninety-Six on 19 November. For other companies the roster lists only the identified officers. The number of companies in the regiment and their authorized strengths are unknown.",
       sources: [
         scOrganization,
         ["J. D. Lewis, Ninety-Six District Regiment","https://www.carolana.com/SC/Revolution/patriot_militia_sc_ninety_six_district_regiment.html"],

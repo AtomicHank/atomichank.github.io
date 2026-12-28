@@ -95,7 +95,7 @@ html {
 }
 
 .country h3,
-.period-card h3 {
+.period-card :is(h2,h3) {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -107,7 +107,7 @@ html {
 }
 
 .country h3::after,
-.period-card h3::after {
+.period-card :is(h2,h3)::after {
   content: "→";
   color: var(--accent);
 }

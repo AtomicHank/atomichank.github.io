@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>35th Division · Army Transformation</title>
+    <meta
+      name="description"
+      content="Follow the 35th Division’s World War I units from their origins through 1918. Explore company and battery diagrams, later designations and historical sources."
+    />
+    <link rel="icon" href="../US%20Infantry%20Regiments/images/division-patches/d35-division.svg" />
+    <link rel="stylesheet" href="lineages.css" />
+    <script defer src="../us-orders/origin-flags.js"></script>
+    <script defer src="35th.js"></script>
+    <script defer src="flags.js"></script>
+    <script defer src="markers.js"></script>
+    <script defer src="lineages.js"></script>
+  </head>
+  <body>
+    <main id="atlas">
+      <p>Loading unit lineages…</p>
+      <noscript>
+        Enable JavaScript to follow unit histories, or open the
+        <a href="../US%20Divisions/35ID_WWI.html">1918 order of battle</a>.
+      </noscript>
+    </main>
+    <dialog id="viewer" aria-labelledby="unit-title">
+      <form method="dialog"><button autofocus>Close ×</button></form>
+      <span class="eyebrow" id="period"></span>
+      <h2 id="unit-title"></h2>
+      <nav id="downloads" aria-label="Unit files"></nav>
+      <img id="symbol" alt="" />
+      <p id="history"></p>
+    </dialog>
+  </body>
+</html>

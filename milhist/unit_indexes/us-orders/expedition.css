@@ -1,0 +1,137 @@
+/* Expedition order of battle and the two levels of the unit viewer. */
+.units strong {
+  display:block;
+  color:var(--branch);
+  font-size:.84rem;
+  margin-top:5px;
+}
+.units button.attached {
+  grid-column:1/-1;
+  border-left:3px solid var(--branch);
+  background:#102e43;
+}
+.units button.attached:hover { background:#183449; }
+.units button.attached img { width:48px; }
+.units .attached span { flex:1; }
+.units .attached strong { display:inline-block; }
+.units .attached + button:last-child { grid-column:1/-1; }
+
+#formation-view {
+  box-sizing:border-box;
+  container-type:inline-size;
+  background:#092132;
+  color:var(--ink);
+  width:min(96vw,1040px);
+  max-height:94dvh;
+  overflow:auto;
+  overscroll-behavior:contain;
+  padding:clamp(12px,2vw,24px);
+  border:1px solid var(--accent);
+  border-radius:14px;
+}
+#formation-view::backdrop { background:#010912cf; }
+#formation-view form { float:right; margin:0 0 6px 12px; }
+#formation-view form button { padding:8px 14px; }
+.formation-head, .formation-groups header, .formation-groups button.company {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.formation-head { margin-bottom:16px; }
+#us-record .formation-head h2 { margin:0 0 4px; font-size:1.4rem; }
+.formation-head p, .formation-notes p { margin:4px 0 8px; font-size:.94rem; }
+.formation-head nav { display:flex; flex-wrap:wrap; gap:6px 20px; font-size:.94rem; }
+#formation-view :is(.symbol,.company) {
+  padding:0;
+  background:none;
+  border:none;
+  border-radius:4px;
+}
+#formation-view img { display:block; width:50px; height:auto; margin:0; aspect-ratio:1; }
+#formation-view .formation-head img { width:84px; }
+#formation-view .symbol:hover img { outline:2px solid var(--accent); }
+.formation-groups {
+  clear:both;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px 24px;
+}
+.formation-groups header {
+  border-top:2px solid #88d6f1;
+  padding:12px 0 4px;
+  font-size:1.04rem;
+}
+.formation-groups small {
+  display:block;
+  margin-top:2px;
+  color:var(--catalog-copy);
+  font-size:.85rem;
+}
+.formation-groups small:empty { display:none; }
+#formation-view button.company { padding:5px 0; color:var(--accent); }
+#formation-view .company:hover b { text-decoration:underline; }
+#formation-view section:has(header) .company {
+  position:relative;
+  margin-left:24px;
+  padding-left:26px;
+}
+.formation-groups section:has(header) .company::before {
+  content:"";
+  position:absolute;
+  inset:0 auto 0 0;
+  width:1px;
+  background:var(--catalog-border);
+}
+.formation-groups section:has(header) .company:last-child::before { bottom:50%; }
+.formation-groups section:has(header) .company::after {
+  content:"";
+  position:absolute;
+  left:0;
+  width:18px;
+  height:1px;
+  background:var(--catalog-border);
+}
+.formation-groups :is(.regimental,.detached), .formation-groups.single-group {
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(206px,100%),1fr));
+  gap:4px 16px;
+  border-top:1px solid var(--catalog-border);
+  padding-top:10px;
+}
+.formation-groups h4 { grid-column:1/-1; margin:0; }
+.formation-groups .regimental { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.formation-notes {
+  margin-top:14px;
+  border-top:1px solid var(--catalog-border);
+  padding-top:10px;
+  font-size:.93rem;
+}
+#unit-view [hidden] { display:none; }
+#unit-view.diagram {
+  box-sizing:border-box;
+  width:min(96vw, 1500px, max(620px,96dvh - 120px));
+  padding:14px;
+  max-height:96dvh;
+}
+#unit-view h3 { margin:0 0 8px; }
+#unit-view.diagram nav { justify-content:flex-start; font-size:.93rem; }
+#unit-view.diagram img {
+  width:min(100%,max(350px,96dvh - 180px));
+  max-height:none;
+  margin:12px auto;
+}
+#us-record #unit-view p { font-size:.92rem; margin-bottom:0; }
+@container (max-width: 720px) {
+  .formation-groups { grid-template-columns:1fr; gap:12px; }
+  .formation-groups .regimental { grid-template-columns:1fr; }
+  .formation-head { align-items:flex-start; }
+  #formation-view .formation-head img { width:58px; }
+  #us-record .formation-head h2 { font-size:1.1rem; }
+  #formation-view form button { padding:7px; font-size:.9rem; }
+  #formation-view img { width:46px; }
+}
+@container (max-width: 420px) {
+  .formation-head { display:block; }
+  .formation-head .symbol { margin-bottom:8px; }
+}

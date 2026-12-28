@@ -161,7 +161,9 @@
     return {
       summary: "Connecticut organized five light horse regiments in May 1776. The " + ordinal(n) + " drew its troops from " + regiments.length + " regiments of foot.",
       staff: commands(year, "Major", first, changes),
-      count: regiments.length, countLabel: regiments.length + " troops", companies: regiments.map(r => ({title: "Troop from the " + ordinal(r) + " Foot"})),
+      count: regiments.length, countLabel: regiments.length + " troops", companies: regiments.map(r => ({
+        title: "Troop from the " + ordinal(r) + " Foot", diagramStrength: year >= 1782 ? 40 : undefined
+      })),
       roles: year >= 1782 ? {Captain: 1, Lieutenant: 1, Cornet: 1, Quartermaster: 1, Corporals: 4, Clerk: 1, Trumpeter: 1} : null,
       partialRoles: true,
       companyNote: year >= 1782 ? "The May 1782 law listed these posts for a 40-man cavalry company. Troop strengths could vary." : "The troop titles identify the original recruiting regiments. Individual troop strengths are unknown."

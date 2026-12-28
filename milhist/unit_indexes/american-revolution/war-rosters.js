@@ -184,9 +184,9 @@
     unit.companyNote = reduced ? "The order sets a rank-and-file target. Officers and supporting personnel are additional." :
       size === 90 ? "The Continental infantry model divides the enlisted infantry into two platoons of two squads. Each squad has a sergeant, a corporal and 19 privates." :
       size === 64 && light ? "Three field officers each command a company in place of its captain. The light company can serve separately." :
-      "The silhouettes show the authorized company model. A return may report fewer men present.";
+      "These figures reflect authorized positions. Field returns may report fewer men present.";
     unit.summary = [detail, ...history].filter(Boolean).join(" ") || name + " · " + window.usOrders.stateRoster.states[code].name + " · Continental Army, " + year;
-    unit.note = "The diagram applies the period’s Continental infantry model to the listed organization. It does not give a muster count.";
+    unit.note = "The infantry cards use the same 90-man model across all years. The company record gives the organization for this year.";
     unit.caption = status || (reduced ? "Rank and file only" : "Company model");
     const [chart,page] = {90:[2,67],64:[8,147],78:[11,178]}[size];
     unit.sources.push(["R. K. Wright Jr., The Continental Army, chart " + chart, wright + page]);
@@ -214,18 +214,18 @@
       unit.partialRoles = false;
       let note;
       if (mounted) {
-        unit.roles = {Officers:3,"Noncommissioned officers":6,Trumpeter:1,Privates:34};
+        unit.roles = {Officers:3,"Noncommissioned officers":6,Trumpeter:1,Farrier:1,Armorer:1,Privates:32};
         note = "For comparison, this is the Continental light dragoon troop plan of March 1777.";
         unit.sources.push(["Wright, chapter 5, light dragoon organization, chart 7",
           "https://webdoc.sub.gwdg.de/ebook/p/2005/CMH_2/www.army.mil/cmh-pg/books/revwar/contarmy/ca-05.htm"]);
       } else if (row[3] === "Militia") {
         unit.roles = {Captain:1,Lieutenants:2,Ensign:1,Sergeants:4,Corporals:4,Clerk:1,Drummer:1,Fifer:1,Privates:68};
-        note = "For comparison, the diagram follows Congress’s July 1775 militia recommendation of about 68 privates per company.";
+        note = "Congress recommended about 68 privates per militia company in July 1775.";
         unit.sources.push(["New York State Library, Public Papers of George Clinton, congressional militia plan",
           "https://nysl.ptfs.com/aw-server/rest/product/purl/NYSL/s/4b40fa1d-e103-4c08-984f-edc4a977cfff#page=152"]);
       } else {
         unit.roles = year === 1780 ? plans[64] : plans[78];
-        note = "The diagram illustrates the Continental infantry company for comparison with the state troops.";
+        note = "These figures give the Continental infantry establishment for comparison with the state troops.";
         unit.sources.push(["Wright, Continental infantry organization",wright + (year === 1780 ? 147 : 178)]);
       }
       unit.companyNote = [unit.companyNote,note].filter(Boolean).join(" ");

@@ -23,7 +23,7 @@
 .us-catalog p.us-guide { color: var(--catalog-copy); margin: 12px 0 16px; font-size: .96rem; line-height: 1.5; }
 .us-controls { margin: 8px 0 20px; }
 .us-filters { gap: 6px; }
-.us-controls :is(select,button,input), .us-modal button {
+.us-controls :is(select,button,input), .us-related select, .us-modal button {
   appearance: auto;
   border: 1px solid #446275;
   background: #051722;
@@ -78,7 +78,15 @@
 }
 .us-cards .us-card:hover, .us-units .us-unit:hover { border-color: var(--accent); background: #16344a; color: white; }
 .us-cards .us-annual { background: #112e42; }
-.us-cards .us-card::after { content: "›"; font-size: 1.55rem; margin-left: auto; line-height: 1; color: var(--accent); }
+.us-cards .us-card::after {
+  content: "";
+  flex: 0 0 8px;
+  height: 8px;
+  margin: 0 3px 0 auto;
+  border: solid var(--accent);
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
 .us-cards .us-card img { object-fit: contain; width: min(74px, 27%); aspect-ratio: 1; float: none; margin: 0; }
 .us-copy { display: grid; gap: 4px; min-width: 0; line-height: 1.27; }
 .us-copy small { color: var(--accent); font-size: .85rem; font-variant-numeric: tabular-nums; }
@@ -86,6 +94,15 @@
 .us-copy span, .us-unit span { font-size: .9rem; color: var(--catalog-copy); }
 .us-division-index { display: inline-block; }
 .us-record-shell { max-width: 1120px; }
+.civil-war-index { max-width: 920px; }
+.civil-war-index header { margin: 18px 0 28px; }
+.civil-war-index h1 { max-width: none; line-height: 1.1; font-size: clamp(2rem, 5vw, 3.2rem); }
+.civil-war-index .period-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 22px; }
+.civil-war-index .period-card { padding: clamp(16px, 3vw, 26px); }
+.civil-war-index .period-card img { aspect-ratio: 9 / 5; margin-bottom: 20px; }
+.civil-war-index .period-card h2 { font-size: 1.55rem; }
+.civil-war-index .period-card:hover, .civil-war-index .period-card:focus-visible { border-color: var(--accent); }
+.civil-war-index .us-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 286px), 1fr)); }
 #us-record { border-color: #9c824d; }
 .us-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .us-heading img { width: min(140px, 23%); height: auto; }
@@ -121,11 +138,69 @@
 }
 .us-unit img { width: min(110px, 100%); aspect-ratio: 1; object-fit: contain; margin: 0 0 6px; }
 .us-unit strong { font-size: .97rem; }
+.wwii-command, .wwii-assault {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 7px;
+  font-size: .9rem;
+}
+.wwii-command button { flex: 1; }
+.wwii-assault a:first-of-type { font-size: 1rem; font-weight: 700; }
+.wwii-description { color: var(--catalog-copy); line-height: 1.5; margin: 16px 0 8px; }
+.wwii-example { display: block; font-weight: 600; }
+.wwii-example select {
+  font: inherit;
+  color: white;
+  background: #051722;
+  border: 1px solid #446275;
+  border-radius: 6px;
+  padding: 6px;
+}
+.wwii-branches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px 12px;
+  margin-top: 12px;
+}
+.wwii-branch { border-top: 1px solid var(--catalog-border); padding-top: 10px; font-size: .9rem; line-height: 1.3; }
+.wwii-branch h4 { font-size: 1rem; margin: 0 0 4px; }
+.wwii-branch a { display: flex; align-items: center; gap: 9px; padding: 5px 0; }
+.wwii-branch .wwii-company { min-height: 50px; color: white; }
+.wwii-branch img { flex: none; width: 52px; aspect-ratio: 1; }
+.wwii-branch a:hover { color: var(--accent); text-decoration: underline; }
+.wwii-artillery-hq .wwii-branch { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; }
+@container (max-width: 830px) {
+  .wwii-branches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 420px) {
+  .wwii-branches { grid-template-columns: 1fr; }
+}
+.inchon-landing h3 small { display: block; color: var(--catalog-copy); }
+.inchon-landing .wwii-branches { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+.inchon-landing .us-unit { width: 100%; margin: 6px 0; }
+#us-record .inchon-landing .us-unit img { width: min(100%, 98px); }
+@container (min-width: 950px) {
+  .inchon-landing { display: grid; grid-template-columns: 1fr 2fr 2fr; gap: 20px; }
+  .inchon-landing .wwii-branches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inchon-landing .us-command:first-child .wwii-branches { grid-template-columns: 1fr; }
+}
 #us-record .us-regiment-link { text-align: center; color: white; text-decoration: none; }
 .us-regiment-link small { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-#companies { scroll-margin-top: 18px; }
+:is(#companies,#peace-companies) { scroll-margin-top: 18px; }
 #companies .us-units { grid-template-columns: repeat(auto-fill, minmax(min(100%, 286px), 1fr)); }
 #companies .us-unit img { width: min(100%, 220px); }
+:is(#companies,#peace-companies).cw-companies > p {
+  color: var(--catalog-copy);
+  font-size: .96rem;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+:is(#companies,#peace-companies).cw-companies .us-units { grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); }
+:is(#companies,#peace-companies).cw-companies .us-unit img { width: min(100%, 330px); }
+@container (min-width: 1030px) {
+  :is(#companies,#peace-companies).cw-companies .us-units { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
 #us-record .us-modal .us-company-caption { color: var(--accent); margin: 12px 0 0; font-size: .94rem; }
 .us-field { scroll-margin-top: 18px; margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--catalog-border); }
 #us-record .us-field h2 { margin-bottom: 14px; }
@@ -143,7 +218,32 @@
 .us-modal button { float: right; margin-left: 12px; }
 .us-modal h3 { margin: 6px 0; font-size: 1.24rem; }
 .us-modal img { display: block; clear: both; width: min(100%, 57dvh, 600px); max-height: 57dvh; object-fit: contain; margin: 16px auto; }
+.us-modal.cw-viewer {
+  box-sizing: border-box;
+  width: min(96vw, 1526px, max(360px, 96dvh - 58px));
+  max-height: 96dvh;
+  padding: 10px;
+}
+.cw-toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.cw-toolbar h3 { font-size: .98rem; line-height: 1.25; margin: 0 auto 0 0; }
+.cw-toolbar a { font-size: .9rem; }
+.cw-toolbar button, .cw-toolbar a { margin: 0; white-space: nowrap; }
+.cw-viewer img { width: 100%; max-height: calc(96dvh - 76px); aspect-ratio: 1; margin: 0 auto; }
+.cw-viewer:has(.cw-reference) img { max-height: max(180px, calc(96dvh - 128px)); }
+.cw-reference { margin: 8px 0 0; font-size: .92rem; }
+.cw-reference summary { cursor: pointer; color: var(--accent); }
+@media (max-width: 540px), (max-height: 620px) {
+  .cw-toolbar { display: grid; grid-template-columns: auto 1fr auto; gap: 5px 12px; }
+  .cw-toolbar h3 { grid-column: 1 / 3; font-size: .85rem; }
+  .cw-toolbar button { grid-column: 3; grid-row: 1 / 3; padding: 6px; }
+}
 .us-unit-source { display: block; margin-top: 10px; }
+.us-modal > .us-unit-source ~ a:not([download]):not([target]) { display: block; margin-top: 8px; }
+.us-summary .us-returns { margin: 10px 0; }
+.us-summary .us-returns li { margin-bottom: 6px; }
+.field-order .us-command { margin-top: 8px; }
+.field-order h4 { margin: 6px 0 12px; color: #dceaf3; }
+.field-order .us-state summary { color: var(--accent); }
 .us-states > p { line-height: 1.5; color: var(--catalog-copy); }
 .us-states .us-controls { margin: 16px 0 8px; justify-content: flex-start; gap: 8px; }
 .us-states .us-controls input { flex: 1 1 210px; cursor: text; }
@@ -151,6 +251,7 @@
 .us-states .us-controls input::placeholder { color: #a6bdca; }
 .us-state-count { margin: 8px 0 16px; font-size: .92rem; }
 .us-state { border-top: 1px solid var(--catalog-border); }
+.us-state[id^="force-"] { scroll-margin-top: 16px; }
 .us-state summary { padding: 13px 4px; cursor: pointer; font-weight: 600; }
 .us-state summary span { float: right; color: var(--catalog-copy); font-variant-numeric: tabular-nums; }
 .us-state .us-units { margin: 0 0 16px; }
@@ -162,6 +263,7 @@
 }
 .us-colonies a {
   display: grid;
+  grid-template-rows: auto 1fr auto;
   justify-items: center;
   background: #071d2c;
   border: 1px solid var(--catalog-border);

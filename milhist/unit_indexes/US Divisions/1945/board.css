@@ -38,3 +38,106 @@
   .troops .company-card img { width: 34px; }
 }
 
+.roster-hint { color: var(--muted); font-size: .94rem; }
+/* A focused roster follows the same hierarchy as the full division chart. */
+html:has(.unit-viewer[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.unit-viewer {
+  width: min(1110px, 96vw);
+  max-width: none;
+  max-height: 92dvh;
+  padding: 0;
+  border: 1px solid #486575;
+  border-radius: var(--radius-md);
+  background: #081b29;
+  color: var(--text);
+  box-shadow: var(--shadow);
+  overscroll-behavior: contain;
+}
+.unit-viewer::backdrop { background: rgb(2 10 17 / 86%); }
+.roster-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 17px 22px;
+  background: #0d283c;
+  border-bottom: 1px solid var(--line);
+}
+.unit-viewer button {
+  padding: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+}
+.unit-viewer .roster-close {
+  flex: none;
+  margin-left: auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.65rem;
+  color: var(--text);
+  border: 1px solid #486575;
+}
+.roster-title h2 { margin: 3px 0 5px; font-size: clamp(1.1rem, 3vw, 1.6rem); line-height: 1.12; }
+.roster-title a { color: #bdd0dc; font-size: .9rem; text-decoration: underline; }
+.roster-title .roster-back { font-size: .92rem; text-align: left; }
+.roster-marker img { width: 92px; height: auto; display: block; }
+.roster-body { padding: 20px 22px 24px; }
+.roster-direct, .roster-columns {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+}
+.roster-direct { grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr)); }
+.roster-direct + .roster-columns { margin-top: 18px; }
+.roster-unit, .roster-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px;
+  color: var(--text);
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.roster-unit { background: #143247; color: #fff; }
+.roster-unit small { display: block; font-weight: 400; margin-top: 2px; }
+.roster-column > :not(:first-child) {
+  position: relative;
+  margin: 0 0 0 29px;
+  padding-left: 14px;
+}
+.roster-column > :not(:first-child)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 10px;
+  border-left: 1px solid #6f93a9;
+  background: linear-gradient(#6f93a9, #6f93a9) left center / 100% 1px no-repeat;
+}
+.roster-column > :last-child:not(:first-child)::before { bottom: 50%; background-position: left bottom; }
+.roster-unit img, .roster-card img { display: block; width: 48px; height: auto; flex: none; }
+.roster-card img { width: 45px; }
+.roster-direct:has(> :only-child) img { width: min(26vw, 136px); }
+.unit-viewer:has(.roster-direct):not(:has(.roster-columns)) { width: min(730px, 96vw); }
+.unit-viewer:has(.roster-direct > :only-child):not(:has(.roster-columns)) { width: min(480px, 96vw); }
+.unit-viewer :is(a,button):is(:hover,:focus-visible) { color: var(--accent); background-color: #1b3e53; }
+@media (max-width: 620px) {
+  .roster-header, .roster-body { padding: 12px; }
+  .roster-header { gap: 10px; }
+  .roster-marker img { width: 60px; }
+  .roster-direct { grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr)); gap: 3px; }
+  .roster-direct .roster-card { font-size: .9rem; gap: 7px; }
+}
+@media (max-height: 470px) {
+  .roster-header { position: static; }
+}
+

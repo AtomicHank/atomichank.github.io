@@ -17,8 +17,8 @@
       staff: ranks.map((rank, index) => [rank, posts[index] || "1 authorized post"]),
       note: "The officers served at different times in 1775. Company names identify commanders recorded during the year. Their order here does not establish seniority.",
       companyNote: count === 10
-        ? "Wright’s table shows 59 men in each company and nine field and staff posts. The accompanying text gives a total of 598. The diagrams follow the table."
-        : "Wright records eleven companies for this regiment. The diagrams use the Massachusetts model of 59 men per company. Actual strengths varied.",
+        ? "Wright’s table shows 59 men in each company and nine field and staff posts. The accompanying text gives a total of 598. The company record follows the table."
+        : "Wright records eleven companies for this regiment. Massachusetts authorized 59 men per company. Actual strengths varied.",
       sources: [
         [`F. B. Heitman · Massachusetts field officers, p. ${page - 3}, and alphabetical register`, register + page],
         rolls, establishment
@@ -141,7 +141,7 @@
   brewer.sources.push(["J. H. Temple · Palmer, commissions of 17 June 1775",
     "https://archive.org/details/historyoftownofp00temp/page/172/mode/2up"]);
   brewer.note = "The 17 June list names nine captains. Wright records ten companies for the year. Massachusetts rolls also place Josiah King in David Brewer’s command.";
-  brewer.companyNote = "The first nine diagrams show the totals alongside each company in the June list. It names a captain, a lieutenant and an ensign in each company.";
+  brewer.companyNote = "The June list gives the strength of the first nine companies and names a captain, a lieutenant and an ensign for each.";
   // The list groups a total with each company but gives no breakdown of its other ranks.
   [
     ["Jehiel Munger", "James Blodgett", 61],
@@ -160,7 +160,7 @@
       roles: { "June listing": total }
     };
   });
-  brewer.companies[9] = { captain: "Josiah King", note: "The diagram uses the standard Massachusetts company table." };
+  brewer.companies[9] = { captain: "Josiah King", note: "The June list gives no strength for this company." };
 
   const glover = units["Glover’s Regiment"];
   glover.note = "The company order follows the 1775 muster and return entries. William R. Lee appears as a captain in June and later as major. John Glover Jr. commanded the 10th Company.";

@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="subsection.css">
     <link rel="stylesheet" href="us-orders/catalog.css">
     <script defer src="us-orders/data.js"></script>
+    <script defer src="us-orders/states.js"></script>
+    <script defer src="us-orders/field.js"></script>
     <script defer src="us-orders/catalog.js"></script>
     <link rel="icon" type="image/svg+xml" href="../modern/battle-player/compass.svg">
   </head>
@@ -53,19 +55,19 @@
                 <img src="flags/united-states-15.svg" alt="United States flag with 15 stars and 15 stripes">
                 <p class="period">1812–1815</p>
                 <h3>War of 1812</h3>
-                <p>Regular infantry at Chippawa and New Orleans</p>
+                <p>U.S. regulars, state militia and volunteers</p>
               </a>
               <a class="topic-card period-card" href="#mexican-american-war" aria-label="United States, Mexican-American War, 1846–1848">
                 <img src="flags/united-states-29.svg" alt="29-star United States flag used during the 1847 advance on Mexico City">
                 <p class="period">1846–1848</p>
                 <h3>Mexican-American War</h3>
-                <p>4th Infantry and 1st Dragoons in Mexico</p>
+                <p>U.S. regulars and volunteers from the Rio Grande to California</p>
               </a>
-              <a class="topic-card period-card" href="#american-civil-war" aria-label="United States, American Civil War, 1861–1865">
+              <a class="topic-card period-card" id="american-civil-war" href="american-civil-war.html" aria-label="American Civil War, 1861–1865, Union and Confederate forces">
                 <img src="flags/united-states-34.svg" alt="34-star United States flag in use at Gettysburg">
                 <p class="period">1861–1865</p>
                 <h3>American Civil War</h3>
-                <p>Gettysburg and the siege of Vicksburg</p>
+                <p>Union and Confederate forces</p>
               </a>
               <a class="topic-card period-card" href="#spanish-american-war" aria-label="United States, Spanish-American War, 1898">
                 <img src="flags/united-states-45.svg" alt="45-star United States flag">
@@ -73,11 +75,29 @@
                 <h3>Spanish-American War</h3>
                 <p>Manila Bay and the San Juan Heights</p>
               </a>
+              <a class="topic-card period-card" id="army-transformation" href="army-transformation.html">
+                <img src="flags/united-states-46.svg" alt="46-star United States flag, 1908–1912">
+                <p class="period">1898–1917</p>
+                <h3>Army Transformation</h3>
+                <p>Follow regulars, state troops and reservists into World War I divisions</p>
+              </a>
+              <a class="topic-card period-card" id="mexican-expedition" href="mexican-expedition.html">
+                <img src="flags/united-states-48.svg" alt="48-star United States flag">
+                <p class="period">1916–1917</p>
+                <h3>Mexican Expedition</h3>
+                <p>Pershing’s pursuit of Pancho Villa and the National Guard border mobilization</p>
+              </a>
               <a class="topic-card period-card" href="#wwi" aria-label="United States, World War I, 1917–1918">
                 <img src="flags/united-states-48.svg" alt="48-star United States flag">
                 <p class="period">1917–1918</p>
                 <h3>World War I</h3>
                 <p>Regular Army, National Guard and National Army</p>
+              </a>
+              <a class="topic-card period-card" id="interwar" href="interwar.html" aria-label="United States, Inter-War Years, 1919–1941">
+                <img src="flags/united-states-48.svg" alt="48-star United States flag">
+                <p class="period">1919–1941</p>
+                <h3>Inter-War Years</h3>
+                <p>Regular Army, National Guard and Organized Reserves</p>
               </a>
               <a class="topic-card period-card" href="#wwii" aria-label="United States, World War II, 1941–1945">
                 <img src="flags/united-states-48.svg" alt="48-star United States flag">
@@ -85,29 +105,23 @@
                 <h3>World War II</h3>
                 <p>Infantry, armor, airborne and cavalry</p>
               </a>
+              <a class="topic-card period-card" id="cold-war" href="cold-war.html">
+                <img src="flags/united-states-48.svg" alt="48-star United States flag at the start of the Cold War">
+                <p class="period">1946–1976</p>
+                <h3>Cold War Army</h3>
+                <p>Regular Army, National Guard and Army Reserve units outside Korea and Vietnam</p>
+              </a>
               <a class="topic-card period-card" href="#korea" aria-label="United States, Korean War, 1950–1953">
                 <img src="flags/united-states-48.svg" alt="48-star United States flag">
                 <p class="period">1950–1953</p>
                 <h3>Korean War</h3>
                 <p>Regular Army and National Guard</p>
               </a>
-              <a class="topic-card period-card" href="#1960s" aria-label="United States, Outside Vietnam, 1960s">
-                <img src="flags/united-states.png" alt="50-star United States flag">
-                <p class="period">1960s</p>
-                <h3>Outside Vietnam</h3>
-                <p>Divisions serving elsewhere</p>
-              </a>
               <a class="topic-card period-card" href="#vietnam" aria-label="United States, Vietnam, 1965–1970">
                 <img src="flags/united-states.png" alt="50-star United States flag">
                 <p class="period">1965–1970</p>
                 <h3>Vietnam</h3>
                 <p>Divisions and separate brigades</p>
-              </a>
-              <a class="topic-card period-card" href="#1970s" aria-label="United States, After Vietnam, 1973–1979">
-                <img src="flags/united-states.png" alt="50-star United States flag">
-                <p class="period">1973–1979</p>
-                <h3>After Vietnam</h3>
-                <p>Active and reserve divisions</p>
               </a>
               <a class="topic-card period-card" href="#1980s" aria-label="United States, Late Cold War, 1989">
                 <img loading="lazy" src="flags/united-states.png" alt="50-star United States flag">
@@ -144,7 +158,6 @@
                 <li><a href="https://www.battlefields.org/learn/articles/winfield-scott-war-1812">Scott’s 1st Brigade</a> · Training at Buffalo and the Niagara campaign</li>
                 <li><a href="US%20Infantry%20Regiments/3RGT.html">3rd Infantry Regiment</a> · Campaign credit for Chippawa and Lundy’s Lane</li>
                 <li><a href="US%20Infantry%20Regiments/1RGT.html">1st Infantry Regiment</a> · Predecessor units at New Orleans and the 1815 consolidation</li>
-                <li><a href="canada.html#british-rule">Canadian Voltigeurs and militia</a> · The defense of Montreal in 1813</li>
               </ul>
             </section>
             <section id="mexican-american-war" class="unit-section intro-card">
@@ -158,21 +171,6 @@
               <ul>
                 <li><a href="US%20Infantry%20Regiments/4RGT.html">4th Infantry Regiment</a> · From Palo Alto to Chapultepec</li>
                 <li><a href="https://www.nps.gov/articles/mexwar.htm">Fort Scott soldiers in Mexico</a> · Infantry companies and the 1st Dragoons</li>
-                <li><a href="mexico.html#republic">Mexican National Guard</a> · The Independencia and Bravo battalions at Churubusco</li>
-              </ul>
-            </section>
-            <section id="american-civil-war" class="unit-section intro-card">
-              <img src="flags/united-states-34.svg" alt="34-star United States flag in use at Gettysburg">
-              <p class="dates">1861–1865</p>
-              <h2>American Civil War</h2>
-              <div class="us-catalog" data-era="american-civil-war"></div>
-              <h3>Historical background</h3>
-              <p>From July 1 to 3, 1863, George Meade’s Army of the Potomac fought Robert E. Lee’s Army of Northern Virginia at Gettysburg. On July 4, the Confederate garrison at Vicksburg surrendered to Ulysses S. Grant. The 13th U.S. Infantry earned the designation “First at Vicksburg” during the campaign.</p>
-              <h3>Eastern and western campaigns</h3>
-              <ul>
-                <li><a href="../industrial/gettysburg.html">Gettysburg, July 1–3, 1863</a> · Interactive map of Union and Confederate formations</li>
-                <li><a href="US%20Infantry%20Regiments/3RGT.html">3rd Infantry Regiment</a> · Campaigns from Bull Run to Appomattox</li>
-                <li><a href="US%20Infantry%20Regiments/13RGT.html">13th Infantry Regiment</a> · First at Vicksburg</li>
               </ul>
             </section>
             <section id="spanish-american-war" class="unit-section intro-card">
@@ -180,6 +178,7 @@
               <p class="dates">1898</p>
               <h2>Spanish-American War</h2>
               <div class="us-catalog" data-era="spanish-american-war"></div>
+              <a class="us-division-index" href="army-transformation.html">Trace these regiments into World War I →</a>
               <h3>Historical background</h3>
               <p>On May 1, Commodore George Dewey’s Asiatic Squadron defeated the Spanish fleet in Manila Bay. Two months later in Cuba, the 9th and 10th Cavalry fought on foot alongside infantry in the assault on the San Juan Heights outside Santiago.</p>
               <h3>The Philippines and Cuba</h3>
@@ -194,6 +193,7 @@
               <p class="dates">1917–1918</p>
               <h2>World War I</h2>
               <div class="us-catalog" data-era="wwi"></div>
+              <p><a href="army-transformation.html#lineages">Unit lineages</a> · <a href="army-transformation.html#divisions">How the Army raised its divisions</a> · <a href="mexican-expedition.html#border">The 1916 border mobilization</a></p>
               <a class="us-division-index" href="US%20Divisions/index.html#wwi">Browse all World War I division and brigade records →</a>
             </section>
             <section id="wwii" class="unit-section intro-card">
@@ -201,16 +201,17 @@
               <p class="dates">1941–1945</p>
               <h2>World War II</h2>
               <div class="us-catalog" data-era="wwii"></div>
-              <a class="us-division-index" href="US%20Divisions/index.html#wwii">Browse all World War II division and brigade records →</a>
+              <a class="us-division-index" href="US%20Divisions/index.html#wwii">Browse all 91 WWII division charts down to company level →</a>
             </section>
             <section id="korea" class="unit-section intro-card">
               <img src="flags/united-states-48.svg" alt="48-star United States flag" loading="lazy">
               <p class="dates">1950–1953</p>
               <h2>Korean War</h2>
               <div class="us-catalog" data-era="korea"></div>
-              <a class="us-division-index" href="US%20Divisions/index.html#korea">Browse all Korean War division and brigade records →</a>
+              <a class="us-division-index" href="US%20Divisions/index.html#korea">Browse all eight Korean War division charts down to company level →</a>
             </section>
             <section id="1960s" class="unit-section intro-card">
+              <a href="cold-war.html">Cold War Army · All seven periods</a>
               <img src="flags/united-states.png" alt="50-star United States flag" loading="lazy">
               <p class="dates">1960s</p>
               <h2>Outside Vietnam</h2>
@@ -225,6 +226,7 @@
               <a class="us-division-index" href="US%20Divisions/index.html#vietnam">Browse all Vietnam division and brigade records →</a>
             </section>
             <section id="1970s" class="unit-section intro-card">
+              <a href="cold-war.html?period=volunteer">Cold War Army · All-Volunteer Army</a>
               <img src="flags/united-states.png" alt="50-star United States flag" loading="lazy">
               <p class="dates">1973–1979</p>
               <h2>After Vietnam</h2>
@@ -370,6 +372,7 @@
           </section>
           <details class="flag-sources" id="flag-credits">
             <summary>Historical flags and sources</summary>
+            <p>The Army Transformation card uses the <a href="https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1908%E2%80%931912).svg">46-star flag</a> flown from July 1908 to July 1912. Jacobolus released the illustration into the public domain.</p>
             <p>The American Revolution card uses the traditional circular arrangement of thirteen stars from Unit Markers. The <a href="https://stories.state.gov/us-flag-history/">1777 flag resolution</a> specified thirteen stars and thirteen stripes. The War of 1812 flag had fifteen of each.</p>
             <p>The star count changed during both the Mexican-American War and the Civil War. The cards show the flags in use during the advance on Mexico City in 1847 and the Battle of Gettysburg in July 1863.</p>
             <p>The 1846 records use the <a href="https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1845%E2%80%931846).svg">27-star flag</a> flown at Palo Alto. The 1864 and 1865 records use the <a href="https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1863%E2%80%931865).svg">35-star flag</a>. Both illustrations are in the public domain.</p>

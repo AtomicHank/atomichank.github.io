@@ -7,14 +7,16 @@
   function loadOrders() {
     if (loaded || !panel) return;
     loaded = true;
-    const scripts = [folder + "rosters.js", folder + "war-links.js", "us-orders/states/american-revolution.js"];
-    Promise.all(scripts.map(path => new Promise((resolve, reject) => {
+    const scripts = ["rosters.js","artillery-links.js","war-links.js","1775-figures.js","1775-company.js"];
+    const files = scripts.map(path => new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = path;
+      script.async = false;
+      script.src = folder + path;
       script.onload = resolve;
       script.onerror = reject;
       document.head.append(script);
-    }))).then(() => showOrders(window.revolutionOrders), () => {
+    }));
+    Promise.all([...files, window.loadRevolutionRoster()]).then(() => window.company1775.ready).then(() => showOrders(window.revolutionOrders), () => {
       panel.textContent = "The roster files could not be loaded.";
     });
   }
@@ -35,9 +37,24 @@
     };
     const markerPath = key => folder + "markers/" + key + ".png";
     // Combined returns and county names such as "Chester Co" keep their own markers.
-    const companyDiagram = (name, key) =>
-      key.endsWith("-inf-co") && /\bcompany\b|^1 Co,/i.test(name)
-        ? window.usOrders.eras["american-revolution"].infantryCompany : null;
+    function companyDiagram(group,[name,detail,key]) {
+      if (/-(inf|light|guard)-co$/.test(key) && /\bcompany\b|^1 Co,/i.test(name))
+        return window.usOrders.eras["american-revolution"].infantryCompany;
+      // These small field detachments have equipment returns but no company
+      // designation. Exclude captured ordnance and army-wide inventories.
+      if (key !== "US-art-unit" || !["Artillery","Maxwell’s Brigade"].includes(group.name)) return null;
+      const count = /^([2-7]) (?:guns$|(?:× )?\d+-pounders\b)/i.exec(name);
+      if (!count) return null;
+      const guns = Number(count[1]);
+      const men = /^(\d+)(?: men)?$/.exec(detail);
+      const roles = men ? {Personnel:Number(men[1])} : /^Cpt\./.test(detail) ? {Captain:1} : {};
+      const spec = {name:current.title,title:name,arm:"art",number:"",parent:"US",guns,roles,
+        lines:[current.date,group.name,detail].filter(Boolean)};
+      const caption = "The return gives " + guns + " guns. " +
+        (men ? "The crew assignments and platoon layout are illustrative." : "Crew strength is unknown. The platoon layout is illustrative.");
+      return {src:window.company1775.draw(spec,108),original:()=>window.company1775.draw(spec,1500),
+        alt:[current.title,name,detail,caption].filter(Boolean).join(" · "),caption};
+    }
     const codes = key => key.split("-")[0].match(/../g);
     const origin = key => codes(key).map(code => flags[code]?.name || "American forces").join(" and ");
     const yearOf = roster => roster.date.slice(-4);
@@ -75,10 +92,11 @@
     </div>
     <details class="oob-key">
       <summary>How to read the markers and returns</summary>
-      <p>These modern symbols show the units in each American roster. Select a card for the full-size PNG, its flag and the source page. Three bars mark a regiment, two a battalion and one a company or battery. An X above the symbol marks a brigade. DET marks a detachment.</p>
+      <p>Choose View MTOE to see a unit’s organization. Select a company or troop to enlarge its diagram. Other cards open the marker and source page. Three bars mark a regiment, two a battalion and one a company, troop or battery. An X above the symbol marks a brigade. DET marks a detachment.</p>
       <p>Individual infantry companies use an example from the <a href="us-orders.html?era=american-revolution&amp;year=1776#companies">1776 establishment</a>. The figures in each return give the strength reported for that unit.</p>
       <div class="oob-examples">
         <span><img loading="lazy" src="american-revolution/markers/US-inf-co.png" alt="One bar">Company</span>
+        <span><img loading="lazy" src="american-revolution/markers/US-cav-co.png" alt="One bar over a diagonal">Cavalry troop</span>
         <span><img loading="lazy" src="american-revolution/markers/US-inf-bn.png" alt="Two bars">Battalion</span>
         <span><img loading="lazy" src="american-revolution/markers/US-inf-reg.png" alt="Three bars">Regiment</span>
         <span><img loading="lazy" src="american-revolution/markers/US-inf-bde.png" alt="An X above the rectangle">Brigade</span>
@@ -131,15 +149,16 @@
     }
     for (const code of Object.keys(flags)) $("#order-flags").append(flagCredit(code, true));
 
-    function enlarge(group, [name, detail, key, page]) {
-      const company = companyDiagram(name, key);
+    function enlarge(group, [name, detail, key, page], company) {
       const img = make("img", "oob-large");
-      img.src = company?.src || markerPath(key);
+      img.src = company?.original?.() || company?.src || markerPath(key);
       img.alt = company?.alt || name + " · " + origin(key);
       const h = make("h3", "", name);
       h.id = "marker-name";
-      const save = link(local ? "Open original PNG" : "Download PNG", img.src);
-      if (local) {
+      const save = link(local && !company?.original ? "Open original PNG" : "Download PNG", img.src);
+      if (company?.original) {
+        save.download = current.id + "-" + name.replace(/[^A-Za-z0-9]+/g, "-") + ".png";
+      } else if (local) {
         save.target = "_blank";
         save.rel = "noopener";
       } else {
@@ -211,7 +230,7 @@
       const regiment = window.usOrders.eras["american-revolution"].regimentPages[name];
       let href = regiment ? regiment + "?year=" + yearOf(current) + "&order=" + encodeURIComponent(current.id)
         : yearOf(current) === "1775" && homeStation1775(name, key);
-      if (!href && yearOf(current) !== "1775") {
+      if (!href && (yearOf(current) !== "1775" || key.includes("-art-"))) {
         const target = window.warLinks.lookup(Number(yearOf(current)), row, current.date);
         if (target) {
           const original = current.groups.find(g => g.units.includes(row));
@@ -233,7 +252,7 @@
         card.append(make("small", "", "View MTOE →"));
         return card;
       }
-      const company = companyDiagram(name, key);
+      const company = companyDiagram(group,row);
       const btn = make("button", "oob-unit");
       btn.type = "button";
       btn.title = origin(key) + " · " + (company?.caption || "Enlarge marker");
@@ -244,7 +263,7 @@
       img.loading = "lazy";
       btn.append(img, make("strong", "", name));
       if (detail) btn.append(make("span", "", detail));
-      btn.addEventListener("click", () => enlarge(group, row));
+      btn.addEventListener("click", () => enlarge(group, row, company));
       return btn;
     }
 
@@ -301,7 +320,12 @@
         const all = !query || searchText(r.title + " " + r.commander).includes(query);
         const groups = all ? r.groups : r.groups.map(g => {
           if (searchText([g.parent, g.name, g.detail].join(" ")).includes(query)) return g;
-          const units = g.units.filter(([name, detail, key]) => searchText([name, detail, origin(key)].join(" ")).includes(query));
+          const units = g.units.filter(row => {
+            const [name, detail, key] = row;
+            const mounted = key.includes("-cav-") || window.revolutionCavalry.lookup(Number(yearOf(r)), row) ||
+              (yearOf(r) === "1776" && /^3rd South Carolina Regiment/.test(name));
+            return searchText([name, detail, origin(key), mounted ? "cavalry" : "", key.includes("-art-") ? "artillery" : ""].join(" ")).includes(query);
+          });
           return { ...g, units };
         }).filter(g => g.units.length);
         if (!groups.length) continue;
