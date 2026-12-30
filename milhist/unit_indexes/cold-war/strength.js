@@ -52,6 +52,7 @@
   add(1974,"197B",1,1,1);
 
   cw.mix = (r,y) => {
+    if (y >= 1977) return cw.lateStrength(r,y);
     if (r.type === "training" || r.type === "headquarters") return;
     const formation = cw.structure(r,y);
     if (cw.division(r) && (formation === "triangular" || formation === "pentomic")) {

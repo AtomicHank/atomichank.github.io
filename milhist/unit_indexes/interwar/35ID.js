@@ -32,7 +32,7 @@
   window.interwarData = {
     "name":"35th Infantry Division",
     "group":"Infantry",
-    "patch":"../US%20Infantry%20Regiments/images/division-patches/d35-division.svg",
+    "patch":"../US%20Infantry%20Regiments/images/division-patches/d35-division.png",
     "snapshot":"1944–45",
     "refs":[[source[0],"Lone Sentry, 35th Infantry Division Components"],[source[1],"US Army Divisions in World War II, 35th Infantry Division"],[source[2],"Leo Niehorster, U.S. infantry division organization, 1 June 1944"],[source[3],"WWII U.S. Medical Research Centre, Medical Department units, personnel and vehicles"],[source[4],"U.S. Army Center of Military History, The Organizational History of Field Artillery"],["https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqia.pdf#page=4","Division band, T/O 20-107, personnel by grade"],["https://history.army.mil/portals/143/Images/Publications/catalog/60-13.pdf#page=120","U.S. Army Center of Military History, Military Intelligence, divisional counterintelligence detachments"],["https://www.generalstaff.org/NAF/Pt_I_1943-1945/945uqib.pdf#page=1","Headquarters, Special Troops, T/O 7-3"]],
     "notes":["The band follows T/O 20-107. Two warrant officers and four sergeants led 52 technicians. The instruments illustrate the band’s work. The table gives grades without assigning instruments.","The counterintelligence diagram uses a 17-person European theater example. The split between administration and two operations teams is illustrative. Field strengths and transport varied by theater.","The Special Troops diagram shows the headquarters staff under the 1945 infantry table. It assigns two officers, seven enlisted men, three jeeps and two trailers. The staff panels group personnel by grade."],

@@ -1,0 +1,3697 @@
+[
+  {
+    "name": "High Command Ground Forces",
+    "url": "https://www.ww2.dk/new/army/gksv.htm",
+    "units": []
+  },
+  {
+    "name": "High Commands",
+    "url": "https://www.ww2.dk/new/army/gkv/gkv.htm",
+    "units": [
+      {
+        "name": "High Command of the Far East (GKVDV)",
+        "url": "https://www.ww2.dk/new/army/gkv/gkvdv.htm"
+      },
+      {
+        "name": "High Command of the Southern Direction (GKVYuH)",
+        "url": "https://www.ww2.dk/new/army/gkv/gkvyun.htm"
+      },
+      {
+        "name": "High Command of the Southwestern Direction (GKVYuZH)",
+        "url": "https://www.ww2.dk/new/army/gkv/gkvyuzh.htm"
+      },
+      {
+        "name": "High Command of the Western Direction (GKVZH)",
+        "url": "https://www.ww2.dk/new/army/gkv/gkvzn.htm"
+      }
+    ]
+  },
+  {
+    "name": "Group of Forces and Military Districts",
+    "url": "https://www.ww2.dk/new/army/gkv/md.htm",
+    "units": [
+      {
+        "name": "Group of Soviet Forces in Germany (GSFG)",
+        "url": "https://www.ww2.dk/new/army/gkv/gsfg.htm"
+      },
+      {
+        "name": "Northern Group of Forces (SGV)",
+        "url": "https://www.ww2.dk/new/army/gkv/sgv.htm"
+      },
+      {
+        "name": "Central Group of Forces (TSGV)",
+        "url": "https://www.ww2.dk/new/army/gkv/tsgv.htm"
+      },
+      {
+        "name": "Southern Group of Forces (YuGV)",
+        "url": "https://www.ww2.dk/new/army/gkv/yugv.htm"
+      },
+      {
+        "name": "Arkhangelsk Military District (ArkhVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/arkhvo.htm"
+      },
+      {
+        "name": "Baku Military District (BakVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/bakvo.htm"
+      },
+      {
+        "name": "Baltic Military District (PribVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/pribvo.htm"
+      },
+      {
+        "name": "Baranovichi Military District (BarVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/barvo.htm"
+      },
+      {
+        "name": "Belomorsk Military District (BelVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/belvo.htm"
+      },
+      {
+        "name": "Belorussian Military District (BVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/bvo.htm"
+      },
+      {
+        "name": "Carpathian Military District (PrikVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/prikvo.htm"
+      },
+      {
+        "name": "Central Asian Military District (SAVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/savo.htm"
+      },
+      {
+        "name": "Donskoy Military District (DonVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/donvo.htm"
+      },
+      {
+        "name": "East-Siberian Military District (VSibVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/vsibvo.htm"
+      },
+      {
+        "name": "Far Eastern Military District (DVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/dvo.htm"
+      },
+      {
+        "name": "Gorkiy Military District (GorVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/gorvo.htm"
+      },
+      {
+        "name": "Kazan Military District (KazVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/kazvo.htm"
+      },
+      {
+        "name": "Kharkov Military District (KhVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/khvo.htm"
+      },
+      {
+        "name": "Kiev Military District (KVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/kvo.htm"
+      },
+      {
+        "name": "Kuban Military District (KubVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/kubvo.htm"
+      },
+      {
+        "name": "Leningrad Military District (LVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/lvo.htm"
+      },
+      {
+        "name": "Lvov Military District (LvVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/lvvo.htm"
+      },
+      {
+        "name": "Minsk Military District (MinVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/minvo.htm"
+      },
+      {
+        "name": "Moscow Military District (MVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/mvo.htm"
+      },
+      {
+        "name": "North Caucasus Military District (SKVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/skvo.htm"
+      },
+      {
+        "name": "Northern Military District (SevVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/belvo.htm"
+      },
+      {
+        "name": "Odessa Military District (OdVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/odvo.htm"
+      },
+      {
+        "name": "Primorskiy Military District (PrimVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/primvo.htm"
+      },
+      {
+        "name": "Siberian Military District (SibVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/sibvo.htm"
+      },
+      {
+        "name": "Smolensk Military District (SmVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/smvo.htm"
+      },
+      {
+        "name": "South-Ural Military District (YuUVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/yuuvo.htm"
+      },
+      {
+        "name": "Special Military District (OsVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/osvo.htm"
+      },
+      {
+        "name": "Stavropol Military District (StavVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/stavvo.htm"
+      },
+      {
+        "name": "Steppe Military District (SVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/svo.htm"
+      },
+      {
+        "name": "Tauride Military District (TavVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/tavvo.htm"
+      },
+      {
+        "name": "Tbilisi Military District (TbilVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/tbilvo.htm"
+      },
+      {
+        "name": "Transbaykal Military District (ZabVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/zabvo.htm"
+      },
+      {
+        "name": "Transcaucasus Military District (ZakVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/zakvo.htm"
+      },
+      {
+        "name": "Turkestan Military District (TurkVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/turkvo.htm"
+      },
+      {
+        "name": "Ural Military District (UrVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/urvo.htm"
+      },
+      {
+        "name": "Volga Military District (PriVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/privo.htm"
+      },
+      {
+        "name": "Voronezh Military District (VorVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/vorvo.htm"
+      },
+      {
+        "name": "West-Siberian Military District (ZSibVO)",
+        "url": "https://www.ww2.dk/new/army/gkv/zsibvo.htm"
+      }
+    ]
+  },
+  {
+    "name": "Armies",
+    "url": "https://www.ww2.dk/new/army/armies/armies.htm",
+    "units": [
+      {
+        "name": "1st Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/1gvta.htm"
+      },
+      {
+        "name": "2nd Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/2gvta.htm"
+      },
+      {
+        "name": "3rd Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/18gvoa.htm"
+      },
+      {
+        "name": "4th Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/20gvoa.htm"
+      },
+      {
+        "name": "5th Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/5gvta.htm"
+      },
+      {
+        "name": "6th Guards Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/6gvta.htm"
+      },
+      {
+        "name": "7th Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/7ta.htm"
+      },
+      {
+        "name": "8th Tank Army",
+        "url": "https://www.ww2.dk/new/army/armies/8ta.htm"
+      },
+      {
+        "name": "1st Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/1gvta.htm"
+      },
+      {
+        "name": "2nd Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/2gvta.htm"
+      },
+      {
+        "name": "3rd Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/18gvoa.htm"
+      },
+      {
+        "name": "4th Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/20gvoa.htm"
+      },
+      {
+        "name": "5th Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/5gvta.htm"
+      },
+      {
+        "name": "6th Guards Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/6gvta.htm"
+      },
+      {
+        "name": "7th Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/7ta.htm"
+      },
+      {
+        "name": "8th Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/8ta.htm"
+      },
+      {
+        "name": "9th Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/9ma.htm"
+      },
+      {
+        "name": "10th Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/10ma.htm"
+      },
+      {
+        "name": "Special Mechanised Army",
+        "url": "https://www.ww2.dk/new/army/armies/1gvoa.htm"
+      },
+      {
+        "name": "1st Guards Combined Arms Army (II)",
+        "url": "https://www.ww2.dk/new/army/armies/1gvoa(1).htm"
+      },
+      {
+        "name": "1st Guards Combined Arms Army (III)",
+        "url": "https://www.ww2.dk/new/army/armies/1gvoa.htm"
+      },
+      {
+        "name": "2nd Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/2gvoa.htm"
+      },
+      {
+        "name": "3rd Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/3gvoa.htm"
+      },
+      {
+        "name": "4th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/4gvoa.htm"
+      },
+      {
+        "name": "5th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/5gvoa.htm"
+      },
+      {
+        "name": "6th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/6gvoa.htm"
+      },
+      {
+        "name": "7th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/7gvoa.htm"
+      },
+      {
+        "name": "8th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/8gvoa.htm"
+      },
+      {
+        "name": "9th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/9gvoa.htm"
+      },
+      {
+        "name": "10th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/10gvoa.htm"
+      },
+      {
+        "name": "11th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/11gvoa.htm"
+      },
+      {
+        "name": "14th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/14gvoa.htm"
+      },
+      {
+        "name": "18th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/18gvoa.htm"
+      },
+      {
+        "name": "20th Guards Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/20gvoa.htm"
+      },
+      {
+        "name": "1st Shock Army",
+        "url": "https://www.ww2.dk/new/army/armies/1ua.htm"
+      },
+      {
+        "name": "2nd Shock Army",
+        "url": "https://www.ww2.dk/new/army/armies/2ua.htm"
+      },
+      {
+        "name": "3rd Shock Army",
+        "url": "https://www.ww2.dk/new/army/armies/3oa.htm"
+      },
+      {
+        "name": "4th Shock Army",
+        "url": "https://www.ww2.dk/new/army/armies/4ua.htm"
+      },
+      {
+        "name": "5th Shock Army",
+        "url": "https://www.ww2.dk/new/army/armies/5ua.htm"
+      },
+      {
+        "name": "3rd Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/3oa.htm"
+      },
+      {
+        "name": "4th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/4oa.htm"
+      },
+      {
+        "name": "5th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/5oa.htm"
+      },
+      {
+        "name": "6th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/6oa.htm"
+      },
+      {
+        "name": "13th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/13oa.htm"
+      },
+      {
+        "name": "15th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/15oa.htm"
+      },
+      {
+        "name": "28th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/28oa.htm"
+      },
+      {
+        "name": "29th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/29oa.htm"
+      },
+      {
+        "name": "32nd Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/32oa.htm"
+      },
+      {
+        "name": "35th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/35oa.htm"
+      },
+      {
+        "name": "36th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/36oa.htm"
+      },
+      {
+        "name": "38th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/38oa.htm"
+      },
+      {
+        "name": "39th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/39oa.htm"
+      },
+      {
+        "name": "40th Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/40oa.htm"
+      },
+      {
+        "name": "51st Combined Arms Army",
+        "url": "https://www.ww2.dk/new/army/armies/51oa.htm"
+      }
+    ]
+  },
+  {
+    "name": "Army Corps",
+    "url": "https://www.ww2.dk/new/army/corps/corps.htm",
+    "units": [
+      {
+        "name": "1st Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/32oa.htm"
+      },
+      {
+        "name": "2nd Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/armies/51oa.htm"
+      },
+      {
+        "name": "4th Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/10gvoa.htm"
+      },
+      {
+        "name": "5th independent Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/msd/120gvmsd.htm"
+      },
+      {
+        "name": "6th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/6ak.htm"
+      },
+      {
+        "name": "12th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/12ak.htm"
+      },
+      {
+        "name": "13th Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/13gvak.htm"
+      },
+      {
+        "name": "17th Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/17ak.htm"
+      },
+      {
+        "name": "25th Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/25ak.htm"
+      },
+      {
+        "name": "26th Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/26ak.htm"
+      },
+      {
+        "name": "27th Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/27gvak.htm"
+      },
+      {
+        "name": "28th Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/28ak.htm"
+      },
+      {
+        "name": "29th Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/35oa.htm"
+      },
+      {
+        "name": "30th Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/30gvak.htm"
+      },
+      {
+        "name": "31st Army Corps (III)",
+        "url": "https://www.ww2.dk/new/army/corps/31ak.htm"
+      },
+      {
+        "name": "32nd Army Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/32ak.htm"
+      },
+      {
+        "name": "33rd Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/33ak.htm"
+      },
+      {
+        "name": "34th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/34ak.htm"
+      },
+      {
+        "name": "36th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/36ak.htm"
+      },
+      {
+        "name": "37th Guards Airborne Corps",
+        "url": "https://www.ww2.dk/new/army/corps/37gvak.htm"
+      },
+      {
+        "name": "38th Guards Airborne Corps",
+        "url": "https://www.ww2.dk/new/army/corps/38gvak.htm"
+      },
+      {
+        "name": "39th Guards Airborne Corps",
+        "url": "https://www.ww2.dk/new/army/corps/39gvak.htm"
+      },
+      {
+        "name": "40th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/40ak.htm"
+      },
+      {
+        "name": "42nd Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/42ak.htm"
+      },
+      {
+        "name": "43rd Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/43ak.htm"
+      },
+      {
+        "name": "44th Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/29oa.htm"
+      },
+      {
+        "name": "45th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/45ak.htm"
+      },
+      {
+        "name": "48th independent Guards Army Corps",
+        "url": "https://www.ww2.dk/new/army/td/5gvtd.htm"
+      },
+      {
+        "name": "55th Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/36oa.htm"
+      },
+      {
+        "name": "57th Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/29oa.htm"
+      },
+      {
+        "name": "64th Army Corps",
+        "url": "https://www.ww2.dk/new/army/corps/64ak.htm"
+      },
+      {
+        "name": "66th Artillery Corps",
+        "url": "https://www.ww2.dk/new/army/corps/66ak.htm"
+      },
+      {
+        "name": "86th Army Corps",
+        "url": "https://www.ww2.dk/new/army/armies/36oa.htm"
+      },
+      {
+        "name": "1st Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/armies/32oa.htm"
+      },
+      {
+        "name": "2nd Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/2sk.htm"
+      },
+      {
+        "name": "3rd Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/3sk.htm"
+      },
+      {
+        "name": "4th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/4sk.htm"
+      },
+      {
+        "name": "5th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/5sk.htm"
+      },
+      {
+        "name": "6th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/6ak.htm"
+      },
+      {
+        "name": "7th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/7sk.htm"
+      },
+      {
+        "name": "8th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/41gvsk.htm"
+      },
+      {
+        "name": "9th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/9sk.htm"
+      },
+      {
+        "name": "10th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/10sk.htm"
+      },
+      {
+        "name": "11th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/11sk.htm"
+      },
+      {
+        "name": "12th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/12ak.htm"
+      },
+      {
+        "name": "13th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/31ak.htm"
+      },
+      {
+        "name": "14th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/14sk.htm"
+      },
+      {
+        "name": "15th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/15sk.htm"
+      },
+      {
+        "name": "16th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/16sk.htm"
+      },
+      {
+        "name": "17th Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/17sk.htm"
+      },
+      {
+        "name": "18th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/18sk.htm"
+      },
+      {
+        "name": "19th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/19ak.htm"
+      },
+      {
+        "name": "20th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/20sk.htm"
+      },
+      {
+        "name": "21st Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/21sk.htm"
+      },
+      {
+        "name": "22nd Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/22sk.htm"
+      },
+      {
+        "name": "23rd Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/23sk.htm"
+      },
+      {
+        "name": "24th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/24sk.htm"
+      },
+      {
+        "name": "25th Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/25sk.htm"
+      },
+      {
+        "name": "26th Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/26sk.htm"
+      },
+      {
+        "name": "27th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/27sk.htm"
+      },
+      {
+        "name": "28th Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/28sk.htm"
+      },
+      {
+        "name": "29th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/armies/35oa.htm"
+      },
+      {
+        "name": "30th Rifle Corps",
+        "url": "https://www.ww2.dk/new/army/corps/30sk.htm"
+      },
+      {
+        "name": "31st Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/armies/6oa.htm"
+      },
+      {
+        "name": "31st Rifle Corps (II)",
+        "url": "https://www.ww2.dk/new/army/corps/31sk.htm"
+      },
+      {
+        "name": "32nd Rifle Corps (I)",
+        "url": "https://www.ww2.dk/new/army/corps/32sk.htm"
+      }
+    ]
+  },
+  {
+    "name": "Tank Divisions",
+    "url": "https://www.ww2.dk/new/army/td/td.htm",
+    "units": [
+      {
+        "name": "1st Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/1gvtd.htm"
+      },
+      {
+        "name": "2nd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/2gvtd.htm"
+      },
+      {
+        "name": "3rd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/3gvtd.htm"
+      },
+      {
+        "name": "4th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/4gvtd.htm"
+      },
+      {
+        "name": "5th Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/5gvtd(1).htm"
+      },
+      {
+        "name": "5th Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/5gvtd.htm"
+      },
+      {
+        "name": "6th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/6gvtd.htm"
+      },
+      {
+        "name": "7th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/7gvtd.htm"
+      },
+      {
+        "name": "8th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/8gvtd.htm"
+      },
+      {
+        "name": "9th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/16gvtd.htm"
+      },
+      {
+        "name": "10th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/10gvtd.htm"
+      },
+      {
+        "name": "11th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/11gvtd.htm"
+      },
+      {
+        "name": "12th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/12gvtd.htm"
+      },
+      {
+        "name": "13th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/13gvtd.htm"
+      },
+      {
+        "name": "14th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/75gvtd.htm"
+      },
+      {
+        "name": "15th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/15gvtd.htm"
+      },
+      {
+        "name": "16th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/16gvtd.htm"
+      },
+      {
+        "name": "17th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/17gvtd.htm"
+      },
+      {
+        "name": "18th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/5gvtd.htm"
+      },
+      {
+        "name": "19th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/19gvtd.htm"
+      },
+      {
+        "name": "21st Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/13gvtd.htm"
+      },
+      {
+        "name": "21st Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/31gvmsd.htm"
+      },
+      {
+        "name": "22nd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/22gvtd.htm"
+      },
+      {
+        "name": "26th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/47gvtd.htm"
+      },
+      {
+        "name": "26th Guards Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/msd/53gvmsd.htm"
+      },
+      {
+        "name": "27th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/79gvtd.htm"
+      },
+      {
+        "name": "30th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/30gvtd.htm"
+      },
+      {
+        "name": "32nd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/msd/14gvmsd.htm"
+      },
+      {
+        "name": "33rd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/15gvtd.htm"
+      },
+      {
+        "name": "35th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/41gvtd.htm"
+      },
+      {
+        "name": "37th Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/17gvtd.htm"
+      },
+      {
+        "name": "37th Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/37gvtd.htm"
+      },
+      {
+        "name": "38th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/90gvtd.htm"
+      },
+      {
+        "name": "39th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/37gvtd.htm"
+      },
+      {
+        "name": "40th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/40gvtd.htm"
+      },
+      {
+        "name": "41st Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/117gvtd.htm"
+      },
+      {
+        "name": "41st Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/41gvtd.htm"
+      },
+      {
+        "name": "42nd Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/42gvtd.htm"
+      },
+      {
+        "name": "45th Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/45gvtd(1).htm"
+      },
+      {
+        "name": "45th Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/45gvtd.htm"
+      },
+      {
+        "name": "47th Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/45gvtd.htm"
+      },
+      {
+        "name": "47th Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/47gvtd.htm"
+      },
+      {
+        "name": "48th Guards Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/msd/112gvmsd.htm"
+      },
+      {
+        "name": "75th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/75gvtd.htm"
+      },
+      {
+        "name": "79th Guards Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/79gvtd.htm"
+      },
+      {
+        "name": "90th Guards Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/td/90gvtd.htm"
+      },
+      {
+        "name": "90th Guards Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/6gvmsd.htm"
+      },
+      {
+        "name": "117th Guards Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/117gvtd.htm"
+      },
+      {
+        "name": "1st Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/1td.htm"
+      },
+      {
+        "name": "2nd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/2td.htm"
+      },
+      {
+        "name": "3rd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/3td.htm"
+      },
+      {
+        "name": "5th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/5td.htm"
+      },
+      {
+        "name": "5th Heavy Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/5ttd.htm"
+      },
+      {
+        "name": "9th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/9td.htm"
+      },
+      {
+        "name": "10th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/34td.htm"
+      },
+      {
+        "name": "11th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/11td.htm"
+      },
+      {
+        "name": "13th Tank Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/13msd(1).htm"
+      },
+      {
+        "name": "13th Tank Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/9td.htm"
+      },
+      {
+        "name": "14th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/14td.htm"
+      },
+      {
+        "name": "15th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/78td.htm"
+      },
+      {
+        "name": "16th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/16td.htm"
+      },
+      {
+        "name": "17th Heavy Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/17ttd.htm"
+      },
+      {
+        "name": "18th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/18td.htm"
+      },
+      {
+        "name": "19th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/19td.htm"
+      },
+      {
+        "name": "20th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/20td.htm"
+      },
+      {
+        "name": "23rd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/23td.htm"
+      },
+      {
+        "name": "24th Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/24td.htm"
+      },
+      {
+        "name": "25th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/25td.htm"
+      },
+      {
+        "name": "27th Tank Training Division",
+        "url": "https://www.ww2.dk/new/army/td/27td.htm"
+      },
+      {
+        "name": "28th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/28td.htm"
+      },
+      {
+        "name": "29th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/29td.htm"
+      },
+      {
+        "name": "31st Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/31td.htm"
+      },
+      {
+        "name": "32nd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/2td.htm"
+      },
+      {
+        "name": "34th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/34td.htm"
+      },
+      {
+        "name": "36th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/193td.htm"
+      },
+      {
+        "name": "43rd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/60td.htm"
+      },
+      {
+        "name": "44th Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/44td.htm"
+      },
+      {
+        "name": "49th Training Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/49td.htm"
+      },
+      {
+        "name": "51st Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/51td.htm"
+      },
+      {
+        "name": "60th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/60td.htm"
+      },
+      {
+        "name": "61st Tank Division",
+        "url": "https://www.ww2.dk/new/army/msd/13msd(1).htm"
+      },
+      {
+        "name": "66th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/2td.htm"
+      },
+      {
+        "name": "76th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/76td.htm"
+      },
+      {
+        "name": "77th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/77td.htm"
+      },
+      {
+        "name": "78th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/78td.htm"
+      },
+      {
+        "name": "111th Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/16td.htm"
+      },
+      {
+        "name": "193rd Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/193td.htm"
+      },
+      {
+        "name": "50th Tank Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/50td.htm"
+      },
+      {
+        "name": "52nd Tank Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/52td.htm"
+      },
+      {
+        "name": "56th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/56td.htm"
+      },
+      {
+        "name": "57th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/57td.htm"
+      },
+      {
+        "name": "58th Tank Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/58td.htm"
+      },
+      {
+        "name": "59th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/59td.htm"
+      },
+      {
+        "name": "61st Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/61td.htm"
+      },
+      {
+        "name": "62nd Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/62td.htm"
+      },
+      {
+        "name": "63rd Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/63td.htm"
+      },
+      {
+        "name": "64th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/64td.htm"
+      },
+      {
+        "name": "65th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/65td.htm"
+      },
+      {
+        "name": "67th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/67td.htm"
+      },
+      {
+        "name": "68th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/68td.htm"
+      },
+      {
+        "name": "69th Tank Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/69td.htm"
+      },
+      {
+        "name": "70th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/70td.htm"
+      },
+      {
+        "name": "71st Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/71td.htm"
+      },
+      {
+        "name": "72nd Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/72td.htm"
+      },
+      {
+        "name": "73rd Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/73td.htm"
+      },
+      {
+        "name": "74th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/74td.htm"
+      },
+      {
+        "name": "80th Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/80td.htm"
+      },
+      {
+        "name": "81st Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/81td.htm"
+      },
+      {
+        "name": "82nd Reserve Tank Division",
+        "url": "https://www.ww2.dk/new/army/td/82td.htm"
+      }
+    ]
+  },
+  {
+    "name": "Motorised Rifle Divisions",
+    "url": "https://www.ww2.dk/new/army/msd/msd.htm",
+    "units": [
+      {
+        "name": "1st Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/1gvmsd.htm"
+      },
+      {
+        "name": "2nd Guards Training Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/100gvmsd.htm"
+      },
+      {
+        "name": "2nd Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/2gvmsd.htm"
+      },
+      {
+        "name": "3rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/3gvmsd.htm"
+      },
+      {
+        "name": "4th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/4gvmsd.htm"
+      },
+      {
+        "name": "5th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/5gvmsd(1).htm"
+      },
+      {
+        "name": "5th Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/5gvmsd.htm"
+      },
+      {
+        "name": "6th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/6gvmsd.htm"
+      },
+      {
+        "name": "6th Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/td/90gvtd.htm"
+      },
+      {
+        "name": "8th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/8gvmsd(1).htm"
+      },
+      {
+        "name": "8th Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/8gvmsd.htm"
+      },
+      {
+        "name": "9th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/9gvmsd.htm"
+      },
+      {
+        "name": "10th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/10gvmsd.htm"
+      },
+      {
+        "name": "11th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/11gvmsd.htm"
+      },
+      {
+        "name": "14th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/14gvmsd.htm"
+      },
+      {
+        "name": "15th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/51gvmsd.htm"
+      },
+      {
+        "name": "16th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/16gvmsd.htm"
+      },
+      {
+        "name": "16th Guards Training Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/100gvmsd.htm"
+      },
+      {
+        "name": "17th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/17gvmsd.htm"
+      },
+      {
+        "name": "18th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/18gvmsd.htm"
+      },
+      {
+        "name": "20th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/20gvmsd.htm"
+      },
+      {
+        "name": "21st Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/27gvmsd.htm"
+      },
+      {
+        "name": "23rd Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/2gvmsd.htm"
+      },
+      {
+        "name": "23rd Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/23gvmsd.htm"
+      },
+      {
+        "name": "25th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/23gvmsd.htm"
+      },
+      {
+        "name": "25th Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/25gvmsd.htm"
+      },
+      {
+        "name": "26th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/26gvmsd.htm"
+      },
+      {
+        "name": "27th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/27gvmsd.htm"
+      },
+      {
+        "name": "28th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/28gvmsd.htm"
+      },
+      {
+        "name": "29th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/31gvmsd.htm"
+      },
+      {
+        "name": "30th Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/18gvmsd.htm"
+      },
+      {
+        "name": "30th Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/30gvmsd.htm"
+      },
+      {
+        "name": "31st Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/31gvmsd.htm"
+      },
+      {
+        "name": "32nd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/32gvmsd.htm"
+      },
+      {
+        "name": "33rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/33gvmsd.htm"
+      },
+      {
+        "name": "34th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/92gvmsd.htm"
+      },
+      {
+        "name": "35th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/93gvmsd.htm"
+      },
+      {
+        "name": "36th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/8gvmsd.htm"
+      },
+      {
+        "name": "37th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/63gvmsd.htm"
+      },
+      {
+        "name": "38th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/38gvmsd.htm"
+      },
+      {
+        "name": "39th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/39gvmsd.htm"
+      },
+      {
+        "name": "42nd Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/42gvmsd.htm"
+      },
+      {
+        "name": "45th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/45gvmsd.htm"
+      },
+      {
+        "name": "47th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/47gvmsd.htm"
+      },
+      {
+        "name": "48th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/48gvmsd.htm"
+      },
+      {
+        "name": "50th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/50gvmsd.htm"
+      },
+      {
+        "name": "51st Guards Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/51gvmsd(1).htm"
+      },
+      {
+        "name": "51st Guards Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/51gvmsd.htm"
+      },
+      {
+        "name": "53rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/5gvmsd.htm"
+      },
+      {
+        "name": "53rd Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/53gvmsd.htm"
+      },
+      {
+        "name": "55th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/30gvmsd.htm"
+      },
+      {
+        "name": "57th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/57gvmsd.htm"
+      },
+      {
+        "name": "59th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/59gvmsd.htm"
+      },
+      {
+        "name": "62nd Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/53gvmsd.htm"
+      },
+      {
+        "name": "63rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/4gvmsd.htm"
+      },
+      {
+        "name": "63rd Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/63gvmsd.htm"
+      },
+      {
+        "name": "64th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/64gvmsd.htm"
+      },
+      {
+        "name": "66th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/66gvmsd.htm"
+      },
+      {
+        "name": "70th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/70gvmsd.htm"
+      },
+      {
+        "name": "72nd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/72gvmsd.htm"
+      },
+      {
+        "name": "77th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/77gvmsd.htm"
+      },
+      {
+        "name": "80th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/80gvmsd.htm"
+      },
+      {
+        "name": "81st Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/81gvmsd.htm"
+      },
+      {
+        "name": "83rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/83gvmsd.htm"
+      },
+      {
+        "name": "86th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/86gvmsd.htm"
+      },
+      {
+        "name": "87th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/87gvmsd.htm"
+      },
+      {
+        "name": "90th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/80gvmsd.htm"
+      },
+      {
+        "name": "92nd Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/92gvmsd.htm"
+      },
+      {
+        "name": "93rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/93gvmsd.htm"
+      },
+      {
+        "name": "94th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/94gvmsd.htm"
+      },
+      {
+        "name": "97th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/97gvmsd.htm"
+      },
+      {
+        "name": "100th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/100gvmsd.htm"
+      },
+      {
+        "name": "109th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/109gvmsd.htm"
+      },
+      {
+        "name": "112th Guards Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/112gvmsd.htm"
+      },
+      {
+        "name": "113th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/113gvmsd.htm"
+      },
+      {
+        "name": "114th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/32gvmsd.htm"
+      },
+      {
+        "name": "115th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/25gvmsd.htm"
+      },
+      {
+        "name": "120th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/120gvmsd.htm"
+      },
+      {
+        "name": "122nd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/122gvmsd.htm"
+      },
+      {
+        "name": "123rd Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/123gvmsd.htm"
+      },
+      {
+        "name": "128th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/128gvmsd.htm"
+      },
+      {
+        "name": "144th Guards Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/144gvmsd.htm"
+      },
+      {
+        "name": "4th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/4msd.htm"
+      },
+      {
+        "name": "9th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/9msd.htm"
+      },
+      {
+        "name": "12th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/12msd(1).htm"
+      },
+      {
+        "name": "12th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/12msd.htm"
+      },
+      {
+        "name": "13th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/13msd(1).htm"
+      },
+      {
+        "name": "13th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/13msd.htm"
+      },
+      {
+        "name": "15th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/15msd.htm"
+      },
+      {
+        "name": "18th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/21msd.htm"
+      },
+      {
+        "name": "19th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/35msd.htm"
+      },
+      {
+        "name": "19th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/19msd.htm"
+      },
+      {
+        "name": "21st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/21msd.htm"
+      },
+      {
+        "name": "22nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/22msd.htm"
+      },
+      {
+        "name": "24th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/24msd.htm"
+      },
+      {
+        "name": "27th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/254msd.htm"
+      },
+      {
+        "name": "29th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/29msd.htm"
+      },
+      {
+        "name": "32nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/207msd.htm"
+      },
+      {
+        "name": "33rd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/33msd.htm"
+      },
+      {
+        "name": "34th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/34msd.htm"
+      },
+      {
+        "name": "35th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/35msd.htm"
+      },
+      {
+        "name": "36th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/36msd.htm"
+      },
+      {
+        "name": "40th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/40msd.htm"
+      },
+      {
+        "name": "41st Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/41msd(1).htm"
+      },
+      {
+        "name": "41st Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/41msd.htm"
+      },
+      {
+        "name": "43rd Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/43msd.htm"
+      },
+      {
+        "name": "44th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/44msd.htm"
+      },
+      {
+        "name": "46th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/272msd.htm"
+      },
+      {
+        "name": "46th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/46msd.htm"
+      },
+      {
+        "name": "47th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/47msd.htm"
+      },
+      {
+        "name": "48th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/48msd.htm"
+      },
+      {
+        "name": "49th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/295msd.htm"
+      },
+      {
+        "name": "52nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/52msd.htm"
+      },
+      {
+        "name": "54th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/54msd.htm"
+      },
+      {
+        "name": "56th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/33msd.htm"
+      },
+      {
+        "name": "56th Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/56msd.htm"
+      },
+      {
+        "name": "58th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/58msd.htm"
+      },
+      {
+        "name": "60th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/60msd.htm"
+      },
+      {
+        "name": "61st Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/61msd.htm"
+      },
+      {
+        "name": "62nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/62msd.htm"
+      },
+      {
+        "name": "65th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/65msd(1).htm"
+      },
+      {
+        "name": "67th Training Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/56msd.htm"
+      },
+      {
+        "name": "67th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/67msd.htm"
+      },
+      {
+        "name": "68th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/68msd.htm"
+      },
+      {
+        "name": "69th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/69msd.htm"
+      },
+      {
+        "name": "71st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/71msd.htm"
+      },
+      {
+        "name": "73rd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/73msd.htm"
+      },
+      {
+        "name": "74th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/74msd(1).htm"
+      },
+      {
+        "name": "75th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/75msd.htm"
+      },
+      {
+        "name": "78th Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/78msd.htm"
+      },
+      {
+        "name": "79th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/79msd.htm"
+      },
+      {
+        "name": "80th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/9msd.htm"
+      },
+      {
+        "name": "82nd Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/82msd(1).htm"
+      },
+      {
+        "name": "82nd Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/82msd.htm"
+      },
+      {
+        "name": "84th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/84msd(1).htm"
+      },
+      {
+        "name": "85th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/85msd.htm"
+      },
+      {
+        "name": "88th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/180msd.htm"
+      },
+      {
+        "name": "89th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/89msd(1).htm"
+      },
+      {
+        "name": "91st Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/91msd(1).htm"
+      },
+      {
+        "name": "91st Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/91msd.htm"
+      },
+      {
+        "name": "92nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/19msd.htm"
+      },
+      {
+        "name": "93rd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/93msd.htm"
+      },
+      {
+        "name": "95th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/95msd(1).htm"
+      },
+      {
+        "name": "96th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/96msd.htm"
+      },
+      {
+        "name": "99th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/161msd.htm"
+      },
+      {
+        "name": "99th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/99msd.htm"
+      },
+      {
+        "name": "100th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/15msd.htm"
+      },
+      {
+        "name": "101st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/126msd.htm"
+      },
+      {
+        "name": "102nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/203msd.htm"
+      },
+      {
+        "name": "107th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/107msd.htm"
+      },
+      {
+        "name": "108th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/108msd.htm"
+      },
+      {
+        "name": "110th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/29msd.htm"
+      },
+      {
+        "name": "111th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/111msd.htm"
+      },
+      {
+        "name": "116th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/116msd(1).htm"
+      },
+      {
+        "name": "117th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/266msd.htm"
+      },
+      {
+        "name": "118th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/48msd.htm"
+      },
+      {
+        "name": "119th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/265msd.htm"
+      },
+      {
+        "name": "121st Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/164msd.htm"
+      },
+      {
+        "name": "121st Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/121msd.htm"
+      },
+      {
+        "name": "124th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/201msd.htm"
+      },
+      {
+        "name": "125th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/125msd.htm"
+      },
+      {
+        "name": "126th Motorised Rifle Division (I)",
+        "url": "https://www.ww2.dk/new/army/msd/34msd.htm"
+      },
+      {
+        "name": "126th Motorised Rifle Division (II)",
+        "url": "https://www.ww2.dk/new/army/msd/126msd.htm"
+      },
+      {
+        "name": "127th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/127msd.htm"
+      },
+      {
+        "name": "129th Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/129msd.htm"
+      },
+      {
+        "name": "130th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/130msd(1).htm"
+      },
+      {
+        "name": "131st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/131msd.htm"
+      },
+      {
+        "name": "134th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/134msd.htm"
+      },
+      {
+        "name": "135th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/135msd.htm"
+      },
+      {
+        "name": "145th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/145msd.htm"
+      },
+      {
+        "name": "147th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/147msd.htm"
+      },
+      {
+        "name": "148th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/148msd(1).htm"
+      },
+      {
+        "name": "150th Training Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/150msd.htm"
+      },
+      {
+        "name": "155th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/155msd.htm"
+      },
+      {
+        "name": "157th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/157msd.htm"
+      },
+      {
+        "name": "161st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/161msd.htm"
+      },
+      {
+        "name": "164th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/164msd.htm"
+      },
+      {
+        "name": "180th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/180msd.htm"
+      },
+      {
+        "name": "192nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/192msd.htm"
+      },
+      {
+        "name": "197th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/197msd.htm"
+      },
+      {
+        "name": "198th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/198msd.htm"
+      },
+      {
+        "name": "199th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/199msd.htm"
+      },
+      {
+        "name": "201st Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/201msd.htm"
+      },
+      {
+        "name": "203rd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/203msd.htm"
+      },
+      {
+        "name": "207th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/207msd.htm"
+      },
+      {
+        "name": "213th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/213msd.htm"
+      },
+      {
+        "name": "242nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/242msd.htm"
+      },
+      {
+        "name": "245th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/245msd.htm"
+      },
+      {
+        "name": "254th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/254msd.htm"
+      },
+      {
+        "name": "265th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/265msd.htm"
+      },
+      {
+        "name": "266th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/266msd.htm"
+      },
+      {
+        "name": "270th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/270msd.htm"
+      },
+      {
+        "name": "272nd Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/272msd.htm"
+      },
+      {
+        "name": "277th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/277msd.htm"
+      },
+      {
+        "name": "295th Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/295msd.htm"
+      },
+      {
+        "name": "18th Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/18pulad.htm"
+      },
+      {
+        "name": "122nd Guards Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/122gvmsd.htm"
+      },
+      {
+        "name": "126th Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/192msd.htm"
+      },
+      {
+        "name": "127th Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/277msd.htm"
+      },
+      {
+        "name": "128th Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/272msd.htm"
+      },
+      {
+        "name": "129th Guards Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/123gvmsd.htm"
+      },
+      {
+        "name": "130th Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/135msd.htm"
+      },
+      {
+        "name": "131st Guards Machine-Gun Artillery Division",
+        "url": "https://www.ww2.dk/new/army/msd/38gvmsd.htm"
+      },
+      {
+        "name": "16th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/16msd.htm"
+      },
+      {
+        "name": "49th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/49msd.htm"
+      },
+      {
+        "name": "37th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/37msd.htm"
+      },
+      {
+        "name": "65th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/65msd.htm"
+      },
+      {
+        "name": "74th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/74msd.htm"
+      },
+      {
+        "name": "83rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/83msd.htm"
+      },
+      {
+        "name": "84th Motorised Rifle Division (II) (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/84msd.htm"
+      },
+      {
+        "name": "87th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/87msd.htm"
+      },
+      {
+        "name": "89th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/89msd.htm"
+      },
+      {
+        "name": "95th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/95msd.htm"
+      },
+      {
+        "name": "109th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/109msd.htm"
+      },
+      {
+        "name": "110th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/110msd.htm"
+      },
+      {
+        "name": "113th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/113msd.htm"
+      },
+      {
+        "name": "114th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/114msd.htm"
+      },
+      {
+        "name": "115th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/115msd.htm"
+      },
+      {
+        "name": "116th Motorised Rifle Division (II) (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/116msd.htm"
+      },
+      {
+        "name": "118th Motorised Rifle Division (II) (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/118msd.htm"
+      },
+      {
+        "name": "119th Motorised Rifle Division (II) (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/77td.htm"
+      },
+      {
+        "name": "124th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/124msd.htm"
+      },
+      {
+        "name": "125th Motorised Rifle Division (II) (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/27td.htm"
+      },
+      {
+        "name": "130th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/130msd.htm"
+      },
+      {
+        "name": "133rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/133msd.htm"
+      },
+      {
+        "name": "143rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/143msd.htm"
+      },
+      {
+        "name": "146th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/146msd.htm"
+      },
+      {
+        "name": "148th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/148msd.htm"
+      },
+      {
+        "name": "149th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/149msd.htm"
+      },
+      {
+        "name": "151st Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/151msd.htm"
+      },
+      {
+        "name": "152nd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/152msd.htm"
+      },
+      {
+        "name": "153rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/153msd.htm"
+      },
+      {
+        "name": "154th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/154msd.htm"
+      },
+      {
+        "name": "156th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/156msd.htm"
+      },
+      {
+        "name": "158th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/158msd.htm"
+      },
+      {
+        "name": "159th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/159msd.htm"
+      },
+      {
+        "name": "160th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/160msd.htm"
+      },
+      {
+        "name": "163rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/163msd.htm"
+      },
+      {
+        "name": "165th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/165msd.htm"
+      },
+      {
+        "name": "166th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/166msd.htm"
+      },
+      {
+        "name": "167th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/167msd.htm"
+      },
+      {
+        "name": "168th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/168msd.htm"
+      },
+      {
+        "name": "190th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/190msd.htm"
+      },
+      {
+        "name": "194th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/194msd.htm"
+      },
+      {
+        "name": "195th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/195msd.htm"
+      },
+      {
+        "name": "196th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/196msd.htm"
+      },
+      {
+        "name": "200th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/200msd.htm"
+      },
+      {
+        "name": "202nd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/202msd.htm"
+      },
+      {
+        "name": "204th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/204msd.htm"
+      },
+      {
+        "name": "208th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/208msd.htm"
+      },
+      {
+        "name": "209th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/209msd.htm"
+      },
+      {
+        "name": "218th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/218msd.htm"
+      },
+      {
+        "name": "225th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/225msd.htm"
+      },
+      {
+        "name": "227th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/227msd.htm"
+      },
+      {
+        "name": "243rd Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/td/49td.htm"
+      },
+      {
+        "name": "247th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/247msd.htm"
+      },
+      {
+        "name": "248th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/248msd.htm"
+      },
+      {
+        "name": "249th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/249msd.htm"
+      },
+      {
+        "name": "251st Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/251msd.htm"
+      },
+      {
+        "name": "252nd Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/252msd.htm"
+      },
+      {
+        "name": "253rd Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/253msd.htm"
+      },
+      {
+        "name": "255th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/255msd.htm"
+      },
+      {
+        "name": "256th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/256msd.htm"
+      },
+      {
+        "name": "257th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/257msd.htm"
+      },
+      {
+        "name": "258th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/258msd.htm"
+      },
+      {
+        "name": "259th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/259msd.htm"
+      },
+      {
+        "name": "260th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/260msd.htm"
+      },
+      {
+        "name": "261st Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/261msd.htm"
+      },
+      {
+        "name": "262nd Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/262msd.htm"
+      },
+      {
+        "name": "263rd Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/263msd.htm"
+      },
+      {
+        "name": "264th Reserve Motorised Rifle Division",
+        "url": "https://www.ww2.dk/new/army/msd/264msd.htm"
+      },
+      {
+        "name": "267th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/267msd.htm"
+      },
+      {
+        "name": "268th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/268msd.htm"
+      },
+      {
+        "name": "269th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/269msd.htm"
+      },
+      {
+        "name": "271st Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/271msd.htm"
+      },
+      {
+        "name": "274th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/274msd.htm"
+      },
+      {
+        "name": "275th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/275msd.htm"
+      },
+      {
+        "name": "276th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/276msd.htm"
+      },
+      {
+        "name": "278th Motorised Rifle Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/msd/278msd.htm"
+      }
+    ]
+  },
+  {
+    "name": "Artillery Divisions",
+    "url": "https://www.ww2.dk/new/army/arty/ad.htm",
+    "units": [
+      {
+        "name": "2nd Guards Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/2gvad.htm"
+      },
+      {
+        "name": "12th Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/12ad.htm"
+      },
+      {
+        "name": "15th Guards Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/15gvad.htm"
+      },
+      {
+        "name": "20th Training Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/20ad.htm"
+      },
+      {
+        "name": "26th Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/26ad.htm"
+      },
+      {
+        "name": "34th Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/34ad.htm"
+      },
+      {
+        "name": "51st Guards Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/51gvad.htm"
+      },
+      {
+        "name": "55th Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/55ad.htm"
+      },
+      {
+        "name": "81st Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/81ad.htm"
+      },
+      {
+        "name": "110th Guards Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/110gvad.htm"
+      },
+      {
+        "name": "149th Guards Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/149gvad.htm"
+      },
+      {
+        "name": "16th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/16ad.htm"
+      },
+      {
+        "name": "17th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/17ad.htm"
+      },
+      {
+        "name": "30th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/30ad.htm"
+      },
+      {
+        "name": "64th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/64ad.htm"
+      },
+      {
+        "name": "67th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/67ad.htm"
+      },
+      {
+        "name": "70th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/70ad.htm"
+      },
+      {
+        "name": "71st Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/71ad.htm"
+      },
+      {
+        "name": "72nd Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/72ad.htm"
+      },
+      {
+        "name": "73rd Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/73ad.htm"
+      },
+      {
+        "name": "80th Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/80ad.htm"
+      },
+      {
+        "name": "84th Reserve Artillery Division",
+        "url": "https://www.ww2.dk/new/army/arty/84ad.htm"
+      },
+      {
+        "name": "56th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/56zrad.htm"
+      },
+      {
+        "name": "61st Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/61zrad.htm"
+      },
+      {
+        "name": "66th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/66zrad.htm"
+      },
+      {
+        "name": "70th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/70zrad.htm"
+      },
+      {
+        "name": "112th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/112zrad.htm"
+      },
+      {
+        "name": "119th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/119zrad.htm"
+      },
+      {
+        "name": "141st Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/141zrad.htm"
+      },
+      {
+        "name": "147th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/147zrad.htm"
+      },
+      {
+        "name": "154th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/154zrad.htm"
+      },
+      {
+        "name": "182nd Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/182zrad.htm"
+      },
+      {
+        "name": "186th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/186zrad.htm"
+      },
+      {
+        "name": "213th Anti-Aircraft Missile-Artillery Division (mobilisation)",
+        "url": "https://www.ww2.dk/new/army/arty/213zrad.htm"
+      }
+    ]
+  },
+  {
+    "name": "Independent Motorised Rifle and Tank Brigades",
+    "url": "https://www.ww2.dk/new/army/other/obr.htm",
+    "units": [
+      {
+        "name": "1st independent Rifle Brigade for Protection Ministry of Defence SSSR",
+        "url": "https://www.ww2.dk/new/army/other/1osbro.htm"
+      },
+      {
+        "name": "5th independent Tank Brigade",
+        "url": "https://www.ww2.dk/new/army/other/5otbr.htm"
+      },
+      {
+        "name": "6th independent Guards Motorised Rifle Brigade",
+        "url": "https://www.ww2.dk/new/army/other/6ogmsbr.htm"
+      },
+      {
+        "name": "7th Special Motorised Rifle Brigade",
+        "url": "https://www.ww2.dk/new/army/other/7omsbr.htm"
+      },
+      {
+        "name": "27th independent Guards Motorised Rifle Brigade",
+        "url": "https://www.ww2.dk/new/army/other/27ogmsbr.htm"
+      },
+      {
+        "name": "66th independent Motorised Rifle Brigade",
+        "url": "https://www.ww2.dk/new/army/other/66omsbr.htm"
+      },
+      {
+        "name": "68th independent Motorised Rifle (Mountain) Brigade",
+        "url": "https://www.ww2.dk/new/army/other/68omsbr.htm"
+      },
+      {
+        "name": "70th independent Guards Motorised Rifle Brigade",
+        "url": "https://www.ww2.dk/new/army/other/70ogmsbr.htm"
+      }
+    ]
+  },
+  {
+    "name": "Fortified Areas",
+    "url": "https://www.ww2.dk/new/army/other/ur.htm",
+    "units": [
+      {
+        "name": "1st Fortified Area (Navy)",
+        "url": "https://www.ww2.dk/new/navy/1ur.htm"
+      },
+      {
+        "name": "2nd Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/2ur.htm"
+      },
+      {
+        "name": "3rd Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/3ur.htm"
+      },
+      {
+        "name": "4th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/4ur.htm"
+      },
+      {
+        "name": "5th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/5ur.htm"
+      },
+      {
+        "name": "6th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/6ur.htm"
+      },
+      {
+        "name": "7th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/7ur.htm"
+      },
+      {
+        "name": "8th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/8ur.htm"
+      },
+      {
+        "name": "9th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/9ur.htm"
+      },
+      {
+        "name": "10th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/10ur.htm"
+      },
+      {
+        "name": "11th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/11ur.htm"
+      },
+      {
+        "name": "12th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/12ur.htm"
+      },
+      {
+        "name": "13th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/13ur.htm"
+      },
+      {
+        "name": "14th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/14ur.htm"
+      },
+      {
+        "name": "15th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/15ur.htm"
+      },
+      {
+        "name": "16th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/16ur.htm"
+      },
+      {
+        "name": "17th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/17ur.htm"
+      },
+      {
+        "name": "18th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/18ur.htm"
+      },
+      {
+        "name": "19th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/19ur.htm"
+      },
+      {
+        "name": "20th Fortified Area",
+        "url": "https://www.ww2.dk/new/army/other/20ur.htm"
+      }
+    ]
+  },
+  {
+    "name": "Missile Brigades",
+    "url": "https://www.ww2.dk/new/army/rbr/rbr.htm",
+    "units": [
+      {
+        "name": "3rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/3rbr.htm"
+      },
+      {
+        "name": "4th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/4rbr.htm"
+      },
+      {
+        "name": "6th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/6rbr.htm"
+      },
+      {
+        "name": "9th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/9rbr.htm"
+      },
+      {
+        "name": "11th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/11rbr.htm"
+      },
+      {
+        "name": "20th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/20gvrbr.htm"
+      },
+      {
+        "name": "21st Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/21rbr.htm"
+      },
+      {
+        "name": "22nd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/22rbr.htm"
+      },
+      {
+        "name": "23rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/23rbr.htm"
+      },
+      {
+        "name": "26th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/26rbr.htm"
+      },
+      {
+        "name": "27th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/27rbr.htm"
+      },
+      {
+        "name": "28th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/28rbr.htm"
+      },
+      {
+        "name": "34th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/34rbr.htm"
+      },
+      {
+        "name": "35th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/35gvrbr.htm"
+      },
+      {
+        "name": "36th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/36rbr.htm"
+      },
+      {
+        "name": "38th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/38rbr.htm"
+      },
+      {
+        "name": "40th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/40rbr.htm"
+      },
+      {
+        "name": "44th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/44rbr.htm"
+      },
+      {
+        "name": "47th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/47gvrbr.htm"
+      },
+      {
+        "name": "50th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/50rbr.htm"
+      },
+      {
+        "name": "65th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/65rbr.htm"
+      },
+      {
+        "name": "75th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/75rbr.htm"
+      },
+      {
+        "name": "76th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/76rbr.htm"
+      },
+      {
+        "name": "90th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/90rbr.htm"
+      },
+      {
+        "name": "95th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/95rbr.htm"
+      },
+      {
+        "name": "99th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/99rbr.htm"
+      },
+      {
+        "name": "103rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/103rbr.htm"
+      },
+      {
+        "name": "106th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/106rbr.htm"
+      },
+      {
+        "name": "107th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/107rbr.htm"
+      },
+      {
+        "name": "111th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/111rbr.htm"
+      },
+      {
+        "name": "112th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/112gvrbr.htm"
+      },
+      {
+        "name": "114th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/114gvrbr.htm"
+      },
+      {
+        "name": "119th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/119rbr.htm"
+      },
+      {
+        "name": "122nd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/122rbr.htm"
+      },
+      {
+        "name": "123rd Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/123gvrbr.htm"
+      },
+      {
+        "name": "124th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/124rbr.htm"
+      },
+      {
+        "name": "126th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/126rbr.htm"
+      },
+      {
+        "name": "131st Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/131rbr.htm"
+      },
+      {
+        "name": "136th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/136rbr.htm"
+      },
+      {
+        "name": "149th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/149rbr.htm"
+      },
+      {
+        "name": "152nd Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/152gvrbr.htm"
+      },
+      {
+        "name": "153rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/153rbr.htm"
+      },
+      {
+        "name": "159th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/159rbr.htm"
+      },
+      {
+        "name": "162nd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/162rbr.htm"
+      },
+      {
+        "name": "164th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/164rbr.htm"
+      },
+      {
+        "name": "173rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/173rbr.htm"
+      },
+      {
+        "name": "175th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/175gvrbr.htm"
+      },
+      {
+        "name": "176th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/176rbr.htm"
+      },
+      {
+        "name": "177th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/177rbr.htm"
+      },
+      {
+        "name": "181st Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/181gvrbr.htm"
+      },
+      {
+        "name": "182nd Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/182gvrbr.htm"
+      },
+      {
+        "name": "185th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/185gvrbr.htm"
+      },
+      {
+        "name": "186th Training Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/186urbr.htm"
+      },
+      {
+        "name": "187th Training Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/187urbr.htm"
+      },
+      {
+        "name": "189th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/189gvrbr.htm"
+      },
+      {
+        "name": "195th Training Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/195urbr.htm"
+      },
+      {
+        "name": "199th Guards Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/199gvrbr.htm"
+      },
+      {
+        "name": "233rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/233rbr.htm"
+      },
+      {
+        "name": "432nd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/432rbr.htm"
+      },
+      {
+        "name": "442nd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/442rbr.htm"
+      },
+      {
+        "name": "448th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/448rbr.htm"
+      },
+      {
+        "name": "449th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/449rbr.htm"
+      },
+      {
+        "name": "458th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/458rbr.htm"
+      },
+      {
+        "name": "459th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/459rbr.htm"
+      },
+      {
+        "name": "460th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/460rbr.htm"
+      },
+      {
+        "name": "461st Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/461rbr.htm"
+      },
+      {
+        "name": "463rd Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/463rbr.htm"
+      },
+      {
+        "name": "464th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/464rbr.htm"
+      },
+      {
+        "name": "465th Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/rbr/465rbr.htm"
+      },
+      {
+        "name": "834th independent Missile Battalion",
+        "url": "https://www.ww2.dk/new/army/rbr/834ordn.htm"
+      },
+      {
+        "name": "845th independent Missile Battalion",
+        "url": "https://www.ww2.dk/new/army/rbr/845ordn.htm"
+      },
+      {
+        "name": "1168th independent Missile Battalion",
+        "url": "https://www.ww2.dk/new/army/rbr/1168ordn.htm"
+      }
+    ]
+  },
+  {
+    "name": "Anti-Aircraft Missile Brigades",
+    "url": "https://www.ww2.dk/new/army/zrbr/zrbr.htm",
+    "units": [
+      {
+        "name": "2nd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/2zrbr.htm"
+      },
+      {
+        "name": "5th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/5zrbr.htm"
+      },
+      {
+        "name": "7th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/7zrbr.htm"
+      },
+      {
+        "name": "8th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/8zrbr.htm"
+      },
+      {
+        "name": "18th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/18zrbr.htm"
+      },
+      {
+        "name": "25th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/25zrbr.htm"
+      },
+      {
+        "name": "29th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/29zrbr.htm"
+      },
+      {
+        "name": "31st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/31zrbr.htm"
+      },
+      {
+        "name": "43rd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/43zrbr.htm"
+      },
+      {
+        "name": "46th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/46zrbr.htm"
+      },
+      {
+        "name": "49th Guards Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/49gvzrbr.htm"
+      },
+      {
+        "name": "53rd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/53zrbr.htm"
+      },
+      {
+        "name": "55th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/55zrbr.htm"
+      },
+      {
+        "name": "56th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/56zrbr.htm"
+      },
+      {
+        "name": "59th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/59zrbr.htm"
+      },
+      {
+        "name": "61st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/61zrbr.htm"
+      },
+      {
+        "name": "62nd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/62zrbr.htm"
+      },
+      {
+        "name": "67th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/67zrbr.htm"
+      },
+      {
+        "name": "70th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/70zrbr.htm"
+      },
+      {
+        "name": "71st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/71zrbr.htm"
+      },
+      {
+        "name": "102nd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/102zrbr.htm"
+      },
+      {
+        "name": "108th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/108zrbr.htm"
+      },
+      {
+        "name": "117th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/117zrbr.htm"
+      },
+      {
+        "name": "120th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/120zrbr.htm"
+      },
+      {
+        "name": "133rd Guards Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/133gvzrbr.htm"
+      },
+      {
+        "name": "137th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/137zrbr.htm"
+      },
+      {
+        "name": "138th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/138zrbr.htm"
+      },
+      {
+        "name": "140th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/140zrbr.htm"
+      },
+      {
+        "name": "141st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/141zrbr.htm"
+      },
+      {
+        "name": "147th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/147zrbr.htm"
+      },
+      {
+        "name": "151st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/151zrbr.htm"
+      },
+      {
+        "name": "156th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/156zrbr.htm"
+      },
+      {
+        "name": "179th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/179zrbr.htm"
+      },
+      {
+        "name": "180th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/180zrbr.htm"
+      },
+      {
+        "name": "202nd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/202zrbr.htm"
+      },
+      {
+        "name": "220th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/220zrbr.htm"
+      },
+      {
+        "name": "223rd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/223zrbr.htm"
+      },
+      {
+        "name": "240th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/240zrbr.htm"
+      },
+      {
+        "name": "252nd Anti-Aircraft Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/252zrbr.htm"
+      },
+      {
+        "name": "269th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/269zrbr.htm"
+      },
+      {
+        "name": "271st Guards Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/271gvzrbr.htm"
+      },
+      {
+        "name": "272nd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/272zrbr.htm"
+      },
+      {
+        "name": "273rd Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/273zrbr.htm"
+      },
+      {
+        "name": "295th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/295zrbr.htm"
+      },
+      {
+        "name": "296th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/296zrbr.htm"
+      },
+      {
+        "name": "297th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/297zrbr.htm"
+      },
+      {
+        "name": "381st Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/381zrbr.htm"
+      },
+      {
+        "name": "447th Anti-Aircraft Missile Brigade",
+        "url": "https://www.ww2.dk/new/army/zrbr/447zrbr.htm"
+      }
+    ]
+  },
+  {
+    "name": "Artillery Brigades",
+    "url": "https://www.ww2.dk/new/army/arty/abr.htm",
+    "units": [
+      {
+        "name": "13th Heavy Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/13abr.htm"
+      },
+      {
+        "name": "14th Heavy Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/14abr.htm"
+      },
+      {
+        "name": "184th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/184abr.htm"
+      },
+      {
+        "name": "188th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/188abr.htm"
+      },
+      {
+        "name": "190th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/190abr.htm"
+      },
+      {
+        "name": "192nd Heavy Howitzer Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/192tgabr.htm"
+      },
+      {
+        "name": "200th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/200abr.htm"
+      },
+      {
+        "name": "201st Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/201abr.htm"
+      },
+      {
+        "name": "227th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/227abr.htm"
+      },
+      {
+        "name": "228th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/228abr.htm"
+      },
+      {
+        "name": "238th Heavy Howitzer Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/238tgabr.htm"
+      },
+      {
+        "name": "289th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/289abr.htm"
+      },
+      {
+        "name": "351st Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/351abr.htm"
+      },
+      {
+        "name": "384th Artillery Brigade of High Power",
+        "url": "https://www.ww2.dk/new/army/arty/384abr.htm"
+      },
+      {
+        "name": "430th Heavy Howitzer Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/430tgabr.htm"
+      },
+      {
+        "name": "211th Guards Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/211gvabr.htm"
+      },
+      {
+        "name": "219th Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/219abr.htm"
+      },
+      {
+        "name": "231st Cannon Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/231abr.htm"
+      },
+      {
+        "name": "290th Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/290abr.htm"
+      },
+      {
+        "name": "306th Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/306abr.htm"
+      },
+      {
+        "name": "308th Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/308abr.htm"
+      },
+      {
+        "name": "385th Guards Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/385gvabr.htm"
+      },
+      {
+        "name": "387th Guards Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/387gvabr.htm"
+      },
+      {
+        "name": "390th Guards Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/390gvabr.htm"
+      },
+      {
+        "name": "404th Artillery Brigade",
+        "url": "https://www.ww2.dk/new/army/arty/404abr.htm"
+      }
+    ]
+  },
+  {
+    "name": "Engineer units",
+    "url": "https://www.ww2.dk/new/army/engineer/engineer%20units.htm",
+    "units": [
+      {
+        "name": "190th Pontoon-Bridge Brigade",
+        "url": "https://www.ww2.dk/new/army/engineer/190pombr.htm"
+      },
+      {
+        "name": "2nd Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/2pomp.htm"
+      },
+      {
+        "name": "3rd Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/3pomp.htm"
+      },
+      {
+        "name": "5th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/5pomp.htm"
+      },
+      {
+        "name": "7th Guards Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/7gvpomp.htm"
+      },
+      {
+        "name": "16th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/16pomp.htm"
+      },
+      {
+        "name": "20th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/20pomp.htm"
+      },
+      {
+        "name": "27th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/27pomp.htm"
+      },
+      {
+        "name": "36th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/36pomp.htm"
+      },
+      {
+        "name": "42nd Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/42pomp.htm"
+      },
+      {
+        "name": "44th Guards Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/44gvpomp.htm"
+      },
+      {
+        "name": "46th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/46pomp.htm"
+      },
+      {
+        "name": "54th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/54pomp.htm"
+      },
+      {
+        "name": "62nd Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/62pomp.htm"
+      },
+      {
+        "name": "65th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/65pomp.htm"
+      },
+      {
+        "name": "68th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/68pomp.htm"
+      },
+      {
+        "name": "69th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/69pomp.htm"
+      },
+      {
+        "name": "94th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/94pomp.htm"
+      },
+      {
+        "name": "194th Pontoon-Bridge Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/194pomp.htm"
+      },
+      {
+        "name": "1st independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/1opomb.htm"
+      },
+      {
+        "name": "7th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/7opomb.htm"
+      },
+      {
+        "name": "85th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/85opomb.htm"
+      },
+      {
+        "name": "86th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/86opomb.htm"
+      },
+      {
+        "name": "362nd independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/362opomb.htm"
+      },
+      {
+        "name": "408th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/408opomb.htm"
+      },
+      {
+        "name": "424th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/424opomb.htm"
+      },
+      {
+        "name": "428th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/428opomb.htm"
+      },
+      {
+        "name": "434th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/434opomb.htm"
+      },
+      {
+        "name": "521st independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/521opomb.htm"
+      },
+      {
+        "name": "532nd independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/532opomb.htm"
+      },
+      {
+        "name": "544th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/544opomb.htm"
+      },
+      {
+        "name": "586th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/586opomb.htm"
+      },
+      {
+        "name": "902nd independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/902opomb.htm"
+      },
+      {
+        "name": "1257th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/1257opomb.htm"
+      },
+      {
+        "name": "1308th independent Pontoon-Bridge Battalion",
+        "url": "https://www.ww2.dk/new/army/engineer/1308opomb.htm"
+      },
+      {
+        "name": "1st Guards Engineer-Sapper Brigade",
+        "url": "https://www.ww2.dk/new/army/engineer/1gvisbr.htm"
+      },
+      {
+        "name": "114th Engineer-Sapper Brigade",
+        "url": "https://www.ww2.dk/new/army/engineer/114isbr.htm"
+      },
+      {
+        "name": "119th Engineer-Sapper Brigade",
+        "url": "https://www.ww2.dk/new/army/engineer/119isbr.htm"
+      },
+      {
+        "name": "9th Guards Engineer-Sapper Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/9gvisp.htm"
+      },
+      {
+        "name": "10th Guards Engineer-Sapper Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/10gvisp.htm"
+      },
+      {
+        "name": "33rd Engineer-Sapper Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/33isp.htm"
+      },
+      {
+        "name": "50th Engineer-Sapper Regiment",
+        "url": "https://www.ww2.dk/new/army/engineer/50isp.htm"
+      }
+    ]
+  },
+  {
+    "name": "independent Special Forces Brigades GRU",
+    "url": "https://www.ww2.dk/new/army/gru/obrsn.htm",
+    "units": [
+      {
+        "name": "2nd independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/2obrsn.htm"
+      },
+      {
+        "name": "3rd independent Guards Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/3gvobrsn.htm"
+      },
+      {
+        "name": "4th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/4obrsn.htm"
+      },
+      {
+        "name": "5th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/5obrsn.htm"
+      },
+      {
+        "name": "8th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/8obrsn.htm"
+      },
+      {
+        "name": "9th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/9obrsn.htm"
+      },
+      {
+        "name": "10th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/10obrsn.htm"
+      },
+      {
+        "name": "12th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/12obrsn.htm"
+      },
+      {
+        "name": "14th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/14obrsn.htm"
+      },
+      {
+        "name": "15th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/15obrsn.htm"
+      },
+      {
+        "name": "16th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/16obrsn.htm"
+      },
+      {
+        "name": "17th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/17obrsn.htm"
+      },
+      {
+        "name": "22nd independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/22obrsn.htm"
+      },
+      {
+        "name": "24th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/24obrsn.htm"
+      },
+      {
+        "name": "67th independent Special Forces Brigade GRU",
+        "url": "https://www.ww2.dk/new/army/gru/67obrsn.htm"
+      }
+    ]
+  },
+  {
+    "name": "independent Landing-Assault Brigades",
+    "url": "https://www.ww2.dk/new/vdv/odshbr.htm",
+    "units": [
+      {
+        "name": "11th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/11odshbr.htm"
+      },
+      {
+        "name": "13th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/13odshbr.htm"
+      },
+      {
+        "name": "21st independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/21odshbr.htm"
+      },
+      {
+        "name": "23rd independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/23odshbr.htm"
+      },
+      {
+        "name": "35th Guards independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/35gvodshbr.htm"
+      },
+      {
+        "name": "36th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/36odshbr.htm"
+      },
+      {
+        "name": "37th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/37odshbr.htm"
+      },
+      {
+        "name": "38th Guards independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/38gvodshbr.htm"
+      },
+      {
+        "name": "39th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/39odshbr.htm"
+      },
+      {
+        "name": "40th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/40odshbr.htm"
+      },
+      {
+        "name": "56th Guards independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/56gvodshbr.htm"
+      },
+      {
+        "name": "57th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/57odshbr.htm"
+      },
+      {
+        "name": "58th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/58odshbr.htm"
+      },
+      {
+        "name": "83rd independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/83odshbr.htm"
+      },
+      {
+        "name": "128th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/128odshbr.htm"
+      },
+      {
+        "name": "130th independent Landing-Assault Brigade",
+        "url": "https://www.ww2.dk/new/vdv/130odshbr.htm"
+      }
+    ]
+  },
+  {
+    "name": "independent Landing-Assault Battalions",
+    "url": "https://www.ww2.dk/new/vdv/odshb.htm",
+    "units": [
+      {
+        "name": "48th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/48odshb.htm"
+      },
+      {
+        "name": "139th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/139odshb.htm"
+      },
+      {
+        "name": "145th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/145odshb.htm"
+      },
+      {
+        "name": "899th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/899odshb.htm"
+      },
+      {
+        "name": "900th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/900odshb.htm"
+      },
+      {
+        "name": "901st independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/901odshb.htm"
+      },
+      {
+        "name": "902nd independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/902odshb.htm"
+      },
+      {
+        "name": "903rd independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/903odshb.htm"
+      },
+      {
+        "name": "904th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/904odshb.htm"
+      },
+      {
+        "name": "905th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/905odshb.htm"
+      },
+      {
+        "name": "906th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/906odshb.htm"
+      },
+      {
+        "name": "907th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/907odshb.htm"
+      },
+      {
+        "name": "908th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/908odshb.htm"
+      },
+      {
+        "name": "1011th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1011odshb.htm"
+      },
+      {
+        "name": "1044th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1044odshb.htm"
+      },
+      {
+        "name": "1151st independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1151odshb.htm"
+      },
+      {
+        "name": "1154th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1154odshb.htm"
+      },
+      {
+        "name": "1156th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1156odshb.htm"
+      },
+      {
+        "name": "1179th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1179odshb.htm"
+      },
+      {
+        "name": "1185th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1185odshb.htm"
+      },
+      {
+        "name": "1603rd independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1603odshb.htm"
+      },
+      {
+        "name": "1604th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1604odshb.htm"
+      },
+      {
+        "name": "1605th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1605odshb.htm"
+      },
+      {
+        "name": "1609th independent Landing-Assault Battalion",
+        "url": "https://www.ww2.dk/new/vdv/1609odshb.htm"
+      }
+    ]
+  },
+  {
+    "name": "Academies and Schools",
+    "url": "https://www.ww2.dk/new/army/schools/schools.htm",
+    "units": [
+      {
+        "name": "Military Academy imeni M. V. Frunze",
+        "url": "https://www.ww2.dk/new/army/schools/vaf.htm"
+      },
+      {
+        "name": "Military-Political Academy",
+        "url": "https://www.ww2.dk/new/army/schools/vpa.htm"
+      },
+      {
+        "name": "Military Academy of Armoured Troops",
+        "url": "https://www.ww2.dk/new/army/schools/vabv.htm"
+      },
+      {
+        "name": "Military Artillery Academy",
+        "url": "https://www.ww2.dk/new/army/schools/vaa.htm"
+      },
+      {
+        "name": "Military Academy of Army Air Defence Forces",
+        "url": "https://www.ww2.dk/new/army/schools/vavpvo.htm"
+      },
+      {
+        "name": "Military-Engineering Academy",
+        "url": "https://www.ww2.dk/new/army/schools/via.htm"
+      },
+      {
+        "name": "Military Academy of Communications",
+        "url": "https://www.ww2.dk/new/army/schools/vas.htm"
+      },
+      {
+        "name": "Military Academy of Chemical Defence",
+        "url": "https://www.ww2.dk/new/army/schools/vakhz.htm"
+      },
+      {
+        "name": "Military Academy of Logistics and Transportation",
+        "url": "https://www.ww2.dk/new/army/schools/vatt.htm"
+      },
+      {
+        "name": "Military Medical Academy",
+        "url": "https://www.ww2.dk/new/army/schools/vma.htm"
+      },
+      {
+        "name": "Military-Diplomatic Academy of the Soviet Army",
+        "url": "https://www.ww2.dk/new/army/schools/vda.htm"
+      },
+      {
+        "name": "Military Academy of the General Staff Armed Forces SSSR",
+        "url": "https://www.ww2.dk/new/army/vagsh.htm"
+      },
+      {
+        "name": "Alma-Ata Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/avoku.htm"
+      },
+      {
+        "name": "Baku Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/bvoku.htm"
+      },
+      {
+        "name": "Blagoveshchensk Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/bvtky.htm"
+      },
+      {
+        "name": "Chelyabinsk Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/chvtky.htm"
+      },
+      {
+        "name": "Donetsk Higher Military-Political School for Engineering and Communication Troops",
+        "url": "https://www.ww2.dk/new/army/schools/dvvpu.htm"
+      },
+      {
+        "name": "Far Eastern Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/dvoku.htm"
+      },
+      {
+        "name": "Kazan Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/kvtky.htm"
+      },
+      {
+        "name": "Kharkov Guards Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/kgvtky.htm"
+      },
+      {
+        "name": "Kiev Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/kvoku.htm"
+      },
+      {
+        "name": "Kiev Higher Tank Engineering School",
+        "url": "https://www.ww2.dk/new/army/schools/kvtiy.htm"
+      },
+      {
+        "name": "Leningrad Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/lvoku.htm"
+      },
+      {
+        "name": "Lvov Higher Military-Political School",
+        "url": "https://www.ww2.dk/new/army/schools/lvvpu.htm"
+      },
+      {
+        "name": "Minsk Higher Military-Political Combined Arms School",
+        "url": "https://www.ww2.dk/new/army/schools/mvvpou.htm"
+      },
+      {
+        "name": "Moscow Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/mvoku.htm"
+      },
+      {
+        "name": "Novosibirsk Higher Military-Political Combined Arms School",
+        "url": "https://www.ww2.dk/new/army/schools/nvvpou.htm"
+      },
+      {
+        "name": "Odessa Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/odvoku.htm"
+      },
+      {
+        "name": "Omsk Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/ovoku.htm"
+      },
+      {
+        "name": "Omsk Higher Tank Engineering School",
+        "url": "https://www.ww2.dk/new/army/schools/ovtiy.htm"
+      },
+      {
+        "name": "Ordzhonikidze Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/ovodkku.htm"
+      },
+      {
+        "name": "Riga Higher Military-Political School",
+        "url": "https://www.ww2.dk/new/army/schools/rvvpu.htm"
+      },
+      {
+        "name": "Simferopol Higher Military-Political School for Construction and Railway Troops",
+        "url": "https://www.ww2.dk/new/army/schools/svvpsu.htm"
+      },
+      {
+        "name": "Sverdlovsk Higher Military-Political Tank-Artillery School",
+        "url": "https://www.ww2.dk/new/army/schools/svvptau.htm"
+      },
+      {
+        "name": "Tallin Higher Military-Political Construction School",
+        "url": "https://www.ww2.dk/new/army/schools/tvvpsu.htm"
+      },
+      {
+        "name": "Tashkent Higher Combined Arms Command School",
+        "url": "https://www.ww2.dk/new/army/schools/tvoku.htm"
+      },
+      {
+        "name": "Tashkent Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/tvtky.htm"
+      },
+      {
+        "name": "Ulyanovsk Guards Higher Tank Command School",
+        "url": "https://www.ww2.dk/new/army/schools/ugvtky.htm"
+      }
+    ]
+  }
+]

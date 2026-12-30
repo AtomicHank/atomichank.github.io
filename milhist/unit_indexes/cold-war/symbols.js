@@ -10,10 +10,12 @@
     ${Array.from({length:49},(_,i)=>`<use href="#s" x="${7+13*(i%7)+6*(Math.floor(i/7)%2)}" y="${5+10*Math.floor(i/7)}"/>`).join("")}</svg>`;
   const flag = y => y < 1959 ? "flags/united-states-48.svg" : y > 1959 ? "flags/united-states.png" :
     "data:image/svg+xml," + encodeURIComponent(flag49);
+  cw.parentNumber = name => parseInt(name) || name.match(/Battalion (\d+)\b/)?.[1] || "";
   const cross = '<path d="M18 56L82 98M18 98L82 56"/>';
   const track = '<rect x="26" y="69" width="48" height="16" rx="8"/>';
   const symbols = {
     infantry:cross, armor:track, mechanized:cross+track,
+    stryker:cross+'<g fill="black"><circle cx="38" cy="90" r="2.5"/><circle cx="50" cy="90" r="2.5"/><circle cx="62" cy="90" r="2.5"/></g>',
     aviation:'<path d="M25 70L43 77 25 84M75 70L57 77 75 84M22 77H78"/>',
     artillery:'<circle cx="50" cy="77" r="7" fill="black"/>',
     mortar:'<circle cx="50" cy="77" r="7" fill="black"/>',
@@ -35,11 +37,33 @@
       return xs ? `<path d="M${x-7} 36l14 16m0-16l-14 16"/>` : `<path d="M${x} 36v16"/>`;
     }).join("");
   }
+  const brigadeCodes = {Infantry:"IB",Airborne:"IB",Cavalry:"CB",Armored:"AB",Engineer:"EB"};
+  // These Guard brigades continued to wear the insignia of former divisions.
+  const retained = {"27IB":"27ID","30IB":"30ID","31AB":"31ID","32IB":"32ID","33IB":"33ID","41IB":"41ID"};
+  function insignia(r,y) {
+    if (r.id) return r.id;
+    if (r.name==="U.S. Army Reserve Command") return "USARC";
+    if (r.name==="45th Field Artillery Brigade") return "45FA";
+    if (r.name==="100th Battalion, 442nd Infantry") return "442IR";
+    if (/^81st (Heavy|Armored|Stryker) Brigade/.test(r.name)) return "81IB";
+    if (/^172nd Stryker Brigade/.test(r.name)) return "172IB";
+    if (/^278th Armored Cavalry Regiment/.test(r.name)) return "278ACR";
+    if (r.name === "Seventh Army") return "7A";
+    if (y >= 1977) {
+      if (r.name === "Berlin Brigade") return "Berlin";
+      if (r.name === "U.S. Army Europe and Seventh Army") return "USAREUR";
+      if (/Special Forces Group/.test(r.name)) return "SFG";
+      if (y >= 1984 && /^75th .*Ranger/.test(r.name)) return "75R";
+      if (r.type === "cavalryRegiment") return parseInt(r.name) + "ACR";
+    }
+    const brigade = /^(\d+)(?:st|nd|rd|th) (Infantry|Airborne|Cavalry|Armored|Engineer) Brigade/.exec(r.name);
+    if (brigade) {
+      const id = brigade[1] + brigadeCodes[brigade[2]];
+      return y >= 1977 ? retained[id] || id : id;
+    }
+  }
   function marker(r,y,level,role,left,right="") {
-    const brigade = /^(\d+)(?:st|nd|rd|th) (Infantry|Airborne|Cavalry) Brigade/.exec(r.name);
-    const insignia = r.id || (brigade && brigade[1] + (brigade[2]==="Cavalry" ? "CB" : "IB")) ||
-      (r.name === "Seventh Army" && "7A");
-    const patch = cw.patches[insignia];
+    const patch = cw.patches[insignia(r,y)];
     const txt = (x,tag) => `<text x="${x}" y="97" font-size="${String(tag).length>=3?7:10}">${tag}</text>`;
     return `<span class="cw-mark" aria-hidden="true">
       ${patch ? `<img class="patch" alt="" src="${patch}">` : ""}
@@ -57,6 +81,8 @@
   }
   // Diagrams are organizational illustrations, not strength returns.
   function diagram(r,y,c,parent) {
+    if (c.picture) return `<img class="dated-company" src="${c.picture}" alt="${c.name} · ${parent}">`;
+    if (y >= 1977) return cw.lateDiagram(r,y,c,parent);
     const early = y < 1963;
     const jeep = early ? "Willys_MB" : "M151A2_Jeep";
     const truck = y < 1953 ? "CCKW" : "M35A2_Cargo";

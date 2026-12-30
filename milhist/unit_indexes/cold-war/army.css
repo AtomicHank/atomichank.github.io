@@ -20,6 +20,7 @@
   background:#30338d; overflow:hidden; vertical-align:middle;
 }
 .cw-mark svg { width:100%; height:100%; display:block; }
+.cw-mark .patch[src$="/USARC.png"] { clip-path:circle(49%); }
 #us-record .cw-mark img, .cw-view .cw-mark img {
   position:absolute; top:1%; margin:0; width:30%; height:30%; object-fit:contain; left:1%;
 }
@@ -67,6 +68,43 @@
 .compare .cw-mark { width:68px; }
 .compare b,.compare span { display:block; }
 .compare b { margin-bottom:4px; }
+.drawdown h2 { margin:26px 0 6px; }
+@container (min-width:950px) {
+  .division-tables { display:grid; grid-template-columns:7fr 5.5fr; gap:16px; }
+  .drawdown .division-tables th:first-child { width:8.4em; }
+}
+.drawdown table {
+  width:100%; border-spacing:6px; table-layout:fixed; margin:10px -6px;
+  font-variant-numeric:tabular-nums;
+}
+.drawdown th { text-align:center; font-weight:650; }
+.drawdown th:first-child { width:21%; text-align:left; }
+.drawdown td { text-align:center; padding:0; }
+.drawdown td a {
+  display:block; background:#16354c; border-radius:6px; color:white; font-weight:700;
+  text-decoration:none; padding:7px 0 9px; position:relative; overflow:hidden;
+}
+.drawdown td a::after {
+  content:""; position:absolute; bottom:0; left:0; height:4px;
+  width:var(--strength); background:#87d6f5;
+}
+.drawdown td a:hover,.drawdown td a:focus-visible { color:#061c2e; background:var(--accent); }
+.drawdown .stations { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; margin-top:14px; }
+.stations article { padding:0 14px; }
+.stations h3 { font-size:1.08rem; margin:14px 0 9px; }
+.stations a { display:flex; align-items:center; gap:12px; padding:10px 0; border-top:1px solid var(--catalog-border); color:var(--text); text-decoration:none; }
+.stations a:hover { text-decoration:underline; }
+.stations b { display:block; color:var(--accent); margin-bottom:2px; }
+.stations .cw-mark { width:62px; }
+@container (max-width:620px) {
+  .drawdown table { border-spacing:2px 6px; margin:8px 0; }
+  .drawdown th { font-size:clamp(.65rem,3.2cqw,.9rem); padding:0; }
+  .drawdown th:first-child { width:22%; font-size:clamp(.75rem,3.5cqw,.91rem); }
+  .drawdown td { font-size:.92rem; }
+}
+@container (max-width:340px) {
+  .drawdown th:first-child { width:5.75em; }
+}
 .year-card { padding:18px; }
 .year-card > div,.year-card > span {
   display:flex; align-items:center; justify-content:space-between; gap:6px;
@@ -100,7 +138,8 @@
 .regiment { grid-column:1/-1; padding:10px 12px; }
 .regiment summary { display:flex; gap:12px; cursor:pointer; align-items:center; }
 .regiment summary strong { color:#fff; }
-.regiment summary span:last-child { font-size:.87rem; margin-left:auto; text-align:right; }
+.regiment summary small { display:block; margin-top:4px; }
+.regiment summary span:last-child { font-size:.87rem; margin-left:auto; text-align:right; flex-shrink:0; }
 .regiment[open] summary span:last-child { font-size:0; }
 .regiment[open] summary span:last-child::before { content:"Collapse"; font-size:.87rem; }
 .regiment > .branches { margin:18px 0 6px; }
@@ -115,8 +154,12 @@
   color:white; border:1px solid #516e80; border-radius:12px; overflow:auto;
 }
 .cw-view:has(.enlarged) { width:min(90vw,78vh,600px); }
+.cw-view .dated-company { display:block; margin:auto; width:100%; max-height:calc(96dvh - 106px); object-fit:contain; }
 .cw-view:has(.platoon:nth-child(4)) { width:min(94vw,calc(100dvh - 142px),920px); }
 .cw-view:has(.kit:nth-child(6)) { width:min(94vw,108dvh,960px); }
+@media (min-width:701px) {
+  .cw-view:has(.late-model .platoon:nth-child(4)) { width:min(94vw,max(435px,68dvh),840px); }
+}
 .cw-view::backdrop { background:#02070dcf; }
 .cw-view form { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; }
 .cw-view form h2 { margin:0; font-size:clamp(1rem,2.1vw,1.35rem); }
@@ -162,7 +205,9 @@
   .branch .cw-mark,.regiment summary .cw-mark { width:56px; }
   .regiment { padding:10px 8px; }
   .regiment summary { gap:8px; }
-  .regiment summary span:last-child { max-width:70px; }
+  .regiment summary span:last-child { font-size:0; }
+  .regiment summary span:last-child::before { content:"+"; font-size:1.35rem; }
+  .regiment[open] summary span:last-child::before { content:"−"; font-size:1.35rem; }
   .company-head .hq { margin:auto; }
   .company-head .hq > img { width:22cqw; }
   .company-head .hq b { font-size:4.5cqw; }

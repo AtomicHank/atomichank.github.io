@@ -97,7 +97,7 @@ window.divisionLineage = (() => {
         [source[9], "Army War College · Formation and movements"],
         [source[10], "AEF organization tables · June 1918"]
       ],
-    patch: "../US%20Infantry%20Regiments/images/division-patches/d35-division.svg",
+    patch: "../US%20Infantry%20Regiments/images/division-patches/d35-division.png",
     markers: {
       "hq": "../US%20Divisions/1918/35ID/units/hq.png",
       "brigade-1": "../US%20Divisions/1918/35ID/units/brigade-1.png",

@@ -230,6 +230,11 @@
   const record = revolution.find(r => r.id === params.get("order"));
   const era = record ? "american-revolution" : params.get("era");
   const y = record ? record.year : Number(params.get("year"));
+  if (era === "1980s" && y !== 1989) {
+    const {start, end} = eras[era];
+    location.replace("cold-war.html?" + (y >= start && y <= end ? "year=" + y : "era=late"));
+    return;
+  }
   const csa = era === "confederate";
   if (campaigns[era] && !await loadCampaign(view,era)) return;
   const war = campaigns[era]?.api();

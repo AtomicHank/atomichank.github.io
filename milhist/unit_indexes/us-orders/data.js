@@ -142,10 +142,10 @@ window.usOrders = {
   },
   "1980s": {
     "name": "Late Cold War",
-    "dates": "1989",
+    "dates": "1977–1990",
     "flag": "flags/united-states.png",
-    "start": 1989,
-    "end": 1989,
+    "start": 1977,
+    "end": 1990,
     "stars": 50
   }
 },

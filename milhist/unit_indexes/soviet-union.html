@@ -1,52 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soviet Union by period - Unit Indexes</title>
-    <meta name="description" content="Browse the Soviet order of battle by period, military district and group of forces.">
-    <link rel="stylesheet" href="subsection.css">
-    <link rel="icon" type="image/svg+xml" href="../modern/battle-player/compass.svg">
-  </head>
-  <body>
-    <div class="site-shell">
-      <header class="hero">
-        <div class="hero-image"><img src="flags/soviet-union.png" alt=""></div>
-        <div class="hero-copy">
-          <p class="eyebrow"><a class="home-link" href="index.html#soviet-union">Unit Indexes</a></p>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soviet Union by period · Unit Indexes</title>
+  <meta name="description" content="Explore Soviet Ground Forces by year, command, formation and company organization, 1945–1991.">
+  <link rel="stylesheet" href="soviet/army.css">
+  <link rel="icon" type="image/svg+xml" href="../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav id="trail" aria-label="Breadcrumb">
+      <a href="index.html#soviet-union">Unit Indexes</a>
+      <a href="soviet-army.html">Formation directory</a>
+    </nav>
+    <main id="main" tabindex="-1">
+      <header>
+        <div><span class="kicker">Unit Indexes · 1945–1991</span>
           <h1>Soviet Union</h1>
-          <p class="hero-text">Explore the Soviet order of battle by military district and group of forces.</p>
+          <p>Choose a year to follow the Ground Forces from higher headquarters to company.</p>
         </div>
+        <img class="flag" src="flags/soviet-union.png" alt="Flag of the Soviet Union">
       </header>
-      <div class="content-grid">
-        <nav class="sidebar" aria-label="Soviet historical periods">
-          <div class="menu-panel">
-            <p class="menu-title">Soviet Union by period</p>
-            <ul class="nav-menu">
-              <li><a class="nav-link" href="index.html#soviet-union">Back to Unit Indexes</a></li>
-              <li><a class="nav-link" href="../modern/Soviet%20Union%20OOB%201989/mildist_index.html">Cold War</a></li>
-            </ul>
-          </div>
-        </nav>
-        <main class="main">
-          <section class="unit-section" id="periods" aria-labelledby="periods-title">
-            <h2 id="periods-title">Historical periods</h2>
-            <div class="period-grid">
-              <a class="topic-card period-card" href="../modern/Soviet%20Union%20OOB%201989/mildist_index.html" aria-label="Soviet Union, Cold War, 1989">
-                <img src="flags/soviet-union.png" alt="Flag of the Soviet Union in 1989">
-                <p class="period">1989</p>
-                <h3>Cold War</h3>
-                <p>Districts and groups of forces</p>
-              </a>
-            </div>
-          </section>
-        </main>
-      </div>
-      <footer class="site-footer">
-        <div class="footer-panel">
-          <p><a href="index.html#soviet-union">Back to Unit Indexes</a></p>
-        </div>
-      </footer>
-    </div>
-  </body>
+      <section class="phase" id="periods" aria-label="Historical periods"></section>
+      <section class="grid" aria-label="More ways to explore">
+        <a class="card" href="soviet-army.html">
+          <span><b>Formation directory <i>→</i></b><small>Find a formation across all years by name, number or garrison.</small></span>
+        </a>
+        <a class="card" href="soviet-army.html?year=1990&amp;unit=msd-39gvmsd&amp;child=23itb">
+          <span><b>23rd Independent Tank Battalion <i>→</i></b><small>Meiningen · 19 November 1990<br>Headquarters, tank companies and support</small></span>
+        </a>
+        <a class="card" href="../modern/Soviet%20Union%20OOB%201989/mildist_index.html">
+          <span><b>1989 order of battle <i>→</i></b><small>Original index of military districts and groups of forces</small></span>
+        </a>
+      </section>
+      <noscript>Enable JavaScript to browse the local charts or open the <a href="https://www.ww2.dk/new/army/Army.htm">Ground Forces source index</a>.</noscript>
+    </main>
+  </div>
+
+  <script src="soviet/graphics.js"></script>
+  <script src="soviet/army.js"></script>
+</body>
 </html>
