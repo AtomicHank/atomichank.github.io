@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   width="1338.179"
+   height="1342.7915"
+   version="1.0"
+   sodipodi:docbase="C:\Documents and Settings\kot\Pulpit"
+   sodipodi:docname="4rd_Panzer_Division_logo_2.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs5">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 650 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="1300 : 650 : 1"
+       inkscape:persp3d-origin="650 : 433.33333 : 1"
+       id="perspective11" />
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-height="682"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:zoom="0.33175098"
+     inkscape:cx="211.63612"
+     inkscape:cy="640.94181"
+     inkscape:window-x="23"
+     inkscape:window-y="23"
+     inkscape:current-layer="svg2"
+     showgrid="false" />
+  <g
+     id="g2387">
+    <path
+       transform="matrix(1,0,0,-1,291.029,1185.4)"
+       d="M 984.64987,516.3064 A 606.58948,606.58948 0 1 1 -228.52908,516.3064 A 606.58948,606.58948 0 1 1 984.64987,516.3064 z"
+       sodipodi:ry="606.58948"
+       sodipodi:rx="606.58948"
+       sodipodi:cy="516.3064"
+       sodipodi:cx="378.06039"
+       id="path3972"
+       style="fill:none;fill-opacity:1;fill-rule:nonzero;stroke:#fdbf06;stroke-width:125;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       sodipodi:nodetypes="cc"
+       id="path7466"
+       d="M 669.08948,1291.6471 L 669.08948,564.86792"
+       style="fill:none;fill-opacity:0.75;fill-rule:evenodd;stroke:#fdbf06;stroke-width:150;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       id="path7468"
+       d="M 663.1181,667.63973 L 239.7518,244.27342"
+       style="fill:none;fill-opacity:0.75;fill-rule:evenodd;stroke:#fdbf06;stroke-width:150;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       id="path7470"
+       d="M 661.80329,667.63973 L 1089.7714,239.67162"
+       style="fill:none;fill-opacity:0.75;fill-rule:evenodd;stroke:#fdbf06;stroke-width:150;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+</svg>

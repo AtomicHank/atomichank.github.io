@@ -1,0 +1,76 @@
+#years .annual {grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+#years .year {padding:12px}
+#years .year span {font-size:.85rem;min-height:2.5em}
+#years .year strong {font-size:clamp(1rem,1.63vw,1.3rem)}
+#years .formation-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+#years .formation {gap:16px;flex-wrap:nowrap}
+#years .formation img {width:82px}
+#years .formation h3 {font-size:1.2rem;margin-bottom:3px}
+#years .formation p {font-size:.95rem}
+#intro header>div {min-width:0;overflow-wrap:anywhere}
+#intro p[lang="ja"] {letter-spacing:.08em}
+#roster .plate {background:#30388c}
+#roster .chart.open .plate {width:min(100%,800px)}
+#roster .brigade p {margin-top:.35rem}
+.listed-units,.independent {margin-top:14px}
+.listed {display:flex;align-items:center;gap:13px;background:var(--base);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.listed .unit-mark {width:79px}
+.listed p {margin-top:.25rem;font-size:.94rem}
+.listed .ship {width:38%;flex:none;fill:var(--copy)}
+.listed:target,.chart:target {outline:2px solid var(--gold);outline-offset:2px;scroll-margin:12px}
+@media(max-width:1100px) {
+  #years .annual {grid-template-columns:repeat(3,minmax(0,1fr))}
+  #years .year strong {font-size:1.3rem}
+  #years .year span {font-size:1rem;min-height:0}
+}
+@media(max-width:740px) {
+  #years .formation-grid {grid-template-columns:1fr}
+  #years .annual {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #years .year {padding:10px}
+  #years .year strong {font-size:clamp(.9rem,4.55vw,1.3rem)}
+  #years .year span {font-size:.82rem;min-height:2.5em}
+  #years .formation {padding:12px;gap:12px}
+  #years .formation img {width:25%}
+}
+@media(max-width:380px) {
+  #years .year strong::after {display:none}
+  #years .year {padding:8px}
+  #years .formation h3 {font-size:1.08rem}
+}
+.listed .aircraft {display:block;width:105px;fill:var(--copy);margin-top:.5em}
+.aircraft,.ship {color:var(--copy)}
+@media(max-width:740px) {
+  #banner {position:relative}
+  #banner img {position:absolute;right:0;top:0;width:min(19%,78px)}
+  #banner h1,#banner .kicker {width:78%}
+}
+
+@media(min-width:1101px) {
+  :is([data-era=interwar],[data-era=manchuria]) #years .annual {grid-template-columns:repeat(7,minmax(0,1fr))}
+  [data-era=china-war] #years .annual {grid-template-columns:repeat(4,minmax(0,1fr))}
+  [data-era=pacific-war] #years .annual {grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(min-width:741px) and (max-width:1100px) {
+  [data-era] #years .annual {grid-template-columns:repeat(4,minmax(0,1fr))}
+  [data-era] #years .year span {font-size:.87rem;min-height:2.5em}
+}
+[data-era] #years .formation-grid {margin-bottom:1em}
+[data-era] #years .year span {text-wrap:balance}
+[data-era] .links a {overflow-wrap:anywhere}
+.postwar #years h3[id] {margin:1.2em 0 .6em;color:var(--gold);scroll-margin:1em}
+.postwar .listed .aircraft {width:min(154px,100%);filter:brightness(0) invert(.9)}
+.postwar #years .year span {line-height:1.25}
+.postwar #roster:has(>.service-group) {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));column-gap:16px}
+.postwar .service-group .formation-grid {grid-template-columns:1fr}
+.postwar #roster .service-group h2 {font-size:1.15rem}
+.postwar .service-group .listed>div {min-width:0}
+.postwar #years .annual {margin-bottom:1.6em}
+@media(min-width:901px) {
+  .postwar #years .annual {grid-template-columns:repeat(5,minmax(0,1fr))}
+  .postwar #years .annual[data-count="6"] {grid-template-columns:repeat(6,minmax(0,1fr))}
+  .postwar #years .year span {font-size:1rem;min-height:0}
+  .postwar #years .year img {max-height:clamp(80px,10vw,150px)}
+}
+@media(min-width:741px) and (max-width:900px) {
+  .postwar #years .annual {grid-template-columns:repeat(3,minmax(0,1fr))}
+}

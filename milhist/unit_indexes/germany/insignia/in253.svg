@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="С1" xmlns="http://www.w3.org/2000/svg" 
+viewBox="0 0 164 126" enable-background="new 0 0 164 126" xml:space="preserve">
+	<path fill="#fff" stroke="#000" stroke-width="2" stroke-linejoin="round" d="M87.7,19.667   c26.847,0,52,0,52,0V5.333H24.034v14.333c0,0,22.508,0,47.666,0V20c0,6.418,0,103.333,0,103.333H87c0,0,0-103.408,0-103.667   L87.7,19.667z"/>
+	<circle fill="#fff" stroke="#000" stroke-width="2" cx="153" cy="13" r="9"/>
+	<circle fill="#fff" stroke="#000" stroke-width="2" cx="11" cy="13" r="9"/>
+</svg>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   width="92"
+   height="89"
+   version="1.0"
+   sodipodi:docname="386th_Infanterie_Division_Logo.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs5">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective9" />
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-height="720"
+     inkscape:window-width="1280"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     inkscape:zoom="2.5955056"
+     inkscape:cx="18.803757"
+     inkscape:cy="60.026124"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:current-layer="svg2" />
+  <rect
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.64214826;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect2386"
+     width="7.446156"
+     height="3.3913178"
+     x="18.088114"
+     y="31.685125"
+     transform="matrix(0.7044826,-0.7097212,0.7097212,0.7044826,0,0)" />
+  <rect
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.6421479;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect3160"
+     width="7.4461546"
+     height="3.3913171"
+     x="-47.42815"
+     y="-33.911011"
+     transform="matrix(-0.7044826,-0.7097212,-0.7097212,0.7044826,0,0)" />
+  <path
+     style="fill:#000000"
+     d="M 7,62 L 4.559017,62 C 3.2164763,62 4.5857559,62.03151 1.623424,62 C 1.3513886,61.559838 10.999831,49.192436 23.064407,35.495025 C 35.128983,21.797614 44.95184,10.130625 44.95184,9.4506582 C 41.623121,5.9936721 43.844172,8.417805 39.525352,4.4371851 L 40.398365,2.9937771 L 43.504724,6.0045785 L 46.611083,9.01538 L 49.36022,6.1458992 L 52.205677,3.3245786 L 53.381146,4.432583 C 48.92709,8.5695396 50.0904,7.5808095 47.926675,9.5868758 C 49.043647,10.895557 49.504753,11.309005 67.647322,33.554226 C 91.729729,63.131825 92.171093,62.032708 89.156892,62 C 87.024948,61.976866 89.263528,62.028865 87.264881,62 L 87,87 L 7,87 L 7,62 z M 33.664786,77.064419 C 33.989296,68.767712 34.709995,67.909739 37.437091,65.064419 C 38.904145,63.841998 40.589299,62.685008 43.847729,62 L 8.3852814,62 L 8.2490639,85.318912 L 33.664786,85.318912 L 33.664786,77.064419 z M 86,62 L 49.3824,62 C 52.219811,62.8191 54.143432,64.095094 55.530137,65.639547 C 57.669454,68.792006 58,70.397988 58,77.639547 L 58,85.318912 L 85.863782,85.318912 L 86,62 z M 34,36 L 24.735783,36 C 13.574019,49.371126 13.39683,49.503199 4.5969509,60.228515 L 34,60.228515 L 34,36 z M 57.5,36 L 35.5,36 L 35.5,60.228515 L 57.5,60.228515 L 57.5,36 z M 87.362554,60.132195 C 88.200537,60.12636 69.826068,37.854027 67.457084,36 L 59,36 L 59,60.228515 C 71.660206,60.144583 69.734424,60.254939 87.362554,60.132195 z M 59.395532,25.855519 L 46.350932,10.743064 L 33.503301,26 C 41.911572,26.008298 50.987267,25.843821 59.395532,25.855519 z"
+     id="path2384"
+     sodipodi:nodetypes="cccscccccccccscccccccccccccccccccccccccccccccccscccc" />
+</svg>

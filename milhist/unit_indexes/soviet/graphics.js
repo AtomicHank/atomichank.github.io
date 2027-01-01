@@ -1,11 +1,12 @@
 "use strict";
 // Hostile unit diamonds and black equipment PNGs come from Unit Markers.
-// All paths are relative to soviet-army.html so the index also works offline.
+// The East German directory shares this renderer and supplies its own colors, flag and equipment.
 (function (SU) {
 const esc=s=>String(s ?? "").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 const sequence=n=>Array.from({length:n},(_,i)=>i);
+const theme=SU.theme||{};
 const roles=new Set("armor mech hq arty missile rocket at ad air engineer signals maint supply med chem transport blank rifle airborne".split(" "));
-const img=(key,x,y,w,h)=>`<image href="${key==="flag"?"flags/soviet-union.png":"soviet/art/"+key+".png"}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid meet"/>`;
+const img=(key,x,y,w,h)=>`<image href="${key==="flag"?(theme.flag||"flags/soviet-union.png"):(theme.art||"soviet/art/")+key+".png"}" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid meet"/>`;
 const rank={squadron:1,battery:1,section:2,platoon:3,company:1,battalion:2,regiment:3,brigade:1,division:2,corps:3,army:4,group:5};
 function icon(role,level,unit,parent="",field=false){
  const xs=["brigade","division","corps","army","group"].includes(level),dots=["platoon","section","squad"].includes(level);
@@ -18,7 +19,7 @@ function icon(role,level,unit,parent="",field=false){
  }).join("");
  const text=(s,x)=>`<text x="${x}" y="1461" text-anchor="middle" font-family="Arial,sans-serif" font-size="${Math.min(343,(/[a-z]/i.test(s)?442:584)/Math.max(1,String(s).length))}" font-weight="bold">${esc(s)}</text>`;
  const shape=role==="sf"?img("blank",300,594,900,900)+'<text x="750" y="1124" font-size="226" text-anchor="middle" font-family="Arial" font-weight="bold">SF</text>':role==="rec"?'<path d="M750 603 1192 1045 750 1487 308 1045Z" fill="#ff8080" stroke="#231f20" stroke-width="22"/><path d="M534 1260 966 828" stroke="#231f20" stroke-width="34"/>':img(roles.has(role)?role:role==="mortar"?"arty":"blank",300,594,900,900);
- return `<g fill="#231f20">${field?"":'<rect width="1500" height="1500" fill="#be1e2d"/><rect x="785" y="4" width="713" height="367"/>'+img("flag",794,12,695,350)}${bars}${shape}${text(unit,213)}${text(parent,1287)}</g>`;
+ return `<g fill="#231f20">${field?"":'<rect width="1500" height="1500" fill="'+(theme.marker||"#be1e2d")+'"/><rect x="785" y="4" width="713" height="367"/>'+img("flag",794,12,695,350)}${bars}${shape}${text(unit,213)}${text(parent,1287)}</g>`;
 }
 SU.mark=function(role,level,unit,parent=""){
  return `<svg aria-hidden="true" viewBox="0 0 1500 1500" class="mark">${icon(role,level,unit,parent)}</svg>`;
@@ -91,6 +92,8 @@ Object.assign(profiles,{
   mi2:`<path d="M16 84Q24 47 51 45h11l6-16h27l12 22 37 5 117-26 13-21h8l-4 34-109 25-41 19-8 11H52ZM90 96l11 21h6L98 95ZM36 90l-4 23 5 1 6-23ZM18 21h185v4H18ZM76 20h5v14h-5Z"/><circle cx="36" cy="116" r="7"/><circle cx="105" cy="116" r="9"/><path d="M250 7l47 38M296 7l-46 39" stroke="#000" stroke-width="4"/>`
 });
 
+Object.assign(names,theme.names);
+Object.assign(profiles,theme.profiles);
 const crew=(n,x,y,h=87,gap=43,rifles=false)=>sequence(n).map(i=>{
   const id=rifles?"rifleman":"tanker";
   return `<use href="#${id}" x="${x+gap*i}" y="${y}" width="${h*(rifles ? .52 : .37)}" height="${h}" data-man="1"/>`;
@@ -119,8 +122,8 @@ const plate=(c,parent,content,height,desc)=>{
         <path fill-rule="evenodd" d="M14 12Q14 2 25 2t12 10l2 3h-5l-2 8-3 2 1 3 9 3 4 12 4 7-5 10-6 4 1 13-4 17 1 12-2 13 7 7-1 3H26l-3-4 1-7-2-16 1-5-2-12-3 11 1 12-3 10 1 7-2 4H2v-4l6-6 1-13-1-12 2-21 1-10-8-6 1-11 4-14 9-4 1-4-3-4-1-5h-3Zm-1 30-3 9 4 4Zm22 2 1 10 3-5Z"/>
         <path d="M5 71 19 53l4 1 4-7 12-11 4 1 12-14 3-1 6-8 2 2-7 9 2 2-3 1-2-1-9 13 1 4-8 7 5 7-3 4-7-7-12 11-1 5-3-1-6 7Z"/>
       </symbol></defs>
-    <rect width="1440" height="${height}" fill="#be1e2d"/><rect y="237" width="1440" height="${height-237}" fill="#cf4450"/>
-    ${label("SOVIET GROUND FORCES",41,67,41)}${label(above,41,123,fitted(above,36,680),"#ffd3c6")}${label(title,41,190,fitted(title,52,680))}
+    <rect width="1440" height="${height}" fill="${theme.banner||"#be1e2d"}"/><rect y="237" width="1440" height="${height-237}" fill="${theme.field||"#cf4450"}"/>
+    ${label(theme.service||"SOVIET GROUND FORCES",41,67,41)}${label(above,41,123,fitted(above,36,680),"#ffd3c6")}${label(title,41,190,fitted(title,52,680))}
     ${mini(c.role,c.level,id(c),id(parent),735,6,280)}${img("flag",1067,25,330,165)}
     <path d="M36 236H1404" stroke="#ffac9f" stroke-width="3"/>${drawing}</svg>`;
 };
@@ -155,7 +158,8 @@ function tankCompany(c,parent,context) {
 function rifleCompany(c,parent) {
   const kind=c.kind, n=id(c), mounted=kind!=="rifle", bmd=kind==="bmd";
   const type=kitFor(c), weapons=mounted && c.count===12;
-  const squad=bmd?7:9, hqCount=6;
+  const squad=c.squad||(bmd?7:9), hqCount=c.hqCount||6;
+  const commandVehicle=mounted&&c.count===13;
   const role=c.role||"rifle";
   const hqRole=mounted?role:"hq";
   let body=cross;
@@ -177,11 +181,14 @@ function rifleCompany(c,parent) {
   }else{
     body+=mini(hqRole,"section","HQ",n,245,261,230);
     if(mounted)body+=vehicle(type,198,470,324,117);
-    body+=crew(hqCount,155,mounted?620:530,108,70,true);
+    body+=hqCount>7?crew(Math.ceil(hqCount/2),175,597,78,74,true)+crew(Math.floor(hqCount/2),175,681,78,74,true):
+      crew(hqCount,155,mounted?620:530,108,70,true);
   }
   for(let i=1;i<=3;i++){
     const x=i%2?720:0, y=252+Math.floor(i/2)*528;
-    body+=mini(role,"platoon",i,n,x+188,y+8,209)+crew(2,x+420,y+52,103,69,true);
+    body+=mini(role,"platoon",i,n,x+(commandVehicle?61:188),y+8,209);
+    if(commandVehicle)body+=vehicle(type,x+284,y+52,185,88);
+    body+=crew(2,x+(commandVehicle?499:420),y+52,103,69,true);
     for(let j=0;j<3;j++)body+=squadLine(x,y+197+105*j,j+1,i,squad);
   }
   const desc=`${c.name}. Headquarters${weapons?" and a weapons platoon":""}, three platoons with two leaders and three squads of ${squad} soldiers each.`;
@@ -292,11 +299,12 @@ function layout(c) {
   if(c.vehicles?.length)return detachment;
   if(c.kind==="tank" && [10,13].includes(c.count))return tankCompany;
   if(["rifle","bmp","btr","bmd"].includes(c.kind) && c.level==="company")return rifleCompany;
-  if(c.kind==="guns" && [6,8].includes(c.count))return battery;
+  if(c.kind==="guns" && ([6,8].includes(c.count)||c.paired))return battery;
   if(kitFor(c) && (c.count>1||(!c.personnel&&!c.vehicles)))return equipment;
   return detachment;
 }
 SU.diagram=function(c,parent={},context={}) {
+  if(c.draw)return c.draw(c,parent,{plate,mini,crew,line,vehicle,label});
   return layout(c)(c,parent,context);
 };
 SU.diagramNote=function(c,parent={},context={}) {

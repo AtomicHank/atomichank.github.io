@@ -1,0 +1,36 @@
+#years .annual {grid-template-columns:repeat(4,minmax(0,1fr))}
+#years .year span {font-size:clamp(.87rem,1.18vw,1rem)}
+.allies {display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:6px;flex:1 1 0;min-height:0;margin-bottom:10px}
+.allies img,.year .allies img {width:46%;height:43%;flex:none;object-fit:contain;margin:0}
+.allies img:last-child {width:100%}
+header .allies {width:clamp(105px,17vw,184px);height:116px;flex:none;align-self:center}
+#roster .brigade .unit-mark {width:88px}
+#roster .brigade p {margin-top:5px}
+#roster .columns {margin-top:14px}
+#roster .column {scroll-margin-top:12px}
+#roster .column:target {border-color:var(--gold)}
+#roster .column .heading>div {flex:1}
+#roster .column .detail {font-size:.91rem;margin-top:10px}
+#roster .column > .chart:not(.open) {align-self:start}
+#roster .column:only-child .detail {grid-column:1/-1}
+#roster .unit-sub {scroll-margin-top:1rem}
+#roster .plate {background:#30398b}
+#roster .independent small {font-size:.87rem}
+#notes summary {cursor:pointer;color:var(--gold)}
+#notes details {margin-top:14px}
+#notes .credit img {background:none}
+#notes .credit {gap:10px}
+#notes .credit div {min-width:0;overflow-wrap:anywhere}
+#notes .formation-grid {margin-top:16px}
+@media(max-width:950px){
+  #years .annual {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .year .allies {margin-bottom:6px}
+}
+@media(max-width:740px){
+  #years .year span {font-size:clamp(.75rem,3.2vw,.94rem)}
+  header .allies {width:118px;height:80px}
+  #roster .brigade .unit-mark {width:58px}
+  #roster .brigade {flex-wrap:wrap}
+  #roster .brigade div {flex:1 1 150px}
+  #roster .brigade .links {margin-top:5px}
+}

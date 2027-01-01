@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   width="6630" height="9000" viewBox="0,0 6630,9000">
+  <title>Verbandsabzeichen der Deutsch-Französischen Brigade</title>
+  <desc>das Verbandsabzeichen der Deutsch-Französischen Brigade</desc>
+  <g stroke="black" stroke-width="50" fill="white">
+    <path d="M 25,4471 C 25,6460 1697,8043 3315,8971 C 4933,8043 6605,6460 6605,4471 V 25 H 25 z M 310,4471 C 310,6230 1745,7700 3315,8640.78 C 4885,7700 6320,6230 6320,4471 V 310 H 310 z M 3315,8640.78 v 330.22 M 310,310 L 595,25 m 429,0 L 739,310 m 430,0 L 1454,25 m 429,0 L 1598,310 m 429,0 L 2302,25 m 429,0 L 2456,310 m 430,0 L 3171,25 m 429,0 L 3315,310 m 429,0 L 4029,25 m 430,0 L 4174,310 m 429,0 L 4887,25 m 430,0 L 5032,310 m 429,0 L 5746,25 m 430,0 L 5891,310" />
+    <path id="b" d="M 25,25 L 310,310 m 0,418 L 25,443 m 0,418 l 285,285 m 0,418 L 25,1279 m 0,418 l 285,285 m 0,418 L 25,2115 m 0,418 l 285,285 m 0,418 L 25,2951 m 0,418 l 285,285 m 0,418 L 25,3787 m 0,418 l 285,285 M 30,4628 l 295,210 M 65,5027 l 325,173 M 150,5410 l 335,117 M 280,5810 l 320,35 M 445,6160 l 310,7 M 605,6462 h 335 M 805,6782 l 330,-35 M 1030,7077 l 300,-79 M 1300,7391 l 280,-113 M 1565,7659 l 250,-139 M 1820,7901 l 250,-151 M 2080,8123 l 230,-169 M 2380,8353 l 215,-186 M 2667,8566 l 203,-201 M 2970,8767 l 190,-219" />
+    <use xlink:href="#b" transform="matrix(-1,0,0,1,6630,0)" />
+  </g>
+  <path d="M 1715,4900 V 335 h 800 V 5400" fill="#002395" />
+  <path d="M 3315,8612.03 C 3041.7,8447.65 2772.76,8267.24 2515,8072.12 V 4000 l 800,500" />
+  <path d="M 4115,8072.12 c -257.76,195.12 -526.7,375.53 -800,539.91 V 335 h 800" fill="#dd0000" />
+  <path d="M 4915,7377.41 c -247.08,248.18 -516.78,480.33 -800,694.71 V 2900 l 800,500" fill="#ffcc00" />
+</svg>
+

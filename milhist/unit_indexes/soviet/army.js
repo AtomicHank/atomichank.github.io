@@ -49,13 +49,16 @@ function yearsBar(years,selected,unit) {
  return `<nav class="years" aria-label="Years">${years.map(y=>`<a href="${href(y,unit)}"${y===selected?' aria-current="page"':""}>${y}</a>`).join("")}</nav>`;
 }
 if($("#periods")){
- $("#periods").innerHTML=periods.map(([a,b,title,text,...mark])=>`<article>
+ for(const flag of $("#periods").querySelectorAll("[data-rifle]")){
+   flag.outerHTML=SU.mark("rifle","division",flag.dataset.rifle);
+ }
+ $("#periods").insertAdjacentHTML("beforeend",periods.map(([a,b,title,text,...mark])=>`<article>
    <a class="card period-card" href="${href(b===1991?1990:b)}">${SU.mark(...mark)}
      <p class="period">${a}–${b}</p>
      <h3>${title}</h3>
      <p>${text}</p>
    </a>${yearsBar(allYears.filter(y=>y>=a&&y<=b))}
- </article>`).join("");
+ </article>`).join(""));
  return;
 }
 

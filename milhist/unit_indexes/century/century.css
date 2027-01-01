@@ -1,0 +1,16 @@
+#years .annual {grid-template-columns:repeat(auto-fill,minmax(min(156px,100%),1fr))}
+#years .year{min-width:0}
+.chart button span small {display:block;margin-top:.35em;font-weight:400;line-height:1.35}
+#years .year img {max-height:90px}
+#years .year span {min-height:1.2em}
+#years .formation img {max-height:64px}
+#years .formation small{font-weight:650;color:var(--gold)}
+#years .formation h3 {margin-top:4px}
+.search-line {display:flex;gap:8px;justify-content:space-between;align-items:end;margin:24px 0 16px;flex-wrap:wrap}
+.search-line h2 {margin:0}
+.search-line label {display:grid;gap:5px;font-size:.95rem;max-width:100%;font-weight:700}
+.search-line input {padding:10px 14px;max-width:100%;min-width:0;color:inherit;background:var(--base);border:1px solid var(--line);border-radius:9px;font:inherit}
+#roster .listed>div,.heading>div,.division-card>div,#years .formation>div {min-width:0;overflow-wrap:anywhere}
+#years .formation[hidden] {display:none}
+#years .formation-grid {grid-template-columns:repeat(auto-fit,minmax(min(100%,415px),1fr))}
+@media(max-width:520px){#years .annual{grid-template-columns:repeat(2,minmax(0,1fr))}.search-line label{width:100%}#intro header{gap:12px}.listed .unit-mark{width:60px}}

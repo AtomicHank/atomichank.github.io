@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="500"
+   height="184.61848"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   version="1.0"
+   sodipodi:docname="260th_Infanterie_Division_Logo.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective10" />
+    <inkscape:perspective
+       id="perspective2464"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="442.6196"
+     inkscape:cy="5.0252525"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="720"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-51.235447,-614.71538)">
+    <path
+       style="fill:#000000"
+       d="M 56.525017,796.02688 C 52.772147,793.65299 51.604327,784.25503 51.328877,754.21155 C 50.984837,716.68657 51.218907,715.34652 58.714917,711.93112 C 64.257977,709.40552 71.228277,709.50542 83.261027,712.28293 C 106.00679,717.53327 127.26979,717.16179 141.37657,711.26758 C 147.81917,708.57569 162.46966,697.36681 173.93321,686.35896 C 198.29454,660.3615 214.05894,651.34149 235.83622,634.81369 C 261.29884,615.67393 282.22232,609.01201 282.22232,620.0446 C 282.22232,621.76343 280.35417,623.19919 278.07088,623.23516 C 269.40786,623.37173 230.58196,658.50999 222.70373,673.34361 C 211.95502,693.58196 214.57056,699.55618 234.17976,699.55618 C 252.54143,699.55618 256.26574,697.69308 291.34598,670.95832 C 319.63381,649.40011 349.21974,636.70834 360.74024,641.18956 C 367.83395,643.94887 368.50811,643.26847 333.27198,668.90997 C 302.66462,691.18303 297.94281,695.78007 300.04523,701.2588 C 302.99986,708.95849 318.81189,713.63224 334.71604,711.50687 C 342.58132,710.4558 359.02102,703.785 371.24869,696.68292 C 408.62166,674.97592 427.67101,666.34468 438.20596,666.34468 C 451.20338,666.34468 450.97273,670.00482 437.48607,677.76774 C 418.57986,688.65019 391.82026,713.13497 391.82026,719.55156 C 391.82026,726.67858 403.70254,736.08883 412.70179,736.08883 C 416.06721,736.08883 432.82387,728.53995 449.93882,719.31353 C 467.05377,710.08711 485.97755,701.12702 491.99168,699.40218 C 511.52702,693.79953 523.61046,702.9762 505.67621,709.79479 C 490.53104,715.55296 468.20448,735.81792 468.22939,743.78377 C 468.26987,756.71582 487.88445,766.5177 521.42584,770.36741 C 537.82113,772.24917 551.23545,774.85037 551.23545,776.14787 C 551.23545,777.44535 545.80301,781.08479 539.16337,784.2355 C 530.23841,788.4707 522.86974,789.40408 510.89766,787.8159 C 493.07089,785.45111 455.67322,774.8041 439.76763,767.56539 C 434.17259,765.0191 411.75483,758.01606 389.95039,752.00315 C 351.32156,741.35063 348.7318,741.08131 288.86462,741.49058 C 225.42176,741.92425 164.93794,748.24085 133.41212,757.72516 C 120.57727,761.58646 110.67324,767.94151 96.969577,781.10907 C 78.134937,799.20691 67.660197,803.07047 56.525017,796.02688 z"
+       id="path2472"
+       sodipodi:nodetypes="cssssccsssssssssssssssssssssssssssc" />
+  </g>
+</svg>

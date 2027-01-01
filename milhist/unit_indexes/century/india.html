@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#india">Unit Indexes</a>
+      <a href="../india.html">India</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="india">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "british-raj": [
+    1900,
+    1914,
+    "British Raj",
+    "uk-union.svg"
+  ],
+  "world-war-i": [
+    1914,
+    1918,
+    "World War I",
+    "uk-union.svg"
+  ],
+  "interwar": [
+    1919,
+    1939,
+    "Interwar Years",
+    "uk-union.svg"
+  ],
+  "world-war-ii": [
+    1939,
+    1947,
+    "World War II and Partition",
+    "uk-union.svg"
+  ],
+  "independence": [
+    1947,
+    1950,
+    "Dominion of India",
+    "india-national.svg"
+  ],
+  "republic": [
+    1950,
+    1991,
+    "Republic of India",
+    "india-national.svg"
+  ],
+  "post-cold-war": [
+    1991,
+    2000,
+    "Post-Cold War",
+    "india-national.svg"
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="india.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

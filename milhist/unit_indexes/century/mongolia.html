@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mongolia · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#mongolia">Unit Indexes</a>
+      <a href="../mongolia.html">Mongolia</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="mongolia">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "bogd-khanate": [
+    1911,
+    1920,
+    "Bogd Khanate",
+    "mongolia-1911.svg"
+  ],
+  "revolution": [
+    1921,
+    1924,
+    "Revolution",
+    "mongolia-1921.svg"
+  ],
+  "peoples-republic": [
+    1925,
+    1945,
+    "Mongolian People’s Republic",
+    "mongolia-1924.svg",
+    {
+      "1940": "mongolia-1940.svg",
+      "1945": "mongolia-1945.svg"
+    }
+  ],
+  "cold-war": [
+    1946,
+    1989,
+    "Cold War",
+    "mongolia-1945.svg"
+  ],
+  "democracy": [
+    1990,
+    2000,
+    "Democratic transition",
+    "mongolia-1992.svg",
+    {
+      "1990": "mongolia-1945.svg",
+      "1992": "mongolia-1992.svg"
+    }
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="mongolia.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

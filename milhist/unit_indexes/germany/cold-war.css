@@ -1,0 +1,39 @@
+.listed-units {margin-top:14px}
+.listed {display:flex;align-items:center;gap:12px;background:var(--base);border-radius:12px;padding:12px;min-width:0}
+.listed div {min-width:0;overflow-wrap:anywhere}
+.listed p {font-size:.91rem;margin-top:4px}
+.listed .unit-mark {width:68px}
+.listed h3 {font-size:1rem}
+#intro .links {margin:14px 0}
+#intro .division-note {margin-top:18px}
+#roster .column:only-child {padding-top:2px}
+#roster .column:only-child .heading {margin-top:12px}
+#roster .plate {aspect-ratio:auto;height:auto;background:transparent}
+.plate [stroke="#f79591"],.plate [stroke="#ffac9f"] {stroke:#4b595e}
+.plate [fill="#ffd3c6"] {fill:#dae7e6}
+.plate [fill="white"][text-anchor="middle"] {fill:#101819}
+#roster .chart.open {gap:18px}
+#roster .chart.open .plate {width:min(100%,800px)}
+#roster .chart.open span {color:var(--gold)}
+#roster .chart.open p {overflow-wrap:anywhere}
+#roster .unit>.heading .unit-mark {width:86px}
+#roster .column:has(.open) .open {grid-column:1/-1}
+#years .year span {font-size:clamp(.8rem,1.16vw,.94rem)}
+@media(max-width:740px) {
+  #years .year span {font-size:clamp(.73rem,3.25vw,.9rem)}
+  #roster .unit>.heading .unit-mark {width:67px}
+  .unit>.heading h2 {font-size:1.14rem}
+  #roster .chart.open {gap:8px}
+  #roster .chart.open button {gap:10px}
+  #intro header>div {overflow-wrap:anywhere}
+}
+
+.independent {margin:18px 0 0;align-items:start}
+.independent .chart {scroll-margin-top:16px}
+.independent small {display:block;font-size:.88rem;line-height:1.4;font-weight:400;color:var(--copy);margin-top:4px}
+.independent .chart:target button {color:var(--gold)}
+.independent .chart.open small {max-width:70ch}
+@media(min-width:741px) {
+  .independent {grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr))}
+  .independent .chart:not(.open) .plate {width:min(42%,166px)}
+}

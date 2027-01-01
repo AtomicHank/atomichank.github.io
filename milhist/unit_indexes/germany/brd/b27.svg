@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   width="213.875"
+   height="282.8125"
+   id="svg2">
+  <metadata
+     id="metadata76">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/publicdomain/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs4" />
+  <g
+     id="layer1"
+     style="display:inline">
+    <path
+       d="m 5.5,5.5 0,112.375 c 0,34.56854 4.492363,62.63869 19.53125,88.15625 14.63629,24.83444 39.734107,47.73906 81.90625,71.28125 42.17214,-23.54219 67.26996,-46.44681 81.90625,-71.28125 C 203.88264,180.51369 208.375,152.44354 208.375,117.875 L 208.375,5.5 5.5,5.5 z"
+       id="path2990"
+       style="fill:#ffea00;fill-opacity:1;stroke:#000000" />
+    <path
+       d="m 18.939832,17.736967 0,99.865143 c 0,33.71328 4.243027,59.049 17.687031,82.07488 12.321825,21.10392 33.616042,41.52065 70.310637,63.11755 36.6946,-21.5969 57.98881,-42.01363 70.31064,-63.11755 13.444,-23.02588 17.68703,-48.3616 17.68703,-82.07488 l 0,-99.865143 -175.995338,0 z"
+       id="path2992"
+       style="fill:#606ea0;fill-opacity:1;stroke:#000000;stroke-width:1.00466383" />
+  </g>
+  <g
+     id="layer3"
+     style="display:inline">
+    <path
+       d="m 107,40.6875 c -38.35522,0 -54,33.46057 -54,61 l 54,101.15625 54,-101.15625 c 0,-27.53943 -15.64478,-61 -54,-61 z M 107,202.84375 89,192.625 107,225 125,192.625 z m -0.15625,-111.125 c 5.90154,0.0098 11.91883,3.358225 15,10.03125 L 107,194.134 92.5,102.759 c 2.629953,-6.660411 8.44221,-11.050022 14.34375,-11.04025 z m -35.0625,2.125 C 77.642144,93.578947 84.224096,96.285535 89,101.6875 l 15.77531,92.4465 -45.86906,-90.3215 c 1.888506,-6.461175 7.014106,-9.703947 12.875,-9.96875 z m 69.21875,0 c 6.31258,-0.111442 11.99346,3.103752 14,9.96875 l -46.125,90.3215 16,-92.4465 c 4.47741,-5.064342 10.55508,-7.745419 16.125,-7.84375 z"
+       id="path5291"
+       style="fill:#cccccc;fill-opacity:1;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       d="M 107,40.67735 C 89,45.473881 72.498995,64.47711 72.449888,93.84964"
+       id="path5365"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <path
+       d="M 107,40.67735 C 92.18336,63.655622 92.889843,84.936596 92.932083,101.68778"
+       id="path5911"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <path
+       d="m 107,224.99172 0,-22.14949"
+       id="path5931"
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none" />
+    <g
+       transform="translate(34.808718,0.25156211)"
+       id="g5954">
+      <path
+         d="m 72.449888,40.67735 c 18,4.796531 34.501002,23.79976 34.550112,53.17229"
+         id="path5365-7"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
+      <path
+         d="m 72.449888,40.67735 c 14.81664,22.978272 14.110157,44.259246 14.067917,61.01043"
+         id="path5911-9"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;display:inline" />
+    </g>
+  </g>
+</svg>

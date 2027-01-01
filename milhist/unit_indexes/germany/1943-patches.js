@@ -1,0 +1,56 @@
+"use strict";
+// Historical insignia shared by the 1943 and 1944 directories.
+window.DEInfantryBadges43={
+  in162:["in162-turk.svg", "https://commons.wikimedia.org/wiki/File:162nd_%28Turkistan%29_Infanterie_Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in210:["in210.png", "https://commons.wikimedia.org/wiki/File:210._Inf_Div.png", "RRskaReb", "CC BY-SA 4.0"],
+  in230:["in230.svg", "https://commons.wikimedia.org/wiki/File:230th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in242:["in242.svg", "https://commons.wikimedia.org/wiki/File:242nd_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in243:["in243.svg", "https://commons.wikimedia.org/wiki/File:243_Infantry_Division_%28German%29.svg", "Joeyeti", "CC BY-SA 3.0"],
+  in244:["in244.png", "https://commons.wikimedia.org/wiki/File:244._Infanterie-Division%2C_Wappen.png", "Kanthe", "CC BY-SA 4.0"],
+  in264:["in264.svg", "https://commons.wikimedia.org/wiki/File:264th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in270:["in270.svg", "https://commons.wikimedia.org/wiki/File:270th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in271:["in271.svg", "https://commons.wikimedia.org/wiki/File:271_Division_Logo.svg", "Halibutt", "CC BY-SA 4.0"],
+  in275:["in275.svg", "https://commons.wikimedia.org/wiki/File:275th_Infanterie-Division_Logo.svg", "Joeyeti", "CC BY-SA 3.0"],
+  in277:["in277.svg", "https://commons.wikimedia.org/wiki/File:277th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in278:["in278.png", "https://commons.wikimedia.org/wiki/File:278_Infanterie_Division%2C_German_Army%2C_World_War_II.png", "RRskaReb", "CC BY-SA 4.0"],
+  in282:["in282.svg", "https://commons.wikimedia.org/wiki/File:282nd_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in326:["in326.svg", "https://commons.wikimedia.org/wiki/File:326._Infanterie-Division_%28Wehrmacht%29.svg", "Bassoonstuff (Bobby C. Hawkins)", "CC BY-SA 3.0"],
+  in338:["in338.png", "https://commons.wikimedia.org/wiki/File:338._Inf_Div.png", "RRskaReb", "CC BY-SA 4.0"],
+  in340:["in340.svg", "https://commons.wikimedia.org/wiki/File:340th_Infanterie_Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in352:["in352.svg", "https://commons.wikimedia.org/wiki/File:352nd_Infanterie-Division_Logo.svg", "Joeyeti", "CC BY-SA 3.0"],
+  in353:["in353.svg", "https://commons.wikimedia.org/wiki/File:353._Infanterie-Division_%28Wehrmacht%29%281._Version%29.svg", "Bassoonstuff (Bobby C. Hawkins)", "CC BY-SA 3.0"],
+  in356:["in356.svg", "https://commons.wikimedia.org/wiki/File:356th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in357:["in357.png", "https://commons.wikimedia.org/wiki/File:357th_Infanterie-Division%2C_Wappen.png", "Kanthe", "CC BY-SA 4.0"],
+  in363:["in363.png", "https://commons.wikimedia.org/wiki/File:363._inf_div.png", "RRskaReb", "CC BY-SA 4.0"],
+  in371:["in371.svg", "https://commons.wikimedia.org/wiki/File:371st_Infanterie_Division_Logo_1.svg", "Original: Heldt Vector: Marco Kaiser", "Public domain"],
+  in376:["in376.svg", "https://commons.wikimedia.org/wiki/File:376th_Infanterie-Division_Logo.svg", "Vasyatka1", "Public domain"],
+  in383:["in383.svg", "https://commons.wikimedia.org/wiki/File:383rd_Infanterie_Division_Logo.svg", "Marco Kaiser", "Public domain"],
+  in384:["in384.svg", "https://commons.wikimedia.org/wiki/File:384th_Infanterie_Division_Logo_1.svg", "Marco Kaiser", "Public domain"],
+  in385:["in385.svg", "https://commons.wikimedia.org/wiki/File:385th_Infanterie_Division_Logo.svg", "Marco Kaiser", "Public domain"],
+  in387:["in387.svg", "https://commons.wikimedia.org/wiki/File:387_Infanterie_Division_Logo_1.svg", "Marco Kaiser", "Public domain"],
+  in389:["in389.svg", "https://commons.wikimedia.org/wiki/File:389th_Infanterie_Division_Logo_1.svg", "Marco Kaiser", "Public domain"]
+};
+window.DEMobileBadges43={
+  pz3:["pz3.svg","https://commons.wikimedia.org/wiki/File:3rd_Panzer_Division_logo.svg","Marco","Public domain"],
+  pg16:["pg16.svg","https://commons.wikimedia.org/wiki/File:116th_Panzer-Division_logo.svg","Unknown author","Public domain"],
+  af164:["af164.svg","https://commons.wikimedia.org/wiki/File:164th_leichte_Afirika_Division_Logo.svg","Marco Kaiser","Public domain"],
+  af999:["af999.png"],
+  kos1:["kos1.svg","https://commons.wikimedia.org/wiki/File:1st_Cossacks_Division.svg","Marco Kaiser","Public domain"],
+  ss9:["ss9.svg", "https://commons.wikimedia.org/wiki/File:9th_SS_Division_Logo.svg", "Original author unknown", "Public domain"],
+  ss10:["ss10.svg", "https://commons.wikimedia.org/wiki/File:10th_SS_Division_Logo.svg", "Original author unknown", "Public domain"],
+  ss11:["ss11.svg", "https://commons.wikimedia.org/wiki/File:11._SS-Freiwilligen-Panzergrenadier-Division_%E2%80%9ENordland%E2%80%9C.svg", "Willtron", "Public domain"],
+  ss12:["ss12.svg", "https://commons.wikimedia.org/wiki/File:12th_SS_Division_Logo.svg", "SkyBon", "Public domain"],
+  ss13:["ss13.svg", "https://commons.wikimedia.org/wiki/File:13th_SS_Division_Logo.svg", "Marco Kaiser", "Public domain"],
+  ss14:["ss14.svg", "https://commons.wikimedia.org/wiki/File:Dyvizia_Galychyna-rukav.svg", "Alex Tora", "CC BY-SA 3.0"],
+  ss15:["ss15.svg", "https://commons.wikimedia.org/wiki/File:15divss.svg", "MK", "Public domain"],
+  ss16:["ss16.svg", "https://commons.wikimedia.org/wiki/File:16th_SS_Division_Logo.svg", "MK", "Public domain"],
+  ss17:["ss17.svg", "https://commons.wikimedia.org/wiki/File:17th_SS_Division_Logo.svg", "MK", "Public domain"],
+  ssnl:["ssnl.svg", "https://commons.wikimedia.org/wiki/File:23rd_SS_Division_Logo_%22Nederland%22.svg", "SS", "Public domain"],
+};
+window.DESpecialBadges43={
+  lt42:["lt42.png"],
+  in714:["lt114.svg","https://commons.wikimedia.org/wiki/File:714th_Infanterie_Division_Logo.svg","Luigib25","CC BY-SA 4.0"],
+  fj1:["fj1.svg","https://commons.wikimedia.org/wiki/File:1st_Airborn_Dvision_Logo_1.svg","Marco Kaiser","Public domain"],
+  fj2:["fj2.svg","https://commons.wikimedia.org/wiki/File:2nd_Fallschirmjäger_Division_Logo.svg","Marco Kaiser","Public domain"],
+  fj3:["fj3.svg","https://commons.wikimedia.org/wiki/File:3rd_Fallschirmjäger_Division_(Wehrmacht_WW2).svg","Joeyeti","CC BY-SA 3.0"]
+};

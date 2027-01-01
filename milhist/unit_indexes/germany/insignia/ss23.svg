@@ -1,0 +1,17 @@
+<svg width="533" height="646" viewBox="-247.5 -272.5 495 600" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<path d="M-247-272h370a123 123 0 0 0 123 110v240A310 185-18 0 1 0 327A310 185 18 0 1-247 103z" fill="#FFF" stroke="#000"/>
+	<path d="M-230-255h339.5a140 140 0 0 0 121 108v240A293 168-18 0 1 0 311A293 168 18 0 1-230 93zM-.01 -87a87 87 0 1 0 .02 0z"/>
+	<g id="upper">
+		<path id="oval" d="M-9 -148a9 9 0 0 1 18 0v48a9 9 0 0 1-18 0z" fill="#FFF"/>
+		<g id="oval4">
+			<g id="oval2">
+				<use xlink:href="#oval" transform="rotate(20)"/>
+				<use xlink:href="#oval" transform="rotate(40)"/>
+			</g>
+			<use xlink:href="#oval2" transform="rotate(40)"/>
+		</g>
+		<use xlink:href="#oval4" transform="scale(-1,1)"/>
+	</g>
+	<use xlink:href="#upper" transform="scale(1,-1)"/>
+	<circle r="76" fill="none" stroke="#000" stroke-width="4"/>
+</svg>

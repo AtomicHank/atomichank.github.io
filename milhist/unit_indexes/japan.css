@@ -1,0 +1,154 @@
+/* Keep the four chronological groups aligned on the country index. */
+#periods > h2:not(:first-child) {
+  margin-top: 36px;
+}
+
+.period-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.period-grid.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.period-card img {
+  height: clamp(100px, 10vw, 126px);
+  margin-inline: auto;
+}
+
+.period-card h3 {
+  font-size: 1.12rem;
+  text-wrap: balance;
+}
+
+.period-card .mon,
+.period-list .mon {
+  width: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  padding: 6px;
+  background: #f6f3e9;
+  border-radius: 50%;
+}
+
+.period-list .mon {
+  width: min(28%, 140px);
+}
+
+.sculpture {
+  object-fit: contain;
+}
+
+.menu-panel .menu-title {
+  margin: 20px 0 8px;
+  line-height: 1.45;
+  font-size: .85rem;
+}
+
+.nav-link {
+  padding: 8px 12px;
+  font-size: .97rem;
+}
+
+.nav-link span {
+  display: block;
+  font-size: .78rem;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.nav-menu li + li {
+  margin-top: 5px;
+}
+
+.period-home {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 600;
+  text-underline-offset: .2em;
+}
+
+.period-home:last-child {
+  margin-top: 20px;
+}
+
+.chronology {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px 18px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+}
+
+@media (max-width: 1140px) {
+  .period-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-menu li + li {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .period-grid, .period-grid.four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .period-card {
+    padding: 10px;
+  }
+
+  .period-card img {
+    height: clamp(78px, 22vw, 108px);
+    margin-bottom: 10px;
+  }
+
+  .period-card h3 {
+    font-size: 1rem;
+    gap: 5px;
+    overflow-wrap: anywhere;
+  }
+
+  .period-card .period, .period-card p {
+    font-size: .86rem;
+  }
+
+  .period-grid > .period-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 38% minmax(0, 1fr);
+    align-items: center;
+    column-gap: 12px;
+  }
+
+  .period-grid > .period-card:last-child:nth-child(odd) img {
+    grid-row: 1 / span 3;
+    margin-bottom: 0;
+  }
+
+  .chronology {
+    flex-direction: column;
+  }
+}
+
+@media print {
+  .sidebar, .chronology {
+    display: none;
+  }
+
+  .content-grid {
+    display: block;
+  }
+
+  .intro-card, .period-card {
+    break-inside: avoid;
+  }
+}

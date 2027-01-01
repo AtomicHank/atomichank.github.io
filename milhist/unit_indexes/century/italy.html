@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Italy · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#italy">Unit Indexes</a>
+      <a href="../italy.html">Italy</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="italy">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "kingdom": [
+    1900,
+    1914,
+    "Kingdom of Italy",
+    "italy-savoy.svg"
+  ],
+  "first-world-war": [
+    1915,
+    1918,
+    "First World War",
+    "italy-savoy.svg"
+  ],
+  "interwar-axis": [
+    1919,
+    1943,
+    "Interwar and Axis Italy",
+    "italy-savoy.svg"
+  ],
+  "southern-kingdom": [
+    1943,
+    1946,
+    "Southern Kingdom",
+    "italy-savoy.svg"
+  ],
+  "social-republic": [
+    1943,
+    1945,
+    "Italian Social Republic",
+    "italy-rsi.svg"
+  ],
+  "republic": [
+    1946,
+    2000,
+    "Italian Republic",
+    "italy-modern.svg"
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="italy.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

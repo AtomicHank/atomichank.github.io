@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="325.18808" height="166.44072" viewBox="0 0 146.702 146.702"
+   sodipodi:docname="10th_Panzer_Division_logo_2.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   version="1.0">
+<metadata><rdf:RDF><cc:Work rdf:about="">
+<dc:format>image/svg+xml</dc:format>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+</cc:Work></rdf:RDF></metadata>
+<g transform="translate(-28.819301,-0.2895933)">
+<g style="fill:#fdbf06;fill-opacity:1;stroke:#fdbf06;stroke-width:1.08562005;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;overflow:visible"    
+     transform="matrix(0.88237,0,0,-0.996533,-40.1346,146.44795)">
+<rect
+       style="fill:#fdbf06;fill-opacity:1;stroke:#fdbf06;stroke-width:1.13074005;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       width="19.960192"
+       height="84.050087"
+       x="53.398884"
+       y="0.56839746" />
+<rect
+       width="20.01195"
+       height="77.276039"
+       x="-23.713724"
+       y="105.6377"
+       transform="matrix(0.706872,-0.707341,0.706872,0.707341,0,0)" />
+<rect
+       width="20.01195"
+       height="77.276039"
+       x="-113.37495"
+       y="-93.252518"
+       transform="matrix(-0.706872,-0.707341,0.706872,-0.707341,0,0)" />
+</g>
+<g style="fill:#fdbf06;fill-opacity:1;stroke:#fdbf06;stroke-width:150;stroke-linecap:butt;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;overflow:visible">
+<ellipse
+     transform="matrix(0.145298,0,0,0.154723,137.348,15.197655)"
+     ry="51.167164"
+     rx="54.486115"
+     cy="27.496336"
+     cx="-184.4133"/>
+<ellipse
+     transform="matrix(0.145298,0,0,0.154723,194.91,15.197655)"
+     ry="51.167164"
+     rx="54.486115"
+     cy="27.496336"
+     cx="-184.4133"/>
+<ellipse
+     transform="matrix(0.145298,0,0,0.154723,252.54822,15.197655)"
+     ry="51.167164"
+     rx="54.486115"
+     cy="27.496336"
+     cx="-184.4133"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="56.333" height="168.667">
+  <path fill="#FFF" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M52 116.833h-3.5l-5 2.75-30.75.5-5.5-3.25H5v12h2.25l5.5-3.25 30.5.084 5.25 3.166H52zM35.667 114H20V22.583c0-1.619.187-4.706.5-6.083.49-2.153.743-2.846 1.833-5.083 1.433-2.943 3.253-5.915 5.5-8.417 0 0 5.159 5.099 7.097 11.982.667 2.367.736 4.745.736 7.184V114z"/>
+  <circle cx="27" cy="157.958" r="7.875" fill="#FFF" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"/>
+  <path fill="#FFF" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="m30.459 150.892 3.166-4.059v-16.5h-13.75v17.125l3.652 3.434s4.356-1.553 6.508-.201"/>
+  <path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M19.875 147.458s6.137-4.125 13.262 0"/>
+</svg>

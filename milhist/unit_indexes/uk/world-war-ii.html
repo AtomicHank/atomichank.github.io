@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>United Kingdom · World War II orders of battle</title>
+  <meta name="description" content="Explore British infantry, armour and airborne formations alongside naval forces and the commands and squadrons of the Royal Air Force.">
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="uk.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#united-kingdom">Unit Indexes</a>
+      <a href="../united-kingdom.html">United Kingdom</a>
+      <a href="world-war-ii.html" aria-current="page">World War II</a>
+    </nav>
+    <main class="british" data-era="world-war-ii">
+      <header id="banner">
+        <div>
+          <span class="kicker">United Kingdom · 1939–1945</span>
+          <h1>World War II</h1>
+          <p>Explore British infantry, armour and airborne formations alongside naval forces and the commands and squadrons of the Royal Air Force.</p>
+        </div>
+        <img src="../flags/uk-union.svg" alt="Union Flag">
+      </header>
+      <section id="years" aria-label="Orders of battle">
+        <h2>Forces by year</h2>
+        <div class="annual" style="--columns:7">
+          <a class="year featured" href="?year=1939"><img src="../flags/uk-union.svg" alt=""><strong>1939</strong><span>BEF in France</span></a>
+          <a class="year featured" href="?year=1940"><img src="../flags/uk-union.svg" alt=""><strong>1940</strong><span>Dunkirk and Britain</span></a>
+          <a class="year featured" href="?year=1941"><img src="../flags/uk-union.svg" alt=""><strong>1941</strong><span>North Africa</span></a>
+          <a class="year featured" href="?year=1942"><img src="../flags/uk-union.svg" alt=""><strong>1942</strong><span>El Alamein</span></a>
+          <a class="year featured" href="?year=1943"><img src="../flags/uk-union.svg" alt=""><strong>1943</strong><span>Sicily and Italy</span></a>
+          <a class="year featured" href="?year=1944"><img src="../flags/uk-union.svg" alt=""><strong>1944</strong><span>Normandy</span></a>
+          <a class="year featured" href="?year=1945"><img src="../flags/uk-union.svg" alt=""><strong>1945</strong><span>Germany and the Pacific</span></a>
+        </div>
+        <h2>Selected formations and operations</h2>
+        <div class="formation-grid">
+          <a class="formation" href="?year=1939&amp;unit=raf-mob"><img src="roundel.svg" alt=""><div><h3>RAF mobilisation</h3><p>1939 · Squadrons and stations</p></div></a>
+          <a class="formation" href="?year=1940&amp;unit=britain"><img src="roundel.svg" alt=""><div><h3>Battle of Britain</h3><p>1940 · Fighter Command</p></div></a>
+          <a class="formation" href="?year=1944&amp;unit=div3"><img src="../flags/uk-union.svg" alt=""><div><h3>3rd Infantry Division</h3><p>1944 · Normandy</p></div></a>
+          <a class="formation" href="?year=1945&amp;unit=pacific"><img src="white-ensign.svg" alt=""><div><h3>British Pacific Fleet</h3><p>1945 · Task Force 57</p></div></a>
+        </div>
+      </section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview">
+        <h2>Reading the rosters</h2>
+        <p>Open a year to search by formation, battalion, ship or station. Select a unit to see its organisation and sources. Company diagrams expand in place.</p>
+        <p>Field orders of battle show units assigned to an operation. Home establishments show how units normally grouped. Each entry gives the date or period covered. The service registers cover selected ship classes and air units.</p>
+        <p><a href="../united-kingdom.html#world-war-ii">Historical background</a> · <a href="../united-kingdom.html#flag-credits">Flags and emblems</a></p>
+        <nav class="links" aria-label="Period navigation">
+          <a href="interwar.html" rel="prev">← Interwar Years</a>
+          <a href="../united-kingdom.html#periods">All British periods</a>
+          <a href="cold-war.html" rel="next">Occupation and National Service →</a>
+        </nav>
+      </footer>
+      <div id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </div>
+      <noscript>Enable JavaScript to view annual directories, orders of battle and company diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script src="army-ww2.js"></script>
+  <script src="UKShips.js"></script>
+  <script src="navy.js"></script>
+  <script src="UKAirData.js"></script>
+  <script src="air.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>China · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#china">Unit Indexes</a>
+      <a href="../china.html">China</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="china">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "qing": [
+    1900,
+    1912,
+    "Qing Dynasty",
+    "china-qing.svg"
+  ],
+  "early-republic": [
+    1912,
+    1928,
+    "Early Republic",
+    "china-early.svg"
+  ],
+  "red-army": [
+    1927,
+    1937,
+    "Chinese Red Army",
+    "china-soviet.svg"
+  ],
+  "nationalists": [
+    1928,
+    1949,
+    "Nationalist Government",
+    "china-roc.svg"
+  ],
+  "eighth-route": [
+    1937,
+    1945,
+    "Eighth Route Army",
+    "china-roc.svg"
+  ],
+  "prc": [
+    1949,
+    2000,
+    "People’s Republic of China",
+    "china-modern.svg"
+  ],
+  "roc-taiwan": [
+    1949,
+    2000,
+    "Republic of China on Taiwan",
+    "china-roc.svg"
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="china.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>
