@@ -21,4 +21,15 @@
       G("Mobile brigades",["airborne|list|38|38th Separate Guards Mobile Brigade|Brest","airborne|list|317|317th Separate Guards Mobile Brigade|Vitebsk","airborne|list|350|350th Separate Guards Mobile Brigade|Borovukha"]),
       G("Training",["airborne|bn|357|357th Separate Guards Mobile Training Battalion"])
     ],"September 1995");
+
+  R("slutsk",1919,"1","Belarusian forces in Lithuanian service","inf","reg","Grodno",
+    "The Belarusian infantry regiment and the command’s special battalion formed in parallel under Lithuanian authority. Estimates refer to two separate bodies of troops.",
+    [["1st Belarusian Infantry Regiment · formation and strength in Grodno","https://en.wikipedia.org/wiki/1st_Belarusian_Regiment"]],[
+      G("1st Belarusian Infantry Regiment",[
+        {kind:"inf",level:"co",short:"1",title:"Estimated regimental strength",note:"About 800 men",roll:[["All ranks",800,"rifle",5]]}
+      ],"inf"),
+      G("Grodno military command",[
+        {kind:"inf",level:"co",short:"S",title:"Special Battalion",note:"About 350 men",roll:[["All ranks",350,"rifle",5]]}
+      ],"inf")
+    ],"Early 1919");
 })();

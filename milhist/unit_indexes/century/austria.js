@@ -425,4 +425,127 @@
         "art|bn|9|Panzerartilleriebataillon 9|Baden"
       ])
     ],"Before November 1998");
+
+  R("occupation",1955,"BG","B-Gendarmerie · border security transition","police","list","Austria",
+    "About 7,500 personnel formed the nucleus of the new army. In July the provisional frontier detachments succeeded the gendarmerie formations.",
+    [["Austrian Armed Forces · formation of the Second Republic’s army","https://www.bmlv.gv.at/facts/50jahrebh/geschichte/index.shtml"]],[
+      G("Transition",[
+        {kind:"police",level:"co",short:"BG",title:"B-Gendarmerie",note:"Approximate national strength",roll:[["All ranks",7500,"rifle",50]]},
+        "inf|list|GS|Provisional frontier security detachments",
+        "command|list|LV|Office of National Defence"
+      ],"police")
+    ],"July 1955");
+  const lineCompanies1937=()=>[
+    {kind:"inf",short:"1",title:"Rifle Company 1"},
+    {kind:"inf",short:"2",title:"Rifle Company 2"},
+    {kind:"inf",short:"3",title:"Rifle Company 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  R("federal-state",1937,"1","Division 1 · Burgenland","inf","division","Vienna",
+    "The standing army table lists this division under Vienna. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"2",title:"Infantry regiment 2",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"3",title:"Infantry regiment 3",bns:3,subunits:lineCompanies1937()},
+        "inf|bn|L|Light infantry battalion"
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"2","Division 2 · Vienna","inf","division","Vienna",
+    "The standing army table lists this division under Vienna. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"2",title:"Infantry regiment 2",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"3",title:"Infantry regiment 3",bns:3,subunits:lineCompanies1937()},
+        "guards|bn|G|Guards battalion"
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"3","Division 3 · Lower Austria","inf","division","St. Pölten",
+    "The standing army table lists this division under St. Pölten. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"2",title:"Infantry regiment 2",bns:3,subunits:lineCompanies1937()},
+        "pioneer|bn|B|Bridging battalion"
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"4","Division 4 · Upper Austria","inf","division","Linz",
+    "The standing army table lists this division under Linz. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"M",title:"Alpine infantry regiment",bns:3,subunits:lineCompanies1937()}
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"5","Division 5 · Styria","inf","division","Graz",
+    "The standing army table lists this division under Graz. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"I",title:"Alpine infantry regiment I",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"II",title:"Alpine infantry regiment II",bns:3,subunits:lineCompanies1937()}
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"6","Division 6 · Salzburg, North Tyrol and Vorarlberg","inf","division","Innsbruck",
+    "The standing army table lists this division under Innsbruck. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"F",title:"Tyrolean fusiliers",bns:3,subunits:lineCompanies1937()},
+        {kind:"inf",level:"reg",short:"I",title:"Tyrolean infantry",bns:3,subunits:lineCompanies1937()},
+        "inf|bn|M|Alpine infantry battalion",
+        "art|co|M|Mountain howitzer battery"
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
+  R("federal-state",1937,"7","Division 7 · Carinthia and East Tyrol","inf","division","Klagenfurt",
+    "The standing army table lists this division under Klagenfurt. A line regiment had three battalions. Each battalion had three rifle companies and one machine-gun company. Numbers within branches show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Austria","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=53"]],[
+      G("Infantry and specialist units",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:lineCompanies1937()},
+        "inf|bn|M1|Alpine battalion I",
+        "inf|bn|M2|Alpine battalion II",
+        "inf|bn|M3|Alpine battalion III"
+      ],"inf"),
+      G("Divisional troops",[
+        "art|reg|A|Light artillery regiment",
+        "pioneer|bn|E|Pioneer battalion",
+        "signal|bn|S|Telegraph battalion",
+        "train|list|T|Motor transport group"
+      ],"support")
+    ]);
 })();

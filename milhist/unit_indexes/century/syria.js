@@ -113,4 +113,36 @@
     "The CSIS assessment identifies three special forces regiments with combat experience in Lebanon. Letters distinguish the three positions because the assessment omits the regimental numbers.",[ref.s00],[
       G("Special forces",["A","B","C"].map(n=>"inf|reg|"+n+"|Special forces regiment "+n))
     ],"October 2000");
+
+  const security55=["US Department of State · Syrian security forces, 7 July 1955, paras. 11–16","https://history.state.gov//historicaldocuments/frus1955-57v13/d299"];
+  R("independence",1955,"A","Syrian Army · field establishment","command","army","Syria",
+    "The US assessment put army strength at 35,200. Its equipment totals combined 87 tanks and self-propelled weapons, 382 artillery and heavy infantry weapons, and 150 transport vehicles. The battalion numbers distinguish slots in the return. Company layouts are illustrative.",[security55],[
+      G("Brigade forces",["inf|list|6|Six infantry brigades","armor|list|1|One armoured brigade"]),
+      G("Artillery",[1,2,3,4,5].map(n=>"art|bn|"+n+"|Artillery battalion · "+n+" of 5"),"art"),
+      G("Commandos",["inf|bn|C|Commando battalion"])
+    ],"7 July 1955");
+  R("independence",1955,"DP","Desert Patrol and internal security","police","list","Central and eastern Syria",
+    "The 400 members of the Desert Patrol served in two companies. The assessment gives no split between the companies. They formed part of a 5,000-person internal security establishment separate from the army.",[security55],[
+      G("National return",[{kind:"police",level:"co",short:"IS",title:"Internal security establishment",roll:[
+        ["National Gendarmerie",2800,"rifle",20],["Desert Patrol",400,"rifle",5],["Police",1800,"crew",15]
+      ],note:"5,000 personnel."}],"police"),
+      G("Desert Patrol",["police|co|C|Company in central Syria|Illustrative strength.","police|co|E|Company in eastern Syria|Illustrative strength."],"police")
+    ],"7 July 1955");
+  const airInventory=["Noam Hartoch · Syrian aircraft inventory, table 12, p. 178","https://kclpure.kcl.ac.uk/ws/portalfiles/portal/45249413/2015_Hartoch_Noam_1068300_ethesis.pdf#page=179"];
+  for(const [year,c47,il14] of [[1959,3,5],[1960,2,7]]){
+    R("united-arab-republic",year,"AF","Northern Region · air inventory","airforce","list","Syria",
+      "The annual average was "+(157+c47+il14)+" aircraft across the Syrian inventory, including 111 combat aircraft, 36 trainers and ten helicopters. Thirty of the 73 MiG-17s were stored at Hamat and Egyptian crews operated fifteen with No. 30 Squadron at Dumeir. Airline crews operated the C-47s under air force control.",
+      [airInventory],[
+        G("Combat inventory",["airforce|list|17|73 MiG-17F/PF · including stored aircraft","airforce|list|15|20 MiG-15bis/UTI","airforce|list|M|15 Gloster Meteors","airforce|list|28|3 Il-28R"],"airforce"),
+        G("Transport aircraft",["airforce|list|47|"+c47+" Douglas C-47","airforce|list|14|"+il14+" Ilyushin Il-14"],"airforce"),
+        G("Rotary wing",[ {kind:"airforce",level:"co",short:"H",title:"Helicopter inventory",roll:[["Mil Mi-1",5,"helicopter"],["Mil Mi-4",5,"helicopter"]],note:"Ten helicopters. Silhouettes illustrate type."} ],"airforce"),
+        G("Training fleet",["airforce|list|1|28 DHC-1 Chipmunks","airforce|list|18|8 Yak-18"],"airforce")
+      ],year+" annual average");
+  }
+  R("republic",1970,"5","5th Division group · northern Jordan","armor","division","Ramtha and Irbid",
+    "The September assessment placed nearly 300 Syrian tanks and 60 artillery pieces in northern Jordan. The recorded formation included two armoured brigades and a tank battalion. The second echelon included supply vehicles and bulldozers. The battalion diagram is illustrative.",
+    [["Joint Force Quarterly · Countering Syria’s 1970 Invasion of Jordan","https://intelros.ru/pdf/jfq_55/25.pdf#page=5"]],[
+      G("5th Division",["hq|list|HQ|Divisional headquarters","armor|list|2|Two armoured brigades","armor|bn|T|Tank battalion"],"armor"),
+      G("Second echelon",["train|list|T|Supply vehicles","pioneer|list|E|Bulldozers"],"support")
+    ],"21 September 1970");
 })();

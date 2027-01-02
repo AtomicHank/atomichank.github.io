@@ -44,4 +44,50 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("cold-war",1968,"BG","Bulgarian contingent · Operation Danube","mech","list","Czechoslovakia",
+    "The Czech military history gives a combined 2,168 personnel. It reports Soviet vehicles for the 12th without a firm allocation by company.",
+    [["Czech Ministry of Defence · Prague Spring, vol. II, p. 154","https://mocr.mo.gov.cz/assets/multimedia-a-knihovna/publikace/vojenska-historie/21-prazske-jaro_iidil_internet.pdf#page=155"]],[
+      G("Regimental returns",[
+        {kind:"mech",level:"co",short:"12",title:"12th Motor Rifle Regiment",note:"2nd Motor Rifle Division · Elhovo",roll:[["All ranks",1206,"soldier",6]]},
+        {kind:"mech",level:"co",short:"22",title:"22nd Motor Rifle Regiment",note:"7th Motor Rifle Division · Harmanli",roll:[["All ranks",962,"soldier",2]]}
+      ],"mech")
+    ],"August 1968");
+  R("post-cold-war",1996,"UNA","UNAVEM · Angola Verification Mission III","command","list","Angola",
+    "The civilian police in the UN return appear separately from the military observers and staff.",
+    [["UN Security Council · S/1996/248, annex","https://digitallibrary.un.org/record/209413/files/S_1996_248-EN.pdf#page=9"]],[
+      G("National contingent",[
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",9,"officer",1]],note:"9 personnel in the national return."},
+        {kind:"police",level:"co",short:"P",title:"Civilian police",roll:[["Police",7,"officer",1]],note:"7 personnel in the national return."}
+      ],"command")
+    ],"29 March 1996");
+  R("post-cold-war",1997,"UNM","UNMOT · UN Mission of Observers in Tajikistan","command","list","Tajikistan",
+    "The mission comprised 28 military observers from nine countries and 54 civilian staff.",
+    [["UN Security Council · S/1997/198, paragraph on mission strength","https://digitallibrary.un.org/record/231795/files/S_1997_198-EN.pdf#page=3"]],[
+      G("National contingent",[
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",3,"officer",1]],note:"3 personnel in the national return."}
+      ],"command")
+    ],"March 1997");
+
+  R("early",1907,"1","1st Sofia Infantry Division · inspectorate system","inf","division","Sofia",
+    "The 1st Military Inspectorate grouped the 1st, 6th and 7th Divisions. The 16th and 25th had replaced the two regiments transferred to the Rila Division.",
+    [["1st Sofia Division · regimental stations and formation history","https://ru.wikipedia.org/wiki/1-%D1%8F_%D0%BF%D0%B5%D1%85%D0%BE%D1%82%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B8%D0%B2%D0%B8%D0%B7%D0%B8%D1%8F_%28%D0%91%D0%BE%D0%BB%D0%B3%D0%B0%D1%80%D0%B8%D1%8F%29"]],[
+      G("1st Brigade",[
+        "inf|reg|1|1st Sofia Regiment|Sofia",
+        "inf|reg|6|6th Tarnovo Regiment|Sofia"
+      ],"inf"),
+      G("2nd Brigade",[
+        "inf|reg|16|16th Lovech Regiment|Orhanie",
+        "inf|reg|25|25th Dragoman Regiment|Tsaribrod"
+      ],"inf")
+    ]);
+  R("world-war-i",1918,"D","Doiran · defensive formations","inf","list","Lake Doiran",
+    "The Pleven Division held the main defensive sector. This return identifies the supporting formations without assigning an unverified regimental breakdown.",
+    [["Battle of Doiran · participating formations","https://en.wikipedia.org/wiki/Battle_of_Doiran_%281918%29"]],[
+      G("Bulgarian line",[
+        "inf|list|9|9th Pleven Infantry Division",
+        "inf|list|1|1st Brigade · 11th Macedonian Infantry Division",
+        "inf|list|M|Mountain Division"
+      ],"inf")
+    ],"September 1918");
 })();

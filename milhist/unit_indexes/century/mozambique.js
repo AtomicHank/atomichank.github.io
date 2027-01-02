@@ -111,4 +111,35 @@
       G("Companies",["marine|co|F|Companhia de Fuzileiros","pioneer|co|S|Companhia de Sapadores"]),
       G("Logistics",seq(2,"Logistics specialist unit","support","list"),"support")
     ],"December 1994");
+  R("interwar",1939,"RM","Military Region · June establishment","army","army","Portuguese Mozambique",
+    "Decree 29686 authorised three infantry inspectorates. Each weapons company had two mortar platoons and one gun platoon. Numbering indicates places in the establishment. The later military mission’s alternative organisation was a proposal.",
+    [["Revista Militar · A Defensão de Moçambique, Decree 29686","https://www.revistamilitar.pt/artigo/907"]],[
+      G("Infantry",["inf|co|1|Infantry company 1",
+        "inf|co|2|Infantry company 2",
+        "inf|co|3|Infantry company 3",
+        "inf|co|4|Infantry company 4",
+        "inf|co|5|Infantry company 5",
+        "inf|co|6|Infantry company 6",
+        "inf|co|7|Infantry company 7",
+        "inf|co|8|Infantry company 8",
+        "inf|co|9|Infantry company 9",
+        "inf|co|10|Infantry company 10",
+        "inf|co|11|Infantry company 11",
+        "inf|co|12|Infantry company 12"]),
+      G("Weapons company A",["mortar|list|1|Mortar platoon 1","mortar|list|2|Mortar platoon 2","art|list|G|Gun platoon"],"mortar","co","A"),
+      G("Weapons company B",["mortar|list|1|Mortar platoon 1","mortar|list|2|Mortar platoon 2","art|list|G|Gun platoon"],"mortar","co","B"),
+      G("Weapons company C",["mortar|list|1|Mortar platoon 1","mortar|list|2|Mortar platoon 2","art|list|G|Gun platoon"],"mortar","co","C"),
+      G("Artillery and dragoons",["art|co|1|Artillery battery 1","art|co|2|Artillery battery 2","art|co|3|Artillery battery 3","cav|co|D|Mounted dragoon squadron"],"art")
+    ],"14 June 1939");
+  R("postwar",1963,"M","Mozambique command · Portuguese forces","army","list","Mozambique",
+    "The Portuguese staff tables count 9,243 troops from Portugal and 5,003 locally recruited troops, a combined strength of 14,246. Local recruits accounted for 35.1 per cent of the total.",
+    [["Instituto Universitário Militar · Cadernos 24, quadros 2 and 3","https://www.ium.pt/files/publicacoes/Cadernos/24/Cadernos_IUM_24_Forca_Combate_Mocambique_1964_1975.pdf#page=31"]],[
+      G("Theatre strength",[{"kind":"army","level":"co","short":"M","title":"Portuguese armed forces","roll":[["Locally recruited and Portuguese troops",14246,"soldier",419]],"note":"","companyRoll":false}],"army")
+    ]);
+  R("regional",1999,"FA","Forças Armadas de Defesa de Moçambique · service return","army","list","Mozambique",
+    "The military personnel series gives a combined strength of 6,100. The 1999 service directory lists the militia alongside three regular branches without allocating personnel to each.",
+    [["World Factbook 1999 · Mozambique, military branches","https://thefactbook.org/mozambique/1999"],["IISS · military personnel series for Mozambique, via IndexMundi","https://www.indexmundi.com/facts/mozambique/indicator/MS.MIL.TOTL.P1"]],[
+      G("Combined military return",[{"kind":"army","level":"co","short":"FA","title":"Armed forces personnel","roll":[["Service total",6100,"soldier",50]],"note":"","companyRoll":false}],"army"),
+      G("Branches and militia",["inf|list|A|Army","navy|list|N|Naval Command","airforce|list|AF|Air and Air Defence Forces","inf|list|M|Militia"])
+    ]);
 })();

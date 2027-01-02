@@ -58,4 +58,23 @@
       G("Manoeuvre regiments",["mech|reg|7|7th Mechanised Regiment","mech|reg|274|274th Mechanised Regiment","mech|reg|310|310th Mechanised Regiment","armor|reg|181|181st Separate Tank Regiment"]),
       G("Divisional troops",["art|reg|849|849th Artillery Regiment","signal|bn|56|56th Signals Battalion","recon|bn|29|29th Separate Reconnaissance Battalion","pioneer|bn|306|306th Engineer Battalion","support|list|30|30th Chemical Battalion","train|bn|396|396th Combat Service Support Battalion"])
     ]);
+
+  R("galicia",1918,"Z","Separate Zaporozhian Division","inf","division","Ukrainian People’s Republic · Oleksander Natiiv",
+    "The formation grew from a brigade into a division in March and April. The regiments are identified by their commanders before the later corps reorganisation. Lower formations illustrate the roles.",
+    [["Internet Encyclopedia of Ukraine · Zaporozhian Corps","https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CZ%5CA%5CZaporozhianCorps.htm"]],[
+      G("Infantry regiments",[
+        "inf|reg|1|Infantry regiment · Oleksander Zahrodsky",
+        "inf|reg|2|Infantry regiment · Petro Bolbochan",
+        "inf|reg|3|Infantry regiment · Oleksander Shapoval",
+        "inf|reg|4|Infantry regiment · Volodymyr Sikevych"
+      ],"inf"),
+      G("Mounted and technical troops",[
+        "cav|reg|C|Cavalry regiment · Vsevolod Petriv",
+        "pioneer|reg|E|Engineer regiment · O. Kozma",
+        "art|reg|A|Artillery regiment · O. Parfeniv",
+        "art|reg|M|Mobile artillery regiment · Oleksa Almazov",
+        "recon|list|AC|Armoured car regiment · O. Boldyriv",
+        "air|list|AV|Aviation regiment · M. Baraniv"
+      ],"pioneer")
+    ],"March–April 1918");
 })();

@@ -87,4 +87,10 @@
         G("Illustrative battalions",k==="inf"?["inf|bn|I|Infantry battalion"]:["armor|bn|T|Tank battalion","art|bn|A|Artillery battalion"],k)
       ]);
   }
+  R("independence",2000,"BA","Barentu · western front","inf","list","Barentu, Eritrea",
+    "The Associated Press account places four infantry divisions on the ridges above Barentu. It gives no divisional numbers. Letters mark positions in the account. The separate army estimate covers the entire country.",
+    [["Associated Press · Andrew England at Barentu, 22 May 2000","https://www.geocities.ws/dagmawi.geo/NewsMay2000/Eritrea_Barentu_Battle.html"]],[
+      G("Barentu defenders",["inf|list|A|Infantry division A","inf|list|B|Infantry division B","inf|list|C|Infantry division C","inf|list|D|Infantry division D"]),
+      G("National strength estimate",[{"kind":"army","level":"co","short":"E","title":"Eritrean Army · lower estimate","roll":[["Estimated army · low end",250000,"soldier",2500]],"note":"Estimates ranged from 250,000 to 300,000 across all fronts.","companyRoll":false}],"army")
+    ],"18 May 2000");
 })();

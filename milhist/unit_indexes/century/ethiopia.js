@@ -72,4 +72,10 @@
       G("Brigade establishment",["inf|list|I|Three infantry brigades","mech|list|M|Mechanised brigade"]),
       G("Illustrative battalions",["inf|bn|I|Infantry battalion","mech|bn|M|Mechanised battalion"])
     ]);
+  R("federal",2000,"W","Western front · Barentu offensive","inf","list","Western Eritrea",
+    "Major Shegaw Guale’s infantry operated with air and heavy artillery support. The contemporary estimate of 350,000 covers the entire Ethiopian Army. The dispatch gives no battalion numbers or strength for the assault force.",
+    [["Associated Press · Andrew England at Barentu, 22 May 2000","https://www.geocities.ws/dagmawi.geo/NewsMay2000/Eritrea_Barentu_Battle.html"]],[
+      G("Forces reported at Barentu",["inf|list|I|Infantry under Major Shegaw Guale","heavy|list|A|Heavy artillery support","airforce|list|F|Air support"]),
+      G("National strength estimate",[{"kind":"army","level":"co","short":"E","title":"Ethiopian Army","roll":[["Estimated army strength",350000,"soldier",2500]],"note":"","companyRoll":false}],"army")
+    ],"18 May 2000");
 })();

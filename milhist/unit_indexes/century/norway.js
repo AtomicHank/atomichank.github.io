@@ -28,4 +28,137 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("world-war-ii",1945,"RP","Reserve Police · return from Sweden","inf","list","Sweden and Norway",
+    "Eight of twelve planned battalions were ready for the return. The larger police force in Sweden also included personnel outside these battalions.",
+    [["Norwegian reserve police training and organisation · p. 177","https://www.diva-portal.org/smash/get/diva2%3A1339763/FULLTEXT01.pdf#page=177"]],[
+      G("Reserve police",[
+        "inf|bn|RP|Reserve police battalion|Illustrative organisation of one of eight",
+        "command|list|HQ|Group and brigade headquarters|Introduced in December 1944"
+      ],"inf")
+    ],"May 1945");
+  const mountedCompanies1937=()=>[
+    {kind:"cav",short:"1",title:"Cavalry Squadron 1"},
+    {kind:"cav",short:"2",title:"Cavalry Squadron 2"},
+    {kind:"cav",short:"3",title:"Cavalry Squadron 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  R("independence",1937,"1","Division 1 · peacetime organisation","inf","division","Halden",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. The cyclist squadron served with the cavalry.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|3|Infantry regiment 3|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        {kind:"cav",level:"reg",short:"C",title:"Dragoon regiment",bns:0,subunits:mountedCompanies1937()},
+        "inf|co|Cy|Cyclist squadron",
+        "art|reg|A|Field artillery regiment",
+        "support|list|F|Fossumstrøket fortifications"
+      ],"support")
+    ]);
+  R("independence",1937,"2","Division 2 · peacetime organisation","inf","division","Oslo",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. The cyclist squadron served with the cavalry.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|3|Infantry regiment 3|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        "guards|bn|G|Royal Guard||0|4",
+        {kind:"cav",level:"reg",short:"C",title:"Dragoon regiment",bns:0,subunits:mountedCompanies1937()},
+        "inf|co|Cy|Cyclist squadron",
+        "art|reg|A|Field artillery regiment",
+        "support|list|F|Kongsvinger fortifications"
+      ],"support")
+    ]);
+  R("independence",1937,"3","Division 3 · peacetime organisation","inf","division","Kristiansand",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. The mountain gunners served three batteries of 75 mm howitzers.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        "inf|co|Cy|Cyclist company|Attached to an infantry regiment",
+        "art|bn|A|Mountain artillery battalion||0|3"
+      ],"support")
+    ]);
+  R("independence",1937,"4","Division 4 · peacetime organisation","inf","division","Bergen",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. The mountain gunners served three batteries of 75 mm howitzers.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        "inf|co|Cy|Cyclist company|Attached to an infantry regiment",
+        "art|bn|A|Mountain artillery battalion||0|3"
+      ],"support")
+    ]);
+  R("independence",1937,"5","Division 5 · peacetime organisation","inf","division","Trondheim",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. The cyclist squadron served with the cavalry.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|3|Infantry regiment 3|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        {kind:"cav",level:"reg",short:"C",title:"Dragoon regiment",bns:0,subunits:mountedCompanies1937()},
+        "inf|co|Cy|Cyclist squadron",
+        "art|reg|A|Field artillery regiment",
+        "pioneer|bn|E|Engineer battalion",
+        "air|list|S|Air section",
+        "support|list|F|Stjørdal and Verdal fortifications"
+      ],"support")
+    ]);
+  R("independence",1937,"6","Division 6 · peacetime organisation","inf","division","Harstad",
+    "The line regiments each had three active battalions and a fourth Landwehr battalion. The internal numbers show the sequence in the chart. One independent battalion also included a garrison company.",
+    [["League of Nations · Armaments Year-Book 1937 · Norway","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=640"]],[
+      G("Infantry",[
+        "inf|reg|1|Infantry regiment 1|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|2|Infantry regiment 2|Three line battalions and one Landwehr battalion|4",
+        "inf|reg|3|Infantry regiment 3|Three line battalions and one Landwehr battalion|4"
+      ],"inf"),
+      G("Other formations",[
+        "inf|bn|I|Independent battalion I",
+        "inf|bn|II|Independent battalion II",
+        "art|bn|A|Mountain artillery battalion||0|3",
+        "pioneer|bn|E|Engineer battalion"
+      ],"support")
+    ]);
+  R("modern",1996,"UNI","UNIFIL · UN Interim Force in Lebanon","command","list","Southern Lebanon",
+    "The UN listed 4,483 troops across nine contributing countries. Poland had assumed the Norwegian maintenance role in May.",
+    [["UN Security Council · S/1996/575, force composition","https://digitallibrary.un.org/record/218489/files/S_1996_575-EN.pdf#page=7"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["Troops",615,"soldier",5]],note:"615 personnel in the national return."}
+      ],"command")
+    ],"July 1996");
+  R("modern",2000,"UNT","UNTAET · UN Transitional Administration in East Timor","command","list","East Timor",
+    "The return counts all military personnel including observers. The national figure does not specify their distribution among units.",
+    [["UN Security Council · S/2000/738, paragraph 55","https://digitallibrary.un.org/record/419525/files/S_2000_738-EN.pdf#page=8"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["All military personnel",6,"soldier",1]],note:"6 personnel in the national return."}
+      ],"command")
+    ],"July 2000");
+
+  R("swedish-union",1902,"FA","Fortress Artillery","art","corps","Border and coast defences",
+    "In 1902 Norway combined the border forts and the Coastal Artillery into a single arm. The coastal stations include the mine defences at Fredrikstad and Fredrikshald.",
+    [["Store norske leksikon · Norway’s defences from 1880 to 1905","https://snl.no/Norges_forsvar_fra_1880_til_1905"]],[
+      G("Coastal defences",[
+        "art|list|O|Oscarsborg Fortress",
+        "art|list|T|Tønsbergfjord fortifications",
+        "art|list|OT|Odderøya and Topdalsfjord fortifications",
+        "art|list|B|Bergen fortifications",
+        "art|list|A|Agdenes fortifications",
+        "art|list|V|Vardøhus Fortress",
+        "pioneer|list|F|Fredrikstad and Fredrikshald mine defences"
+      ],"art"),
+      G("Inland defences",[
+        "art|list|G|Border fortifications"
+      ],"art")
+    ]);
 })();

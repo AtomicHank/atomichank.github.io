@@ -70,4 +70,9 @@
     "The United Nations listed 125 personnel from Burkina Faso in the Central African Republic. The chart separates the roles reported in the mission return.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"BF",title:"Burkina Faso · 125 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",6,"officer"],["Troops",119,"soldier"]]}])
     ],"17 December 1998");
+  R("interwar",1932,"N","Côte d’Ivoire Nord · change of territorial command","inf","list","Former Upper Volta",
+    "When France abolished Upper Volta, the northern Ivorian sector took in the area served by the 6th Battalion. Its companies retained a separate battalion from the 5th in the south until the 1940 merger.",
+    [["6e BTS · Upper Volta and Côte d’Ivoire Nord","https://fr.wikipedia.org/wiki/Bataillon_autonome_de_Haute-Volta"],["Ivorian regiment · merger chronology","https://fr.wikipedia.org/wiki/Bataillon_de_tirailleurs_s%C3%A9n%C3%A9galais_de_la_C%C3%B4te_d%27Ivoire"]],[
+      G("Northern garrison",["inf|bn|6|Bataillon de tirailleurs sénégalais n° 6|Companies originally drawn from Bobo-Dioulasso, Ouagadougou and Dédougou"])
+    ]);
 })();

@@ -71,4 +71,10 @@
       G("Marines",["marine|co|1|1.ª Companhia de Fuzileiros Navais"],"marine"),
       G("Guarda Costeira",["navy|list|N|Naval units","airforce|list|A|Air units"],"navy")
     ],"December 1997");
+  R("regional",1998,"GC","Guarda Costeira · naval reinforcement","navy","list","Cabo Verde",
+    "The Coast Guard commander recalled acquiring more than two vessels through Chinese cooperation in 1998. The diagram shows the minimum of three deliveries. The earlier Vigilante appears separately in the acquisition sequence.",
+    [["Expresso das Ilhas · interview with the Coast Guard commander","https://www.expressodasilhas.cv/pais/2023/10/15/e-fundamental-que-tenhamos-uma-guarda-costeira-pujante-bem-apetrechada/88151"]],[
+      G("Patrol vessels",["navy|list|V|Vigilante · earlier ocean patrol vessel from Germany",
+        {"kind":"navy","level":"co","short":"GC","title":"Chinese cooperation programme","roll":[["New vessels · minimum",3,"ship"]],"note":"","companyRoll":false}],"navy")
+    ]);
 })();

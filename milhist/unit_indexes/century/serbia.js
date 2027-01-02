@@ -119,4 +119,12 @@
     "The Partisans formed the 1st Serbian Division on 20 May and redesignated it the 21st on 14 June. Its initial three brigades together numbered about a thousand fighters.",[refs.partisans],[
       G("Founding brigades",[4,5,6].map(n=>`inf|list|${n}|Serbian Brigade ${n}`))
     ],"May–June 1944","partisans");
+
+  R("kingdom",1903,"VI","VI Infantry Regiment · May Coup","inf","reg","Belgrade · Banjica",
+    "General Jovica Jovičić’s account identifies the regiment in the events at Banjica. The displayed battalions and companies illustrate a regiment and do not assign the whole unit to the coup.",
+    [["Čačak National Museum · Generals Jovičić and Milić on the 1903 coup","https://zbornik.cacakmuzej.org.rs/files/nmcacak_zbornik_29.pdf#page=179"]],[
+      G("Belgrade infantry",[
+        "inf|reg|VI|VI Infantry Regiment"
+      ],"inf")
+    ]);
 })();

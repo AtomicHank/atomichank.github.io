@@ -111,4 +111,35 @@
     [defence,["SAF Medical Corps · 50th anniversary history","https://www.mindef.gov.sg/staticfile/safmc/images/SAF-Medical-50th-Anniversary-Book.pdf#page=22"]],[
     G("Medical deployments",["medical|list|TW|Taiwan earthquake medical team","medical|list|ET|Operation Blue Heron · medical contingent|East Timor"],"medical")
   ],"1999");
+
+  R("wartime",1943,"136","Force 136 · Operation Gustavus","recon","command","Singapore network · Perak, Malaya",
+    "The parties entered Malaya to build an intelligence network covering Malaya and Singapore. Singaporean Lim Bo Seng led Gustavus V. The mission numbers distinguish successive parties. The submarines were transport vessels.",
+    [["National Heritage Board · World War II heritage trail, Force 136","https://www.roots.gov.sg/-/media/Roots/Files/world-war-2/world-war-2-trail-booklet.ashx#page=10"],
+     ["Lim Bo Seng · Operation Gustavus parties","https://en.wikipedia.org/wiki/Lim_Bo_Seng"]],[
+      G("Dutch submarine O 24",[
+        "recon|list|I|Gustavus I · Captain John Davis",
+        "recon|list|IV|Gustavus IV · reinforcement",
+        "recon|list|V|Gustavus V · Lim Bo Seng"
+      ],"recon"),
+      G("Dutch submarine O 23",[
+        "recon|list|II|Gustavus II",
+        "recon|list|III|Gustavus III"
+      ],"recon"),
+      G("Local link",[
+        "recon|list|FC|Major Freddie Chapman · British stay-behind party"
+      ],"recon")
+    ],"May–November 1943","british");
+  R("wartime",1943,"Z","Z Special Unit · Operation Jaywick","marine","command","Singapore Harbour",
+    "Fourteen men formed the Allied party aboard MV Krait. Six went forward in three two-man canoes. The eight remaining crew supported the raid from the vessel. Names and pairings follow the Australian National Maritime Museum’s roster.",
+    [["Australian National Maritime Museum · Dark victory, Operation Jaywick","https://www.sea.museum/en/australias-role-in-the-indo-pacific-region/operation-jaywick"],
+     ["Australian War Memorial · the Singapore Harbour raid","https://www.awm.gov.au/articles/encyclopedia/operation_jaywick"]],[
+      G("Canoe teams",[
+        {"kind":"marine","level":"co","short":"1","title":"Ivan Lyon and Andrew Huston","roll":[["Officers",1,"officer"],["Other ranks",1,"rifle",1]],"note":"Two-man canoe crew.","companyRoll":false},
+        {"kind":"marine","level":"co","short":"2","title":"Donald Davidson and Walter Falls","roll":[["Officers",1,"officer"],["Other ranks",1,"rifle",1]],"note":"Two-man canoe crew.","companyRoll":false},
+        {"kind":"marine","level":"co","short":"3","title":"Robert Page and Arthur Jones","roll":[["Officers",1,"officer"],["Other ranks",1,"rifle",1]],"note":"Two-man canoe crew.","companyRoll":false}
+      ],"marine"),
+      G("MV Krait",[
+        {"kind":"navy","level":"co","short":"K","title":"Krait · remaining ship’s company","roll":[["Officers",1,"officer"],["Other ranks",7,"rifle",1]],"note":"Lieutenant Hubert Carse, Andrew Crilly, Ronald Morris, Kevin Cain, James McDowell, Horace Young, Mostyn Berryman and Frederick Marsh.","companyRoll":false}
+      ],"navy")
+    ],"September 1943","australia");
 })();

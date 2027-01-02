@@ -85,4 +85,35 @@
       G("Reported groupings",[1,2,18,170].map(i=>`inf|list|${i}|Agrupamento ${i}`)),
       G("Specialist units",["inf|bn|C|Special commando battalion","inf|co|OE|Special operations company","inf|co|DA|Landing and assault company"])
     ],"3 March 1999");
+  R("colonial",1907,"R","Alves Roçadas column · Cuamato campaign","inf","list","Forte Roçadas to Cuamato Grande",
+    "The column left the fort on 26 August. The return lists 1,602 rifles and ten artillery pieces. Its two machine-gun counts disagree. The strength chart keeps the categories used in the contemporary roll.",
+    [["O papel da Marinha nas campanhas de ocupação · southern Angola, p. 70","https://www.academia.edu/89797893/O_papel_da_Marinha_nas_campanhas_de_ocupa%C3%A7%C3%A3o_e_pacifica%C3%A7%C3%A3o_em_Angola"]],[
+      G("Column strength",[{"kind":"inf","level":"co","short":"R","title":"Regular personnel","roll":[["Officers",87,"officer"],["European other ranks",1306,"rifle",2],["African other ranks · about",906,"rifle",6]],"note":"","companyRoll":false},
+        {"kind":"support","level":"co","short":"A","title":"Attached personnel","roll":[["Auxiliaries",115,"rifle"],["Civilians",57,"soldier"],["Deportees",24,"soldier"]],"note":"","companyRoll":false}]),
+      G("Guns and transport",["art|list|A|Ten artillery pieces","train|list|T|Wagon train · 50 ox wagons","train|list|P|375 horses and mules"],"train")
+    ],"26 August 1907");
+  R("world-war-i",1915,"M","Pereira d’Eça · Mongua column","inf","list","Southern Angola",
+    "The naval battalion led the square. Two companies of the 17th held the right and its third company guarded the rear. The two cavalry squadrons dismounted inside the square. Letters distinguish positions and battery allocations are illustrative.",
+    [["Revista Militar · A Batalha de Mongua","https://www.revistamilitar.pt/artigo/1243"]],[
+      G("Advance guard",["marine|bn|M|Naval battalion"],"marine"),
+      G("17th Infantry Battalion",["inf|co|A|Right flank · company A","inf|co|B|Right flank · company B","inf|co|C|Rear guard company"],"inf","bn","17"),
+      G("Other infantry",["inf|co|A|Landim company A","inf|co|B|Landim company B","guards|list|D|Damara auxiliaries"]),
+      G("Guns and machine guns",["art|co|A|Field battery A",
+        "art|co|B|Field battery B",
+        {"kind":"mg","level":"co","short":"A","title":"Machine-gun battery A","note":"Four guns per battery illustrate the stated total of sixteen.","pieces":4},
+        {"kind":"mg","level":"co","short":"B","title":"Machine-gun battery B","note":"Four guns per battery illustrate the stated total of sixteen.","pieces":4},
+        {"kind":"mg","level":"co","short":"C","title":"Machine-gun battery C","note":"Four guns per battery illustrate the stated total of sixteen.","pieces":4},
+        {"kind":"mg","level":"co","short":"N","title":"Naval machine-gun battery","note":"Four guns per battery illustrate the stated total of sixteen.","pieces":4}],"art"),
+      G("Dismounted cavalry",["inf|co|A|Dismounted squadron A","inf|co|B|Dismounted squadron B"],"cav")
+    ],"August 1915");
+  R("postwar",1958,"D","Dragões de Angola · first cavalry unit","cav","co","Luanda",
+    "The Luanda unit preceded the later reconnaissance group at Silva Porto. The source identifies the founding squadron without a vehicle return.",
+    [["Dragões de Angola · origins in Luanda","https://pt.wikipedia.org/wiki/Drag%C3%B5es_de_Angola"]],[
+      G("Cavalry arm",["recon|co|D|Dragões de Angola · reconnaissance squadron"],"cav")
+    ]);
+  R("interwar",1924,"A","Norton de Matos · proposed Angolan establishment","army","list","Angola",
+    "General Norton de Matos proposed maintaining 15,000 locally recruited regulars and mobilising a further 45,000 reservists in wartime. The two figures describe his intended establishment. Actual recruitment could differ.",
+    [["King’s College London · Portuguese forces, citing O Exército em Angola, March 1924","https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2930588/363059.pdf#page=189"]],[
+      G("Proposed personnel",[{"kind":"army","level":"co","short":"A","title":"Standing and mobilisation strengths","roll":[["Regulars",15000,"rifle",250],["Additional wartime reservists",45000,"rifle",250]],"note":"","companyRoll":false}],"army")
+    ],"March 1924");
 })();

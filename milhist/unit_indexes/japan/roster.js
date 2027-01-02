@@ -48,10 +48,11 @@
     const {battalions,attached}=structure(u);
     const icon=unitMark(u,u.level,u.short,u.parent||above);
     let html=header(icon,u.title,details(u),2,true);
+      if(u.detailLabel&&get(u.link))html+='<nav class="links">'+nav(path(get(u.link)),u.detailLabel)+'</nav>';
     if(battalions.length){
       html+='<div class="columns">';
       for(const b of battalions){
-        const stamp=unitMark(u,"bn",b.left,u.short);
+        const stamp=unitMark(b.kind?{...u,kind:b.kind}:u,"bn",b.left,u.short);
         const station=u.battalionStations?.[b.left-1];
         const label=header(stamp,b.name,[u.title,station].filter(Boolean).join(" · "),3,false);
         const parent={left:b.left,name:b.name+" · "+u.title};

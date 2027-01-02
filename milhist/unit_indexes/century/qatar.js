@@ -81,4 +81,12 @@
       G("Guard and special troops",["guards|list|RG|Royal Guard Regiment","inf|co|SF|Special forces unit|Company strength"]),
       G("Artillery holdings",["art|list|F3|28 F3 self-propelled guns","art|list|G5|Twelve G5 towed guns","art|list|ML|Four ASTROS II rocket launchers"])
     ],"November 2000");
+
+  const shield=page=>["Anthony Cordesman · Lessons of the Gulf War, PDF p. "+page,"https://csis-website-prod.s3.amazonaws.com/s3fs-public/160628_Lessons_of_the_Gulf_War_1990-1991_full.pdf#page="+page];
+  R("gulf-war",1990,"Q","Desert Shield · Qatari battalion","mech","bn","Saudi Arabia",
+    "Qatar sent a battalion during the November–December reinforcement. Cordesman estimates the wartime contribution at 1,600 personnel, 25 tanks, 60 other armoured vehicles and three to five artillery pieces. The vehicle figures describe the force as a whole.",
+    [shield(96),shield(230)],[
+      G("Ground contingent",[{kind:"mech",level:"co",short:"Q",title:"Mechanized battalion group",roll:[["Personnel",1600,"rifle",10]],note:"Estimated contribution."}],"mech"),
+      G("Equipment",["armor|list|25|25 tanks","mech|list|60|60 other armoured vehicles","art|list|3–5|Three to five artillery pieces"])
+    ],"November–December 1990");
 })();

@@ -176,4 +176,67 @@
     G("Identified battalions",["motor|bn|2|2nd Motorised Battalion, 549th Motorised Brigade","command|list|52|52nd Military Police Battalion"],"inf","list",""),
     G("Participating brigades",["motor|list|125|125th Motorised Brigade","motor|list|549|549th Motorised Brigade","airborne|list|63|63rd Parachute Brigade","art|list|52|52nd Artillery Rocket Brigade"],"inf","list","")
   ],"27–28 April 1999");
+
+  R("first-kingdom",1925,"G","Royal Guard Division · formation","guards","division","Kingdom of Serbs, Croats and Slovenes",
+    "Petar Živković commanded the new division. Its two mounted regiments served alongside infantry and artillery.",
+    [["Royal Yugoslav Army · 1925 reorganisation","https://en.wikipedia.org/wiki/Royal_Yugoslav_Army"]],[
+      G("Guard regiments",[
+        "cav|reg|I|Guards cavalry regiment I||0",
+        "cav|reg|II|Guards cavalry regiment II||0",
+        "guards|reg|G|Guards infantry regiment",
+        "art|reg|A|Guards artillery regiment"
+      ],"guards")
+    ]);
+  const mountedCompanies=()=>[
+    {kind:"cav",short:"1",title:"Cavalry Squadron 1"},
+    {kind:"cav",short:"2",title:"Cavalry Squadron 2"},
+    {kind:"cav",short:"3",title:"Cavalry Squadron 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  R("kingdom",1936,"C","Cavalry division · peacetime table","cav","division","Royal Yugoslav Army",
+    "Two cavalry divisions followed this pattern. The four squadrons in each regiment included one machine-gun squadron. Roman numerals show places in the table.",
+    [["League of Nations · Armaments Year-Book 1937 · Yugoslavia","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=915"]],[
+      G("Cavalry brigade I",[
+        {kind:"cav",level:"reg",short:"1",title:"Cavalry regiment 1",bns:0,subunits:mountedCompanies()},
+        {kind:"cav",level:"reg",short:"2",title:"Cavalry regiment 2",bns:0,subunits:mountedCompanies()}
+      ],"cav"),
+      G("Cavalry brigade II",[
+        {kind:"cav",level:"reg",short:"3",title:"Cavalry regiment 3",bns:0,subunits:mountedCompanies()},
+        {kind:"cav",level:"reg",short:"4",title:"Cavalry regiment 4",bns:0,subunits:mountedCompanies()}
+      ],"cav"),
+      G("Divisional troops",[
+        "inf|bn|Cy|Cyclist battalion",
+        "horseArt|bn|A|Horse artillery group"
+      ],"cav")
+    ],"1 January 1936");
+
+  R("federal-republic",1998,"52","52nd Corps · Priština","army","corps","Yugoslav Army · Kosovo",
+    "The dated corps list separates the manoeuvre brigades, artillery and security units. It includes a reconnaissance company and three border battalions. Lower allocations are illustrative.",
+    [["Helsinki Committee · 52nd Corps list of 28 December 1998, annex p. 1","https://helsinki.org.rs/doc/coo_report.pdf#page=4"]],[
+      G("Manoeuvre brigades",[
+        "armor|list|15|15th Armoured Brigade",
+        "mech|list|243|243rd Mechanised Infantry Brigade",
+        "motor|list|125|125th Motorised Infantry Brigade",
+        "motor|list|549|549th Motorised Infantry Brigade",
+        "inf|list|354|354th Infantry Brigade",
+        "inf|list|58|58th Light Infantry Brigade"
+      ],"inf"),
+      G("Corps artillery",[
+        "art|list|52|52nd Mixed Artillery Brigade",
+        "aa|list|52|52nd Air Defence Artillery and Rocket Brigade"
+      ],"art"),
+      G("Command and corps troops",[
+        "hq|list|52|52nd Corps headquarters",
+        "pioneer|reg|192|192nd Engineer Regiment",
+        "signal|bn|52|52nd Communications Battalion",
+        "police|bn|52|52nd Military Police Battalion",
+        "recon|co|52|52nd Reconnaissance and Diversionary Company",
+        "pioneer|bn|52|52nd Nuclear, Chemical and Biological Defence Battalion"
+      ],"hq"),
+      G("Border troops",[
+        "guards|bn|53|Border Guard Battalion 53",
+        "guards|bn|55|Border Guard Battalion 55",
+        "guards|bn|57|Border Guard Battalion 57"
+      ],"guards")
+    ],"28 December 1998");
 })();

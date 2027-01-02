@@ -129,4 +129,9 @@
     "The UN counted 747 Tanzanian personnel when the government announced its intention to withdraw. The report cites the cost of the deployment and delays in the peace process.",[["UN Secretary-General · S/1995/158, p. 5","https://documents.un.org/api/symbol/access?l=en&s=S%2F1995%2F158&t=pdf#page=5"]],[
       G("ECOMOG",["inf|list|TZ|Tanzanian contingent|747 personnel"])
     ]);
+  R("transition",1958,"6","6th King’s African Rifles · A Company","inf","bn","Colito Barracks, Dar es Salaam",
+    "John Butler Walden completed training in February and joined A Company at Colito. This company record follows a documented posting within the 6th Battalion.",
+    [["John Butler Walden · Tanganyika service at Colito","https://www.taifatanzania.com/huyu-sasa-ndiye-aliyekuwa-brigedia-walden/"]],[
+      G("Documented rifle company",["inf|co|A|A Company · 6th Battalion, King’s African Rifles"])
+    ],"February 1958");
 })();

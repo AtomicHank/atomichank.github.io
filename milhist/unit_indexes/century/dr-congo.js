@@ -99,4 +99,16 @@
     "Jean-Pierre Bemba’s account identifies eight opposition battalions. The first drew former FAZ and FAC personnel from Kisangani, Buta and Bumba. Its reported strength was 986. Company diagrams are illustrative.",[["Bemba · Le choix de la liberté, Équateur campaign","https://mlc-rdc.org/uploads/ouvrage/liberte.pdf#page=25"]],[
       G("Opposition operational command",Array.from({length:8},(_,i)=>`inf|bn|${i+1}|${i+1}${i?"e":"er"} bataillon, ALC`))
     ],"May 1999");
+  R("transition",1959,"FP","Force Publique · Léopoldville garrison","inf","list","Léopoldville",
+    "The parliamentary inquiry counted about 2,500 under the local commander on 4 January, rising to about 3,633 on 8 January. The Force Publique commando company was separate from the European paracommandos at Kamina.",
+    [["Belgian Chamber of Representatives · inquiry into the January disturbances, p. 51","https://www.lachambre.be/FLWB/pdf/digidoc/DPS/K3166/K31660853/K31660853.pdf#page=51"]],[
+      G("Garrison",["inf|bn|13|13th Infantry Battalion","inf|co|1|1st Territorial Service Company","police|co|1|1st Military Police Company","support|list|S|School and service personnel"]),
+      G("Reinforcements",["inf|bn|3|3rd Infantry Battalion · Thysville","inf|co|1|1st Commando Company","recon|co|R|Reconnaissance squadron"])
+    ],"4–14 January 1959");
+  R("colonial",1912,"FP","Force Publique · authorised strength","inf","list","Belgian Congo",
+    "Belgium planned a force of 17,833 men for 1912. The statistical yearbook records 465 European officers and NCOs as the cadre. Recruits served seven years on active duty.",
+    [["Annuaire statistique de la Belgique 1912 · Force publique, p. LXXXIX","https://doc.statbel.fgov.be/publications/S000.A4/S000.A4F_Ann_stat_1912_043.pdf#page=87"]],[
+      G("Command cadre",[{"kind":"hq","level":"co","short":"FP","title":"European cadre","roll":[["Officers and NCOs",465,"officer",5]],"note":"","companyRoll":false}],"hq"),
+      G("Company distribution",["inf|list|D|District companies","train|list|T|Training camp companies"])
+    ]);
 })();

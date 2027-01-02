@@ -98,4 +98,16 @@
     "An account of the aftermath of the fighting identifies these two commands. The armoured regiment’s internal organization is illustrative. The report provides no surviving strength figures.",[mpila],[
       G("Units identified by station",["armor|reg|B|Régiment blindé|Mpila barracks","inf|list|1|Groupement opérationnel no 1|Maya-Maya"],"armor")
     ],"Late 1997");
+  R("civil-war",1998,"BZ","Brazzaville and Pool · December fighting","campaign","list","Brazzaville and Pool",
+    "Ntoumi’s Ntsiloulous attacked the capital in late December. Government troops forced a withdrawal after three days. Ninja factions remained active in Pool, where the Ntsiloulous had overtaken them in strength.",
+    [["Uppsala Conflict Data Program · Congo, 1997–99","https://ucdp.uu.se/statebased/861"]],[
+      G("Government side",["inf|list|F|Government forces · Brazzaville","guards|list|C|Cobra militia · southern districts"]),
+      G("Armed opposition",["inf|list|N|Ntsiloulous · Frédéric Bitsangou","inf|list|P|Ninja factions · Pool"])
+    ],"December 1998");
+  R("world-war-i",1915,"L","Moyen-Congo · Lobaye column","inf","list","Eastern Kamerun",
+    "Lieutenant Colonel Morrison’s Lobaye column paired the Moyen-Congo battalion with troops from Oubangui-Chari. The column joined Hutin’s force at Nola before the fighting east of Bertoua resumed in June.",
+    [["Chakoten · French colonial columns, p. 5","https://www.chakoten.dk/wp-content/uploads/2018/01/Franske-og-belgiske-enheder-under-felttoget-i-Kamerun-1914-1916.pdf#page=5"],["Kamerun campaign · Nola and the Moopa fighting","https://denstorekrig1914-1918.dk/wp-content/uploads/2018/08/Felttoget-i-Kamerun-1914-1916.pdf#page=8"]],[
+      G("Lobaye column · Morrison",["inf|bn|2|Bataillon de tirailleurs sénégalais n° 2 · Moyen-Congo|Six companies from the Moyen-Congo garrison|0|6","inf|bn|3|Bataillon de tirailleurs sénégalais n° 3 · Oubangui-Chari"]),
+      G("Adjacent column at Nola",["inf|list|S|Sangha column · Lieutenant Colonel Hutin"])
+    ],"June 1915");
 })();

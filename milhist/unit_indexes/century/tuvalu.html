@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuvalu · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#tuvalu">Unit Indexes</a>
+      <a href="../tuvalu.html">Tuvalu</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="tuvalu">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "colonial": [
+    1900,
+    1938,
+    "Gilbert and Ellice Islands",
+    "gilbert-ellice.svg",
+    {
+      "1900": "uk-union.svg",
+      "1937": "gilbert-ellice.svg"
+    }
+  ],
+  "defence": [
+    1939,
+    1942,
+    "War reaches the Ellice Islands",
+    "gilbert-ellice.svg"
+  ],
+  "bases": [
+    1943,
+    1945,
+    "Forward bases",
+    "gilbert-ellice.svg"
+  ],
+  "postwar": [
+    1946,
+    2000,
+    "Independence and patrols",
+    "tuvalu-national.png",
+    {
+      "1946": "gilbert-ellice.svg",
+      "1976": "uk-union.svg",
+      "1978": "tuvalu-national.png",
+      "1996": "tuvalu-1995.svg",
+      "1997": "tuvalu-national.png"
+    }
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="tuvalu.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="services.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

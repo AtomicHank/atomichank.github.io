@@ -14,7 +14,17 @@
     // A unit in foreign service can carry a different flag from its home territory.
     if(slug==="somalia"&&record?.affiliation==="british"&&y>=1903&&y<1960)
       return "../flags/somalia-"+(y<1950?"1903":y<1952?"1950":"1952")+".svg";
+    if(record?.affiliation==="us"&&["haiti","cuba","dominican-republic","panama","nicaragua","grenada"].includes(slug))
+      return "../flags/united-states"+(y<1908?"-45.svg":y<1912?"-46.svg":y<1959?"-48.svg":y===1959?"-49.svg":".png");
     const serviceFlag={
+      egyptian:"egypt-union",federation:"west-indies-1958",usww2:"united-states-48",nz:"new-zealand-national",
+      usaustralia:"australia-national",australia:"australia-national",india:"india-national",
+      jp:"japan-imperial",japan:"japan-imperial",indonesia:"indonesia-national",un:"western-sahara-un",
+      aden:y>=1937&&y<1963?"yemen-aden":"uk-union",pdry:"yemen-south",yar:"yemen-north",
+      rus:"russia",roc:"china-roc",
+      ma:"morocco-national",mr:"mauritania-1959",polisario:"western-sahara-national",
+      minurso:"western-sahara-un",anyany:"south-sudan-anyanya",
+      splm:y<1995?"south-sudan-spla-1983":y===1995?"south-sudan-spla-1995":"sudan-spla",
       be:"belgium-national","free-france":"france-free",vichy:"france",
       pt:y<1910?"portugal-kingdom":"portugal-national",paigc:"guinea-bissau-paigc",
       mpla:"angola-mpla",fnla:"angola-fnla",unita:"angola-unita",
@@ -157,7 +167,7 @@
   }
   const related=[];
   for(const d of records)for(const g of d.groups)for(const u of g.units){
-    if(u.level!=="list")continue;
+    if(u.level!=="list"&&!u.detailLabel)continue;
     const match=matching.get(d.date+"/"+u.title);
     if(!match||match===d)continue;
     u.link=match.id;

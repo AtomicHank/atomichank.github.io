@@ -87,4 +87,16 @@
     "The army created this separate amphibious battalion under Decree 99/017. Its designation survives in the list of earlier decrees cited by the 2001 reorganisation.",[["Cameroon · 2001 reorganisation, reference to Decree 99/017",bli[1].split("#")[0]]],[
       G("Specialised infantry",["marine|bn|BA|Bataillon spécial amphibie"],"marine")
     ],"1 February 1999");
+  R("colonial",1912,"K","Schutztruppe für Kamerun · personnel establishment","inf","list","German Kamerun",
+    "The 1912 establishment separates commissioned, technical and medical personnel from the African enlisted force. The pay branch included two paymasters and ten assistant paymasters.",
+    [["Deutsche Schutzgebiete · Kamerun, Schutztruppe 1912","https://www.deutsche-schutzgebiete.de/wordpress/projekte/kolonien/kamerun/"]],[
+      G("Command and line troops",[{"kind":"inf","level":"co","short":"K","title":"Commissioned ranks and line troops","roll":[["Staff officers",2,"officer"],["Captains",16,"officer"],["Lieutenants",44,"officer"],["NCOs",70,"rifle"],["African soldiers",1550,"rifle",25]],"note":"","companyRoll":false}]),
+      G("Medical and technical branches",[{"kind":"medical","level":"co","short":"M","title":"Medical service","roll":[["Medical officers",17,"officer"],["Medical NCOs",28,"soldier"]],"note":"","companyRoll":false},
+        {"kind":"support","level":"co","short":"S","title":"Pay and ordnance","roll":[["Pay branch",12,"soldier"],["Ordnance specialists",3,"soldier"],["Gunsmiths",8,"soldier"]],"note":"","companyRoll":false}],"support")
+    ]);
+  R("regional",2000,"UN","Cameroonian civilian police · UN missions","police","list","United Nations operations",
+    "Cameroon contributed 24 police to UN operations in December. The monthly return records no military observers or troop contingent from Cameroon.",
+    [["United Nations · December 2000 national contribution table","https://peacekeeping.un.org/sites/default/files/pk_nationalcontrib_2000-12_p-o-t-tot-rank_dec2000.pdf#page=1"]],[
+      G("National contribution",[{"kind":"police","level":"co","short":"P","title":"Police serving abroad","roll":[["Civilian police",24,"soldier"]],"note":"","companyRoll":false}],"police")
+    ],"December 2000");
 })();

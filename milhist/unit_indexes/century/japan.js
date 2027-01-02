@@ -502,4 +502,12 @@
         "train|bn|18|18th Train Battalion|Kurume"
       ])
     ],"1912–13 station roll");
+  R("overseas",1904,"2","Second Army · Nanshan","army","army","Liaodong Peninsula",
+    "General Oku Yasukata landed with about 38,500 troops. Two battalions of the 1st Division entered Jinzhou on 25 May. A and B distinguish the unnamed battalions. All three divisions took part in the attack at Nanshan the following day.",
+    [["Battle of Nanshan · Japanese Second Army and the landings","https://en.wikipedia.org/wiki/Battle_of_Nanshan"],["Victoria Daily Times · Japanese divisions and artillery, 30 May 1904","https://upload.wikimedia.org/wikipedia/commons/a/aa/Victoria_Daily_Times_%281904-05-30%29_%28IA_victoriadailytimes19040530%29.pdf#page=1"]],[
+      G("Right flank",["inf|list|4|4th Division · Osaka"]),
+      G("Centre",["inf|list|1|1st Division · Tokyo","inf|bn|A|1st Division battalion A · Jinzhou attack","inf|bn|B|1st Division battalion B · Jinzhou attack"]),
+      G("Left flank",["inf|list|3|3rd Division · Nagoya"]),
+      G("Artillery and naval support",["art|reg|4|4th Artillery Regiment","navy|list|G|Gunboats supporting the attack"],"art")
+    ],"25–26 May 1904");
 })();

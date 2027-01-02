@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kiribati · Orders of battle</title>
+  <link rel="stylesheet" href="../germany/army.css">
+  <link rel="stylesheet" href="../germany/empire.css">
+  <link rel="stylesheet" href="../japan/wwi.css">
+  <link rel="stylesheet" href="century.css">
+  <link rel="icon" type="image/svg+xml" href="../../modern/battle-player/compass.svg">
+</head>
+<body>
+  <div class="shell">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../index.html#kiribati">Unit Indexes</a>
+      <a href="../kiribati.html">Kiribati</a>
+      <a id="phase" aria-current="page"></a>
+    </nav>
+    <main data-country="kiribati">
+      <header id="banner"></header>
+      <section id="years" aria-label="Orders of battle"></section>
+      <section id="records" hidden aria-label="Formation directory"></section>
+      <footer id="overview"></footer>
+      <section id="chart" hidden>
+        <div id="intro"></div>
+        <div id="roster"></div>
+        <footer id="notes"></footer>
+      </section>
+      <noscript>Enable JavaScript to see the rosters and unit diagrams.</noscript>
+    </main>
+  </div>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="profiles"></defs></svg>
+  <script type="application/json" id="period-data">{
+  "service": [
+    1900,
+    1918,
+    "Colonial service",
+    "uk-union.svg"
+  ],
+  "interwar": [
+    1919,
+    1938,
+    "Interwar defence",
+    "gilbert-ellice.svg",
+    {
+      "1919": "uk-union.svg",
+      "1937": "gilbert-ellice.svg"
+    }
+  ],
+  "world-war-ii": [
+    1939,
+    1945,
+    "World War II",
+    "gilbert-ellice.svg"
+  ],
+  "postwar": [
+    1946,
+    2000,
+    "Independence and patrols",
+    "kiribati-national.png",
+    {
+      "1946": "gilbert-ellice.svg",
+      "1976": "uk-union.svg",
+      "1979": "kiribati-national.png"
+    }
+  ]
+}</script>
+  <script src="records.js"></script>
+  <script src="kiribati.js"></script>
+  <script src="directory.js"></script>
+  <script src="../japan/graphics.js"></script>
+  <script src="markers.js"></script>
+  <script src="../uk/profiles.js"></script>
+  <script src="../japan/companies.js"></script>
+  <script src="models.js"></script>
+  <script src="../uk/models.js"></script>
+  <script src="services.js"></script>
+  <script src="../japan/roster.js"></script>
+  <script src="../germany/cold-war-gallery.js"></script>
+  <script src="../germany/cold-war-chart.js"></script>
+</body>
+</html>

@@ -112,4 +112,77 @@
     "Army commandos and naval infantry jointly carried out the hostage rescue at the Japanese ambassador’s residence.",[refs.lima],[
       G("Joint rescue force",["inf|list|CE|Army commandos","marine|list|IM|Naval infantry contingent"])
     ],"22 April 1997");
+
+  R("world-war-ii",1939,"EP","Six-division army · establishment","army","army","Peru",
+    "Five ordinary divisions and one special division formed the higher commands. These slots show national branch totals. Each infantry battalion had five companies including one machine-gun company. Each artillery group had three batteries of four guns.",
+    [["League of Nations · 1939 Armaments Year-Book · Peru · composition of the army","https://deriv.nls.uk/dcn23/1939/7130/193971305.23.pdf#page=281"]],[
+      G("Infantry",[
+        "inf|bn|1|Infantry battalion · slot 1|||4",
+        "inf|bn|2|Infantry battalion · slot 2|||4",
+        "inf|bn|3|Infantry battalion · slot 3|||4",
+        "inf|bn|4|Infantry battalion · slot 4|||4",
+        "inf|bn|5|Infantry battalion · slot 5|||4",
+        "inf|bn|6|Infantry battalion · slot 6|||4",
+        "inf|bn|7|Infantry battalion · slot 7|||4",
+        "inf|bn|8|Infantry battalion · slot 8|||4",
+        "inf|bn|9|Infantry battalion · slot 9|||4"
+      ]),
+      G("Cavalry",[
+        "cav|reg|1|Cavalry regiment · slot 1||0|3",
+        "cav|reg|2|Cavalry regiment · slot 2||0|3",
+        "cav|reg|3|Cavalry regiment · slot 3||0|3",
+        "cav|reg|4|Cavalry regiment · slot 4||0|3"
+      ],"cav"),
+      G("Artillery group · slot 1",[
+        {"kind":"art","level":"co","title":"Battery 1","short":"1","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 2","short":"2","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 3","short":"3","pieces":4,"note":"Four guns."}
+      ],"art","bn","1"),
+      G("Artillery group · slot 2",[
+        {"kind":"art","level":"co","title":"Battery 1","short":"1","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 2","short":"2","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 3","short":"3","pieces":4,"note":"Four guns."}
+      ],"art","bn","2"),
+      G("Artillery group · slot 3",[
+        {"kind":"art","level":"co","title":"Battery 1","short":"1","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 2","short":"2","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 3","short":"3","pieces":4,"note":"Four guns."}
+      ],"art","bn","3"),
+      G("Artillery group · slot 4",[
+        {"kind":"art","level":"co","title":"Battery 1","short":"1","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 2","short":"2","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 3","short":"3","pieces":4,"note":"Four guns."}
+      ],"art","bn","4"),
+      G("Artillery group · slot 5",[
+        {"kind":"art","level":"co","title":"Battery 1","short":"1","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 2","short":"2","pieces":4,"note":"Four guns."},
+        {"kind":"art","level":"co","title":"Battery 3","short":"3","pieces":4,"note":"Four guns."}
+      ],"art","bn","5"),
+      G("Air defence and engineers",[
+        "aa|co|AA|Anti-aircraft company",
+        "pioneer|bn|1|Engineer battalion · slot 1",
+        "pioneer|bn|2|Engineer battalion · slot 2",
+        "pioneer|bn|3|Engineer battalion · slot 3",
+        "pioneer|bn|4|Engineer battalion · slot 4"
+      ],"pioneer"),
+      G("Aviation · 80 aircraft",[
+        "air|list|2|Two military training squadrons",
+        "air|list|2|Two naval training squadrons",
+        "air|list|M|Mountain training squadron",
+        "recon|list|M|Mountain reconnaissance squadron"
+      ],"air")
+    ]);
+  R("world-war-ii",1943,"AM","Agrupamiento Mecanizado","armor","command","Peru",
+    "The mechanised group acquired engineer, anti-aircraft and anti-tank companies during 1943. Each carried the number 13. The internal battalion charts illustrate typical organisation.",
+    [["Compendio de la historia general del Ejército · mechanisation","https://www.anlivepa.org/resol_pdf/compendio-de-la-historia-general-del-ejercito.pdf#page=29"]],[
+      G("Manoeuvre",[
+        "armor|bn|T|Batallón de Carros",
+        "recon|list|RE|Grupo de Reconocimiento y Exploración"
+      ],"armor"),
+      G("Companies added during 1943",[
+        "pioneer|co|13|Compañía de Ingeniería 13",
+        "aa|co|13|Compañía Antiaérea 13",
+        "at|co|13|Compañía Antitanque 13"
+      ],"pioneer")
+    ]);
 })();

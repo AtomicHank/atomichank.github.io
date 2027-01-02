@@ -119,4 +119,10 @@
     "A field report cited by the International Court of Justice identifies the battalion’s operational force at Aru. It left for Watsa via Duruba on 14 August.",[congo],[
       G("UPDF field force",["inf|bn|7|7th Infantry Battalion|Operational element"])
     ],"10–14 August 1998");
+  R("colonial",1913,"U","Uganda Protectorate · rifles and constabulary","inf","list","Uganda",
+    "The yearbook lists one King’s African Rifles battalion and a separate armed constabulary. The rifle return counts rank and file only. A police commissioner commanded the constabulary.",
+    [["The Statesman’s Year-Book 1913 · Uganda","https://en.wikisource.org/wiki/Page%3AStatesman%27s_Year-Book_1913.djvu/300"]],[
+      G("Military force",[{"kind":"inf","level":"co","short":"K","title":"King’s African Rifles · one battalion","roll":[["Rank and file",850,"rifle",10]],"note":"","companyRoll":false}]),
+      G("Police command",[{"kind":"police","level":"co","short":"P","title":"Armed constabulary","roll":[["Constabulary",1026,"rifle",9]],"note":"","companyRoll":false}],"police")
+    ],"1913 yearbook");
 })();

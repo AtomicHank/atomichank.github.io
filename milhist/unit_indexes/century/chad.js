@@ -125,4 +125,11 @@
     "The United Nations listed 124 personnel from Chad in the Central African Republic. The chart separates the roles reported in the mission return.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"TD",title:"Chad · 124 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",6,"officer"],["Troops",118,"soldier"]]}])
     ],"17 December 1998");
+  R("world-war-i",1915,"B","Brisset and Ferrandi · northern column","inf","list","Chad to Garoua, Kamerun",
+    "The force from Chad reached Garoua in January, where it joined troops advancing from Nigeria. The four companies retain the numbers given by Mveng.",
+    [["Engelbert Mveng · Histoire du Cameroun, northern column","https://es.scribd.com/document/556558665/Histoire-Du-Cameroun-by-Engelbert-Mveng-Z-lib-org-Epub"],["Chakoten · Garoua campaign, pp. 6–7","https://denstorekrig1914-1918.dk/wp-content/uploads/2018/08/Felttoget-i-Kamerun-1914-1916.pdf#page=7"]],[
+      G("Tirailleurs from Chad",["inf|co|1|1re compagnie · Capt. Thibaut","inf|co|2|2e compagnie · Capt. Chrétien","inf|co|3|3e compagnie · Capt. Rémond","inf|co|12|12e compagnie · Capt. Simonnet"]),
+      G("Mounted elements",["cav|co|S|Spahi squadron · Capt. Godart","cav|list|P|Mounted platoon"],"cav"),
+      G("Support",["art|list|A|Artillery · Capt. Pujas","mg|list|M|Machine-gun section","medical|list|H|Field ambulance · Dr Muraz"],"support")
+    ],"January 1915");
 })();

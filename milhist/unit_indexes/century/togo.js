@@ -134,4 +134,14 @@
     "The United Nations listed 126 personnel from Togo in the Central African Republic. The chart separates the roles reported in the mission return.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"TG",title:"Togo · 126 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",6,"officer"],["Troops",120,"soldier"]]}])
     ],"17 December 1998");
+  R("world-war-i",1915,"P","Togoland · British occupation police","police","list","British occupation zone",
+    "The British recruited about 50 former soldiers of German Togoland into a small police force. This return covers the British zone of the occupied territory.",
+    [["Uirtus · Le corps des agents de maintien de l’ordre au Togo, note 107","https://uirtus.net/wp-content/uploads/2022/09/Le-corps-des-agents-de-maintien-de-lordre-au-Togo-creation-reorganisations-roles-1884-1946.pdf#page=10"]],[
+      G("Local enlistment",[{"kind":"police","level":"co","short":"P","title":"Former German colonial troops","roll":[["Local recruits · about",50,"rifle"]],"note":"","companyRoll":false}],"police")
+    ],"May 1915","british");
+  R("colonial",1910,"P","Polizeitruppe für Togo · reserve established","police","list","German Togoland",
+    "The colonial administration formed a police reserve that included honourably discharged policemen still resident in Togoland. New active recruits had signed on for five years since 1908.",
+    [["Polizeitruppe der Kolonie Togo · enlistment and reserve","https://de.wikipedia.org/wiki/Polizeitruppe_der_Kolonie_Togo"]],[
+      G("Active and reserve establishments",["police|list|P|Polizeitruppe · five-year first engagement","police|list|R|Reserve · locally resident former police"],"police")
+    ]);
 })();

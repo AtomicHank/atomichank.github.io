@@ -125,4 +125,31 @@
     "A military response reproduced by the Inter-American Commission on Human Rights places this unit in the area during the Vargas emergency.",[refs.vargas],[
       G("Army presence",["airborne|bn|422|422nd Parachute Infantry Battalion · Coronel Antonio Nicolás Briceño"])
     ],"21 December 1999");
+
+  R("world-war-ii",1939,"EV","Army reorganisation · nine brigades","army","army","Venezuela",
+    "The yearbook counted 43 infantry battalions in nine brigades. The new Batallón Venezuela was the nucleus for reorganisation. One example shows the battalion chart without assigning unsupported numbers to the other battalions.",
+    [["League of Nations · 1939 Armaments Year-Book · Venezuela · army and National Guard","https://deriv.nls.uk/dcn23/1939/7130/193971305.23.pdf#page=376"]],[
+      G("Infantry",[
+        "inf|list|43|43 battalions in nine brigades",
+        "inf|bn|V|Batallón Venezuela · model formation"
+      ]),
+      G("Cavalry",[
+        "cav|reg|C|Cavalry regiment||0|6"
+      ],"cav"),
+      G("Artillery",[
+        "art|list|5|Five fortress and coastal artillery groups",
+        "art|list|F|Field artillery regiment",
+        "mg|co|MG|Machine-gun company"
+      ],"art"),
+      G("Air regiment",[
+        "air|list|F|Fighter squadron",
+        "air|list|N|Night bombing squadron",
+        "air|list|RB|Reconnaissance and bombing squadron",
+        "air|list|CD|Coastal surveillance and defence squadron"
+      ],"air","reg","A"),
+      G("National Guard",[
+        "police|list|T|Territorial service",
+        "police|list|F|Frontier service"
+      ],"police")
+    ]);
 })();

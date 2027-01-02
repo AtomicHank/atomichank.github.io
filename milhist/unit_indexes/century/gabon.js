@@ -102,4 +102,9 @@
     "The United Nations listed 128 personnel from Gabon in the Central African Republic. The force commander was additional to this figure.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"GA",title:"Gabon · 128 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",8,"officer"],["Troops",120,"soldier"]]}])
     ],"17 December 1998");
+  R("world-war-i",1915,"M","Groupe de Mitzic · Minvoul column","inf","list","Oyem–Minvoul, northern Gabon",
+    "The French campaign archive identifies two companies in the movement on the German post at Minvoul. Captain Pigeaud reported on the approach and Captain Allègre on the evacuation.",
+    [["Service historique de la Défense · Gabon operations, August–September 1915","https://www.servicehistorique.sga.defense.gouv.fr/ark/492941"]],[
+      G("Companies at Minvoul",["inf|co|5|5e compagnie · Captain Pigeaud","inf|co|7|7e compagnie · Captain Allègre"])
+    ],"August–September 1915");
 })();

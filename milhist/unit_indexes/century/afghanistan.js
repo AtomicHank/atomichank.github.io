@@ -90,4 +90,35 @@
     "A 1999 communication circulated at the United Nations reported a foreign formation with its own command. It is listed separately from the Taliban forces. The report does not establish a reliable internal roster.",[["United Nations · A/53/1027, annex","https://digitallibrary.un.org/record/276959"],north],[
       G("Forces reported",["inf|list|T|Taliban field forces","inf|list|055|Foreign 055 Brigade|Separate command"])
     ],"1999","taliban");
+
+  const hamilton=["Angus Hamilton · Afghanistan (1906), p. 321, return at Abdur Rahman’s death","https://www.gutenberg.org/files/73258/73258-h/73258-h.htm#Page_321"];
+  const roll=(kind,short,title,rows,note)=>({kind,level:"co",short,title,roll:rows,note});
+  R("emirate",1901,"A","Army at the succession of Habibullah Khan","army","army","Afghanistan",
+    "Hamilton estimated the peace establishment at the death of Abdur Rahman. The three line arms total 82,000. The separate royal guard adds 6,400. The figures below show average strengths of individual units. The police and permanent tribal auxiliaries appear separately.",[hamilton],[
+      G("80 infantry regiments · 56,000",[roll("inf","I","Infantry regiment",[["Average personnel",700,"rifle",5]],"700 men per regiment.")]),
+      G("40 cavalry regiments · 16,000",[roll("cav","C","Cavalry regiment",[["Average personnel",400,"rifle",4]],"400 men per regiment.")],"cav"),
+      G("100 batteries · 10,000",[{...roll("art","B","Artillery battery · six guns",[["Battery personnel",100,"crew"],["Guns",6,"gun"]],"100 men and six guns per battery."),companyRoll:true}],"art"),
+      G("Royal bodyguard · 6,400",[
+        roll("guards","I","Four infantry regiments",[["One infantry regiment",1000,"rifle",10]],"1,000 per regiment."),
+        roll("cav","C","Three cavalry regiments",[["One cavalry regiment",800,"rifle",8]],"800 per regiment.")
+      ],"guards")
+    ],"October 1901");
+  R("emirate",1901,"L","Police and permanent tribal auxiliaries","police","list","Afghanistan",
+    "Hamilton’s return lists 30,000 police and an equal number of tribal auxiliaries in addition to the army and bodyguard. Together the detailed categories yield 148,400, close to his rounded estimate of 150,000.",[hamilton],[
+      G("Police",[roll("police","P","Police",[["Police personnel",30000,"crew",200]],"Estimated strength of 30,000.")],"police"),
+      G("Permanent tribal auxiliaries",[roll("inf","F","Foot levies",[["Unmounted personnel",20000,"rifle",200]],"20,000 on foot."),roll("cav","M","Mounted levies",[["Mounted personnel",10000,"rifle",100]],"10,000 mounted.")])
+    ],"October 1901");
+  const commandoHistory=["Afghan Commando Forces · formation of the 444th Battalion","https://en.wikipedia.org/wiki/Afghan_Commando_Forces"];
+  R(k,1967,"444","444th Commando Battalion · formation","inf","bn","Kabul",
+    "Sardar Abdul Wali organised the new battalion in the summer of 1967. It became the royal army’s second commando formation. The diagram illustrates the company structure.",[commandoHistory],[
+      G("Royal Afghan Army",["inf|bn|444|444th Commando Battalion"])
+    ],"Summer 1967");
+  R(k,1973,"K","Kabul garrison · end of the monarchy","command","list","Kabul",
+    "A group of officers supported Mohammad Daoud Khan’s takeover. Members of the 444th Commando Battalion occupied the royal residence and airport. The Royal Guard appears on both sides of the published order of battle and is counted once. The unit names identify parent formations. Their full strengths did not necessarily participate.",
+    [["US Embassy Kabul · telegram of 17 July 1973","https://history.state.gov/historicaldocuments/frus1969-76ve08/d4"],["1973 Afghan coup · units involved","https://en.wikipedia.org/wiki/1973_Afghan_coup_d%27%C3%A9tat"],commandoHistory],[
+      G("Elements supporting Daoud",["armor|list|4|4th Tank Brigade","armor|list|15|15th Tank Brigade","inf|bn|444|444th Commando Battalion|Illustrative companies.",
+        "heavy|reg|88|88th Heavy Artillery Regiment|Illustrative battalions and batteries.","police|list|717|717th Civil Disciplinary Unit","airforce|list|AF|Royal Afghan Air Force personnel"]),
+      G("Divided loyalties",["guards|list|RG|Royal Guard Brigade"],"guards"),
+      G("Other royal forces",[...divisions([7,8]),"police|list|G|Regional Gendarmerie"])
+    ],"17 July 1973");
 })();

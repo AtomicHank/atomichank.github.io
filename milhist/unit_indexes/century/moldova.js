@@ -37,4 +37,18 @@
     [mod("Peacekeeping in the Security Zone","https://old.army.md/?action=show&cat=122&lng=3&obj=2827"),mod("Varnița infantry company","https://old.army.md/?action=show&cat=122&lng=3&obj=8316")],[
       G("Peacekeeping units",["inf|bn|1|Infantry battalion · Cocieri","inf|bn|2|Infantry battalion · Coșnița","inf|co|V|Independent infantry company · Varnița"])
     ],"From July 1992");
+
+  R("republic",1994,"MD","National Army · land component","army","army","Republic of Moldova",
+    "An early 1994 survey reports 9,800 personnel. The brigade labels show the number of formations by arm. The reconnaissance battalion’s companies are illustrative.",
+    [["Moldovan Ground Forces · force structure in early 1994","https://en.wikipedia.org/wiki/Moldovan_Ground_Forces"]],[
+      G("Maneuver",[
+        "motor|list|1|Motorised infantry brigade 1",
+        "motor|list|2|Motorised infantry brigade 2",
+        "motor|list|3|Motorised infantry brigade 3"
+      ],"motor"),
+      G("Army troops",[
+        "art|list|A|Artillery brigade",
+        "recon|bn|R|Reconnaissance and assault battalion"
+      ],"recon")
+    ],"Early 1994");
 })();

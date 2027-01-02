@@ -639,4 +639,13 @@
         "inf|list|7|7 SA Infantry Battalion|Elements"
       ])
     ],"September 1998");
+  R("union",1912,"P","Pretoria command · imperial garrison","army","army","Union of South Africa",
+    "The British garrison had an establishment of 11,485 across the Transvaal, Orange Free State and Cape. The Union’s separate defence act of 14 June provided for five permanent mounted regiments.",
+    [["The Statesman’s Year-Book 1913 · Union garrison and Defence Act","https://en.wikisource.org/wiki/Page%3AStatesman%27s_Year-Book_1913.djvu/326"]],[
+      G("Mounted and infantry arms",[{"kind":"cav","level":"co","short":"C","title":"Four cavalry regiments","roll":[["All ranks",2368,"soldier",32]],"note":"","companyRoll":false},
+        "inf|list|6|Six infantry battalions",
+        "cav|list|6|Six mounted infantry companies"],"cav"),
+      G("Artillery and engineers",[{"kind":"art","level":"co","short":"A","title":"Two horse and six field batteries, two garrison companies","roll":[["Artillery personnel",1572,"soldier",12]],"note":"","companyRoll":false},
+        {"kind":"pioneer","level":"co","short":"E","title":"Five engineer companies","roll":[["All ranks",599,"soldier"]],"note":"","companyRoll":false}],"pioneer")
+    ],"Defence Act · 14 June 1912");
 })();

@@ -122,4 +122,9 @@
       G("Combat arms",["inf|list|I|Infantry · about 6,000 personnel","art|reg|A|Artillery regiment","recon|co|AC|Armoured car squadron","armor|co|T|Tank squadron"]),
       G("Other elements",["pioneer|list|E|Field engineer task force","police|list|MP|Military police","support|list|S|Support units"])
     ],"December 2000");
+  R("colonial",1911,"BS","British South Africa Police · Southern Rhodesia","police","list","Southern Rhodesia",
+    "The 1911 survey treats the police as Southern Rhodesia’s military force. It estimates about 990 personnel across three categories, separate from the northern forces.",
+    [["Encyclopædia Britannica 1911 · Rhodesia, Military Forces","https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rhodesia"]],[
+      G("Southern force",[{"kind":"police","level":"co","short":"BS","title":"British South Africa Police","roll":[["Officers",40,"officer"],["NCOs and men",400,"rifle",5],["African police",550,"rifle",5]],"note":"","companyRoll":false}],"police")
+    ],"1911 survey");
 })();

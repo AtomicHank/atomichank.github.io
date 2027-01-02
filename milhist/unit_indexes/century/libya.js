@@ -147,4 +147,14 @@
       G("Aouzou sites",["inf|list|AB|Aouzou base battle group","air|list|AF|Air force elements at the base","inf|list|AV|Aouzou village battle group"]),
       G("Other positions",["inf|list|C|Cazandou platoon","pioneer|list|E|Cazandou engineer troop","inf|list|OM|Oumou battle group","inf|co|OS|Oumshi infantry company","inf|list|RM|Ras El Mia combat team","inf|list|40|Well 40 battle group","inf|list|PK|Korizo Pass section"])
     ],"April–May 1994");
+
+  const appointments=["Turkish Ministry of National Defence · official appointments, p. 80","https://www.msb.gov.tr/Content/Upload/Docs/askeritariharsiv/132-komutanbiyog2.pdf#page=80"];
+  R(ot,1907,"85","85th Tripoli Regiment · second company","inf","reg","Tripolitania",
+    "The Turkish military register records a posting to the second company of the third battalion on 26 February. The company diagram illustrates the recorded subunit. Other companies of the regiment are outside this return.",[appointments],[
+      G("3rd Battalion, 85th Tripoli Regiment",["inf|co|2|2nd Company"],"inf","bn","3")
+    ],"26 February 1907","tr");
+  R(ot,1910,"57","Tripoli Division · 57th Regiment","inf","reg","Ottoman Libya",
+    "The August appointment names the regiment’s fourth battalion. In the subsequent reorganisation the same formation became the third battalion of the 125th Regiment. The company layout is illustrative.",[appointments],[
+      G("57th Regiment",["inf|bn|4|4th Battalion · later 3rd Battalion, 125th Regiment"],"inf","reg","57")
+    ],"30 August 1910","tr");
 })();

@@ -111,4 +111,24 @@
       ...(n===3?[G("Manoeuvre brigades",["armor|list|A|Armoured brigade A","armor|list|B|Armoured brigade B","mech|list|M|Mechanized brigade"],"armor")]:[]),
       G("Divisional troops",["recon|bn|R|Reconnaissance battalion","art|list|A|Artillery brigade","pioneer|list|E|Engineer brigade"],"support")
     ]);
+  R("colonial",1906,"S","Northern Nigeria Regiment · Satiru column","inf","list","Sokoto district",
+    "After the defeat of a mounted detachment in February, the West African Frontier Force assembled this column in March. The three groups together totalled 547.",
+    [["Northern Nigeria Regiment · Satiru concentration","https://en.wikipedia.org/wiki/Northern_Nigeria_Regiment"]],[
+      G("Column strength",[{"kind":"inf","level":"co","short":"S","title":"Field column","roll":[["Officers",21,"officer"],["British NCOs",9,"soldier"],["Rank and file",517,"rifle",11]],"note":"","companyRoll":false}])
+    ],"March 1906","northern");
+  R("interwar",1937,"NR","Nigeria Regiment · six infantry battalions","inf","reg","Royal West African Frontier Force",
+    "Six battalions each had two rifle companies and one support company. The regiment also maintained a depot and a signal training centre. Company labels indicate positions. The battery profile illustrates a howitzer crew.",
+    [["League of Nations · Armaments Year-Book, 1937, p. 189","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=199"]],[
+      G("Infantry battalion 1",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","1"),
+      G("Infantry battalion 2",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","2"),
+      G("Infantry battalion 3",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","3"),
+      G("Infantry battalion 4",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","4"),
+      G("Infantry battalion 5",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","5"),
+      G("Infantry battalion 6",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","support|co|S|Support company"],"inf","bn","6"),
+      G("Regimental troops",["hq|list|HQ|Regimental headquarters",
+        "art|co|A|3.7-inch howitzer battery",
+        "signal|list|S|Signal training centre",
+        "train|list|D|Depot",
+        {"kind":"inf","level":"co","short":"R","title":"Regimental reserve","roll":[["Reserve establishment",1200,"rifle",20]],"note":"","companyRoll":false}],"support")
+    ]);
 })();

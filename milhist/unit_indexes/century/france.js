@@ -705,4 +705,158 @@
     G("Transferred to 7e division blindée",["armor|bn|2|2e régiment de chasseurs|Verdun","art|bn|8|8e régiment d’artillerie|Commercy"],"armor","division",7),
     G("Disbanded at Verdun",["mech|bn|151|151e régiment d’infanterie","at|co|10|10e compagnie antichars"],"mech","list","")
   ],"31 August 1997");
+
+  R("vichy-france",1941,"LV","Levant forces · Vichy command","command","list","Syria and Lebanon",
+    "The German intelligence return assigns troops to three regional commands. It leaves several reserve units unplaced. The status of the 63rd Armoured Platoon was uncertain.",
+    [["Nafziger 941FEAA · Levant commands, 15 May 1941","https://www.generalstaff.org/NAF/Pt_I_1941-1942/941feaa.pdf#page=1"]],[
+      G("Regional commands",[
+        "command|list|N|Northern Syria Command",
+        "command|list|S|Southern Syria Command",
+        "command|list|L|Lebanon Command"
+      ],"command"),
+      G("Assignment unknown",[
+        "inf|bn|1|1st Colonial March Battalion",
+        "armor|list|63|63rd Armoured Platoon|Status uncertain",
+        "art|co|2|2nd Battery · 352nd Motorised Artillery Battalion",
+        "art|co|3|3rd Battery · 352nd Motorised Artillery Battalion",
+        "recon|bn|8|8th Mixed Cavalry and Armour Battalion",
+        "train|list|29|Transport detachment"
+      ],"command")
+    ],"15 May 1941");
+  R("vichy-france",1941,"N","Northern Syria Command","command","corps","Northern Syria and Jazira",
+    "The Djezireh group had five squadrons. The northern cavalry group fielded three more. The artillery groups used 75 mm guns.",
+    [["Nafziger 941FEAA · Levant commands, 15 May 1941","https://www.generalstaff.org/NAF/Pt_I_1941-1942/941feaa.pdf#page=1"]],[
+      G("Infantry",[
+        "inf|bn|1|1 Battalion · 16th Tunisian Tirailleurs",
+        "inf|bn|2|2 Battalion · 16th Tunisian Tirailleurs",
+        "inf|bn|2|2 Battalion · 1st Levant Demi-Brigade",
+        "inf|bn|4|4 Battalion · 1st Levant Demi-Brigade",
+        "inf|bn|5|5 Battalion · 1st Levant Demi-Brigade",
+        "inf|bn|6|6 Battalion · 2nd Levant Demi-Brigade",
+        "inf|bn|8|8 Battalion · 2nd Levant Demi-Brigade"
+      ],"inf"),
+      G("Mounted and mobile forces",[
+        "cav|bn|1|1 Battalion · 1st Moroccan Spahis",
+        "cav|bn|2|2 Battalion · 1st Moroccan Spahis",
+        "recon|bn|2|II/6th Chasseurs d’Afrique",
+        "cav|co|21|Squadron 21 · Djezireh",
+        "cav|co|23|Squadron 23 · Djezireh",
+        "cav|co|24|Squadron 24 · Djezireh",
+        "cav|co|25|Squadron 25 · Djezireh",
+        "cav|co|28|Squadron 28 · Djezireh",
+        "cav|co|19|Squadron 19 · Northern Syria",
+        "cav|co|26|Squadron 26 · Northern Syria",
+        "cav|co|27|Squadron 27 · Northern Syria"
+      ],"cav"),
+      G("Artillery and detachments",[
+        "art|reg|2|2nd Levant Artillery Regiment||5",
+        "art|bn|S|Special Artillery Battalion",
+        "pioneer|list|33|33rd Engineer Battalion detachment",
+        "signal|list|43|43rd Signals Battalion detachment"
+      ],"art")
+    ],"15 May 1941");
+  R("vichy-france",1941,"S","Southern Syria Command","command","corps","Southern Syria",
+    "The 6th Foreign Infantry Regiment had three battalions here and its second battalion in Lebanon. The 10th Brigade drew its infantry from three North African regiments.",
+    [["Nafziger 941FEAA · Levant commands, 15 May 1941","https://www.generalstaff.org/NAF/Pt_I_1941-1942/941feaa.pdf#page=1"]],[
+      G("Infantry",[
+        "inf|bn|1|1 Battalion · 17th Senegalese Tirailleurs",
+        "inf|bn|2|2 Battalion · 17th Senegalese Tirailleurs",
+        "inf|bn|3|3 Battalion · 17th Senegalese Tirailleurs",
+        "inf|bn|1|1 Battalion · 6th Foreign Infantry",
+        "inf|bn|3|3 Battalion · 6th Foreign Infantry",
+        "inf|bn|4|4 Battalion · 6th Foreign Infantry"
+      ],"inf"),
+      G("10th Brigade",[
+        "inf|bn|5|V/1st Moroccan Tirailleurs",
+        "inf|bn|2|II/9th Algerian Tirailleurs",
+        "inf|bn|4|IV/16th Tunisian Tirailleurs"
+      ],"inf"),
+      G("Mounted and mobile forces",[
+        "recon|bn|1|I/7th Chasseurs d’Afrique",
+        "cav|bn|3|3 Battalion · Cavalry regiment",
+        "cav|bn|4|4 Battalion · Cavalry regiment",
+        "cav|bn|1|1 Battalion · Druze Cavalry",
+        "cav|bn|4|4 Battalion · Druze Cavalry",
+        "cav|co|12|Squadron 12 · Circassian group",
+        "cav|co|13|Squadron 13 · Circassian group",
+        "cav|co|14|Squadron 14 · Circassian group",
+        "cav|co|15|Squadron 15 · Circassian group",
+        "cav|co|16|Squadron 16 · Circassian group",
+        "cav|co|17|Squadron 17 · Circassian group",
+        "cav|co|18|Squadron 18 · Circassian group"
+      ],"cav"),
+      G("Supporting units",[
+        "art|bn|2|II/Levant Colonial Artillery",
+        "art|bn|2|2 Battalion · 1st Levant Artillery",
+        "art|bn|5|5 Battalion · 1st Levant Artillery",
+        "pioneer|list|33|Engineer detachment",
+        "signal|list|43|Signals detachment",
+        "train|list|29|Transport detachment",
+        "inf|list|P|Partisan group|Strength unknown"
+      ],"art")
+    ],"15 May 1941");
+  R("vichy-france",1941,"L","Lebanon Command","command","corps","Lebanon",
+    "The Levant artillery included both 75 mm and 105 mm groups. The Chasseurs à Cheval fielded two squadrons.",
+    [["Nafziger 941FEAA · Levant commands, 15 May 1941","https://www.generalstaff.org/NAF/Pt_I_1941-1942/941feaa.pdf#page=1"]],[
+      G("Infantry",[
+        "inf|bn|1|1 Battalion · 9th Algerian Tirailleurs",
+        "inf|bn|3|3 Battalion · 9th Algerian Tirailleurs",
+        "inf|reg|22|22nd Algerian Tirailleurs||3",
+        "inf|reg|24|24th Mixed Colonial Infantry||3",
+        "inf|bn|2|II/6th Foreign Infantry",
+        "inf|reg|3|3rd Levant Demi-Brigade||3",
+        "inf|bn|1|1st Levant Battalion"
+      ],"inf"),
+      G("Artillery",[
+        "art|bn|1|1 Battalion · Levant Colonial Artillery",
+        "art|bn|3|3 Battalion · Levant Colonial Artillery",
+        "art|bn|4|4 Battalion · Levant Colonial Artillery",
+        "art|bn|5|5 Battalion · Levant Colonial Artillery",
+        "art|bn|1|1 Battalion · 1st Levant Artillery",
+        "art|bn|3|3 Battalion · 1st Levant Artillery",
+        "art|bn|4|4 Battalion · 1st Levant Artillery"
+      ],"art"),
+      G("Cavalry and detachments",[
+        "cav|bn|3|III/4th Tunisian Spahis",
+        "cav|bn|1|1 Battalion · Mixed Levant Spahis",
+        "cav|bn|2|2 Battalion · Mixed Levant Spahis",
+        "recon|bn|1|I/6th Chasseurs d’Afrique",
+        "recon|bn|2|II/7th Chasseurs d’Afrique",
+        "cav|co|1|Squadron 1 · Lebanese Chasseurs à Cheval",
+        "cav|co|2|Squadron 2 · Lebanese Chasseurs à Cheval",
+        "pioneer|list|33|Engineer detachment",
+        "pioneer|list|1|1st Indochinese Construction Battalion detachment",
+        "pioneer|list|–|Additional construction detachment",
+        "signal|list|43|Signals detachment"
+      ],"cav")
+    ],"15 May 1941");
+  R("provisional-government",1944,"2","2e Division Blindée · Leclerc","armor","division","Liberation of France",
+    "The three tank regiments operated as battalions. The marching regiment from Chad provided three infantry battalions. Vehicle silhouettes indicate roles.",
+    [["2e Division Blindée · organisation in France","https://en.wikipedia.org/wiki/2nd_Armored_Division_%28France%29"]],[
+      G("Armour and reconnaissance",[
+        "recon|bn|1|1er Régiment de Marche de Spahis Marocains|M3 Stuart",
+        "armor|bn|12|12e Chasseurs d’Afrique|M4 Sherman",
+        "armor|bn|12|12e Cuirassiers|M4 Sherman",
+        "armor|bn|501|501e Régiment de Chars de Combat|M4 Sherman",
+        "at|bn|FM|Régiment Blindé de Fusiliers-Marins|M10 tank destroyers"
+      ],"armor"),
+      G("Infantry and artillery",[
+        "motor|reg|T|Régiment de Marche du Tchad|Half-tracks|3",
+        "art|bn|3|I/3e Artillerie Coloniale|M7",
+        "art|bn|40|I/40e Artillerie Nord-Africaine|M7",
+        "art|bn|64|IV/64e Artillerie|M8",
+        "aa|bn|22|22e Groupe Colonial de FTA"
+      ],"motor"),
+      G("Division services",[
+        "hq|co|97|97e Compagnie de Quartier Général",
+        "pioneer|bn|13|13e Bataillon du Génie",
+        "signal|co|S|97/84e Compagnie de Transmissions",
+        "train|co|197|197e Compagnie de Transport",
+        "train|co|297|297e Compagnie de Transport",
+        "train|co|397|397e Compagnie de Circulation Routière",
+        "support|list|497|497e Compagnie de Services",
+        "support|list|15|15e Groupe de Réparations",
+        "medical|bn|13|13e Bataillon Médical"
+      ],"support")
+    ]);
 })();

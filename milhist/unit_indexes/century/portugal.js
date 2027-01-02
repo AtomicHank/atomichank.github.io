@@ -29,4 +29,35 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("democracy",2000,"UNT","UNTAET · UN Transitional Administration in East Timor","command","list","East Timor",
+    "The return counts all military personnel including observers. The national figure does not specify their distribution among units.",
+    [["UN Security Council · S/2000/738, paragraph 55","https://digitallibrary.un.org/record/419525/files/S_2000_738-EN.pdf#page=8"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["All military personnel",759,"soldier",3]],note:"759 personnel in the national return."}
+      ],"command")
+    ],"July 2000");
+
+  R("monarchy",1910,"16","16th Infantry Regiment · Lisbon rising","inf","reg","Lisbon",
+    "The contemporary account identifies soldiers and corporals of Infantry Regiment 16 at the start of the rising. The diagrams show a model regiment. The entire regiment did not necessarily participate.",
+    [["Lisbon Municipal Library · Ecos da Revolução, Infantry Regiment 16","https://hemerotecadigital.cm-lisboa.pt/raridadesbibliograficas/EcosdaRevolucao/EcosdaRevolucao_master/EcosdaRevolucao.pdf#page=6"]],[
+      G("Army garrison",[
+        "inf|reg|16|Regimento de Infantaria 16"
+      ],"inf")
+    ],"October 1910");
+
+  R("first-republic",1918,"2","2nd Portuguese Division · Battle of the Lys","inf","division","Portuguese Expeditionary Corps · Flanders",
+    "The front held by the division extended across three brigade sectors. The 6th relieved the 3rd at Fauquissart on 8 April. The 3rd remained with the division in reserve.",
+    [["Vasco de Carvalho · Portuguese order of battle on 9 April 1918","https://hemerotecadigital.cm-lisboa.pt/RaridadesBibliograficas/A2aDivisaoPortuguesanaBatalhadoLys_VascodeCarvalho/A2aDivisaoPortuguesanaBatalhadoLys_VascodeCarvalho_master/A2aDivisaoPortuguesanaBatalhadoLys.pdf#page=68"],
+      ["Ilustração Portuguesa · Batalha de La Lys","https://hemerotecadigital.cm-lisboa.pt/OBRAS/IlustracaoPort/1918/N648/N648_master/N648.pdf#page=3"],
+      ["International Encyclopedia of the First World War · Battle of the Lys","https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958745/pdf/1914-1918-Online-lys_battle_of_the-2019-01-11.pdf#page=1"]],[
+      G("Forward brigades",[
+        "inf|list|4|4th Infantry Brigade",
+        "inf|list|5|5th Infantry Brigade",
+        "inf|list|6|6th Infantry Brigade|Fauquissart"
+      ],"inf"),
+      G("Reserve",[
+        "inf|list|3|3rd Infantry Brigade"
+      ],"inf")
+    ],"9 April 1918");
 })();

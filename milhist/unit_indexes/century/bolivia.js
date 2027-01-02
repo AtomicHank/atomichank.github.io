@@ -45,4 +45,35 @@
       G("Other battalions",["airborne|bn|P|Paratroop battalion",...Array.from({length:6},(_,i)=>`pioneer|bn|${i+1}|Engineer battalion ${i+1}`)]),
       G("Artillery",["art|list|3|Three artillery regiments|Battalion-sized units","art|list|5|Five artillery batteries"])
     ]);
+
+  R("chaco",1934,"CS","Cañada Strongest · Bolivian divisions","army","army","Chaco Boreal",
+    "The 9th Division fielded six regiments. The 8th and 3rd Divisions had three each. Two named regiments of the 3rd took part in the northern envelopment. The regimental drill-down illustrates organisation below the documented formations.",
+    [["Cañada Strongest · forces and battle narrative","https://es.wikipedia.org/wiki/Batalla_de_Ca%C3%B1ada_Strongest"]],[
+      G("3rd Division · identified regiments",[
+        "inf|reg|1|RI 1 · Jordán|Colonel Demetrio Ramos",
+        "inf|reg|4|RI 4 · Loa|Lieutenant Colonel Julio Bretel"
+      ],"inf","division","3"),
+      G("Other divisional commands",[
+        "inf|list|8|8th Division · three regiments",
+        "inf|list|9|9th Division · six regiments"
+      ])
+    ],"May 1934");
+  R("revolution",1953,"EB","Regular army after the revolution","army","army","Bolivia",
+    "The army fell to about 5,000 men, including an estimated 1,000 retained officers. Workers’ and peasant militias assumed much of its former role. Both schools below continued to operate.",
+    [["Library of Congress · Bolivia, post-revolutionary army","https://tile.loc.gov/storage-services/master/frd/frdcstdy/bo/boliviacountryst00huds_0/boliviacountryst00huds_0.pdf#page=268"]],[
+      G("Estimated regular strength",[
+        {"kind":"inf","level":"co","short":"EB","title":"Regular army","roll":[["All ranks",5000,"rifle",10]],"note":"Approximate total including officers.","companyRoll":false}
+      ]),
+      G("Military education",[
+        "hq|list|EA|School of Arms",
+        "hq|list|EM|Marshal Andrés de Santa Cruz Command and Staff School · Cochabamba"
+      ],"hq")
+    ]);
+  R("revolution",1963,"FFL","Fuerza Fluvial y Lacustre","navy","command","Bolivian rivers and lakes",
+    "The new river and lake force drew much of its manpower from the army. Personnel strength applies to the force as a whole.",
+    [["Library of Congress · Bolivia, formation of the river and lake force","https://tile.loc.gov/storage-services/master/frd/frdcstdy/bo/boliviacountryst00huds_0/boliviacountryst00huds_0.pdf#page=269"]],[
+      G("Initial establishment",[
+        {"kind":"navy","level":"co","short":"FFL","title":"River and lake force","roll":[["Personnel",1800,"crew",10],["Patrol boats",4,"ship"]],"note":"The United States supplied four patrol boats.","companyRoll":false}
+      ],"navy")
+    ],"January 1963");
 })();

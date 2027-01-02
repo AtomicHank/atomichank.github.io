@@ -22,4 +22,104 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("post-cold-war",1997,"UNM","UNMOT · UN Mission of Observers in Tajikistan","command","list","Tajikistan",
+    "The mission comprised 28 military observers from nine countries and 54 civilian staff.",
+    [["UN Security Council · S/1997/198, paragraph on mission strength","https://digitallibrary.un.org/record/231795/files/S_1997_198-EN.pdf#page=3"]],[
+      G("National contingent",[
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",5,"officer",1]],note:"5 personnel in the national return."}
+      ],"command")
+    ],"March 1997");
+  R("post-cold-war",1998,"UNO","UNOMIG · UN Observer Mission in Georgia","command","list","Georgia",
+    "The mission reported 98 military observers. This detail shows only the national contribution.",
+    [["UN Security Council · S/1998/1012, annex","https://digitallibrary.un.org/record/262837/files/S_1998_1012-EN.pdf#page=13"]],[
+      G("National contingent",[
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",4,"officer",1]],note:"4 personnel in the national return."}
+      ],"command")
+    ],"23 October 1998");
+
+  R("early",1911,"G","Mountain brigades · Truppenordnung 1911","inf","list","Alpine districts",
+    "The reorganisation created four mountain brigades with 21 battalions in total. Each brigade belonged to a field division.",
+    [["Swiss 3rd Division · mountain formations under TO 11","https://de.wikipedia.org/wiki/Felddivision_3"]],[
+      G("Divisional assignments",[
+        "inf|list|3|Mountain Brigade 3|1st Division · Valais and Vaud",
+        "inf|list|9|Mountain Brigade 9|3rd Division · Bernese Oberland",
+        "inf|list|15|Mountain Brigade 15|5th Division · central Switzerland and Ticino",
+        "inf|list|18|Mountain Brigade 18|6th Division · Graubünden"
+      ],"inf")
+    ]);
+  R("cold-war",1962,"12","12th Mountain Division · Army 61","inf","division","3rd Mountain Army Corps",
+    "The former 12th Mountain Brigade expanded into a division. The two artillery regiments remained separate until 1979.",
+    [["Festung Oberland · Gebirgsdivision 12","https://www.festung-oberland.ch/bunker_festungen/gebirgsdivision-12/"]],[
+      G("Mountain infantry",[
+        "inf|reg|35|Mountain Infantry Regiment 35|St. Gallen and Glarus",
+        "inf|reg|36|Mountain Infantry Regiment 36|Graubünden",
+        "inf|reg|37|Mountain Infantry Regiment 37|Zurich"
+      ],"inf"),
+      G("Artillery and support",[
+        "art|reg|12|Artillery Regiment 12",
+        "art|reg|16|Artillery Regiment 16",
+        "pioneer|list|E|Engineers",
+        "signal|list|S|Signals",
+        "at|list|AT|Anti-tank troops",
+        "aa|list|AD|Air defence",
+        "train|list|T|Train troops"
+      ],"art")
+    ]);
+
+  R("world-war-ii",1939,"11","Mountain Brigade 11","inf","brigade","Upper Valais · Simplon and Grimsel",
+    "The mobilisation order assigned the Simplon sector to the brigade. The three mountain regiments are shown separately from the border regiment formed later. Personnel below the named units are illustrative.",
+    [["Festung Oberland · Mountain Brigade 11 and its wartime organisation","https://www.festung-oberland.ch/sperren/grenzbrigade-11/"]],[
+      G("Mountain Infantry Regiment 10",[
+        "inf|bn|110|Battalion 110 · Mountain Fusiliers",
+        "inf|bn|40|Battalion 40 · Mountain Fusiliers"
+      ],"inf"),
+      G("Mountain Infantry Regiment 17",[
+        "inf|bn|34|Mountain Fusilier Battalion 34|Simmental",
+        "inf|bn|35|Mountain Fusilier Battalion 35|Kandertal",
+        "inf|bn|36|Mountain Fusilier Battalion 36|Oberhasli"
+      ],"inf"),
+      G("Mountain Infantry Regiment 18",[
+        "inf|bn|88|Battalion 88 · Mountain Fusiliers",
+        "inf|bn|89|Battalion 89 · Mountain Fusiliers",
+        "recon|co|41|Cyclist Company 41",
+        "art|co|11|Motor Infantry Gun Company 11",
+        "recon|co|11|Motorcycle Company 11",
+        "mg|co|11|Motor Machine Gun Company 11"
+      ],"inf"),
+      G("Mountain Artillery Group 3",[
+        "art|co|3|Mountain Battery 3",
+        "art|co|7|Mountain Battery 7"
+      ],"art"),
+      G("Motor Gun Group 27",[
+        "art|co|78|Motor Gun Battery 78",
+        "art|co|77|Motor Gun Battery 77"
+      ],"art")
+    ],"September 1939");
+  R("world-war-i",1914,"K","Cavalry Division · August deployment","cav","division","Swiss frontier mobilisation",
+    "The first wartime allocation combined Cavalry Brigades 2 and 4. Brigade 3 appears separately in the order and is excluded here.",
+    [["General Wille · report on active service, initial deployment","https://www.fschuppisser.ch/ch1wk/willeberichtaktivdienst.pdf#page=159"]],[
+      G("Mounted brigades",[
+        "cav|list|2|Cavalry Brigade 2",
+        "cav|list|4|Cavalry Brigade 4"
+      ],"cav")
+    ],"August 1914");
+  const fieldCompanies1936=()=>[
+    ...[1,2,3].map(n=>({kind:"inf",short:String(n),title:"Rifle Company "+n,
+      layout:{platoons:4,groups:5,sizes:[9,9,9,8,8],branches:["inf","inf","inf","mg","mg"]},
+      note:"Four platoons. Each automatic rifle group carries one automatic rifle. Command figures are illustrative."})),
+    {kind:"mg",short:"MG",title:"Machine Gun Company",
+      layout:{platoons:3,strength:3,crew:4,echelon:"section"},
+      note:"Three sections of three guns. Crew figures are illustrative."}
+  ];
+  R("interwar",1936,"EL","First-line infantry regiment · field establishment","inf","reg","Elite infantry · standard regiment",
+    "Of the 37 first-line infantry regiments, all but one had three battalions. Each rifle platoon had three nine-man rifle groups and two eight-man automatic rifle groups. The machine-gun company had nine guns. Leaders and crew strengths are illustrative.",
+    [["League of Nations · Armaments Year-Book 1937 · Switzerland","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=790"],
+      ["League of Nations · Swiss infantry companies and platoons, p. 781","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=791"]],[
+      G("Field battalions",[
+        {kind:"inf",level:"bn",short:"1",title:"Rifle Battalion 1",subunits:fieldCompanies1936()},
+        {kind:"inf",level:"bn",short:"2",title:"Rifle Battalion 2",subunits:fieldCompanies1936()},
+        {kind:"inf",level:"bn",short:"3",title:"Rifle Battalion 3",subunits:fieldCompanies1936()}
+      ],"inf")
+    ]);
 })();

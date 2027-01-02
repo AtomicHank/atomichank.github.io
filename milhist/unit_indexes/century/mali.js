@@ -95,4 +95,19 @@
     "The United Nations listed 130 personnel from Mali in the Central African Republic. The total includes six civilian police observers.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"ML",title:"Mali · 130 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",5,"officer"],["Troops",119,"soldier"],["Civilian police observers",6,"guard"]]}])
     ],"17 December 1998");
+  R("world-war-i",1915,"2","Bataillon no 2 · Dédougou column","inf","bn","French Sudan to Yankasso",
+    "The Timbuktu battalion detached two marching companies for the Dédougou column. The first lost its officers at Yankasso. These companies formed a field detachment during the Bani-Volta uprising.",
+    [["Bataillon des confins soudanais · campaign history, 1915–1917","https://fr.wikipedia.org/wiki/Bataillon_des_confins_soudanais"]],[
+      G("Demi-bataillon de marche",["inf|co|1|1re compagnie de marche","inf|co|2|2e compagnie de marche"],"inf","bn","2")
+    ],"23 December 1915");
+  R("interwar",1920,"2","2e RTS · French Sudan after the Volta transfer","inf","reg","Kati and Ségou",
+    "Lieutenant Colonel de Fajolle’s regiment gave up its Upper Volta companies to form the 6th Battalion. The regimental history places its two interwar battalions at Kati and Ségou.",
+    [["2e RTS · commanders and interwar battalions","https://fr.wikipedia.org/wiki/2e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais"],["6e BTS · 1 April formation","https://fr.wikipedia.org/wiki/Bataillon_autonome_de_Haute-Volta"]],[
+      G("French Sudan battalions",["inf|bn|1|1er bataillon · Kati","inf|bn|2|2e bataillon · Ségou"])
+    ],"April 1920");
+  R("world-war-ii",1945,"S","Régiment du Soudan · frontier battalion attached","inf","reg","French Sudan",
+    "The frontier battalion came under the Sudan regiment in January. It had carried the name Bataillon des confins soudanais since October 1940 and disbanded on 31 December 1945.",
+    [["BTS n° 2 · attachment and dissolution","https://fr.wikipedia.org/wiki/Bataillon_des_confins_soudanais"],["2e RTS · wartime regiment","https://fr.wikipedia.org/wiki/2e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais"]],[
+      G("Regimental command and attachment",["hq|list|S|Régiment de tirailleurs sénégalais du Soudan","inf|bn|BC|Bataillon des confins soudanais · former BTS n° 2"])
+    ],"January 1945");
 })();

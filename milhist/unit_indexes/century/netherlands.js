@@ -170,4 +170,31 @@
     G("Infantry companies",["airborne|co|B|B Company","airborne|co|C|C Company"],"inf","list",""),
     G("Detachments",["recon|list|R|Reconnaissance platoon","pioneer|list|EOD|Explosive ordnance disposal","air|list|FAC|Forward air controllers"],"inf","list","")
   ],"1995 · Srebrenica enclave");
+
+  R("cold-war",1950,"ND","Netherlands Detachment United Nations","inf","bn","Pusan and Taegu, Korea",
+    "The Netherlands selected 646 volunteers for Lieutenant Colonel Den Ouden’s battalion. It disembarked at Pusan on 23 November and went to the UN camp at Taegu.",
+    [["Korean Ministry of Patriots and Veterans Affairs · Netherlands","https://www.mpva.go.kr/english/contents.do?key=1313"]],[
+      G("Expeditionary battalion",[
+        {kind:"inf",level:"co",short:"ND",title:"Dutch battalion · original volunteers",roll:[["All ranks",646,"rifle",2]]},
+        "inf|bn|B|Infantry battalion|Illustrative company structure"
+      ],"inf")
+    ],"November 1950");
+  R("post-cold-war",1996,"UNA","UNAVEM · Angola Verification Mission III","command","list","Angola",
+    "The civilian police in the UN return appear separately from the military observers and staff.",
+    [["UN Security Council · S/1996/248, annex","https://digitallibrary.un.org/record/209413/files/S_1996_248-EN.pdf#page=9"]],[
+      G("National contingent",[
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",15,"officer",1]],note:"15 personnel in the national return."},
+        {kind:"hq",level:"co",short:"HQ",title:"Staff officers",roll:[["Staff officers",8,"officer",1]],note:"8 personnel in the national return."},
+        {kind:"police",level:"co",short:"P",title:"Civilian police",roll:[["Police",8,"officer",1]],note:"8 personnel in the national return."}
+      ],"command")
+    ],"29 March 1996");
+
+  R("world-war-i",1918,"1","1st Infantry Regiment · Harskamp","inf","reg","Harskamp training camp",
+    "The camp account identifies soldiers of the Eerste Regiment Infanterie during the October disturbances. The regiment is shown with a model battalion structure. The account does not place every company in camp.",
+    [["Digibron · Muitende militairen in Harskamp","https://www.digibron.nl/viewer/collectie/Digibron/id/tag%3ATerdege%2C19881026%3Anewsml_7208503bb8c45fab0504dd7d386619fb"],
+      ["Opstand in Harskamp · 25 October 1918","https://www.redactie-communicatie.nl/wp-content/uploads/Nederland-WO-I.pdf#page=381"]],[
+      G("Mobilised troops",[
+        "inf|reg|1|Eerste Regiment Infanterie"
+      ],"inf")
+    ],"25 October 1918");
 })();

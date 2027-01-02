@@ -78,4 +78,15 @@
     "The ECOMOG operations staff reported 500 personnel from Niger. This is a contingent strength, including support, with no breakdown by company.",[ecowas],[
       G("West African monitoring force",[{kind:"inf",level:"co",short:"NE",title:"Niger · 500 personnel",note:"Each figure represents five members of the contingent.",roll:[["Personnel",500,"soldier",5]]}])
     ],"January 1997");
+  R("world-war-i",1917,"M","Mourin column · relief of Agadez","inf","list","Zinder to Agadez",
+    "Lieutenant Colonel Mourin assembled the relief force over about six weeks. The column reached the French garrison on 3 March after nearly three months of siege. The return gives column strength and 1,800 camels.",
+    [["Agadez · the Kaoussen siege and relief column","https://bu-documents.univ-reims.fr/theses/exl-doc/GED00000355.pdf#page=13"]],[
+      G("Relief column",[{"kind":"inf","level":"co","short":"M","title":"Column personnel","roll":[["Column strength",1250,"rifle",10]],"note":"","companyRoll":false},
+        "train|list|T|Camel train · 1,800 animals"])
+    ],"3 March 1917");
+  R("regional",1999,"AN","Nigerien army · former combatants integrated","army","list","Niger",
+    "A March report put the number of former combatants integrated into the army at 1,400. Fourteen former rebel fronts still disputed the implementation of the peace settlement. The count covers the reported intake alone.",
+    [["Notre Dame Peace Accords Matrix · Niger military reform, 1999","https://peaceaccords.nd.edu/provision/military-reform-agreement-between-the-republic-niger-government-and-the-ora"]],[
+      G("Army intake",[{"kind":"army","level":"co","short":"AN","title":"Former combatants in the national army","roll":[["Reported integrations",1400,"soldier",10]],"note":"","companyRoll":false}],"army")
+    ],"March 1999");
 })();

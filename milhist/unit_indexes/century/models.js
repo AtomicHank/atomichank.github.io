@@ -8,17 +8,23 @@
   const kar=["kenya","uganda","malawi","tanzania"].includes(slug)&&force!=="de";
   const frontier=["ghana","gambia","sierra-leone","nigeria"].includes(slug);
   const southern=["botswana","zambia","zimbabwe","namibia"].includes(slug)&&force!=="de"&&phase!=="german"&&!["swapo","zipra","zanla"].includes(force);
-  const commonwealth=kar||frontier||southern||force==="british"&&["somalia","sudan","eritrea"].includes(slug)||["canada","australia","india","new-zealand","sri-lanka","pakistan","bangladesh","malaysia","guyana","nepal","oman"].includes(slug)||slug==="united-arab-emirates"&&phase==="trucial"||slug==="myanmar"&&y<1946&&!["bda","bna"].includes(index.current.affiliation)||slug==="singapore"&&y<1965||slug==="south-africa"&&y>=1910&&y<=1945||y<1946&&["malta","cyprus"].includes(slug);
+  const colonialBritish=slug==="mauritius"&&y<1968||slug==="seychelles"&&y<1976||
+    slug==="lesotho"&&y<1966||slug==="eswatini"&&y<1968||slug==="madagascar"&&force==="british";
+  const westIndies=["antigua-and-barbuda","bahamas","barbados","dominica","grenada","jamaica","saint-kitts-and-nevis","saint-lucia","saint-vincent-and-the-grenadines","trinidad-and-tobago","belize"].includes(slug)&&force!=="us";
+  const alliedService=["nz","usaustralia","australia","india","federation"].includes(force)||
+    force==="british"&&["brunei","maldives","palestine","yemen","timor-leste",...["fiji","kiribati","marshall-islands","micronesia","nauru","palau","papua-new-guinea","samoa","solomon-islands","tonga","tuvalu","vanuatu","cook-islands","niue"]].includes(slug)||
+    ["tonga","fiji","papua-new-guinea","cook-islands","niue"].includes(slug)&&!["jp","japan","usww2","de"].includes(force);
+  const commonwealth=slug==="yemen"&&force==="british"||westIndies||alliedService||colonialBritish||kar||frontier||southern||force==="british"&&["somalia","sudan","eritrea"].includes(slug)||["canada","australia","india","new-zealand","sri-lanka","pakistan","bangladesh","malaysia","guyana","nepal","oman"].includes(slug)||slug==="united-arab-emirates"&&phase==="trucial"||slug==="myanmar"&&y<1946&&!["bda","bna"].includes(index.current.affiliation)||slug==="singapore"&&y<1965||slug==="south-africa"&&y>=1910&&y<=1945||y<1946&&["malta","cyprus"].includes(slug);
   const finn=slug==="finland"&&y>=1939&&y<=1940;
-  const redArmy=slug==="soviet-union";
-  const sovietEquipment=red||["angola","mozambique"].includes(slug)&&y>=1975&&!["pt","fnla","unita","renamo"].includes(force)||slug==="tanzania"&&y>=1978||slug==="somalia"&&phase==="republic"||slug==="ethiopia"&&phase==="derg"||slug==="iraq"&&y>=1963||slug==="algeria"&&y>=1963||slug==="libya"&&y>=1970||["belarus","ukraine","moldova","georgia","armenia","azerbaijan"].includes(slug);
+  const redArmy=slug==="soviet-union"||red&&["kazakhstan","kyrgyzstan","tajikistan","turkmenistan","uzbekistan"].includes(slug);
+  const sovietEquipment=red||y>=1992&&["kazakhstan","kyrgyzstan","tajikistan","turkmenistan","uzbekistan"].includes(slug)||["angola","mozambique"].includes(slug)&&y>=1975&&!["pt","fnla","unita","renamo"].includes(force)||slug==="tanzania"&&y>=1978||slug==="somalia"&&phase==="republic"||slug==="ethiopia"&&phase==="derg"||slug==="iraq"&&y>=1963||slug==="algeria"&&y>=1963||slug==="libya"&&y>=1970||["belarus","ukraine","moldova","georgia","armenia","azerbaijan"].includes(slug);
   const swiss=slug==="switzerland";
   const bulgarian=slug==="bulgaria";
-  const japan=slug==="japan";
+  const japan=slug==="japan"||["jp","japan"].includes(force)||slug==="taiwan"&&y<=1945&&force!=="roc";
   const mashhad=slug==="iran"&&y===1930;
   const jna=slug==="yugoslavia"&&y===1990;
   const wheels=(xs,y,r)=>xs.map(x=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join("");
-  const camelCorps=["somalia","sudan","kenya","chad","cameroon","mali","niger"].includes(slug);
+  const camelCorps=["mauritania","western-sahara","somalia","sudan","kenya","chad","cameroon","mali","niger"].includes(slug);
   if(camelCorps){
     document.getElementById("profiles").innerHTML+=`
       <symbol id="uk-camel" viewBox="0 0 200 168">
@@ -77,7 +83,77 @@
         <path d="M80 86H292V103L264 126H117L80 103ZM89 94V100L119 121H263L286 101V94Z" fill-rule="evenodd"/>
       </symbol>`;
   }
-  if(slug==="sri-lanka"&&y===1995||slug==="angola"&&y>=1975){
+  if(slug==="taiwan"&&y===1958){
+    const tandem='<path d="M88 68H192L277 97H299V104H266L182 85H89Z"/>'+wheels([105,146],86,19);
+    document.getElementById("profiles").innerHTML+=`
+      <symbol id="uk-longtom" viewBox="0 0 302 110">
+        <path d="M3 19L95 35L95 33L151 42L153 37L178 41L175 62L149 58L146 64L83 52L84 47L95 47L95 44L2 25Z
+          M112 48L140 52L154 68L174 72L160 79H96L102 57Z"/>${tandem}
+      </symbol>
+      <symbol id="uk-how203" viewBox="0 0 302 110">
+        <path d="M43 1L110 28L114 24L144 36L149 31L175 42L165 63L135 50L130 56L93 39L94 35L39 12Z
+          M94 36L134 49L161 73L93 77L105 51Z"/>${tandem}
+      </symbol>
+      <symbol id="uk-how240" viewBox="0 0 306 160">
+        <path d="M18 1L115 48L119 42L177 69L181 63L219 81L204 114L164 95L149 108L62 65L68 54L115 72L116 66L11 14Z
+          M135 75L178 95L189 132H86L93 107L110 98Z
+          M45 126H215L278 144H304V155H265L160 148H23V140H46Z"/>
+        <path d="M76 62L129 117M92 57L149 112" stroke="#000" stroke-width="8"/>
+      </symbol>
+      <symbol id="uk-m41" viewBox="0 0 350 140">
+        <path d="M2 32H24L25 36H104L124 28H141L158 18H201L211 24H240L227 51H191V59H292L333 75V88H69V80L133 58H151V53L129 50L114 43H24L22 47H2Z
+          M168 23V13H182V9H195V18L216 28H185ZM205 23V2H208V24ZM306 66V52H320V72Z"/>
+        <path d="M77 87H332L306 121Q299 134 281 134H141Q122 134 112 121Z" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M95 87L130 113H297L322 82Z"/>${wheels([131,170,208,246,284],112,18)}
+        ${wheels([96,317],93,13)}
+      </symbol>`;
+  }
+  if(slug==="taiwan"&&y===1949){
+    document.getElementById("profiles").innerHTML+=`
+      <symbol id="uk-stuart" viewBox="0 0 300 152">
+        <path d="M37 78L79 48H162L176 54H226V45H274L282 58V79H294V88H25V78Z
+          M84 51V24L101 12H154L180 26H198V47H181L166 53ZM101 14V8H135V14Z
+          M81 25H90V39H75V35H9V30H75V24ZM157 17V4H162V22ZM139 6H185V9H139Z"/>
+        <path d="M49 85H268Q298 88 284 112L268 134Q264 143 247 143H92Q78 143 62 130L30 110Q17 87 49 85Z" fill="none" stroke="#000" stroke-width="7"/>
+        <path d="M51 83H265L254 108H86ZM79 102H137V117H79ZM173 102H231V117H173Z"/>
+        <circle cx="45" cy="99" r="15"/><circle cx="262" cy="116" r="21"/>
+        ${wheels([89,126,185,222],124,16)}
+      </symbol>`;
+  }
+  if(slug==="djibouti"&&y===1939){
+    // Renault FT, high forward idler, narrow turret and rear trench tail.
+    document.getElementById("profiles").innerHTML+=`
+      <symbol id="uk-ft" viewBox="0 0 300 144">
+        <path d="M56 77L78 62H90L102 48H162L176 61L221 77L222 108H44Z
+          M96 53V32L107 18H142L156 30V53ZM110 20V12L117 6H134L140 12V20Z
+          M101 30H83V47H101ZM83 34H60V41H83Z
+          M208 99L254 118L273 107L296 99L298 106L255 130L207 115Z"/>
+        <path fill-rule="evenodd" d="M37 68L195 79Q221 80 239 107Q249 130 224 139H57L18 120Q-1 104 13 83Q19 70 37 68Z
+          M38 77L193 88Q213 89 230 111Q238 125 221 130H59L24 113Q11 100 21 87Q26 78 38 77Z"/>
+        <path d="M32 93L197 90L229 118H46ZM60 113H195V122H60Z"/>
+        <circle cx="36" cy="96" r="18"/><circle cx="220" cy="115" r="14"/>
+        ${wheels([63,80,97,114,131,148,165,182,199],124,7)}
+      </symbol>`;
+  }
+  if(slug==="madagascar"&&y===1942&&force==="british"){
+    document.getElementById("profiles").innerHTML+=`
+      <symbol id="uk-valentine" viewBox="0 0 300 126">
+        <path d="M55 76L74 60H101L110 52H216L246 58H274L294 77V86H54Z
+          M108 55V31L120 22H127V16H166V20H185L195 30V56ZM104 30H115V48H98V45H88V31Z
+          M12 35H90V40H12ZM174 21V4H176V21Z"/>
+        <path d="M59 82H292L268 106Q261 118 250 118H104Q90 118 82 109L59 88Z" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M83 85H268L252 103H100Z"/>${wheels([102,248],100,17)}${wheels([137,165,190,215],104,12)}
+      </symbol>
+      <symbol id="uk-tetrarch" viewBox="0 0 300 126">
+        <path d="M49 73L77 54H113V48H216L240 60H278L296 81H44Z
+          M104 54V28L124 18H170L191 31V56ZM133 19V12H161V19ZM178 26V5H180V27Z
+          M93 31H109V44H93ZM8 35H95V40H8Z"/>
+        <path d="M56 78H289L264 108Q256 119 241 119H101Q89 119 80 108L56 80Z" fill="none" stroke="#000" stroke-width="7" stroke-linejoin="round"/>
+        ${wheels([98,147,196,245],96,21)}
+      </symbol>`;
+  }
+  if(slug==="sri-lanka"&&y===1995||slug==="angola"&&y>=1975||slug==="kazakhstan"&&y>=1957||
+     slug==="guinea"&&y===1984||slug==="western-sahara"&&force==="polisario"){
     document.getElementById("profiles").innerHTML+=`
       <symbol id="uk-t55" viewBox="0 0 300 128">
         <path d="M85 78L112 62 247 61 282 68 295 77V83H82ZM116 65V58H267L285 73H119ZM127 60Q124 44 152 33L160 30V23H176V30H193V25H209V32Q228 38 229 54L218 65ZM8 45H142V51H8ZM19 43H36V53H19ZM119 42H144V55H119ZM210 36V4H212V36Z"/>
@@ -121,7 +197,8 @@
       </symbol>`;
   }
   const reduced=redArmy&&y===1944&&index.current.title==="3rd Battalion, 417th Rifle Regiment";
-  const continental=force==="de"||y<1960&&["cameroon","chad","central-african-republic","gabon","republic-of-the-congo","dr-congo","rwanda","burundi","angola","mozambique","guinea-bissau","cape-verde","benin","togo","mali","niger","burkina-faso","cote-divoire"].includes(slug)||slug==="senegal"||["germany","france","italy","poland","austria-hungary","russia","austria","bulgaria","switzerland","ireland","belgium","netherlands","portugal","serbia","montenegro","croatia","latvia","romania","greece","turkey","denmark"].includes(slug);
+  const continental=force==="de"||y<1960&&["cameroon","chad","central-african-republic","gabon","republic-of-the-congo","dr-congo","rwanda","burundi","angola","mozambique","guinea-bissau","cape-verde","benin","togo","mali","niger","burkina-faso","cote-divoire",
+    "madagascar","djibouti","guinea","mauritania","comoros","equatorial-guinea","sao-tome-and-principe","western-sahara"].includes(slug)||slug==="senegal"||["germany","france","italy","poland","austria-hungary","russia","austria","bulgaria","switzerland","ireland","belgium","netherlands","portugal","serbia","montenegro","croatia","latvia","romania","greece","turkey","denmark"].includes(slug);
   const sources=[];
   if(slug==="monaco")sources.push(["Palace guard detail · Société nationale de l’histoire et du patrimoine de la gendarmerie","https://www.forcepublique.org/sources/Annuaire/Monaco-fr.html"]);
   if(finn)sources.push(["Nafziger collection · Finnish Infantry Battalion, 1939–40 · local return 939QXAA",""]);
@@ -130,7 +207,7 @@
   window.Century.establishmentSources=sources;
   const infantry=k=>["inf","airborne","marine","guards","motor","mech"].includes(k);
   const gun=k=>["art","heavy","horseArt","aa","at","mortar"].includes(k);
-  const mounted=k=>k==="cav"&&(y<1939||y<1946&&!commonwealth);
+  const mounted=k=>k==="cav"&&(y<1939||y<1946&&!commonwealth||slug==="kazakhstan"&&y===1947||slug==="australia"&&phase==="interwar");
   const squadron=k=>["cav","air","recon"].includes(k)||k==="armor"&&(commonwealth||slug==="france");
   const count=k=>infantry(k)?commonwealth&&y<1915&&slug!=="canada"?8:
     (commonwealth&&y<1946||japan||y<1917&&continental||y<1914)?4:3:mounted(k)?4:3;
@@ -166,6 +243,9 @@
       c.strength=kind==="mg"||y>=1939&&kind!=="mortar"?4:2;
       c.note="The diagram groups representative weapon crews by platoon or section. Equipment and staffing varied between formations.";
     }else c.note="Personnel and transport illustrate the main functions of this element.";
+    if(slug==="taiwan"&&y===1945&&kind==="art"){
+      Object.assign(c,{weapon:"howitzer",strength:2,platoons:2,note:"Four mountain guns per battery illustrate a regimental total of 36. Crew sizes are illustrative."});
+    }
     if(colonialItaly&&y===1940&&kind==="inf"){
       Object.assign(c,{lightGuns:true,hq:5,platoons:2,command:7,groups:3,sizes:[17,17,17]});
       c.note="The 121-man rifle company had two platoons of three squads. Each squad had one light machine gun. The division of personnel between headquarters and squads is illustrative.";
@@ -205,6 +285,7 @@
   }
   function company(u){
     const c=card(u.kind,u.short,u.title);
+    if(u.layout)return {...c,...u.layout,note:u.note};
     if(slug==="suriname"&&u.kind==="inf"&&phase==="tris"){
       c.weapons=true;
       c.note="The TRIS rifle company had three rifle platoons and a support platoon. Personnel and weapons illustrate their roles.";
@@ -252,9 +333,13 @@
     }
     if(u.roll)return {...c,roll:u.roll,companyRoll:u.companyRoll,note:u.note||u.title};
     if(u.tanks){
-      c.vehicle="t55";c.crew=4;
+      c.vehicle=u.vehicle||"t55";
+      c.crew=({ft:2,valentine:3,tetrarch:3})[c.vehicle]||4;
       assignTanks(c,u.tanks);
       c.note=u.note||"The first tank represents company headquarters. Platoon allocations and crews are illustrative.";
+    }
+    if(u.carriers){
+      Object.assign(c,{vehicle:"bmp",carrierGroup:true,noVehicleHQ:true,platoons:4,strength:u.carriers/4,crew:3,note:u.note});
     }
     if(u.casspir)return {...c,kind:"mech",vehicle:"casspir",strength:4,crew:2,platoons:3,noVehicleHQ:true,note:u.note};
     if(u.platoons&&u.kind==="inf"){
@@ -267,11 +352,12 @@
       c.note="The company had one machine gun. The organisation of crews and other personnel is illustrative.";
     }
     if(u.pieces){
-      c.platoons=u.platoons||(u.pieces>6?3:u.pieces>1?2:1);
-      c.pieces=Array.from({length:c.platoons},(_,i)=>Math.floor(u.pieces/c.platoons)+Number(i<u.pieces%c.platoons));
+      c.platoons=u.sections?.length||u.platoons||(u.pieces>6?3:u.pieces>1?2:1);
+      c.sections=u.sections;
+      c.pieces=u.sections?.map(s=>s.count)||Array.from({length:c.platoons},(_,i)=>Math.floor(u.pieces/c.platoons)+Number(i<u.pieces%c.platoons));
       if(u.kind==="recon"){
         Object.assign(c,{vehicle:"wheeled",noVehicleHQ:true,note:u.note||"The platoons show the listed armoured cars. Crews are illustrative."});
-      }else c.note=`The return lists ${u.pieces} weapons. The section sizes, crews and weapon profiles are illustrative.`;
+      }else c.note=u.sections?u.note:`The return lists ${u.pieces} weapons. The section sizes, crews and weapon profiles are illustrative.`;
     }
     if(slug==="tanzania"&&force==="de"&&u.kind==="inf"){
       Object.assign(c,{platoons:3,groups:5,sizes:[11,11,11,11,11],command:4});
@@ -286,7 +372,7 @@
     if(slug==="sudan"&&y===1940&&u.kind==="mg"){
       Object.assign(c,{truckGuns:true,note:"Vans and trucks carried the machine gunners. Three mobile sections illustrate one possible grouping."});
     }
-    if(slug==="sudan"&&y===1942&&u.kind==="inf"){
+    if(["sudan","south-sudan"].includes(slug)&&y===1942&&u.kind==="inf"){
       Object.assign(c,{platoons:3,hq:12,groups:3,command:5,sizes:[11,11,11]});
       c.note="Each platoon had a five-man headquarters and three sections of eleven. The company headquarters figures are illustrative.";
     }
@@ -390,14 +476,30 @@
     return c;
   }
   function model(u,unused,ordinal){
+    // A dated table can supply its own companies and mixed battalions.
+    if(u.establishment)return u.establishment;
     const k=u.kind,attached=[],battalions=[];
     const kpaTanks=slug==="north-korea"&&y===1950&&k==="armor"&&u.level==="reg";
     function tankHQ(title){
       return {...card("hq","HQ",title),vehicle:"t34",crew:5,commandTank:true,note:"One T-34 command tank. The crew figures illustrate a T-34/85 crew."};
     }
     function battalion(seq,reg){
-      const n=u.companies??count(k);
+      const n=u.companyStations?.length??u.companies??count(k);
+      if(u.deployableOnly){
+        return Array.from({length:n},(_,i)=>({
+          ...card(k,i+1,"Deployable company "+(i+1),i),
+          note:"The plan gives a battalion total of "+u.personnel+" personnel. Company numbers and platoon strengths are illustrative."
+        }));
+      }
       const children=[kpaTanks?tankHQ("Battalion command tank"):card("hq","HQ",infantry(k)?"Battalion headquarters":"Headquarters")];
+      if(u.hqPersonnel){
+        children[0].roll=[["Battalion headquarters",u.hqPersonnel,y<1965?"rifle":"soldier"]];
+        children[0].note=u.hqPersonnel+" personnel at battalion headquarters.";
+      }
+      if(u.subunits){
+        // A published battalion table supersedes the period's default support companies.
+        return children.concat(u.subunits.map((unit,i)=>({...company(unit),i})));
+      }
       if(k==="armor"&&slug==="sweden"&&y===1989&&index.current.station.startsWith("Type 63")){
         children.push(card("armor",1,"Tank Company 1"),card("armor",2,"Tank Company 2"),
           card("mech",3,"Armoured Infantry Company 1"),card("mech",4,"Armoured Infantry Company 2"));
@@ -411,6 +513,19 @@
       for(let i=0;i<n;i++){
         const label=commonwealth||slug==="israel"?String.fromCharCode(65+i):String(i+1+(reg?(seq-1)*n:0));
         const child=card(k,label,`${type} ${label}`,i);
+        if(u.companyStations){
+          const [code,place]=u.companyStations[i];
+          child.left=code;
+          child.name=place+" "+type;
+        }
+        if(slug==="australia"&&phase==="interwar"&&y===1927&&k==="cav"){
+          child.platoons=2;
+          child.note="Two mounted troops per squadron. The numbers of riders and headquarters staff are illustrative.";
+        }
+        if(u.companyMG===2){
+          Object.assign(child,{hq:24,platoons:3,groups:3,command:6,sizes:[11,11,11],attachedGun:2,
+            note:"151 personnel including two medium machine gun teams. Each of the three platoons has a six-man headquarters and three sections of eleven."});
+        }
         if(kpaTanks){
           Object.assign(child,{vehicle:"t34",crew:5,platoons:1,tanks:[3],note:"Four T-34s per company. The command vehicle and three accompanying tanks illustrate the reported total."});
         }
@@ -420,6 +535,10 @@
           child.crew=model==="M24"?5:4;
           assignTanks(child,Math.floor(quantity/n)+Number(i<quantity%n));
           child.note=`The unit received ${quantity} ${model} tanks. Their distribution among companies and platoons is illustrative.`;
+        }
+        if(slug==="guinea"&&y===1984&&k==="armor"){
+          child.vehicle="t55";child.crew=4;
+          child.note="A T-55 profile represents the T-54s in Guinea’s mixed inventory. The company allocation is illustrative.";
         }
         if(slug==="cyprus"&&k==="armor"&&u.short==="23"){
           child.vehicle="t34";child.crew=5;
@@ -436,10 +555,10 @@
         children.push(child);
       }
       if(slug==="afghanistan"&&y===1937&&k==="inf")children.push(card("mg","MG","Machine gun company"));
-      else if(infantry(k)&&y>=1939&&y<=1945&&!commonwealth&&!japan&&!swiss){
+      else if(infantry(k)&&(y>=1939&&y<=1945&&!commonwealth&&!japan&&!swiss||slug==="el-salvador"&&y===1933)){
         children.push(card("mg","MG","Machine gun company"));
         if(redArmy&&y===1941||bulgarian&&y===1944)children.push(card("mortar","M","Mortar company"));
-      }else if(infantry(k)&&y>=1943&&!swiss&&!(slug==="oman"&&u.short==="IR")&&!(slug==="malawi"&&y===1984)&&force!=="eplf"&&!(slug==="namibia"&&y===1988&&u.short==="911"))children.push(card("support","S","Support company"));
+      }else if(infantry(k)&&y>=1943&&!u.companyMG&&!swiss&&!(slug==="oman"&&u.short==="IR")&&!(slug==="malawi"&&y===1984)&&force!=="eplf"&&!(slug==="namibia"&&y===1988&&u.short==="911"))children.push(card("support","S","Support company"));
       return children;
     }
     if(u.level==="reg"&&u.bns!==0){
@@ -461,23 +580,23 @@
   }
   function panels(c,{team:line,equipment}){
     const team=(n,x,y,w,h)=>n<=14?line(n,x,y,w,h):
-      line(Math.ceil(n/2),x,y,w,h/2)+line(Math.floor(n/2),x,y+h/2,w,h/2);
+      team(Math.ceil(n/2),x,y,w,h/2)+team(Math.floor(n/2),x,y+h/2,w,h/2);
     const k=c.kind;
     const supply=y<1916?"wagon":y<1954?"truck":"cargo";
     const cells=[];
     function add(kind,body,number="",level=number&&number!=="HQ"?"platoon":"section"){cells.push({kind,body,number,level});}
     const make=(role,n,crew=4)=>{
-      const alt={bmp:"bmp1",t80:"t80",ifv:"bmp1",apc:"btr",challenger:"t72",centurion:"t72",wheeled:"brdm",helicopter:"mi8",launcher:"sa8",lightgun:"d30"}[role];
+      const alt={bmp:"bmp1",t80:"t80",ifv:"bmp1",apc:"btr",challenger:"t72",centurion:"t72",wheeled:"brdm",helicopter:"mi8",launcher:"sa8",lightgun:"d30",sp122:"2s1",sovietMortar:"2s12"}[role];
       if(!alt||y<1973||!(role==="bmp"||role==="t80"||sovietEquipment||["egypt","syria","iraq"].includes(slug)))return equipment(role,n,crew);
       const h=419/n;
       return row(n,i=>`<image href="../soviet/art/${alt}.png" x="18" y="${10+h*i}" width="300" height="${h-14}"/>`+
         team(crew,340,10+h*i,314,h-16));
     };
-    const headquarters=c.vehicle&&!mounted(k)&&!c.noVehicleHQ?c.vehicle:
-      c.kind==="mech"&&(jna||c.carrier==="apc"&&slug==="italy")?c.carrier:"";
+    const headquarters=c.hqVehicle||(c.vehicle&&!mounted(k)&&!c.noVehicleHQ?c.vehicle:
+      c.kind==="mech"&&(jna||c.carrier==="apc"&&slug==="italy")?c.carrier:"");
     add(k,headquarters?make(headquarters,1,c.crew):c.hq?team(c.hq,60,68,580,278):row(2,i=>team(6,70,15+i*197,558,171)),"HQ");
-    if(c.attachedGun)add("mg",make("mg",1),"","section");
-    if(c.vehicle==="casspir"){
+    if(c.attachedGun)add("mg",make("mg",Number(c.attachedGun),c.attachedGun===2?5:4),"","section");
+    if(c.vehicle==="casspir"||c.carrierGroup){
       for(let i=1;i<=c.platoons;i++)add(k,make(c.vehicle,c.strength,c.crew),i);
     }else if(c.camel){
       for(let i=1;i<=3;i++)add("cav",row(3,r=>row(4,j=>art("camel",15+j*158,8+138*r,152,135))),i);
@@ -485,19 +604,30 @@
       for(let i=1;i<=3;i++)add("mg",art("truck",20,10,305,185)+team(4,330,10,333,185)+art("lmg",20,220,305,160)+team(3,330,220,333,160),i,"section");
     }else if(c.antiTankHQ){
       add("at",make("at",2,4),"AT","platoon");
+    }else if(c.servicePersonnel){
+      const n=c.servicePersonnel,rows=Math.ceil(n/13),h=420/rows;
+      add("hq",row(rows,i=>team(Math.floor(n/rows)+Number(i<n%rows),35,10+i*h,630,h-6)));
     }else if(c.commandTank){
       add("signal",make("radio",1,2),"","section");
     }else if(infantry(k)){
       for(let i=1;i<=c.platoons;i++){
         const p=commonwealth?c.platoons*c.i+i:i;
         const h=339/c.groups;
-        add(k,team(c.command||4,180,6,339,76)+row(c.groups,j=>{
+        add(k,team(c.platoonHQ?.[i-1]??c.command??4,180,6,339,76)+row(c.groups,j=>{
           const top=89+h*j,x=c.carrier||c.gunPlatoon||c.lightGuns?338:173;
-          const icon=mini(c.rangers&&j===3?"mg":k,commonwealth?"section":"squad",j+1,p,47,top+h*.25,80);
+          const width=Math.min(80,h);
+          const icon=mini(c.branches?.[j]||(c.rangers&&j===3?"mg":k),commonwealth?"section":"squad",j+1,p,87-width/2,top+h*.25,width);
           const vehicle=c.gunPlatoon||c.lightGuns?art("lmg",162,top,162,h-8):!c.carrier?"":sovietEquipment&&y>=1973&&c.carrier==="ifv"?
             `<image href="../soviet/art/bmp1.png" x="162" y="${top}" width="162" height="${h-8}"/>`:art(c.carrier,165,top,162,h-8);
           return icon+vehicle+team(c.rifles?.[(i-1)*c.groups+j]??c.sizes[j],x,top,685-x,h-8);
         }),p);
+      }
+      if(c.machineGunPlatoon){
+        add("mg",team(1,326,0,50,62)+row(2,j=>{
+          const top=70+j*182;
+          return `<image href="../soviet/art/bmp1.png" x="14" y="${top}" width="246" height="160"/>`+
+            team(8,270,top,410,97)+row(3,x=>art("mg",270+132*x,top+102,130,62));
+        }),4);
       }
       if(c.gunPlatoon)add("mg",make("mg",3,4),"4");
       if(c.rangers)add("mortar",make("m81",2,5),"4");
@@ -511,9 +641,12 @@
       add("mg",make("mg",4),2);
       add("mortar",make("tube",3),3);
       add("mortar",make("tube",3),4);
+    }else if(c.platoonLeader){
+      for(let i=1;i<=c.platoons;i++)add(k,team(1,5,170,45,95)+
+        '<g transform="translate(52 0) scale(.92 1)">'+make(c.weapon,c.strength,c.crew)+'</g>',i);
     }else if(c.vehicle||c.weapon){
       for(let i=1;i<=c.platoons;i++)add(k,mounted(k)?row(4,j=>art("mounted",18,8+106*j,650)):
-        make(c.carrierPlatoon&&i===3?"apc":c.weapon||c.vehicle,c.pieces?.[i-1]||c.tanks?.[i-1]||c.strength||3,c.crew||(k==="armor"?4:5)),i,c.weapon&&gun(k)&&k!=="mortar"?"section":"platoon");
+        make(c.carrierPlatoon&&i===3?"apc":c.sections?.[i-1].profile||c.weapon||c.vehicle,c.pieces?.[i-1]||c.tanks?.[i-1]||c.strength||3,c.crew||(k==="armor"?4:5)),i,c.echelon||(c.weapon&&gun(k)&&k!=="mortar"?"section":"platoon"));
     }else if(c.pack){
       for(let i=1;i<=3;i++)add(k,make("pack-animal",3,2),i);
     }else if(k==="hq"){

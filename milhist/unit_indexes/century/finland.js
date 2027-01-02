@@ -34,4 +34,37 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("grand-duchy",1905,"3","3rd Finnish Guards’ Rifle Battalion","guards","bn","Helsinki · Imperial Guard",
+    "The Finnish Guard retained the 3rd Battalion designation until its dissolution in 1905. The card models its rifle companies during its final year.",
+    [["Genealogical Society of Finland · The Finnish Guard","https://hiski.genealogia.fi/seurakunnat/srk?CMD=SRK&ID=712&LANG=EN&TYPE=HTML"],
+      ["Finnish Guards’ Rifle Battalion · service and disbandment","https://en.wikipedia.org/wiki/Finnish_Guards%27_Rifle_Battalion"]],[
+      G("Guard infantry",[
+        "inf|bn|3|3rd Finnish Life Guards’ Rifle Battalion"
+      ],"guards")
+    ]);
+  const jaegerCompanies1918=()=>[
+    ...[1,2,3].map(n=>({kind:"inf",short:String(n),title:"Rifle Company "+n,note:"178 all ranks. Three platoons of six nine-man squads. Distribution of leaders is illustrative.",
+      layout:{platoons:3,groups:6,sizes:[9,9,9,9,9,9],hq:4,command:4}}))
+  ];
+  R("independence",1918,"J","Jäger brigade · White Army","inf","brigade","Finnish Civil War · March establishment",
+    "Each brigade paired two regiments. Each regiment had three rifle battalions and a machine-gun company. The March company had three officers and 175 other ranks. The diagram assigns 162 men to the eighteen squads and distributes the remaining sixteen among the command groups for illustration.",
+    [["Jaeger Platoon · Finnish Army formations and establishments, 1918","https://www.jaegerplatoon.net/FORMATIONS1.htm"]],[
+      G("Jäger regiment 1",[
+        {kind:"inf",level:"bn",short:"1",title:"Jäger battalion 1",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"inf",level:"bn",short:"2",title:"Jäger battalion 2",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"inf",level:"bn",short:"3",title:"Jäger battalion 3",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"mg",level:"co",short:"MG",title:"Machine Gun Company",layout:{platoons:2,weapon:"mg",strength:2,crew:10,hq:9},note:"Two platoons of two Maxim or Colt guns, 49 personnel. Crew allocation is illustrative. Some companies later added a third platoon."},
+        "signal|list|T|Telephone detachment",
+        "recon|list|C|Cyclist detachment"
+      ],"inf"),
+      G("Jäger regiment 2",[
+        {kind:"inf",level:"bn",short:"1",title:"Jäger battalion 1",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"inf",level:"bn",short:"2",title:"Jäger battalion 2",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"inf",level:"bn",short:"3",title:"Jäger battalion 3",note:"Headquarters included cyclist, sapper and medical detachments. The battalion also had supply units.",subunits:jaegerCompanies1918()},
+        {kind:"mg",level:"co",short:"MG",title:"Machine Gun Company",layout:{platoons:2,weapon:"mg",strength:2,crew:10,hq:9},note:"Two platoons of two Maxim or Colt guns, 49 personnel. Crew allocation is illustrative. Some companies later added a third platoon."},
+        "signal|list|T|Telephone detachment",
+        "recon|list|C|Cyclist detachment"
+      ],"inf")
+    ],"March 1918");
 })();

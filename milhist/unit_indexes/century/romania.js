@@ -123,4 +123,22 @@
       G("National detachment",["pioneer|bn|96|96th Engineer Battalion","train|list|F|Fuel transport detachment","hq|list|S|Staff officers at force headquarters"]),
       G("Multinational Specialised Unit",["inf|list|MP|Military police platoon"])
     ],"August 1998");
+
+  R("early",1907,"5","5th Dorobanți Regiment · Vlașca","inf","reg","Kingdom of Romania",
+    "The account of the peasant revolt identifies 75 soldiers of this regiment who faced military courts. That figure is a subset of the regiment. Its battalions and companies are illustrative.",
+    [["Romanian peasant revolt · 5th Dorobanți Regiment","https://en.wikipedia.org/wiki/1907_Romanian_peasants%27_revolt"]],[
+      G("Territorial infantry",[
+        "inf|reg|5|Regimentul 5 Dorobanți Vlașca"
+      ],"inf")
+    ]);
+  R("cold-war",1968,"RO","New formations after the invasion of Czechoslovakia","army","army","Romanian Armed Forces",
+    "A September order created the 57th Tank Division under 2nd Army. A separate October order established the mountain brigade at Rădăuți. Two further brigades authorised the following year are excluded.",
+    [["Romanian Military Thinking · Florin Pascaru, military organisation in 1968","https://en-gmr.mapn.ro/webroot/fileslib/upload/files/arhiva%20reviste/RMT/2025/1/RMT_1__2025.pdf#page=114"]],[
+      G("2nd Army · 11 September",[
+        "armor|list|57|57th Tank Division"
+      ],"armor"),
+      G("Mountain troops · 17 October",[
+        "inf|list|2|2nd Mountain Brigade|Rădăuți"
+      ],"inf")
+    ],"September–October 1968");
 })();

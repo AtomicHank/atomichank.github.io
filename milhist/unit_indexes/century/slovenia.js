@@ -67,4 +67,14 @@
         "art|bn|760|760th Artillery Battalion"
       ])
     ],"End of 1998");
+
+  R("independence",1990,"Z","Territorial Defence Protection Brigade","inf","brigade","Primoži · Kočevska Reka",
+    "The Territorial Defence brigade based at Primoži drew mainly on reservists for its first public formation. It later became known as MORiS. The sources identify the brigade and the assembled element without giving company returns.",
+    [["Kočevska Reka · anniversary of the first Territorial Defence formation","https://www.kocevje.si/objava/1207440"],
+      ["Slovenian independence encyclopedia · Prva brigada MORiS","https://enciklopedija-osamosvojitve.si/clanek/prva-brigada-moris/"]],[
+      G("First public formation",[
+        "hq|list|HQ|Protection Brigade command|Tone Krkovič",
+        "inf|list|R|Reservists of the Protection Brigade|Kočevska Reka"
+      ],"inf")
+    ],"17 December 1990");
 })();

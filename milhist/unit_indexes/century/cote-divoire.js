@@ -91,4 +91,15 @@
     "The United Nations listed 233 personnel from Côte d’Ivoire in the Central African Republic. The chart separates the roles reported in the mission return.",[["United Nations · S/1998/1203, annex, MINURCA strength by country","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"]],[
       G("United Nations mission",[{kind:"inf",level:"co",short:"CI",title:"Côte d’Ivoire · 233 personnel",note:"This chart represents the entire reported contribution.",roll:[["Staff officers",8,"officer"],["Troops",210,"soldier"],["Support personnel",15,"soldier"]]}])
     ],"17 December 1998");
+  R("world-war-i",1917,"3","Côte d’Ivoire companies · 3e RTS re-formed","inf","reg","Côte d’Ivoire and Dahomey",
+    "The 3e régiment de tirailleurs sénégalais returned to service in November. The four Ivorian posts below identify the companies by their October 1919 transfer record. That record gives no individual company numbers for November 1917.",
+    [["3e RTS · wartime reconstitution and postwar detachments","https://fr.wikipedia.org/wiki/3e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais"]],[
+      G("Ivorian detachments identified at transfer",["inf|list|A|Abidjan","inf|list|B|Bouna","inf|list|BK|Bouaké","inf|list|D|Dimbokro"]),
+      G("Other colonial contingent",["inf|list|DA|Dahomey companies"])
+    ],"1 November 1917");
+  R("interwar",1932,"CI","Côte d’Ivoire · north and south garrisons","inf","list","Côte d’Ivoire",
+    "The transfer of territory from Upper Volta brought two separate rifle battalions into the enlarged colony. The 5th drew on former 3e RTS companies and the 6th on former 2e RTS companies.",
+    [["5e BTS · Côte d’Ivoire and the northern sector","https://fr.wikipedia.org/wiki/Bataillon_de_tirailleurs_s%C3%A9n%C3%A9galais_de_la_C%C3%B4te_d%27Ivoire"],["6e BTS · Upper Volta garrisons","https://fr.wikipedia.org/wiki/Bataillon_autonome_de_Haute-Volta"]],[
+      G("Territorial battalions",["inf|bn|5|5e bataillon de tirailleurs sénégalais · south","inf|bn|6|6e bataillon de tirailleurs sénégalais · north"])
+    ]);
 })();

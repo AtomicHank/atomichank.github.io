@@ -181,4 +181,13 @@
     G("Independent brigades",["pioneer|list|2|2nd Sapper Brigade|Kazuń","art|list|1|1st Artillery Brigade|Węgorzewo","inf|list|2|2nd Territorial Defence Brigade|Mińsk Mazowiecki"],"inf","list",""),
     G("District troops",["air|list|49|49th Combat Helicopter Regiment|Pruszcz Gdański","command|list|9|9th Command Regiment"],"command","list","")
   ],"1997");
+
+  R("partitions",1918,"1","Blue Army · 1st Polish Rifle Division","inf","division","France · Champagne and Vosges",
+    "The 1st Rifle Regiment entered combat in July. The whole division followed in October. The company charts illustrate the first regiment, whose recruits came from several armies and the Polish diaspora.",
+    [["International Encyclopedia of the First World War · Polish forces in France","https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958324/pdf/1914-1918-Online-polish_army_in_france-2014-10-08.pdf#page=2"],
+      ["Blue Army · deployments on the Western Front","https://en.wikipedia.org/wiki/Blue_Army_%28Poland%29"]],[
+      G("First regiment in action",[
+        "inf|reg|1|1st Polish Rifle Regiment|1 Pułk Strzelców Polskich"
+      ],"inf")
+    ],"July–October 1918");
 })();

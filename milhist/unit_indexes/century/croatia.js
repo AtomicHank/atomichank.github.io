@@ -229,4 +229,31 @@
         "command|co|69|69th Military Police Company"
       ])
     ],"1 January 1998");
+
+  R("home-guard",1916,"42","42nd Home Guard Infantry Division","inf","division","Bukovina · Brusilov offensive",
+    "The Croatian Home Guard fought under Austro-Hungarian command. The battle account identifies the 28th and 27th at Okna and elements of III Battalion of the 25th. Company diagrams illustrate the battalion structure.",
+    [["Nikola Tominac · Croatian troops in the Brusilov offensive","https://hrcak.srce.hr/en/file/282255#page=15"],
+      ["Royal Croatian Home Guard · infantry regiments","https://en.wikipedia.org/wiki/Royal_Croatian_Home_Guard"]],[
+      G("Croatian Home Guard regiments",[
+        "inf|reg|25|25th Home Guard Infantry Regiment|Zagreb",
+        "inf|reg|26|26th Home Guard Infantry Regiment|Karlovac",
+        "inf|reg|27|27th Home Guard Infantry Regiment|Sisak",
+        "inf|reg|28|28th Home Guard Infantry Regiment|Osijek"
+      ],"inf")
+    ],"June 1916");
+
+  R("postwar",2000,"1","1st Croatian Guards Corps · change of command","guards","corps","Zagreb · Brijuni · Sinj",
+    "The corps had four guard battalions and a separate combat formation. In March the latter disbanded and its personnel transferred to military intelligence and special operations. Company diagrams are illustrative.",
+    [["Hrvatski vojnik · Hrvatski gardijski zbor","https://hrvatski-vojnik.hr/hrvatski-gardijski-zbor/"]],[
+      G("Guard battalions",[
+        "guards|bn|1|1st Ceremonial Guard Battalion",
+        "guards|bn|2|2nd Guard Garrison Battalion",
+        "guards|bn|3|3rd Naval Ceremonial Guard Battalion|Brijuni",
+        "guards|bn|4|4th Special Purpose Guard Battalion|Personal protection duties"
+      ],"guards"),
+      G("Distinct elements",[
+        "cav|list|4|4th Cavalry Platoon|Sinj",
+        "guards|list|1|1st Croatian Guards Zdrug|Combat formation disbanded in March"
+      ],"guards")
+    ],"Early 2000");
 })();

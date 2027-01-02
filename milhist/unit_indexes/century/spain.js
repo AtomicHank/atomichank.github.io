@@ -275,4 +275,22 @@
     G("Legion rifle companies at Viator",["mech|co|I|First mechanised rifle company|BMR wheeled armoured carriers","mech|co|II|Second mechanised rifle company|BMR wheeled armoured carriers"],"mech","list",""),
     G("Reinforcement from Melilla",["mech|co|III|Rifle company · Tercio Gran Capitán No. 1|Sixteen additional BMR carriers"],"mech","list","")
   ],"October 1992 · planned rifle companies");
+
+  R("restoration",1921,"14","Cazadores de Alcántara No. 14","cav","reg","Melilla Command · Rif",
+    "The regiment had five sabre squadrons, one machine-gun squadron and a service squadron. On 19 July four sabre squadrons and the machine guns concentrated at Dar Drius while the fifth remained at Ben Tieb. The service squadron’s station is left open.",
+    [["Spanish Army · Melilla and the Rif, 1921, Alcántara cavalry regiment","https://ejercito.defensa.gob.es/de/Galerias/Descarga_pdf/Unidades/Madrid/Ihcm/2024/mhm-melilla-rif-1921_.pdf#page=28"]],[
+      G("Dar Drius",[
+        "cav|co|1|Sabre Squadron 1",
+        "cav|co|2|Sabre Squadron 2",
+        "cav|co|3|Sabre Squadron 3",
+        "cav|co|4|Sabre Squadron 4",
+        "mg|co|MG|Machine Gun Squadron"
+      ],"cav"),
+      G("Ben Tieb",[
+        "cav|co|5|5th Sabre Squadron"
+      ],"cav"),
+      G("Regimental services",[
+        "support|co|S|Service Squadron"
+      ],"support")
+    ],"19 July 1921");
 })();

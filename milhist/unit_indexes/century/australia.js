@@ -424,6 +424,66 @@
       ])
     ],"First half of 1918");
 
+  const ordinal=n=>n+([11,12,13].includes(n%100)?"th":({1:"st",2:"nd",3:"rd"}[n%10]||"th"));
+  const designation=n=>String(n).split("/").map(Number).map(ordinal).join("/");
+  function infantryBrigade(n,units,place=""){
+    return G(ordinal(n)+(n>=11&&n<=13?" Mixed":" Infantry")+" Brigade"+(place?" · "+place:""),units.map(entry=>{
+      if(entry.companyStations)return entry;
+      const [id,station]=Array.isArray(entry)?entry:[entry,""];
+      return "inf|bn|"+id+"|"+designation(id)+" Battalion|"+station;
+    }),"inf","brigade",String(n));
+  }
+  const militiaStudy=["Australian Army Research Centre · The Interwar Militia","https://researchcentre.army.gov.au/library/australian-army-journal-aaj/volume-17-number-1/interwar-militia-reappraisal"];
+  const mechanisation=["James Morrison · Mechanising an Army, pp. 20–22, 40–41, 52–59","https://researchcentre.army.gov.au/sites/default/files/sp307_mechanising_an_army-james_c_morrison.pdf"];
+  const tankCorps=["Australian War Memorial · Australian Tank Corps","https://www.awm.gov.au/collection/C1230361"];
+  const perthBrigade=["13th Brigade · Western Australia","https://en.wikipedia.org/wiki/13th_Brigade_%28Australia%29"];
+  const infantryRoll=["Digger History · Infantry brigades and battalions, 1921–1949","http://www.diggerhistory.info/pages-badges/patches/infantry.htm"];
+  const mountedRoll=["Digger History · Cavalry divisions, brigades and regiments, 1921–1949","http://www.diggerhistory.info/pages-badges/patches/amf21-49.htm"];
+  const mixedPlan=["5th Division · Interwar mobilisation plan","https://en.wikipedia.org/wiki/5th_Division_%28Australia%29"];
+  const station49=["Australian War Memorial · 49th Battalion","https://www.awm.gov.au/collection/U56132"];
+  function cavalryBrigade(n,station,units){
+    return G(ordinal(n)+" Cavalry Brigade · "+station,units.map(entry=>{
+      const [id,place,mg]=Array.isArray(entry)?entry:[entry,""];
+      return (mg?"mg":"cav")+"|bn|"+id+"|"+designation(id)+" Light Horse "+(mg?"(Machine Gun) ":"")+"Regiment|"+place;
+    }),"cav","brigade",String(n));
+  }
+
+  R("interwar",1919,"1","1st Light Horse Brigade · home service","cav","brigade","Queensland",
+    "Queensland retained a part-time mounted brigade while the Australian Imperial Force demobilised. The brigade covered Brisbane, Ipswich, Gympie and Toowoomba.",
+    ["https://en.wikipedia.org/wiki/1st_Light_Horse_Brigade"],[
+      G("Light horse regiments",[
+        "cav|bn|2|2nd Light Horse Regiment",
+        "cav|bn|5|5th Light Horse Regiment",
+        "cav|bn|11|11th Light Horse Regiment"
+      ],"cav")
+    ]);
+
+  const companyStations=[["KG","Kelvin Grove"],["T","Toowong"],["I","Ipswich"],["IL","Ipswich–Lowood"]];
+  R("interwar",1921,"1","1st Division · Citizen Forces","inf","division","New South Wales and Queensland",
+    "Newcastle and North Sydney raised two of the division’s brigades. The 7th Brigade drew its four battalions from Queensland. The separate 49th Battalion chart identifies its company stations.",
+    [infantryRoll,station49,"https://en.wikipedia.org/wiki/1st_Brigade_%28Australia%29"],[
+      infantryBrigade(1,[13,33,35,41],"Newcastle"),
+      infantryBrigade(7,[15,25,26,{kind:"inf",level:"bn",short:"49",title:"49th Battalion",
+        note:"Headquarters at Kelvin Grove",companyStations,detailLabel:"Company stations"}],"Brisbane"),
+      infantryBrigade(8,[2,17,18,30],"North Sydney"),
+      G("8th Brigade · university contingent",["inf|list|SU|Sydney University Scouts"])
+    ]);
+
+  R("interwar",1921,"49","49th Battalion · 7th Infantry Brigade","inf","bn","South-east Queensland",
+    "The battalion shared its Kelvin Grove headquarters site with one of its four companies. The company labels identify recruiting districts. The Memorial gives no company letters or individual strength returns.",
+    [station49,infantryRoll],[
+      G("Battalion headquarters",["hq|list|HQ|Kelvin Grove"],"hq"),
+      G("Company stations",companyStations.map(([id,place])=>"inf|co|"+id+"|"+place+" Company"))
+    ]);
+
+  R("interwar",1921,"2","2nd Division · Citizen Forces","inf","division","New South Wales",
+    "The postwar division grouped twelve infantry battalions in three brigades. The 36th formed at Ashfield and moved its headquarters to Haberfield in 1925.",
+    [militiaStudy,"https://en.wikipedia.org/wiki/2nd_Division_%28Australia%29",["Australian War Memorial · 36th Battalion","https://www.awm.gov.au/collection/U56119"]],[
+      infantryBrigade(5,[4,20,[36,"Ashfield"],54]),
+      infantryBrigade(9,[1,19,34,45]),
+      infantryBrigade(14,[3,53,55,56])
+    ]);
+
   R("interwar",1921,"3","3rd Division · Citizen Forces","inf","division","Victoria",
     "The peacetime division reused Imperial Force numbers. Territorial recruiting associated the 39th Battalion with Hawthorn and Kew.",
     ["https://www.awm.gov.au/collection/U56122","https://en.wikipedia.org/wiki/3rd_Division_%28Australia%29"],[
@@ -462,6 +522,250 @@
         "medical|list|15|15th Field Ambulance"
       ])
     ]);
+
+  R("interwar",1921,"4","4th Division · Citizen Forces","inf","division","Victoria and South Australia",
+    "Melbourne housed the division headquarters. Two brigades recruited in Victoria and the 3rd Brigade recruited around Adelaide. These are the battalion assignments at formation.",
+    [infantryRoll,"https://en.wikipedia.org/wiki/4th_Division_%28Australia%29"],[
+      infantryBrigade(2,[5,6,23,32],"Carlton"),
+      G("2nd Brigade · university contingent",["inf|list|MU|Melbourne University Rifles"]),
+      infantryBrigade(3,[10,27,43,50],"Keswick"),
+      infantryBrigade(6,[7,8,21,38],"Ballarat")
+    ]);
+
+  R("interwar",1921,"5","Independent mixed brigades · 5th Division plan","inf","list","Queensland, Tasmania and Western Australia",
+    "The Army planned to bring these three mixed brigades under a fifth infantry division on mobilisation. Its headquarters remained unformed. The Tasmanian and Western Australian brigades each included a light horse regiment.",
+    [mixedPlan,infantryRoll,mountedRoll],[
+      infantryBrigade(11,[9,31,42,47],"Brisbane"),
+      infantryBrigade(12,[12,40,51,52],"Hobart"),
+      G("12th Mixed Brigade · mounted troops",["cav|bn|22|22nd Light Horse Regiment"],"cav"),
+      infantryBrigade(13,[11,16,28,44],"Perth"),
+      G("13th Mixed Brigade · mounted troops",["cav|bn|10|10th Light Horse Regiment"],"cav")
+    ]);
+
+  R("interwar",1921,"1","1st Cavalry Division · Citizen Forces","cav","division","Queensland and New South Wales",
+    "The eastern cavalry division drew on the Queensland regiments and mounted units in the Hunter Valley and southern New South Wales. The roster follows the brigades’ initial assignments.",
+    [mountedRoll,"https://en.wikipedia.org/wiki/4th_Motor_Brigade"],[
+      cavalryBrigade(1,"Toowoomba",[2,5,11,14]),
+      cavalryBrigade(2,"West Maitland",[12,15,16]),
+      cavalryBrigade(4,"Paddington",[1,6,7,21])
+    ]);
+
+  R("interwar",1921,"2","2nd Cavalry Division · Citizen Forces","cav","division","Victoria and South Australia",
+    "The 3rd and 5th Brigades drew on regional Victoria. Adelaide directed the 6th Brigade. The 5th Brigade headquarters disbanded in October 1936.",
+    [mountedRoll,"https://en.wikipedia.org/wiki/5th_Motor_Brigade","https://en.wikipedia.org/wiki/6th_Cavalry_Brigade_%28Australia%29"],[
+      cavalryBrigade(3,"Melbourne",[8,13,20]),
+      cavalryBrigade(5,"Melbourne",[4,17,19]),
+      cavalryBrigade(6,"Adelaide",[3,9,18,23])
+    ]);
+
+  R("interwar",1927,"TS","Tank Section · Small Arms School","armor","list","Liverpool, New South Wales",
+    "The first permanent tank section trained instructors. The Army chose Liverpool for its workshops and nearby gunnery range. The section moved to Randwick in 1929.",
+    [mechanisation],[
+      G("Permanent establishment",[
+        {kind:"armor",level:"co",short:"TS",title:"Tank instructors and staff",note:"Eight permanent personnel in the original establishment.",
+          roll:[["Officer",1,"officer"],["Warrant officer",1,"officer"],["Other ranks",6,"rifle"]]}
+      ],"armor")
+    ]);
+
+  R("interwar",1927,"4","4th Cavalry Brigade · reduced establishment","cav","brigade","New South Wales",
+    "The 21st Light Horse moved to divisional cavalry. Chauvel’s 1927 scheme gave each remaining regiment two squadrons, each with two troops. The smaller groups on the cards illustrate mounted personnel.",
+    [mechanisation,"https://en.wikipedia.org/wiki/4th_Motor_Brigade"],[
+      G("Light horse regiments",[
+        "cav|bn|1|1st Light Horse Regiment|Parramatta||2",
+        "cav|bn|6|6th Light Horse Regiment|Orange||2",
+        "cav|bn|7|7th Light Horse Regiment|Goulburn||2"
+      ],"cav")
+    ]);
+
+  R("interwar",1930,"1","1st Australian Tank Section · mixed establishment","armor","list","Randwick, New South Wales",
+    "The Army combined the permanent staff with 36 part-time soldiers for a total of 46. The four Vickers medium tanks formed a training pool.",
+    [mechanisation,["Australian War Memorial · The Years of Decay","https://www.awm.gov.au/wartime/100/articlethree"]],[
+      G("Small Arms School",[
+        {kind:"armor",level:"co",short:"1",title:"1st Australian Tank Section",note:"The personnel diagram distinguishes the permanent and part-time components.",
+          roll:[["Permanent force",10,"rifle"],["Citizen Military Forces",36,"rifle"]]},
+        "armor|list|II|4 Vickers Medium Mk II tanks"
+      ],"armor")
+    ],"13 January 1930");
+
+  R("interwar",1930,"13","13th Brigade · linked battalions","inf","brigade","Perth, Western Australia",
+    "After the suspension of compulsory training, the 11th and 16th shared one battalion organisation. The linked unit remained on the roll until 1936.",
+    [perthBrigade,infantryRoll,militiaStudy],[
+      G("Infantry battalions",["inf|bn|11/16|11th/16th Battalion","inf|bn|28|28th Battalion","inf|bn|44|44th Battalion"])
+    ]);
+
+  R("interwar",1934,"1","1st Armoured Car Regiment","recon","bn","Wimmera, Victoria",
+    "The 19th Light Horse Armoured Car Regiment took this title in May 1934. The Army planned three squadrons with three troops each. Vehicle shortages reduced the regiment to two squadrons of two troops. Members supplied some of their own cars.",
+    [mechanisation,mountedRoll],[
+      G("Reduced establishment",[
+        "hq|list|HQ|Regimental headquarters",
+        ...[1,2].map(n=>({kind:"recon",level:"co",short:String(n),title:"Armoured car squadron "+n,
+          pieces:4,platoons:2,note:"The squadron had two troops. The two cars in each troop and their crews are illustrative."}))
+      ],"recon")
+    ]);
+
+  R("interwar",1935,"3","3rd Field Brigade · live firing camp","art","bn","Rockingham, Western Australia",
+    "The Australian War Memorial identifies three gun batteries and a howitzer battery at camp. The labels distinguish the four batteries by role. Their numbers of guns and crew sizes are illustrative.",
+    [["Australian War Memorial · 3rd Brigade, Australian Field Artillery","https://www.awm.gov.au/collection/C251121"],"https://www.awm.gov.au/collection/C251123"],[
+      G("Australian Field Artillery",[
+        ...[1,2,3].map(n=>({kind:"art",level:"co",short:String(n),title:"18-pounder battery "+n,
+          pieces:4,sections:[{count:2,profile:"gun"},{count:2,profile:"gun"}],
+          note:"The gun count and crews illustrate a field battery at camp."})),
+        "art|co|H|4.5-inch howitzer battery"
+      ],"art")
+    ]);
+
+  R("interwar",1936,"13","13th Brigade · separate battalions restored","inf","brigade","Perth, Western Australia",
+    "The 11th and 16th resumed separate identities in October. With the 28th and 44th, the brigade again fielded four infantry battalion organisations.",
+    [perthBrigade,infantryRoll,militiaStudy],[
+      G("Infantry battalions",["inf|bn|11|11th Battalion","inf|bn|16|16th Battalion","inf|bn|28|28th Battalion","inf|bn|44|44th Battalion"])
+    ],"October 1936");
+
+  // The seven charts record the peacetime allocation on the day war began.
+  // Keep the three independent brigades separate from the four standing divisions.
+  const outbreak="3 September 1939";
+  const long=["Gavin Long · To Benghazi, pp. 40, 43 and 53","https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1070224/document/5519522.PDF#page=10"];
+  const australianChart=(n,arm="inf")=>["Leo Niehorster · "+ordinal(n)+(arm==="cav"?" Cavalry":"")+" Division, 3 September 1939",
+    "https://www.niehorster.org/017_britain/39_australia/div-"+arm+"_0"+n+".html"];
+  function fieldBrigade(id,station,batteries){
+    const units=batteries.map(entry=>{
+      const [n,attachment]=Array.isArray(entry)?entry:[entry,""];
+      const howitzer=n>100;
+      const profile=howitzer?"howitzer":"gun";
+      const equipment=howitzer?"4.5-inch howitzers":"18-pounder field guns";
+      return {kind:"art",level:"co",short:String(n),title:ordinal(n)+(howitzer?" Howitzer":" Field")+" Battery",
+        pieces:4,sections:[{count:2,profile},{count:2,profile}],
+        note:attachment+equipment+". The two sections of two guns and their crews illustrate the battery. Actual holdings varied."};
+    });
+    return G(ordinal(id)+" Field Brigade · "+station,units,"art","bn",String(id));
+  }
+  function divisionalServices(n,engineers,signalStation){
+    return [
+      G("Divisional engineers",engineers.map(([id,station])=>"pioneer|co|"+id+"|"+ordinal(id)+" Field Company|"+station),"pioneer"),
+      G(ordinal(n)+" Divisional Signals · "+signalStation,[1,2,3].map(id=>"signal|co|"+id+"|No. "+id+" Signal Company"),"signal","bn",String(n))
+    ];
+  }
+  function corpsArtillery(n,station,batteries){
+    return G(ordinal(n)+" Medium Brigade · "+station+" · corps attachment",
+      batteries.map(id=>"heavy|co|"+id+"|"+ordinal(id)+" Medium Battery"),"heavy","bn",String(n));
+  }
+
+  R("interwar",1939,"1","1st Division · Militia","inf","division","New South Wales and Queensland",
+    "The 2nd/35th still formed one battalion on 3 September. Its two components separated the next day. The 7th Field Brigade and 1st Medium Brigade had an additional corps assignment. The field brigades were battalion-sized artillery units.",
+    [australianChart(1),long,"https://www.awm.gov.au/collection/U56118","https://en.wikipedia.org/wiki/2nd_Battalion_%28Australia%29","https://www.awm.gov.au/collection/U56089"],[
+      infantryBrigade(1,[["2/35","Newcastle"],[13,"West Maitland"],[33,"Tamworth"],[41,"Lismore"]],"Newcastle"),
+      infantryBrigade(7,[["9/49","Brisbane"],[15,"Brisbane"],[25,"Toowoomba"],[47,"Maryborough"],[61,"Fortitude Valley"]],"Brisbane"),
+      infantryBrigade(8,[[18,"Willoughby"],[30,"Millers Point"],[36,"Haberfield"]],"Crows Nest"),
+      fieldBrigade(1,"Hamilton",[1,2,101]),
+      fieldBrigade(5,"Kelvin Grove",[13,14,105]),
+      fieldBrigade(7,"Willoughby",[25,27,107]),
+      corpsArtillery(1,"Randwick",[1,2,3]),
+      ...divisionalServices(1,[[1,"Waratah"],[7,"Ipswich"],[8,"Crows Nest"]],"Crows Nest")
+    ],outbreak);
+
+  R("interwar",1939,"2","2nd Division · Militia","inf","division","New South Wales",
+    "The division retained its three 1921 brigade numbers. The 20th/19th and 55th/53rd each served as one linked battalion. The Sydney University Regiment was attached to the 9th Brigade.",
+    [australianChart(2),long,infantryRoll],[
+      infantryBrigade(5,[["20/19","Parramatta"],[54,"Orange"],[56,"Cootamundra"]],"Parramatta"),
+      infantryBrigade(9,[[1,"Paddington"],[4,"Homebush"],[17,"North Sydney"],[45,"Arncliffe"]],"Paddington"),
+      G("9th Brigade · attached",["inf|list|SU|Sydney University Regiment|Newtown"]),
+      infantryBrigade(14,[[3,"Goulburn"],[34,"Wollongong"],["55/53","Marrickville"]],"Marrickville"),
+      fieldBrigade(9,"Paddington",[20,21,109]),
+      fieldBrigade(14,"Marrickville",[53,54,114]),
+      fieldBrigade(18,"Paddington",[60,61,117]),
+      ...divisionalServices(2,[[5,""],[9,""],[14,""]],"Paddington")
+    ],outbreak);
+
+  R("interwar",1939,"3","3rd Division · Militia","inf","division","Victoria",
+    "Nine infantry battalions served under three brigades. In June the 24th and 39th joined as a single battalion. The 57th and 60th also shared one battalion headquarters.",
+    [australianChart(3),long,"https://www.awm.gov.au/collection/U56105",infantryRoll],[
+      infantryBrigade(4,[[22,"Leongatha"],[29,"Fitzroy"],[46,"Brighton"]],"Melbourne"),
+      infantryBrigade(10,[["24/39","Surrey Hills"],[37,"Sale"],[52,"Dandenong"]],"East Caulfield"),
+      infantryBrigade(15,[["57/60","Preston"],[58,"Moonee Ponds"],[59,"Coburg"]],"Brunswick"),
+      fieldBrigade(2,"East St Kilda",[4,5,102]),
+      fieldBrigade(4,"East St Kilda",[10,11,104]),
+      fieldBrigade(8,"North Carlton",[29,30,108]),
+      ...divisionalServices(3,[[4,""],[10,""],[15,""]],"South Melbourne")
+    ],outbreak);
+
+  R("interwar",1939,"4","4th Division · Militia","inf","division","Victoria and South Australia",
+    "The Melbourne University Regiment was attached to the 2nd Brigade. The 13th Field Brigade had the 48th Battery attached at Keswick. The 15th Field Brigade and 2nd Medium Brigade also had corps assignments.",
+    [australianChart(4),long,infantryRoll],[
+      infantryBrigade(2,[[5,"South Melbourne"],[6,"Carlton"],[14,"Prahran"],[32,"Footscray"]],"Melbourne"),
+      G("2nd Brigade · attached",["inf|list|MU|Melbourne University Regiment|Carlton"]),
+      infantryBrigade(3,[[10,"Adelaide"],[27,"Keswick"],[43,"Adelaide"],[48,"Adelaide"]],"Keswick"),
+      infantryBrigade(6,[[7,"Mildura"],[8,"Ballarat"],["23/21","Geelong"],[38,"Bendigo"]],"Melbourne"),
+      fieldBrigade(10,"East Melbourne",[37,38,110]),
+      fieldBrigade(13,"Adelaide",[49,50,113,[48,"Attached · Keswick · "]]),
+      fieldBrigade(15,"East Melbourne",[22,24,112]),
+      corpsArtillery(2,"St Kilda",[5,6,7]),
+      ...divisionalServices(4,[[2,"Melbourne"],[3,"Keswick"],[6,"Ballarat"]],"South Melbourne")
+    ],outbreak);
+
+  R("interwar",1939,"5","Independent mixed brigades · 5th Division plan","inf","list","Queensland, Tasmania and Western Australia",
+    "The three districts maintained their own infantry, artillery, engineers and signals. The 5th Division designation describes the mobilisation plan. The 26th Battalion had companies at Julia Creek, Winton and Longreach.",
+    [australianChart(5),long,mixedPlan,["Australian War Memorial · 26th Battalion","https://www.awm.gov.au/collection/U56107"],mountedRoll],[
+      infantryBrigade(11,[[31,"Townsville"],[26,"Hughenden"],[42,"Rockhampton"],[51,"Cairns"]],"Townsville"),
+      G("11th Mixed Brigade · supporting units",[
+        "pioneer|co|11|11th Field Company|Kelvin Grove",
+        "signal|list|11|11th Mixed Brigade Signals|Kelvin Grove",
+        "signal|list|Q|Queensland Headquarters Signals|Kelvin Grove"
+      ],"support"),
+      fieldBrigade(11,"Kelvin Grove",[42,43,111]),
+      infantryBrigade(12,[["12/50","Launceston"],[40,"Hobart"]],"Hobart"),
+      G("12th Mixed Brigade · supporting units",[
+        "pioneer|co|12|12th Field Company|Hobart",
+        "signal|list|12|12th Mixed Brigade Signals|Hobart",
+        "cav|bn|22|22nd Light Horse Regiment|Ulverstone"
+      ],"support"),
+      fieldBrigade(6,"Hobart",[16,106]),
+      infantryBrigade(13,[[11,"Perth"],[16,"Perth"],[28,"East Perth"],[44,"Claremont"]],"Perth"),
+      G("13th Mixed Brigade · supporting units",[
+        "pioneer|co|13|13th Field Company|Guildford",
+        "signal|list|13|13th Mixed Brigade Signals|Guildford",
+        "cav|bn|10|10th Light Horse Regiment|Victoria Park",
+        "mg|bn|25|25th Light Horse (Machine Gun) Regiment|Perth"
+      ],"support"),
+      fieldBrigade(3,"Karrakatta",[7,8,103])
+    ],outbreak);
+
+  function cavalryServices(n,station){
+    return G("Divisional engineers and signals",[
+      "pioneer|co|"+n+"|"+ordinal(n)+" Field Squadron|"+station,
+      ...[1,2,3].map(id=>"signal|co|"+id+"|No. "+id+" Squadron, "+ordinal(n)+" Cavalry Divisional Signals")
+    ],"support");
+  }
+  R("interwar",1939,"1","1st Cavalry Division · Militia","cav","division","Queensland and New South Wales",
+    "The 2nd and 4th Brigades each included a machine-gun regiment alongside the mounted regiments. The attached armoured car regiment had a reconnaissance role. The diagrams illustrate troop sizes and vehicles.",
+    [australianChart(1,"cav"),mountedRoll,mechanisation],[
+      cavalryBrigade(1,"Brisbane",[["2/14","Brisbane"],[5,"Gympie"],[11,"Toowoomba"]]),
+      cavalryBrigade(2,"Armidale",[[12,"Armidale"],[15,"Lismore"],[24,"Moree"],[16,"East Maitland",true]]),
+      cavalryBrigade(4,"Paddington",[[6,"Parkes"],[7,"Goulburn"],[21,"Wagga Wagga"],[1,"Randwick",true]]),
+      fieldBrigade(21,"Parramatta",[28,35,36]),
+      cavalryServices(1,"Paddington"),
+      G("Attached regiment",["recon|bn|2|2nd Armoured Car Regiment|Bringelly"],"recon")
+    ],outbreak);
+
+  R("interwar",1939,"2","2nd Cavalry Division · Militia","cav","division","Victoria and South Australia",
+    "The division retained two cavalry brigade headquarters after the 5th disbanded. The Victorian armoured car regiment and the 17th Light Horse supported the division directly. The roster follows the designations on the September chart.",
+    [australianChart(2,"cav"),mechanisation,mountedRoll,"https://en.wikipedia.org/wiki/13th_Light_Horse_Regiment_%28Australia%29"],[
+      cavalryBrigade(3,"Melbourne",[[4,"Warrnambool"],[8,"Benalla"],["13/19","Sale"],[20,"Seymour"],[26,"Ararat",true]]),
+      cavalryBrigade(6,"Keswick",[[3,"Mount Gambier"],["9/23","Clare"],[18,"Unley",true]]),
+      fieldBrigade(22,"Richmond",[40,44]),
+      cavalryServices(2,"Melbourne"),
+      G("Attached regiments",[
+        "recon|bn|1|1st Armoured Car Regiment|Horsham",
+        "mg|bn|17|17th Light Horse (Machine Gun) Regiment|Bendigo"
+      ],"recon")
+    ],outbreak);
+
+  R("interwar",1939,"ATC","Australian Tank Corps · light tank companies","armor","list","Randwick and Caulfield",
+    "The 1st Light Tank Company grew from the tank section in November 1937. The 2nd formed in March 1939. Each received five Vickers Light Tank Mk VIA vehicles. These were separate from the cavalry’s armoured car regiments.",
+    [tankCorps,mechanisation],[
+      G("Light tank companies",["Randwick, New South Wales","Caulfield, Victoria"].map((station,i)=>({
+        kind:"armor",level:"co",short:String(i+1),title:ordinal(i+1)+" Light Tank Company · "+station,
+        vehicle:"cruiserTank",tanks:5,note:"Five Vickers Light Tank Mk VIA tanks. The tank outline, crews and allocation between headquarters and the two groups are illustrative."
+      })),"armor")
+    ],outbreak);
 
   R("world-war-ii",1942,"NG","New Guinea Force · Kokoda Track","inf","corps","Papua",
     "This campaign roll covers successive reinforcements and reliefs. Only part of the force fought at any one engagement.",
@@ -912,4 +1216,39 @@
         "train|list|27|27th Depot Unit of Supply"
       ])
     ],"July 1918");
+
+  R("post-cold-war",1995,"UNA","UNAMIR · UN Assistance Mission for Rwanda","command","list","Rwanda",
+    "The military return separates deployed troops from individual observers.",
+    [["UN Security Council · S/1995/457, annex","https://digitallibrary.un.org/record/198528/files/S_1995_457-EN.pdf#page=15"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["Troops",302,"soldier",2]],note:"302 personnel in the national return."}
+      ],"command")
+    ],"31 May 1995");
+  R("post-cold-war",2000,"UNT","UNTAET · UN Transitional Administration in East Timor","command","list","East Timor",
+    "The return counts all military personnel including observers. The national figure does not specify their distribution among units.",
+    [["UN Security Council · S/2000/738, paragraph 55","https://digitallibrary.un.org/record/419525/files/S_2000_738-EN.pdf#page=8"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["All military personnel",1542,"soldier",6]],note:"1542 personnel in the national return."}
+      ],"command")
+    ],"July 2000");
+
+  R("federation",1901,"3","3rd New South Wales Mounted Rifles","cav","reg","Sydney · sixth state contingent",
+    "The last New South Wales contingent for South Africa had five mounted squadrons and a machine-gun section. The 1,000 horses were a regimental total.",
+    [["Australian War Memorial · 3rd New South Wales Mounted Rifles","https://collection.awm.gov.au/U52010"]],[
+      G("Regimental organisation",[
+        "cav|reg|3|3rd Mounted Rifles||0|5",
+        "mg|list|MG|Machine-gun section"
+      ],"cav"),
+      G("Embarkation strength",[
+        {kind:"cav",level:"co",title:"Regimental return",short:"R",roll:[["Officers",37,"officer"],["Other ranks",980,"rifle",5]],note:"1,017 all ranks."}
+      ],"cav")
+    ]);
+
+  R("colonies",1901,"5","5th Victorian Mounted Rifles · South Africa","cav","reg","Wakkerstroom · Transvaal",
+    "Victoria raised this contingent under the state designation retained by units in South Africa after Federation. The Australian War Memorial places the regiment at Wakkerstroom in December. Squadron diagrams illustrate the mounted role.",
+    [["Australian War Memorial · McCorkell and the 5th Victorian Mounted Rifles","https://www.awm.gov.au/articles/blog/private-mccorkells-south-african-war"]],[
+      G("Victorian contingent",[
+        "cav|reg|5|5th Victorian Mounted Rifles|Regiment in South Africa"
+      ],"cav")
+    ],"December 1901");
 })();

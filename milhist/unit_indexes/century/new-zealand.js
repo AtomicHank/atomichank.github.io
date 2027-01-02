@@ -229,9 +229,45 @@
       ],"art","brigade","3")
     ]);
 
+  R("interwar",1919,"MR","New Zealand Mounted Rifles Brigade · Egypt","cav","brigade","Nile Delta and Cairo",
+    ["On 17 March the brigade left Rafah to help British forces suppress the Egyptian uprising. The squadrons appear under their parent regiments, including those detached during the month.",
+     "Auckland drew 337 horses at Kantara on 20 March. Its return for 31 March counted 22 officers and 367 other ranks. Those figures cover the whole regiment."],
+    ["Auckland","Canterbury","Wellington"].map(name=>["NZ History · "+name+" Mounted Rifles, March 1919","https://nzhistory.govt.nz/war/"+name.toLowerCase()+"-mounted-rifles/1914"]),[
+      G("Auckland Mounted Rifles",[
+        "cav|co|3|3rd (Auckland) Squadron|Stayed behind when the regiment left Tanta on 28 March.",
+        "cav|co|4|4th (Waikato) Squadron",
+        "cav|co|11|11th (North Auckland) Squadron"
+      ],"cav","reg","A"),
+      G("Canterbury Mounted Rifles",[
+        "cav|co|1|1st (Canterbury Yeomanry Cavalry) Squadron",
+        "cav|co|8|8th (South Canterbury) Squadron|Patrolled villages near Kafr el Sheik on 26 March.",
+        "cav|co|10|10th (Nelson) Squadron|Returned to Tanta on 26 March."
+      ],"cav","reg","C"),
+      G("Wellington Mounted Rifles",[
+        "cav|co|2|2nd (Wellington West Coast) Squadron",
+        "cav|co|6|6th (Manawatū) Squadron",
+        "cav|co|9|9th (Wellington East Coast) Squadron|Major W. R. Foley took the squadron to Cairo on 26 March to join a composite regiment."
+      ],"cav","reg","W")
+    ],"March 1919");
+
+  const yearbook=y=>["New Zealand Official Yearbook "+y+" · Defence","https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/"+y+"/NZOYB_"+y+".html"];
+  const report=(year,id)=>["New Zealand Parliament · Military forces, "+year+" (H–19)","https://paperspast.natlib.govt.nz/parliamentary/AJHR"+year+"-"+id];
+  const districts=["Northern","Central","Southern"];
+  const ord=n=>n+({1:"st",2:"nd",3:"rd",21:"st",22:"nd",23:"rd"}[n]||"th");
+  const depots=[
+    "pioneer|list|E|Field Engineer Depot","signal|list|S|Corps of Signals Depot",
+    "train|list|AS|Army Service Corps Depot","medical|list|M|Medical Corps Depot"
+  ];
+  const support=[
+    "pioneer|co|E|Field Company · New Zealand Engineers","signal|list|S|Corps of Signals Depot",
+    "train|co|AS|Composite Company · Army Service Corps","medical|co|FA|Field Ambulance · Medical Corps"
+  ];
+  const otagoMedical="medical|co|OU|Otago University Medical Company · Dunedin";
+  const reports1921=[report(1921,"I-II.2.3.2.23"),yearbook("1921-22")];
+  const infantrySource=["New Zealand infantry reorganisation, 1921–23","https://hcvv.nl/milweb/New-Zealand/Infantry/changes-1921.html"];
   R("interwar",1921,"TF","Territorial Force · Infantry","inf","list","New Zealand",
     "Seventeen former territorial regiments combined into twelve battalions. The names alongside each battalion show its later regional successor.",
-    [["New Zealand Official Yearbook 1921–22","https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1921-22/NZOYB_1921-22.html"],["New Zealand infantry reorganisation, 1921–23","https://hcvv.nl/milweb/New-Zealand/Infantry/changes-1921.html"]],[
+    [...reports1921,infantrySource],[
       G("Auckland Regiment",[
         "inf|bn|1|1st Battalion · Auckland Regiment|1923 successor · Auckland (Countess of Ranfurly’s Own) Regiment",
         "inf|bn|2|2nd Battalion · Auckland Regiment|1923 successor · Hauraki Regiment",
@@ -254,9 +290,32 @@
       ],"inf","reg","O")
     ]);
 
+  const commands1921=[
+    {horse:[[3,"Auckland","Auckland"],[4,"Waikato","Hamilton"],[9,"North Auckland","Whangārei"]],
+      batteries:[[1,"Auckland"],[2,"Hamilton"],[3,"Auckland"],[4,"Auckland"],[13,"Auckland"],[18,"Auckland"],[20,"Auckland"]]},
+    {horse:[[2,"Wellington West Coast","Hāwera"],[6,"Manawatū","Palmerston North"],[7,"Wellington East Coast","Dannevirke"]],
+      batteries:[[5,"Wellington"],[6,"Napier"],[7,"Palmerston North"],[8,"Palmerston North"],[15,"Wellington"],[17,"Lower Hutt"],[19,"Wellington"]]},
+    {horse:[[1,"Canterbury","Christchurch"],[5,"Otago","Dunedin"],[8,"Nelson","Blenheim"]],
+      batteries:[[9,"Christchurch"],[10,"Christchurch"],[11,"Invercargill"],[12,"Dunedin"],[14,"Dunedin"],[16,"Lyttelton"]]}
+  ];
+  function battery1921([n,station]){
+    const type=n<=12?n%4?"18-pounder":"4.5-inch howitzer":
+      n===13||n===15?"Coast artillery":n===16||n===20?"Pack artillery":n===19?"60-pounder":"6-inch howitzer";
+    return [n>12&&n!==16&&n!==20?"heavy":"art","co",n,ord(n)+" Battery · "+type,station].join("|");
+  }
+  R("interwar",1921,"MR","Territorial Force · Mounted rifles, artillery and depots","cav","list","Three regional commands",
+    ["The 1921 return names nine mounted regiments and twenty batteries. Each command also had four infantry battalions, shown in the infantry roster for this year.",
+     "The yearbook gives seven batteries per command. The Southern Command entry here follows the six batteries individually identified in the parliamentary report. Gun types and stations come from that report. Battery diagrams illustrate the layout."],
+    reports1921,commands1921.flatMap(({horse,batteries},i)=>[
+      G(districts[i]+" Command · Mounted rifles",horse.map(([n,name,station])=>
+        "cav|bn|"+n+"|"+ord(n)+" ("+name+") Mounted Rifles|"+station),"cav"),
+      G(districts[i]+" Command · New Zealand Artillery",batteries.map(battery1921),"art"),
+      G(districts[i]+" Command · Depots",depots,"train")
+    ]));
+
   R("interwar",1923,"TF","Territorial Force · Infantry","inf","list","New Zealand",
     "The twelve battalions of 1921 became individual territorial regiments. The groups preserve the earlier regimental affiliations for comparison.",
-    [["New Zealand Official Yearbook 1921–22","https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1921-22/NZOYB_1921-22.html"],["New Zealand infantry reorganisation, 1921–23","https://hcvv.nl/milweb/New-Zealand/Infantry/changes-1921.html"]],[
+    [yearbook("1921-22"),infantrySource],[
       G("Former Auckland Regiment",[
         "inf|bn|1|Auckland (Countess of Ranfurly’s Own) Regiment",
         "inf|bn|2|Hauraki Regiment",
@@ -279,9 +338,73 @@
       ],"inf","list","O")
     ]);
 
+  // The yearbooks print a dated strength return alongside the command establishment.
+  const commandReturns=[
+    [1927,"760 officers and 21,245 other ranks. The four support depots in each command provided the basis for mobilisation."],
+    [1931,"971 officers and 3,655 other ranks. The Army now listed field companies, composite supply companies and field ambulances in place of several depots."],
+    [1932,"1,020 officers, including 405 on the supernumerary list, plus 6,081 other ranks and 532 bandsmen. The return counted prospective cadet recruits separately."]
+  ];
+  for(const [year,strength] of commandReturns){
+    const early=year===1927;
+    R("interwar",year,"TF","Territorial Force · Regional commands","command","list","Northern, Central and Southern Commands",
+      "The 31 March return counted "+strength+" The mobilisation plan provided for one division and three mounted rifle brigades.",
+      [yearbook(year+1)],districts.map((district,i)=>{
+        const batteries=early?7:7-i;
+        return G(district+" Command",[
+          "cav|list|3|Three mounted rifle regiments","inf|list|4|Four infantry battalions",
+          "art|list|"+batteries+"|"+batteries+" artillery batteries",
+          ...(early?depots:support),...(!early&&i===2?[otagoMedical]:[])
+        ],"command");
+      }),"31 March "+year);
+  }
+
+  const infantryDistricts=[
+    [["A","Auckland (Countess of Ranfurly’s Own)","Auckland"],["H","Hauraki","Paeroa"],["NA","North Auckland","Whangārei"],["W","Waikato","Hamilton"]],
+    [["W","Wellington","Wellington"],["WC","Wellington West Coast","Whanganui"],["HB","Hawke’s Bay","Napier"],["T","Taranaki","New Plymouth"]],
+    [["C","Canterbury","Christchurch"],["O","Otago","Dunedin"],["S","Southland","Invercargill"],["NW","Nelson, Marlborough and West Coast","Nelson"]]
+  ];
+  const territorialBattalion=([id,name,station])=>"inf|bn|"+id+"|1st Battalion · "+name+" Regiment|"+station;
+  for(const year of [1934,1936]){
+    const early=year===1934;
+    const date=early?"30 June 1934":"31 March 1936";
+    const strength=early?"635 officers and 7,756 other ranks, with another 878 bandsmen":"779 officers and 8,251 other ranks, with another 946 bandsmen";
+    const refs=[yearbook(year+1),infantrySource];
+    if(!early)refs.push(["League of Nations · Armaments Yearbook, New Zealand, p. 624","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=634"]);
+    R("interwar",year,"TF","Territorial Force · Brigades and supporting arms","command","list","New Zealand · Three regional commands",
+      ["The Territorial Force reported "+strength+". The commands each supplied one infantry brigade and one mounted rifle brigade.",
+       "Each regiment in an infantry brigade had one battalion. The artillery counts follow the command table, including the "+(early?"single medium battery":"two medium batteries")+" in Northern Command."],
+      refs,districts.flatMap((district,i)=>[
+        G(district+" Command · "+ord(i+1)+" Infantry Brigade",infantryDistricts[i].map(([id,name])=>
+          "inf|bn|"+id+"|1st Battalion · "+name+" Regiment"),"inf","brigade",String(i+1)),
+        G(district+" Command · "+ord(i+1)+" Mounted Rifles Brigade",["cav|list|3|Three mounted rifle regiments"],"cav","brigade",String(i+1)),
+        G(district+" Command · Artillery",[
+          i===0?"art|list|4|Four field batteries":"art|list|3|Three field batteries",
+          i===1||(!early&&i===0)?"heavy|list|2|Two medium batteries":"heavy|list|1|One medium battery",
+          ...(i!==2?["heavy|list|C|Coast battery"]:[]),
+          ...(i!==1?[early?"art|list|P|Pack battery":"art|list|L|Light battery"]:[])
+        ],"art"),
+        G(district+" Command · Supporting arms",[...support,...(i===2?[otagoMedical]:[])],"train")
+      ]),date);
+  }
+
+  const report1938=report(1938,"I.2.3.2.20");
+  const report1939=report(1939,"I.2.3.2.22");
+  R("interwar",1937,"TF","Territorial Force · Composite infantry battalions","inf","list","New Zealand · District training organisation",
+    ["With about 7,900 Territorials available, the Army grouped nine understrength field battalions into three composite battalions for training. Each contributing regiment kept its identity. The Auckland, Wellington and Canterbury battalions continued to defend the main ports.",
+     "The abbreviations identify the regiments supplying rifle companies. In April 1938 the 3rd Composite Battalion’s B Company trained at Dunedin, drawing platoons from Port Chalmers, Oamaru and Central Otago."],
+    [report(1937,"I.2.3.2.21"),report1938,["Greymouth Evening Star · District training plan","https://paperspast.natlib.govt.nz/newspapers/GEST19370823.2.33"],
+     ["Waikato Regiment · 1st Composite Battalion","https://en.wikipedia.org/wiki/Waikato_Regiment"],
+     ["Wellington West Coast Regiment · 2nd Composite Battalion","https://en.wikipedia.org/wiki/Wellington_West_Coast_Regiment"],
+     ["Evening Star · B Company, 3rd Composite Battalion, April 1938","https://paperspast.natlib.govt.nz/newspapers/ESD19380426.2.164"]],[
+      G("Fortress troops",infantryDistricts.map(d=>"inf|bn|"+d[0][0]+"|"+d[0][1]+" Regiment · Fortress battalion")),
+      ...districts.map((district,i)=>G(ord(i+1)+" Composite Battalion · "+district+" District",
+        infantryDistricts[i].slice(1).map(([id,name])=>"inf|co|"+id+"|Rifle company · "+name+" Regiment"),"inf","bn",String(i+1)))
+    ],"1 September 1937");
+
   R("interwar",1938,"TF","Territorial Force · Defence and field troops","inf","list","New Zealand · 1937 reorganisation",
-    "The new organisation separated coastal defence from the mobile field force. Where the official returns group several units together, the entries give the reported totals.",
-    [["New Zealand Official Yearbook 1938 · Defence","https://www3.stats.govt.nz/New_Zealand_Official_Yearbooks/1938/NZOYB_1938.html"],["New Zealand Parliament · Defence Forces report 1938","https://paperspast.natlib.govt.nz/parliamentary/AJHR1938-I.2.3.2.20"]],[
+    ["On 31 May the active list comprised 745 officers and 6,367 other ranks. The Army counted another 797 bandsmen separately. The peacetime establishment on 1 August allowed for 713 officers and 8,426 other ranks.",
+     "The three infantry battalions defending the main ports also formed regimental depots to prepare a second battalion each. The figures for field and medium batteries cover the whole country."],
+    [yearbook(1939),report1938],[
       G("Coastal defence",[
         "inf|bn|A|Auckland infantry battalion",
         "inf|bn|W|Wellington infantry battalion",
@@ -296,17 +419,222 @@
         "recon|co|S|Southern District squadron"
       ],"recon","reg","MR"),
       G("Field troops",[
-        "inf|list|3|Three infantry battalions",
-        "cav|list|3|Three mounted rifle regiments",
-        "art|list|10|Ten field batteries",
-        "heavy|list|4|Four medium batteries",
-        "art|list|2|Two mountain batteries",
+        "inf|list|3|Three composite infantry battalions",
+        "cav|list|3|Three composite mounted rifle regiments",
+        "art|list|10|Ten field batteries|Seven with 18-pounders and three with 4.5-inch howitzers.",
+        "heavy|list|4|Four medium batteries|Three with 6-inch howitzers and one with 60-pounders.",
+        "art|list|2|Two mountain batteries|3.7-inch howitzers",
         "pioneer|list|3|Three field companies",
         "signal|list|3|Three signal depots",
-        "train|list|3|Three Army Service Corps units",
+        "train|list|3|Three Army Service Corps composite companies",
         "medical|list|3|Three field ambulances"
-      ])
+      ]),
+      G("University training",[otagoMedical],"medical")
     ]);
+
+  R("interwar",1938,"3","3rd Composite Mounted Rifles Regiment · Annual camp","cav","reg","Motukarara · Southern Military District",
+    ["Lieutenant-Colonel A. J. Nicoll commanded the camp. Canterbury and Otago provided the horse squadrons. Major W. R. Pigou brought the motorised squadron from Blenheim.",
+     "Each gun detachment in Troops 2 to 4 had its own vehicle. The chart shows the reported gun counts. The crews and the two Canterbury squadron labels are illustrative."],
+    [["Evening Star · Composite regimental camp, 21 March 1938","https://paperspast.natlib.govt.nz/newspapers/ESD19380321.2.4"],report1938],[
+      G("Canterbury Yeomanry Cavalry",[
+        "cav|co|1|Rifle squadron 1","cav|co|2|Rifle squadron 2","mg|list|MG|Machine gun troop"
+      ],"cav"),
+      G("Otago Mounted Rifles",[
+        "cav|co|O|Rifle squadron","mg|list|MG|Machine gun troop",
+        "signal|list|S|Signal troop","recon|list|LC|Light car troop"
+      ],"cav"),
+      G("Nelson–Marlborough Mounted Rifles · Motorised squadron",[
+        "hq|list|1|No. 1 Troop · Headquarters|Light car detachment and two motorcycle light machine gun sections.",
+        {kind:"mg",level:"co",short:"MG",title:"Gun troops · Nos. 2, 3 and 4",pieces:10,
+          sections:[{profile:"mg",count:4},{profile:"lmg",count:3},{profile:"lmg",count:3}],
+          note:"No. 2 Troop had four Vickers guns. Nos. 3 and 4 Troops each had three light machine guns. No. 1 Troop is separate."}
+      ],"recon","co","NM")
+    ],"1 April 1938");
+
+  // The field-force expansion specified four guns per battery, up from two.
+  const fieldTypes=[
+    ["art","18","18-pounder field battery",7],["art","4.5","4.5-inch howitzer battery",3],
+    ["heavy","6","6-inch howitzer battery",3],["heavy","60","60-pounder medium battery",1],
+    ["art","3.7","3.7-inch mountain howitzer battery",2]
+  ];
+  R("interwar",1938,"NZ","Field artillery · Battery establishments","art","list","New Zealand · Territorial Force",
+    "The 1938 establishment covered sixteen batteries. Each diagram illustrates one two-gun battery of the indicated type. In 1939 the Army ordered a move to four guns per battery.",
+    [yearbook(1939),report1939],[G("Field force · One example per gun type",fieldTypes.map(([kind,short,title,count])=>({
+      kind,level:"co",short,title,pieces:2,note:count+(count===1?" battery":" batteries")+" in the field force. Two guns per battery."
+    })),"art")],"1 August 1938");
+
+  const nafziger=["Nafziger Collection · The New Zealand Army, September 1939 to March 1941","https://www.generalstaff.org/NAF/Pt_I_1939-1940/939bibf.pdf"];
+  const arms=[
+    ["cav","MR","Mounted rifles",156,2005],["art","A","Artillery",121,1863],["pioneer","E","Engineers",16,342],
+    ["signal","S","Signals",21,268],["inf","I","Infantry",305,4426],["train","AS","Army Service Corps",20,308],
+    ["medical","M","Medical Corps",107,374],["medical","V","Veterinary Corps",15,0],["medical","D","Dental Corps",12,0],
+    ["hq","L","Army Legal Department",5,0]
+  ];
+  R("world-war-ii",1939,"TF","Territorial Force · Active strength by arm","command","list","New Zealand · Before mobilisation",
+    ["The active list counted 778 officers and 9,586 other ranks, up from 7,112 all ranks a year earlier. The Army counted the Nursing Service and 647 bandsmen separately.",
+     "The Regular Force had 593 personnel, including 15 officer cadets. Its figures are separate from the Territorial Force return."],
+    [report1939],[G("Active list · 10,364 all ranks",arms.map(([kind,id,title,o,r])=>
+      [kind,"list",id,title+" · "+(o+r).toLocaleString("en"),o+" officers"+(r?" and "+r.toLocaleString("en")+" other ranks":"")].join("|"))),
+      G("Separate return",["medical|list|NS|New Zealand Army Nursing Service · 35"])
+    ],"31 May 1939");
+
+  R("world-war-ii",1939,"SC","New Zealand Scottish Regiment","inf","reg","Auckland, Wellington, Christchurch and Dunedin",
+    "The regiment raised a company in each of the four main centres early in 1939. The Army reported that all four had recruited to full strength. The established strength of 135 per company gives 540 across the four companies.",
+    [report1939,nafziger,["New Zealand Scottish Regiment · Company establishment","https://en.wikipedia.org/wiki/New_Zealand_Scottish_Regiment"]],[
+      G("1st Battalion · Companies by recruiting centre",[["A","Auckland"],["W","Wellington"],["C","Christchurch"],["D","Dunedin"]].map(([short,city])=>({
+        kind:"inf",level:"co",short,title:city+" company",roll:[["Company establishment · all ranks",135,"rifle"]],companyRoll:true,
+        note:"The marker identifies the recruiting centre. Each figure represents one authorised position."
+      })),"inf","bn","1")
+    ],"1939");
+
+  const districtForces=[
+    {
+      hq:"Auckland",group:"Narrow Neck",fort:"Devonport",coast:13,aa:18,
+      cadres:["Field artillery · Narrow Neck","Coast artillery · Devonport","Anti-aircraft artillery · Narrow Neck"],
+      depot:"Auckland",mounted:[["AE","Auckland (East Coast) Mounted Rifles","Paeroa"],["W","Waikato Mounted Rifles","Hamilton"],["NA","North Auckland Mounted Rifles","Whangārei"]],
+      batteries:[[1,"Field","Auckland"],[3,"Field","Auckland"],[4,"Field","Auckland"],[21,"Field","Onehunga"],[20,"Light","Auckland"],[2,"Medium","Hamilton"]]
+    },
+    {
+      hq:"Wellington",group:"Fort Dorset",fort:"Fort Dorset",coast:15,aa:22,
+      cadres:["Field artillery · Fort Dorset","Coast artillery · Fort Dorset","Field artillery · Palmerston North"],
+      depot:"Trentham",mounted:[["QA","Queen Alexandra’s Mounted Rifles","Hāwera"],["M","Manawatū Mounted Rifles","Palmerston North"],["WE","Wellington East Coast Mounted Rifles","Gisborne"]],
+      batteries:[[5,"Field","Wellington"],[6,"Field","Napier"],[7,"Field","Palmerston North"],[17,"Medium","Petone"],[19,"Medium","Wellington"]]
+    },
+    {
+      hq:"Christchurch",group:"Dunedin",fort:"Christchurch",coast:23,
+      cadres:["Field and light artillery · Christchurch","Field artillery · Dunedin"],
+      depot:"Burnham",mounted:[["CY","Canterbury Yeomanry Cavalry","Christchurch"],["O","Otago Mounted Rifles","Dunedin"],["NM","Nelson–Marlborough Mounted Rifles","Blenheim"]],
+      batteries:[[9,"Field","Christchurch"],[10,"Field","Christchurch"],[12,"Field","Dunedin"],[14,"Medium","Dunedin"],[16,"Light","Christchurch"]]
+    }
+  ];
+  districtForces.forEach(({hq,group,fort,coast,aa,cadres,depot,mounted,batteries},i)=>{
+    const n=i+1,district=districts[i],brigade=ord(n),infantry=infantryDistricts[i];
+    const notes=["The district kept its fortress battalion separate from the field brigades. The Army planned to expand field-force batteries from two guns to four. The charts show the four-gun establishment. Actual issues could vary."];
+    if(n===2)notes.push("Nafziger lists the 7th and 8th Batteries at Palmerston North. The Army’s 1939 report records their merger and the return of the 6th Battery to Napier. The roster follows that report and includes the new ambulance section at Napier.");
+    R("world-war-ii",1939,String(n),district+" Military District · Home forces","command","list",hq+" · New Zealand",
+      notes,[nafziger,report1939],[
+        G("Regular Force · Artillery cadres and ordnance",[
+          ...cadres.map(title=>"art|list|RA|"+title),"train|list|OD|Ordnance depot · "+depot
+        ],"art"),
+        G("Fortress troops",[
+          territorialBattalion(infantry[0]),"heavy|list|"+coast+"|"+ord(coast)+" Heavy Battery · "+fort,
+          ...(aa?["aa|list|"+aa+"|"+ord(aa)+" Anti-Aircraft Battery · "+fort,"aa|list|"+n+"|"+brigade+" Searchlight Company · "+fort]:[])
+        ]),
+        G(brigade+" Mounted Rifles Brigade",mounted.map(([id,name,town])=>"cav|list|"+id+"|"+name+"|"+town),"cav","brigade",String(n)),
+        G(brigade+" Infantry Brigade",infantry.slice(1).map(territorialBattalion),"inf","brigade",String(n)),
+        G(brigade+" Artillery Brigade Group · "+group,batteries.map(([num,type,station])=>({
+          kind:type==="Medium"?"heavy":"art",level:"co",short:String(num),pieces:4,
+          title:num===7?"Combined field battery · Former 7th and 8th":ord(num)+" "+type+" Battery",note:station+" · Four-gun establishment"
+        })),"art","brigade",String(n)),
+        G("District support",[
+          "pioneer|co|"+n+"|"+brigade+" Field Company · New Zealand Engineers|"+hq,
+          "signal|list|S|"+district+" Depot · Corps of Signals|"+hq,
+          "train|co|"+n+"|"+brigade+" Composite Company · Army Service Corps|"+hq,
+          "medical|co|"+n+"|"+brigade+" Field Ambulance|"+hq+(n===2?" · Detached section at Napier":""),
+          ...(n===3?[otagoMedical]:[])
+        ],"train")
+      ],"3 September 1939");
+  });
+
+  const toGreece=page=>["New Zealand official history · To Greece, mobilisation tables","https://www.22battalion.org.nz/publications/histories/greece.pdf#page="+page];
+  const echelon="2nd New Zealand Expeditionary Force · Mobilisation camps";
+  const fieldCompany=n=>"pioneer|co|"+n+"|"+ord(n)+" Field Company · New Zealand Engineers";
+  const antiTank=n=>"at|co|"+n+"|"+ord(n)+" Anti-Tank Company";
+  const antiBattery=n=>"at|co|"+n+"|"+ord(n)+" Battery · 7th Anti-Tank Regiment";
+  const battalion=n=>"inf|bn|"+n+"|"+ord(n)+" Infantry Battalion";
+  const maori="inf|bn|28|28th (Māori) Battalion";
+  R("world-war-ii",1939,"1","2 NZEF · First Echelon","inf","list",echelon,
+    "The main drafts arrived on 3 October. The 18th Battalion moved to Papakura on 7 November. Detachments of the 4th Reserve Motor Transport Company trained at three camps.",
+    [toGreece(37),nafziger],[
+      G("Papakura",[
+        battalion(18),"train|co|A|Divisional Ammunition Company","train|list|4|4th Reserve Motor Transport Company · Detachment"
+      ]),
+      G("Ngāruawāhia",[
+        "recon|co|A|A Squadron · Divisional Cavalry","recon|co|B|B Squadron · Divisional Cavalry",
+        "art|bn|4|4th Field Regiment|9th Light Aid Detachment attached",
+        "pioneer|co|5|5th Field Park Company|10th Light Aid Detachment attached",fieldCompany(6),
+        "hq|list|HQ|Divisional artillery and engineer headquarters · Advance parties",
+        "support|list|13|13th Light Aid Detachment · Divisional Cavalry"
+      ]),
+      G("Trentham",[
+        "hq|list|HQ|Divisional headquarters · Advance party","hq|list|4|4th Infantry Brigade headquarters|11th Light Aid Detachment attached",
+        battalion(19),"signal|list|S|Divisional Signals|14th Light Aid Detachment attached",
+        "hq|list|I|Divisional Intelligence Section","hq|list|E|Divisional Employment Platoon",
+        "train|list|P|Divisional Petrol Company · Detachment","train|list|4|4th Reserve Motor Transport Company · Detachment",
+        "hq|list|MP|Divisional Provost Company · Detachment","hq|list|B|Base depot, pay office and postal parties"
+      ]),
+      G("Burnham",[
+        battalion(20),"mg|bn|27|27th Machine Gun Battalion|12th Light Aid Detachment attached",
+        "train|list|SC|Divisional Supply Column · Detachment","train|list|4|4th Reserve Motor Transport Company · Detachment",
+        "medical|co|4|4th Field Ambulance","medical|list|4|4th Field Hygiene Section"
+      ])
+    ],"October–November 1939");
+  R("world-war-ii",1940,"2","2 NZEF · Second Echelon","inf","list",echelon,
+    "The main drafts assembled on 12 January. Brigadier James Hargest commanded the 5th Infantry Brigade. Two anti-tank companies trained alongside brigade headquarters at Trentham.",
+    [toGreece(70),nafziger],[
+      G("Papakura",[
+        "recon|co|C|C Squadron · Divisional Cavalry",battalion(21),fieldCompany(7),
+        "pioneer|co|11|11th Forestry Company","train|list|A|Divisional Ammunition Company · Detachment",
+        "hq|list|E|Engineer headquarters · Advance party"
+      ]),
+      G("Ngāruawāhia",[
+        "art|bn|5|5th Field Regiment|16th Light Aid Detachment attached",
+        "hq|list|7|7th Anti-Tank Regiment headquarters|15th Light Aid Detachment attached",
+        antiBattery(31),antiBattery(32),"hq|list|A|Artillery headquarters · Advance party"
+      ]),
+      G("Palmerston North",[maori]),
+      G("Trentham",[
+        "hq|list|5|5th Infantry Brigade headquarters|17th Light Aid Detachment attached",battalion(22),antiTank(4),antiTank(5),
+        "signal|list|S|Divisional Signals · Detachment","train|list|P|Divisional Petrol Company · Detachment",
+        "hq|list|MP|Divisional Provost Company · Detachment","medical|list|1|1st General Hospital","medical|list|1|1st Convalescent Depot"
+      ]),
+      G("Burnham",[
+        battalion(23),"hq|list|R|Railway Construction and Maintenance Group headquarters",
+        "pioneer|co|9|9th Railway Survey Company","pioneer|co|10|10th Railway Construction Company"
+      ])
+    ],"12 January 1940");
+  R("world-war-ii",1940,"3","2 NZEF · Third Echelon","inf","list",echelon,
+    "The main drafts formed the 6th Infantry Brigade and its supporting units. The official camp returns list 3,531 reinforcements separately. The Burnham count follows the official history, which records 1,167 against 1,162 in the Nafziger table.",
+    [toGreece(98),nafziger],[
+      G("Papakura",[
+        battalion(24),"art|bn|6|6th Field Regiment|18th Light Aid Detachment attached",antiBattery(33),
+        "hq|list|B|Overseas base and pay office parties","inf|list|R|Reinforcements · 1,136 all ranks"
+      ]),
+      G("Trentham",[
+        "hq|list|6|6th Infantry Brigade headquarters · Detachment|19th Light Aid Detachment attached",
+        battalion(25),fieldCompany(8),antiTank(6),"signal|list|S|Divisional Signals · Detachment",
+        "hq|list|MP|Divisional Provost Company","medical|list|2|2nd General Hospital",
+        "hq|list|B|Base depot, overseas base, pay and postal parties","inf|list|R|Reinforcements · 1,228 all ranks"
+      ]),
+      G("Burnham",[
+        battalion(26),"train|list|C|C Section · Divisional Ammunition Company","train|list|P|Divisional Petrol Company · Detachment",
+        "train|list|SC|Divisional Supply Column · Detachment","medical|co|6|6th Field Ambulance",
+        "hq|list|B|Overseas base and pay office parties","inf|list|R|Reinforcements · 1,167 all ranks"
+      ])
+    ],"15–17 May 1940");
+  R("world-war-ii",1940,"UK","2 NZEF · Defence of Britain","inf","list","United Kingdom · Second Echelon",
+    ["The Second Echelon landed in Scotland on 16 June. By 6 July the force had formed three groups. Gunners without guns served as infantry while the 5th Field Regiment kept a single battery.",
+     "The two anti-tank companies used armoured Bedford trucks with Bren guns and anti-tank rifles. The borrowed British motor coaches carried troops."],
+    [toGreece(85),nafziger,["NZ History · The invasion threat","https://nzhistory.govt.nz/war/battle-of-britain/invasion-threat"]],[
+      G("Force headquarters and support",[
+        "hq|list|HQ|2 NZEF (UK) headquarters",fieldCompany(7),
+        "art|list|5|5th Field Regiment · One battery|18-pounder guns and 4.5-inch howitzers",
+        "train|list|8|8th Motor Coach Company · British Royal Army Service Corps",
+        "train|list|9|9th Motor Coach Company · British Royal Army Service Corps"
+      ]),
+      G("Covering Force · Brigadier Miles",[
+        "recon|list|C|C Squadron · Divisional Cavalry|Six light tanks and six Bren carriers",
+        "mg|co|MG|Machine gun company · 5th Field Regiment",
+        "inf|list|AT|Infantry battalion · Personnel of two batteries of the 7th Anti-Tank Regiment"
+      ]),
+      G("Mixed Brigade · Brigadier Barrowclough",[
+        maori,"inf|bn|29|29th (Composite) Battalion|Formed from infantry reinforcements",
+        "at|list|4|4th Anti-Tank Company · Armoured trucks"
+      ],"inf","brigade","M"),
+      G("5th Infantry Brigade · Brigadier Hargest",[
+        battalion(21),battalion(22),battalion(23),"at|list|5|5th Anti-Tank Company · Armoured trucks"
+      ],"inf","brigade","5")
+    ],"6 July 1940");
 
   R("world-war-ii",1941,"NZ","New Zealand Division · Assembly in Egypt","inf","division","Egypt · Before deployment to Greece",
     "The division concentrated in Egypt in March. Each infantry brigade had machine guns from the 27th Battalion, a field regiment, an anti-tank battery and engineers. The troop list shows the parent units separately from their detachments.",

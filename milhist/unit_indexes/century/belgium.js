@@ -224,4 +224,117 @@
   R("post-cold-war",1994,"BE","Belgian contingent · UNAMIR","airborne","bn","Rwanda · UNAMIR","The 2nd Commando Battalion relieved the 1st Parachute Battalion in March. This view identifies the incoming Belgian battalion. The company diagram illustrates its ordinary organisation.",["https://museedescommandos.be/language/en/the-2nd-commando-battalion-2cdo/"],[
     G("Belgian field units",["airborne|bn|2|2nd Commando Battalion"],"inf","list","")
   ],"1994");
+
+  R("world-war-ii",1944,"1","1st Belgian Group · Brigade Piron","motor","brigade","Normandy",
+    "The motor companies and the armoured cars advanced on different roads along the coast. The engineers supported the advance from the Orne bridgehead.",
+    [["Brigade Piron · Normandy campaign","https://www.brigade-piron.be/Normandie_en.htm"]],[
+      G("Mobile group",[
+        "motor|co|1|1st Motor Company",
+        "motor|co|2|2nd Motor Company",
+        "motor|co|3|3rd Motor Company",
+        "recon|co|AC|Armoured Car Squadron",
+        "pioneer|co|E|Engineers"
+      ],"motor")
+    ],"August 1944");
+
+  R("early",1911,"BE","Regular Army · arms and services","army","army","Belgium",
+    "The contemporary survey counts 19 infantry regiments, eight cavalry regiments and 104 artillery batteries. Regimental names identify the arms. The survey gives a range of three to four active battalions per infantry regiment.",
+    [["Encyclopaedia Britannica · Belgium, 1911 edition, army","https://en.wikisource.org/wiki/Page%3AEB1911_-_Volume_03.djvu/692"]],[
+      G("Infantry",[
+        "inf|list|C|Carabiniers Regiment",
+        "guards|list|G|Grenadiers Regiment",
+        "inf|list|Ch|Three chasseurs à pied regiments",
+        "inf|list|L|Fourteen line regiments"
+      ],"inf"),
+      G("Light cavalry",[
+        "cav|list|G|Two Guides regiments",
+        "cav|list|Ch|Two mounted chasseurs regiments",
+        "cav|list|L|Four lancer regiments"
+      ],"cav"),
+      G("Artillery",[
+        "art|list|H|Four horse batteries",
+        "art|list|F|Thirty field batteries",
+        "art|list|S|Seventy siege batteries"
+      ],"art")
+    ]);
+  R("world-war-i",1918,"BE","Field army · infantry reorganisation","army","army","Yser front",
+    "Each of the six army divisions now controlled two infantry divisions, each with three regiments. The diagram shows the twelve infantry divisions and the standard regimental allocation without assigning regimental numbers.",
+    [["Belgian Army · Guard of the Yser, 1918 organisation","https://www.west-vlaanderen.be/sites/default/files/2017-12/Touchstone_Eng.pdf#page=33"]],[
+      G("Army divisions",[
+        "army|list|1|Army Division 1",
+        "army|list|2|Army Division 2",
+        "army|list|3|Army Division 3",
+        "army|list|4|Army Division 4",
+        "army|list|5|Army Division 5",
+        "army|list|6|Army Division 6"
+      ],"army"),
+      G("Infantry divisions",[
+        "inf|list|1|Infantry Division 1|Three infantry regiments",
+        "inf|list|2|Infantry Division 2|Three infantry regiments",
+        "inf|list|3|Infantry Division 3|Three infantry regiments",
+        "inf|list|4|Infantry Division 4|Three infantry regiments",
+        "inf|list|5|Infantry Division 5|Three infantry regiments",
+        "inf|list|6|Infantry Division 6|Three infantry regiments",
+        "inf|list|7|Infantry Division 7|Three infantry regiments",
+        "inf|list|8|Infantry Division 8|Three infantry regiments",
+        "inf|list|9|Infantry Division 9|Three infantry regiments",
+        "inf|list|10|Infantry Division 10|Three infantry regiments",
+        "inf|list|11|Infantry Division 11|Three infantry regiments",
+        "inf|list|12|Infantry Division 12|Three infantry regiments"
+      ],"inf")
+    ]);
+  const rifleCompanies1937=()=>[
+    {kind:"inf",short:"1",title:"Rifle Company 1"},
+    {kind:"inf",short:"2",title:"Rifle Company 2"},
+    {kind:"inf",short:"3",title:"Rifle Company 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  const ordnanceCompanies1937=()=>[
+    {kind:"mg",short:"MG",title:"Machine Gun Company"},
+    {kind:"at",short:"47",title:"47 mm Gun Company"},
+    {kind:"art",short:"76",title:"76 mm Gun Company"}
+  ];
+  R("interwar",1937,"AD","Army corps infantry division · peacetime table","inf","division","Two divisions in each of three army corps",
+    "Each of the three regiments included three rifle battalions and an ordnance battalion. The allocation includes training and depot units. Labels indicate positions in the establishment. Platoon strengths are illustrative.",
+    [["League of Nations · Armaments Year-Book 1937 · Belgium","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=70"],
+      ["League of Nations · Belgian division and regimental table, p. 61","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=71"]],[
+      G("Infantry regiment 1",[
+        {kind:"inf",level:"bn",short:"1",title:"Rifle battalion 1",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"2",title:"Rifle battalion 2",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"3",title:"Rifle battalion 3",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"O",title:"Ordnance battalion",subunits:ordnanceCompanies1937()},
+        "inf|co|S|School company",
+        "support|co|D|Depot company and park",
+        "recon|list|R|Scout detachment"
+      ],"inf"),
+      G("Infantry regiment 2",[
+        {kind:"inf",level:"bn",short:"1",title:"Rifle battalion 1",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"2",title:"Rifle battalion 2",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"3",title:"Rifle battalion 3",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"O",title:"Ordnance battalion",subunits:ordnanceCompanies1937()},
+        "inf|co|S|School company",
+        "support|co|D|Depot company and park",
+        "recon|list|R|Scout detachment"
+      ],"inf"),
+      G("Infantry regiment 3",[
+        {kind:"inf",level:"bn",short:"1",title:"Rifle battalion 1",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"2",title:"Rifle battalion 2",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"3",title:"Rifle battalion 3",bns:0,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"bn",short:"O",title:"Ordnance battalion",subunits:ordnanceCompanies1937()},
+        "inf|co|S|School company",
+        "support|co|D|Depot company and park",
+        "recon|list|R|Scout detachment"
+      ],"inf"),
+      G("Artillery regiment",[
+        "art|bn|1|75 mm gun group 1||0|2",
+        "art|bn|2|75 mm gun group 2||0|2",
+        "art|bn|3|75 mm gun group 3||0|2",
+        "art|bn|H|Light howitzer group||0|2",
+        "art|co|S|School battery",
+        "support|co|D|Depot battery and park"
+      ],"art"),
+      G("Divisional services",[
+        "support|list|D|Divisional depot and park"
+      ],"support")
+    ],"July 1937");
 })();

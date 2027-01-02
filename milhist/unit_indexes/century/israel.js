@@ -96,4 +96,29 @@
       G("Northern Command",["command|list|LLU|Lebanon Liaison Unit|Benny Gantz","inf|list|91|91st Galilee Division"]),
       G("Golani Brigade",["inf|bn|13|13th Battalion"],"inf","brigade","1")
     ],"May 2000");
+
+  R("founding",1949,"12","Negev Brigade · Operation Uvda","inf","brigade","Beersheba to Umm Rashrash",
+    "The brigade left on 5 March. The advance party included eight patrol jeeps from the 9th Battalion and two air force jeeps. They are part of the column shown here. A and B distinguish the two jeep companies. Diagrams illustrate company functions.",
+    [["Palmach Museum · Negev Brigade expedition to Umm Rashrash","https://www.palmach.org.il/en/history/database/?itemId=8508"]],[
+      G("Brigade column",["hq|list|HQ|Negev Brigade headquarters","inf|co|8|Infantry company · 8th Battalion","recon|co|A|Jeep company A · 9th Battalion","recon|co|B|Jeep company B · 9th Battalion"]),
+      G("Fire support",["at|co|AT|Antitank gun company","art|co|120|120 mm battery","at|co|AT|Antitank battery"],"art"),
+      G("Support",["train|list|T|Transport unit","airforce|list|AF|Sde Avraham airfield party","support|list|W|Mobile workshop","pioneer|list|E|Engineer detachment","medical|list|M|Medical unit"],"support")
+    ],"5 March 1949");
+  R("sinai",1955,"K","Operation Kinneret · participating units","airborne","list","Sea of Galilee",
+    "Ariel Sharon commanded the operation. Regular and reserve paratroopers served alongside elements of Nahal and Givati. The battalion diagrams show parent organisations. Only elements took part.",
+    [["Israel Ministry of Defense Archives · Operation Olive Leaves","https://archives.mod.gov.il/sites/English/Exhibitions/Pages/Operation-Olive-Leaves-.aspx"],["Operation Olive Leaves · unit identifications","https://en.wikipedia.org/wiki/Operation_Olive_Leaves"]],[
+      G("Paratroopers",["airborne|bn|890|890th Paratroop Battalion · elements","airborne|bn|771|771st Reserve Paratroop Battalion · elements"],"airborne"),
+      G("Other participants",["inf|list|N|Nahal personnel","inf|list|G|Givati personnel"])
+    ],"December 1955");
+  R(six,1969,"R","Operation Raviv · joint task force","armor","list","Gulf of Suez",
+    "Lieutenant Colonel Baruch Harel led the approximately 100 men ashore. The force used captured Soviet-built vehicles. Naval personnel supported the landing separately.",
+    [["Israel Ministry of Defense Archives · Operation Raviv","https://archives.mod.gov.il/sites/English/Exhibitions/Pages/Operation-Raviv.aspx"],["Operation Raviv · participating units and vehicles","https://en.wikipedia.org/wiki/Operation_Raviv"]],[
+      G("Landing force",[{kind:"mech",level:"co",short:"R",title:"Harel’s landing force",roll:[["Estimated personnel",100,"rifle"]],note:"About 100 soldiers."},"armor|list|6|Six Tiran 5 tanks · T-55","mech|list|3|Three BTR-50 carriers"],"armor"),
+      G("Naval support",["navy|list|11|Shayetet 11 · three landing craft","navy|list|13|Shayetet 13 · beach party"],"navy")
+    ],"9 September 1969");
+  R(october,1981,"IAF","Israeli Air Force · Operation Opera","airforce","list","Etzion",
+    "The air force identifies fourteen fighters in the main group. Nos. 110 and 117 Squadrons contributed their eight F-16s jointly. Other aircraft supporting the operation are outside the count.",
+    [["Israel Defense Forces · Operation Opera, 7 June 1981","https://www.idf.il/en/articles/2023/operation-opera-an-inside-look-into-one-of-the-most-infamous-idf-operations/"]],[
+      G("Fighter group",["airforce|list|16|110 and 117 Squadrons · eight F-16s","airforce|list|15|Escort · six F-15As"],"airforce")
+    ],"7 June 1981");
 })();

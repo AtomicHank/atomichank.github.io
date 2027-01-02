@@ -160,4 +160,9 @@
       G("MONUC",["inf|bn|SN|Senegalese infantry battalion"]),
       G("Separate commitment",["inf|list|SL|Battalion pledged for UNAMSIL"])
     ]);
+  R("interwar",1935,"1","1er régiment de tirailleurs sénégalais · Saint-Louis","inf","reg","Saint-Louis du Sénégal",
+    "The French defence archive identifies the 1st Regiment at Saint-Louis in both 1921 and 1935. The station record does not enumerate its battalions. The chart illustrates the regimental structure.",
+    [["Service historique de la Défense · GR 2 K 342 1, camps and posts","https://www.servicehistorique.sga.defense.gouv.fr/ark/1494611"]],[
+      G("Saint-Louis garrison",["inf|reg|1|1er régiment de tirailleurs sénégalais"])
+    ]);
 })();

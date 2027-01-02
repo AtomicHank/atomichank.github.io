@@ -107,4 +107,14 @@
     "The Special Court’s account places 920 personnel in KENBATT. It identifies a headquarters company and four combat companies by letter.",[["Special Court for Sierra Leone · RUF trial judgment, paras. 1753–54","https://sierra-leone.org/Documents/Decisions/RUF/1234/SCSL-04-15-T-1234-searchable.pdf#page=530"]],[
       G("KENBATT",["hq|co|HQ|Headquarters Company",...[..."ABCD"].map(s=>`inf|co|${s}|${s} Company`)])
     ],"January 2000");
+  R("interwar",1937,"K","King’s African Rifles · reduced battalions","inf","list","Kenya Colony",
+    "The 3rd Battalion had a machine-gun company and the 5th a machine-gun platoon. Both fielded two rifle companies. The 4th Battalion in Uganda also detached a company headquarters and three platoons to Kenya. Company numbers show positions.",
+    [["League of Nations · Armaments Year-Book, 1937, p. 183","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=193"],["League of Nations · Armaments Year-Book, 1937, p. 184","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=194"]],[
+      G("3rd Battalion",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","mg|co|MG|Machine-gun company"],"inf","bn","3"),
+      G("5th Battalion",["inf|co|1|Rifle company 1","inf|co|2|Rifle company 2","mg|list|MG|Machine-gun platoon"],"inf","bn","5"),
+      G("Local services",["signal|list|W|Wireless section",
+        "signal|list|V|Visual signalling section",
+        "train|list|T|Mechanised supply and transport service",
+        {"kind":"inf","level":"co","short":"R","title":"King’s African Rifles reserve","roll":[["Authorised reservists",300,"rifle",5]],"note":"","companyRoll":false}],"support")
+    ]);
 })();

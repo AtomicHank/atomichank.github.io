@@ -43,4 +43,15 @@
       G("Home establishment",["inf|co|PK|Peacekeeping Company"]),
       G("Deployed detachment",["inf|list|K|KFOR platoon|One officer, one warrant officer and 32 soldiers"])
     ],"September 1999");
+
+  R("first-republic",1920,"1","Ganja uprising · Azerbaijani units","inf","division","Ganja",
+    "Elements of the former Azerbaijani 1st Infantry Division took part in the rising. Only the cavalry training team is identified. The list excludes local irregular bands and opposing Red Army formations.",
+    [["Ganja revolt · participating forces and the former division","https://en.wikipedia.org/wiki/1920_Ganja_revolt"]],[
+      G("Garrison elements",[
+        "inf|list|3|3rd Ganja Infantry Regiment · local elements",
+        "cav|list|3|3rd Sheki Cavalry Regiment · training team",
+        "art|co|A|Artillery battery",
+        "hq|list|HQ|Commandant’s detachment"
+      ],"inf")
+    ],"May 1920");
 })();

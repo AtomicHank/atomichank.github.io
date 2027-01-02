@@ -73,4 +73,9 @@
   army(1992,"TF","Mogadishu task force","Somalia","Several infantry companies initially served with a US Marine battalion in Mogadishu.",["inf|list|TF|Infantry task force","inf|co|I|Infantry company · example"]);
   army(1993,"UN","ONUMOZ · Tete corridor","Mozambique","A battalion-sized contingent provided security along the transport route through Tete as part of the UN operation.",["inf|bn|UN|Infantry battalion"]);
   army(1998,"SD","SADC task force · Lesotho","Lesotho","About 380 BDF members joined the regional force alongside roughly 600 South African troops. Botswana later contributed to a joint training programme.",[field("BDF contingent · approximate strength",380,10)],"September 1998");
+  R("world-war-i",1915,"B","Protectorate contingent · South West Africa campaign","support","list","German South West Africa",
+    "The Botswana account counts 1,325 Batswana from the Protectorate with Louis Botha’s invading force. This contingent served in southern Africa before the later labour drafts to Europe.",
+    [["International Court of Justice · Botswana submissions, Caprivi wartime history","https://icj-web.leman.un-icc.cloud/sites/default/files/case-related/98/8576.pdf#page=44"]],[
+      G("Union expeditionary force",[{"kind":"support","level":"co","short":"B","title":"Bechuanaland Protectorate contingent","roll":[["Batswana serving with the force",1325,"soldier",25]],"note":"","companyRoll":false}],"support")
+    ],"Campaign ending July 1915");
 })();

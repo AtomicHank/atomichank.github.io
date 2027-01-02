@@ -77,4 +77,72 @@
     "The Turkish contingent numbered 779 personnel. The marine battalion served alongside eleven officers and four non-commissioned officers in the multinational force.",[refs.un],[
       G("Turkish contingent",["marine|bn|M|Marine infantry battalion task force","hq|list|HQ|Staff contingent|15 personnel"],"marine")
     ]);
+
+  const rifleCompanies1937=()=>[
+    {kind:"inf",short:"1",title:"Rifle Company 1"},
+    {kind:"inf",short:"2",title:"Rifle Company 2"},
+    {kind:"inf",short:"3",title:"Rifle Company 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  const mountedCompanies1937=()=>[
+    {kind:"cav",short:"1",title:"Cavalry Squadron 1"},
+    {kind:"cav",short:"2",title:"Cavalry Squadron 2"},
+    {kind:"cav",short:"3",title:"Cavalry Squadron 3"},
+    {kind:"cav",short:"4",title:"Cavalry Squadron 4"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  R("republic",1937,"C","Army corps · peacetime establishment","inf","corps","Turkish Army",
+    "The nine line corps each had two infantry divisions. Istanbul Command formed a tenth corps headquarters. The infantry battalion’s fourth company served the machine guns.",
+    [["League of Nations · Armaments Year-Book 1937 · Turkey","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=822"]],[
+      G("Infantry division I",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"reg",short:"2",title:"Infantry regiment 2",bns:3,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"reg",short:"3",title:"Infantry regiment 3",bns:3,subunits:rifleCompanies1937()},
+        "art|reg|A|Field artillery regiment"
+      ],"inf"),
+      G("Infantry division II",[
+        {kind:"inf",level:"reg",short:"1",title:"Infantry regiment 1",bns:3,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"reg",short:"2",title:"Infantry regiment 2",bns:3,subunits:rifleCompanies1937()},
+        {kind:"inf",level:"reg",short:"3",title:"Infantry regiment 3",bns:3,subunits:rifleCompanies1937()},
+        "art|reg|A|Field artillery regiment"
+      ],"inf"),
+      G("Corps troops",[
+        {kind:"cav",level:"reg",short:"C",title:"Corps cavalry regiment",bns:0,subunits:mountedCompanies1937()},
+        "heavy|reg|H|Heavy artillery regiment",
+        "pioneer|bn|E|Engineer battalion",
+        "train|bn|T|Transport battalion",
+        "train|bn|M|Motor train battalion"
+      ],"inf")
+    ]);
+
+  R("ottoman",1912,"I","I Corps · First Eastern Army","command","corps","Eastern Thrace",
+    "By 29 October, the corps had added a provisional division and the Uşak reserve division to its two regular divisions. The 1st Provisional Division was a separate formation from the prewar 1st Division.",
+    [refs.early],[
+      corps("I","First Eastern Army",[2,3],["inf|list|1|1st Provisional Division","inf|list|U|Uşak Redif Division"])
+    ],"29 October 1912");
+  R("ottoman",1913,"I","I Corps · Second Balkan War","command","corps","Thrace",
+    "The July roster paired the 2nd and 28th Divisions with the Fatih Infantry Division. It differs from both the First Eastern Army roster and the March Çatalca line.",[refs.early],[
+      corps("I","Thrace",[2,28],["inf|list|F|Fatih Infantry Division"])
+    ],"July 1913");
+  R("world-war-i",1914,"3","Third Army · Sarıkamış campaign","command","army","Caucasus front",
+    "Before Sarıkamış, the three army corps each fielded three infantry divisions. The cavalry brigades are shown separately from the nine divisions.",
+    [["Ottoman Third Army · 1914 order of battle","https://en.wikipedia.org/wiki/Third_Army_%28Ottoman_Empire%29"],["1914–1918 Online · Battle of Sarıkamış","https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958992/pdf/1914-1918-Online-sarkams_battle_of-2021-02-18.pdf#page=1"]],[
+      corps("IX","Ahmed Fevzi Pasha",[17,28,29]),corps("X","Hafız Hakkı Pasha",[30,31,32]),corps("XI","Abdülkerim Pasha",[18,33,34]),
+      G("Mounted formations",["cav|list|2|2nd Cavalry Brigade","cav|list|V|Van Cavalry Brigade"],"cav")
+    ],"December 1914");
+  const offensive=["Battle of Dumlupınar · deployment on the Western Front","https://en.wikipedia.org/wiki/Battle_of_Dumlup%C4%B1nar"];
+  R("independence",1922,"WF","Western Front · Great Offensive","command","army","Kocatepe and Doğlat",
+    "First Army massed eleven divisions in three corps. Second Army also controlled two independent infantry divisions. The Kocaeli Group and Fahrettin Altay’s cavalry corps reported to the front headquarters.",[offensive],[
+      corps("I","First Army",[14,15,23,57]),corps("II","First Army",[3,4,7]),corps("IV","First Army",[5,8,11,12]),
+      corps("III","Second Army",[41],["inf|reg|P|Porsuk Detachment · regimental strength"]),
+      corps("VI","Second Army",[16,17],["cav|list|P|Provisional Cavalry Division"]),
+      G("Second Army · independent divisions",["inf|list|1|1st Infantry Division","inf|list|61|61st Infantry Division"]),
+      G("Kocaeli Group",["inf|list|18|18th Infantry Division","inf|list|I|Additional infantry","cav|list|C|Additional cavalry"]),
+      G("V Cavalry Corps",[1,2,14].map(n=>"cav|list|"+n+"|Cavalry Division "+n),"cav","corps","V")
+    ],"August 1922");
+  R("independence",1922,"ID","Western Front · infantry division establishment","inf","division","Western Front",
+    "An infantry division averaged about 7,500 men. The assault battalion was additional to the nine line battalions. The regimental letters distinguish the three slots in the establishment. Company layouts are illustrative.",[offensive],[
+      G("Divisional troops",["inf|bn|A|Assault battalion","art|list|12|Divisional artillery · 12 pieces"]),
+      G("Line infantry",["A","B","C"].map(n=>"inf|reg|"+n+"|Infantry regiment "+n+"|Three battalions|3"))
+    ],"August 1922");
 })();

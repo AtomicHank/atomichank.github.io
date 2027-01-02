@@ -70,4 +70,19 @@
     "One army battalion served on the UN mission. Personnel from across the army rotated through it on six-month tours.",[study,peace],[
       G("Overseas service",["inf|bn|NP|Nepalese infantry battalion · UNIFIL"])
     ]);
+
+  R("modern",1996,"UNI","UNIFIL · UN Interim Force in Lebanon","command","list","Southern Lebanon",
+    "The UN listed 4,483 troops across nine contributing countries. Poland had assumed the Norwegian maintenance role in May.",
+    [["UN Security Council · S/1996/575, force composition","https://digitallibrary.un.org/record/218489/files/S_1996_575-EN.pdf#page=7"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["Troops",600,"soldier",10]],note:"600 personnel in the national return."}
+      ],"command")
+    ],"July 1996");
+  R("modern",2000,"UNT","UNTAET · UN Transitional Administration in East Timor","command","list","East Timor",
+    "The return counts all military personnel including observers. The national figure does not specify their distribution among units.",
+    [["UN Security Council · S/2000/738, paragraph 55","https://digitallibrary.un.org/record/419525/files/S_2000_738-EN.pdf#page=8"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["All military personnel",168,"soldier",1]],note:"168 personnel in the national return."}
+      ],"command")
+    ],"July 2000");
 })();

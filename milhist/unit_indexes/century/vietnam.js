@@ -285,4 +285,44 @@
         "signal|reg|140|140th Signal Regiment"
       ])
     ],"24 October 1973");
+  R("indochina",1939,"GI","Groupe de l’Indochine · garrisons in Vietnam","command","list","Hanoi, Huế and Saigon",
+    "The French return gives 28,497 for Indochina as a whole. This roster follows the headquarters and forces stationed in Vietnam. The stations identify the command areas, and battalion counts follow the annex.",
+    [["L’Ancre d’Or · 1939 overseas commands, annex 1, p. 36","https://www.troupesdemarine-ancredor.org/wp-content/uploads/2020/05/Mai-Juin-1940-1-Les-Toupes-coloniales-dans-la-bataille-de-France.pdf#page=10"]],[
+      G("Tonkin Division · 1st Brigade, Hải Phòng",["inf|reg|19|19e régiment mixte d’infanterie coloniale|Hải Phòng, Quảng Yên, Sept Pagodes, Móng Cái|4","inf|reg|5|5e régiment étranger d’infanterie|Việt Trì, Tong, Đáp Cầu, Tuyên Quang|3"],"inf","brigade","1"),
+      G("Tonkin Division · 2nd Brigade, Bắc Ninh",["inf|reg|9|9e régiment d’infanterie coloniale|Hanoi and Lạng Sơn|3",
+        "inf|reg|3|3e régiment de tirailleurs tonkinois|Bắc Ninh, Lạng Sơn, Cao Bằng and Kỳ Lừa|4",
+        "armor|list|M|Motorised detachment · Hanoi, tanks and armoured cars"],"inf","brigade","2"),
+      G("Tonkin Division · 3rd Brigade, Hanoi",["inf|reg|1|1er régiment de tirailleurs tonkinois|Hanoi, Cốc Lếu, Lai Châu and Phong Saly|4","inf|reg|4|4e régiment de tirailleurs tonkinois|Nam Định, Yên Bái and Hà Giang|3"],"inf","brigade","3"),
+      G("Hanoi · group and divisional troops",["signal|co|T|Mixed colonial telegraph company",
+        "art|reg|4|4e régiment d’artillerie coloniale|Five groups, including the Hải Phòng coast and air defence group|5",
+        "pioneer|co|G|Tonkin engineer company"],"art"),
+      G("Annam–Laos Brigade · Huế",["inf|reg|10|10e régiment mixte d’infanterie coloniale|Huế, Quy Nhơn and Vinh|3",
+        "inf|bn|BT|Bataillon de tirailleurs montagnards du Sud-Annam · Buôn Ma Thuột",
+        "armor|list|M|Motorised detachment · Huế"],"inf","brigade","AL"),
+      G("Cochinchina–Cambodia Division · Saigon",["signal|co|T|Mixed colonial telegraph company",
+        "inf|reg|11|11e régiment d’infanterie coloniale|Saigon and Thủ Dầu Một|3",
+        "inf|reg|A|Régiment de tirailleurs annamites|Saigon, Cap Saint-Jacques and Mỹ Tho|3",
+        "armor|list|M|Motorised detachment · Saigon",
+        "art|reg|5|5e régiment d’artillerie coloniale|Saigon and Cap Saint-Jacques|3",
+        "pioneer|co|G|Cochinchina engineer company"],"inf","division","CC")
+    ]);
+  R("viet-minh",1949,"308","308th Infantry Division · formation order","inf","division","Đồn Đu, Thái Nguyên",
+    "Võ Nguyên Giáp issued directive 29/CT on 12 July. The division assembled at Đồn Đu on 28 August. Its order included an independent infantry battalion and artillery alongside the three infantry regiments.",
+    [["Võ Nguyên Giáp · directive 29/CT and authorised units","https://admintusachchibo.baria-vungtau.dcs.vn/media/book_files/Tong_Tu_lenh_Vo_Nguyen_Giap.pdf#page=602"],["Lịch sử tư tưởng quân sự Việt Nam, volume 4 · formation at Đồn Đu","https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-4-tu-nam-1945-den-nam-1975-328"]],[
+      G("Divisional headquarters",["hq|list|HQ|Command and staff","hq|list|P|Political department","support|list|S|Supply department"],"hq"),
+      G("Infantry",["inf|reg|36|36th Regiment","inf|reg|88|88th Regiment","inf|reg|102|102nd Regiment","inf|bn|11|11th Battalion · Phủ Thông"]),
+      G("Divisional troops",["art|bn|410|410th Artillery Battalion","pioneer|list|E|Engineers","signal|list|S|Signals","train|list|T|Transport","medical|list|M|Medical service"],"art")
+    ],"28 August 1949");
+  R("reunified",1978,"SW","Southwestern border · corps and regional forces","command","list","Tây Ninh and the Cambodian frontier",
+    "The People’s Army of Vietnam fielded two army corps and reinforced them with four regional divisions. The campaign history names the corps and supplying regions. Its June–September account gives no numbers for the four divisions.",
+    [["People’s Army Newspaper · southwestern campaign, June–September 1978","https://en.qdnd.vn/military/war-files/part-3-collapse-of-the-genocidal-regime-a-t-victory-of-vietnam-and-cambodia-501808"],["Vietnamese Ministry of Home Affairs · 45th anniversary campaign review","https://english.isos.gov.vn/new-activities/news-point/the-45th-anniversary-of-the-victory-of-the-war-defending-the-southwestern-border-and-together-with-the-cambodian-troops-and-people-defeating-the-genocidal-regime-43536.html"]],[
+      G("Army corps",["army|list|3|3rd Army Corps","army|list|4|4th Army Corps"],"army"),
+      G("Regional reinforcements",["inf|list|5|Military Region 5 · two divisions","inf|list|7|Military Region 7 · two divisions"])
+    ],"14 June – 30 September 1978");
+  R("reunified",1988,"TS","Vietnam People’s Navy · Spratly Islands detachment","navy","list","Gạc Ma, Cô Lin and Len Đao reefs",
+    "Three naval vessels supported the reef detachments. The People’s Army account also identifies engineering personnel. The chart uses a common ship silhouette to count the vessels.",
+    [["Vietnam News Agency · ships and reef detachments on 14 March 1988","https://en.vietnamplus.vn/37-years-since-gac-ma-battle-a-history-never-forgotten-post311562.vnp"],["People’s Army Newspaper · ships and engineer detachment","https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/vong-hoa-tren-bien-429066"]],[
+      G("Naval vessels",[{"kind":"navy","level":"co","short":"TS","title":"Navy detachment","roll":[["HQ-604",1,"ship"],["HQ-605",1,"ship"],["HQ-505",1,"ship"]],"note":"","companyRoll":false}],"navy"),
+      G("Shore elements",["navy|list|G|Gạc Ma detachment","navy|list|C|Cô Lin detachment","navy|list|L|Len Đao detachment","pioneer|list|E|Naval engineers"],"navy")
+    ],"14 March 1988");
 })();

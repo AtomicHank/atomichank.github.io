@@ -234,4 +234,30 @@
         "navy|list|AN|Arsenal Nacional|San Juan de Ulúa"
       ])
     ],"21 April 1914");
+
+  R("restored-republic",1905,"EF","Ejército Federal · officers and enlisted ranks","army","army","Mexico",
+    "The 1905 strength table totals 28,154. Its general officer category combines generales de brigada and generales brigadieres below division rank. The charts preserve the separate jefes and oficiales returns.",
+    [["Una discusión sobre el tamaño del Ejército mexicano · table 3","https://www.scielo.org.mx/j/ehmcm/a/y8dWGPqRBLtqZgKxRGJXn6r/?format=pdf&ilang=es&lang=es#page=27"]],[
+      G("Officer corps",[
+        {"kind":"hq","level":"co","short":"G","title":"General officers","roll":[["Generales de división",8,"officer"],["Brigada and brigadieres",102,"officer"]],"note":"110 generals.","companyRoll":false},
+        {"kind":"hq","level":"co","short":"JO","title":"Other officers","roll":[["Jefes",758,"officer",2],["Oficiales",2528,"officer",8]],"note":"3,286 officers below general rank.","companyRoll":false}
+      ],"hq"),
+      G("Enlisted ranks",[
+        "inf|list|T|Tropa · 24,758"
+      ])
+    ]);
+  R("revolution",1913,"EC","Ejército Constitucionalista · Monclova decree","army","army","Monclova, Coahuila",
+    "Venustiano Carranza ordered seven territorial army corps on 4 July. The cards describe the intended commands. Formation and field strength varied by region.",
+    [["Secretaría de Marina · Las Fuerzas Armadas, Monclova decree","https://semar.gob.mx/DIREHICUN/LibrosHistoricos/26.pdf#page=133"],
+     ["Gobierno de México · centenary of the Mexican Army","https://www.gob.mx/salud%7Cinper/prensa/100-anos-del-ejercito-mexicano-base-de-estabilidad-de-la-nacion"]],[
+      G("Cuerpos de Ejército",[
+        "command|list|NO|Noroeste",
+        "command|list|NE|Noreste",
+        "command|list|O|Oriente",
+        "command|list|OC|Occidente",
+        "command|list|C|Centro",
+        "command|list|S|Sur",
+        "command|list|SE|Sureste"
+      ],"command")
+    ],"4 July 1913");
 })();

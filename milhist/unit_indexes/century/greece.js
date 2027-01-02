@@ -99,4 +99,31 @@
     "The initial deployment included the 34th Brigade and a separate group for allied headquarters.",[refs.kfor],[
       G("KFOR",["mech|list|34|34th Mechanised Brigade|1,162 personnel","hq|list|S|Allied staff assignments|30 personnel"],"mech")
     ],"June 1999");
+
+  const rifleCompanies1936=()=>[
+    {kind:"inf",short:"1",title:"Rifle Company 1"},
+    {kind:"inf",short:"2",title:"Rifle Company 2"},
+    {kind:"inf",short:"3",title:"Rifle Company 3"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  const mountedCompanies1936=()=>[
+    {kind:"cav",short:"1",title:"Cavalry Squadron 1"},
+    {kind:"cav",short:"2",title:"Cavalry Squadron 2"},
+    {kind:"mg",short:"MG",title:"Machine Gun Company"}
+  ];
+  R("interwar",1936,"H","Hellenic Army · peacetime organisation","inf","army","Greece",
+    "Ten infantry divisions belonged to the four corps. Three more reported directly to the Ministry of War. The cavalry division at Salonica had two brigades.",
+    [["League of Nations · Armaments Year-Book 1937 · Greece","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=418"]],[
+      G("Corps headquarters",[
+        "command|list|I|I Corps|Athens",
+        "command|list|II|II Corps|Larissa",
+        "command|list|III|III Corps|Salonica",
+        "command|list|IV|IV Corps|Cavalla"
+      ],"inf"),
+      G("Regimental establishments",[
+        {kind:"inf",level:"reg",short:"R",title:"Infantry regiment",note:"One of 26 line regiments",bns:2,subunits:rifleCompanies1936()},
+        {kind:"cav",level:"reg",short:"C",title:"Cavalry regiment",note:"Two half-regiments with two squadrons and a machine-gun group each",bns:2,subunits:mountedCompanies1936()},
+        "inf|list|E|Evzone troops|Two regiments and two independent battalions"
+      ],"inf")
+    ],"1 June 1936");
 })();

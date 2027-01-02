@@ -20,7 +20,9 @@
   // One figure per person or vessel unless the caption gives a scale.
   function strip([label,count,role="officer",scale=1],y,h){
     const vessel=role==="ship"||role==="trawler";
-    const n=count/scale,ratio=vessel?3.2:role==="helicopter"?2.5:.52;
+    const n=count/scale,ratio=vessel?3.2:role==="helicopter"?2.5:role==="rider"?155/167:
+      ["longtom","how203"].includes(role)?2.8:role==="m41"?2.5:
+      ["stuart","how240"].includes(role)?2:.52;
     const targetRows=Math.max(1,Math.round(Math.sqrt(n*(h-100)*ratio/1340)));
     const cols=Math.ceil(n/targetRows),rows=Math.ceil(n/cols);
     const height=Math.min(315,(h-100)/rows,1340/(cols*ratio));

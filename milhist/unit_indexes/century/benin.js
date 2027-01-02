@@ -113,4 +113,20 @@
       G("Independent artillery battalion",[[41,4,"Two 75 mm mountain and two 75 mm field guns"],[42,6,"Six 90 mm guns"],[43,4,"Two 75 mm mountain and two motorised 75 mm field guns"]].map(([n,pieces,note])=>({kind:"art",level:"co",short:String(n),title:`Battery ${n}`,pieces,note})),"art"),
       G("Group services",["signal|co|3|3rd Colonial Signals Company","train|bn|III|III Battalion · colonial transport"],"support")
     ],"12 August 1943");
+  R("regional",1999,"UN","United Nations · uniformed contingents","command","list","All peacekeeping missions",
+    "The monthly return records 17 Beninese personnel serving with the United Nations. It separates the observers and police. No formed troop contingent appears in the total.",
+    [["United Nations · national contributions on 31 December 1999","https://peacekeeping.un.org/sites/default/files/dec-1999.pdf#page=1"]],[
+      G("National contribution",[{"kind":"command","level":"co","short":"UN","title":"Beninese personnel","roll":[["Military observers",4,"soldier"],["Civilian police",13,"officer"]],"note":"","companyRoll":false}],"command")
+    ],"31 December 1999");
+  R("world-war-i",1917,"3","3e RTS · Dahomey command restored","inf","reg","Dahomey and Côte d’Ivoire",
+    "The colonial army reconstituted the 3e régiment de tirailleurs sénégalais after disbanding it earlier that year. The Dahomey companies shared regimental command with the Ivorian garrisons until October 1919.",
+    [["3e RTS · Afrique-Occidentale française","https://fr.wikipedia.org/wiki/3e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais"]],[
+      G("Regimental stations",["inf|list|D|Dahomey companies · future Ouidah garrison","inf|list|CI|Côte d’Ivoire companies · detached in 1919"])
+    ],"1 November 1917");
+  R("interwar",1919,"3","Dahomey garrison · postwar regimental split","inf","reg","Dahomey",
+    "The 3e RTS kept its Dahomey troops after five companies left to form a separate Ivorian battalion. The Dahomey contingent retained regimental status until December 1926.",
+    [["3e RTS · transfers of October 1919 and December 1926","https://fr.wikipedia.org/wiki/3e_r%C3%A9giment_de_tirailleurs_s%C3%A9n%C3%A9galais"]],[
+      G("Retained in Dahomey",["inf|list|3|3e régiment de tirailleurs sénégalais · remaining companies"]),
+      G("Transferred out of command",["inf|bn|5|Bataillon de tirailleurs sénégalais n° 5|Five former Ivorian companies|0|5"])
+    ],"1 October 1919");
 })();

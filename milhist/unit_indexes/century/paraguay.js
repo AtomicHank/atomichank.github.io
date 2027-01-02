@@ -82,4 +82,107 @@
       horse(2,[rc(5,"","recon"),"inf|bn|F|Frontier battalion"],"Concepción"),
       horse(3,[rc(8,"","recon"),"inf|bn|F|Frontier battalion"],"Curuguaty")
     ],"November 1991");
+
+  R("postwar",1937,"ZM","Territorial establishment · five military areas","army","army","Paraguay",
+    "The 1937 yearbook printed this territorial establishment, which includes dispositions dating from before the Chaco War. Companies show the published plan. Actual garrisons after demobilisation could differ.",
+    [["League of Nations · 1937 Armaments Year-Book · Paraguay · military areas","https://deriv.nls.uk/dcn23/1952/8738/195287389.23.pdf#page=653"]],[
+      G("I · Concepción · infantry regiment",[
+        "hq|list|HQ|Regimental staff",
+        "art|co|A|Mountain battery",
+        "signal|list|S|Signals section",
+        "medical|list|M|Army Medical Corps detachment",
+        "train|list|I|Intendance detachment"
+      ],"inf","reg","I"),
+      G("I · Concepción · infantry battalion",[
+        "inf|co|1|Rifle company · slot 1",
+        "inf|co|2|Rifle company · slot 2",
+        "inf|co|3|Rifle company · slot 3",
+        "mg|co|MG|Heavy machine-gun company"
+      ],"inf","bn","I"),
+      G("II · Asunción · infantry regiment",[
+        "hq|list|HQ|Regimental headquarters",
+        "art|co|A|Mountain battery",
+        "signal|list|S|Signals section",
+        "medical|list|M|Army Medical Corps detachment",
+        "train|list|I|Intendance detachment"
+      ],"inf","reg","II"),
+      G("II · Asunción · infantry battalion 1",[
+        "inf|co|1|Rifle company · slot 1",
+        "inf|co|2|Rifle company · slot 2",
+        "mg|co|MG|Heavy machine-gun company"
+      ],"inf","bn","1"),
+      G("II · Asunción · infantry battalion 2",[
+        "inf|co|1|Rifle company · slot 1",
+        "inf|co|2|Rifle company · slot 2",
+        "mg|co|MG|Heavy machine-gun company"
+      ],"inf","bn","2"),
+      G("II · Asunción · cavalry regiment",[
+        "hq|list|HQ|Regimental headquarters",
+        "cav|co|1|Mounted squadron · slot 1",
+        "cav|co|2|Mounted squadron · slot 2",
+        "cav|co|3|Mounted squadron · slot 3",
+        "mg|list|MG|Mounted machine-gun section",
+        "medical|list|M|Army Medical Corps detachment",
+        "train|list|I|Intendance detachment"
+      ],"cav","reg","C"),
+      G("III · Pilar",[
+        "command|list|III|Area headquarters · no standing troops"
+      ],"command"),
+      G("IV · Encarnación · infantry regiment",[
+        "hq|list|HQ|Regimental headquarters",
+        "inf|co|1|Sole rifle company of the incomplete battalion",
+        "medical|list|M|Army Medical Corps detachment",
+        "train|list|I|Intendance detachment"
+      ],"inf","reg","IV"),
+      G("V · Chaco · infantry battalion",[
+        "inf|co|1|Rifle company · slot 1",
+        "inf|co|2|Rifle company · slot 2",
+        "inf|co|3|Rifle company · slot 3",
+        "mg|co|MG|Heavy machine-gun company"
+      ],"inf","bn","V"),
+      G("V · Chaco · detached companies and sections",[
+        "inf|co|1|Separate rifle company · slot 1",
+        "inf|co|2|Separate rifle company · slot 2",
+        "inf|co|3|Separate rifle company · slot 3",
+        "cav|list|C|Cavalry troop",
+        "signal|list|S|Signals section",
+        "mg|list|MG|Heavy machine-gun section"
+      ])
+    ]);
+  R("postwar",1939,"EP","Postwar force · 1938–39 budget","army","army","Paraguay",
+    "The yearbook lists 8,212 budgeted posts across the armed forces. The army had four infantry regiments including one reserve regiment. Company positions below are national totals because the return gives no regimental allocation.",
+    [["League of Nations · 1939 Armaments Year-Book · Paraguay · army composition and budget","https://deriv.nls.uk/dcn23/1939/7130/193971305.23.pdf#page=279"]],[
+      G("Infantry · 18 companies",[
+        "inf|co|1|Rifle company · slot 1",
+        "inf|co|2|Rifle company · slot 2",
+        "inf|co|3|Rifle company · slot 3",
+        "inf|co|4|Rifle company · slot 4",
+        "inf|co|5|Rifle company · slot 5",
+        "inf|co|6|Rifle company · slot 6",
+        "inf|co|7|Rifle company · slot 7",
+        "inf|co|8|Rifle company · slot 8",
+        "inf|co|9|Rifle company · slot 9",
+        "inf|co|10|Rifle company · slot 10",
+        "inf|co|11|Rifle company · slot 11",
+        "inf|co|12|Rifle company · slot 12",
+        "inf|co|13|Rifle company · slot 13",
+        "inf|co|14|Rifle company · slot 14",
+        "mg|co|1|Heavy machine-gun company · slot 1",
+        "mg|co|2|Heavy machine-gun company · slot 2",
+        "mg|co|3|Heavy machine-gun company · slot 3",
+        "mg|co|4|Heavy machine-gun company · slot 4"
+      ]),
+      G("Other arms",[
+        "cav|reg|C|Cavalry regiment||0|3",
+        "mg|list|M|Mounted machine-gun section",
+        "art|co|1|Mountain battery · slot 1",
+        "art|co|2|Mountain battery · slot 2",
+        "pioneer|list|Z|Sapper regiment"
+      ]),
+      G("Budgeted ranks",[
+        {"kind":"hq","level":"co","short":"O","title":"Commissioned ranks","roll":[["Permanent officers",411,"officer"],["Reserve officers",348,"officer"]],"note":"759 officers altogether.","companyRoll":false},
+        "inf|list|660|660 noncommissioned officers",
+        "inf|list|CM|6,793 corporals and men"
+      ],"hq")
+    ],"1938–39");
 })();

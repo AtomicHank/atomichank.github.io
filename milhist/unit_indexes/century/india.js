@@ -257,4 +257,80 @@
         "medical|list|76|No. 76 Native Field Hospital"
       ])
     ],"31 March 1904");
+
+  R("post-cold-war",1995,"UNA","UNAMIR · UN Assistance Mission for Rwanda","command","list","Rwanda",
+    "The military return separates deployed troops from individual observers.",
+    [["UN Security Council · S/1995/457, annex","https://digitallibrary.un.org/record/198528/files/S_1995_457-EN.pdf#page=15"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["Troops",934,"soldier",2]],note:"934 personnel in the national return."},
+        {kind:"command",level:"co",short:"O",title:"Military observers",roll:[["Observers",20,"officer",1]],note:"20 personnel in the national return."}
+      ],"command")
+    ],"31 May 1995");
+
+  R("interwar",1939,"RP","Northern Command · Rawalpindi District","inf","command","Rawalpindi, Abbottabad and Campbellpore",
+    "The district would have supplied headquarters for the projected 1st Indian Infantry Division. The division never activated. The two brigades, district troops and the four mountain batteries below follow the district order of battle.",
+    [["British Military History · Northern Command, India 1939, pp. 9–10","https://www.britishmilitaryhistory.co.uk/wp-content/uploads/sites/124/2020/10/Northern-Command-India-1939.pdf#page=9"]],[
+      G("Campbellpore · district troops",[
+        "inf|bn|11|11th Battalion, 13th Frontier Force Rifles · Indian Territorial Force",
+        "art|co|73|73rd Field Battery, Royal Artillery"
+      ]),
+      G("1st (Abbottabad) Infantry Brigade",[
+        "inf|list|10|10th Battalion, 13th Frontier Force Rifles · regimental centre",
+        "inf|bn|1|1st Battalion, 5th Royal Gurkha Rifles",
+        "inf|bn|2|2nd Battalion, 6th Gurkha Rifles"
+      ],"inf","brigade","1"),
+      G("Abbottabad · 23rd Indian Mountain Regiment",[
+        "hq|list|HQ|Regimental headquarters",
+        "art|co|3|3rd (Peshawar) Mountain Battery",
+        "art|co|8|8th (Lahore) Mountain Battery",
+        "art|co|12|12th (Poonch) Mountain Battery",
+        "art|co|17|17th (Nowshera) Mountain Battery"
+      ],"art","reg","23"),
+      G("2nd (Rawalpindi) Infantry Brigade",[
+        "inf|bn|1|1st Battalion, Devonshire Regiment",
+        "inf|bn|1|1st Battalion, Royal Ulster Rifles",
+        "inf|bn|2|2nd Battalion, Worcestershire Regiment",
+        "cav|reg|14|The Scinde Horse · 14th Prince of Wales’s Own Cavalry||0|3",
+        "inf|bn|2|2nd Battalion, 4th Bombay Grenadiers",
+        "inf|bn|2|2nd Battalion, 8th Punjab Regiment",
+        "inf|bn|4|4th (Sikhs) Battalion, 12th Frontier Force Regiment"
+      ],"inf","brigade","2"),
+      G("Rawalpindi · artillery, engineers and signals",[
+        "art|reg|5|5th Field Regiment, Royal Artillery",
+        "pioneer|co|5|5th Field Company, Bengal Sappers and Miners",
+        "pioneer|co|41|41st Divisional HQ Company, Bengal Sappers and Miners",
+        "signal|list|1|1st Indian Divisional Signals"
+      ],"pioneer")
+    ]);
+
+  R("world-war-ii",1942,"44","44th Indian Infantry Brigade · Singapore","inf","brigade","Singapore",
+    "The three Punjab battalions served under Australian 8th Division during the defence of Singapore. Company diagrams show standard battalion structure. The brigade entered the campaign with shortages of experienced leaders.",
+    [["44th Indian Infantry Brigade · composition and attachments","https://en.wikipedia.org/wiki/44th_Indian_Infantry_Brigade"],
+     ["Tuas and Pasir Laba · Australian divisional account","https://coastalsg.wordpress.com/2026/06/13/tuas-pasir-laba-maps-1942/?cst=&query-0-page=4"]],[
+      G("Brigade infantry",[
+        "inf|bn|6/1|6th Battalion, 1st Punjab Regiment|||4",
+        "inf|bn|7/8|7th Battalion, 8th Punjab Regiment|||4",
+        "inf|bn|6/14|6th Battalion, 14th Punjab Regiment|||4"
+      ])
+    ],"February 1942");
+  R("independence",1948,"77","77 Parachute Brigade · Operation Bison","inf","brigade","Baltal and Zoji La",
+    "The 14 October plan assigned four infantry battalions and three batteries. Snow postponed the operation until 1 November. These infantry entries follow the planning account. The National War Memorial separately names 3 JAT and 9 JAT as supporting the attack.",
+    [["Jammu Kashmir Study Centre · Brigadier Atal’s October order","https://jksc.org/november-1-1948-the-story-of-the-battle-of-zojila-and-how-ladakh-was-saved-during-the-india-pakistan-war-of-1947-48/"],
+     ["National War Memorial · Zoji La and the Madras Sappers","https://nationalwarmemorial.gov.in/war-depictions/details/3"]],[
+      G("Infantry in the October plan",[
+        "inf|bn|5|5 Mahratta",
+        "inf|bn|1/5|1st Battalion, 5th Royal Gurkha Rifles",
+        "inf|bn|1|1 Patiala|One company detached to follow the tanks.",
+        "inf|bn|4|4 Rajput"
+      ]),
+      G("Armoured and engineer support",[
+        "armor|co|C|C Squadron, 7 Cavalry|Stuart light tanks. The vehicle count shown is illustrative.",
+        "pioneer|list|ME|Madras Sappers · field companies"
+      ],"armor"),
+      G("Artillery",[
+        "art|co|30|30 Field Battery",
+        "art|co|51|51 (Para) Field Battery",
+        "art|co|JK|Jammu and Kashmir Mountain Battery"
+      ],"art")
+    ],"14 October–1 November 1948");
 })();

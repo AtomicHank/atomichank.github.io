@@ -283,4 +283,66 @@
         "inf|list|R|Embarked reconnaissance party"
       ])
     ],"September 1996");
+
+  R("korean-war",1951,"KPA","Korean People’s Army · forward corps","army","army","Korean front",
+    "US Eighth Army intelligence estimated 62,000 personnel in three corps at the front. Each chart represents one formation’s assessed strength, including support personnel. The separate estimate for guerrillas is excluded from that total.",
+    [["US Eighth Army G-2 · Intelligence Estimate, 27 July 1951, map and strengths","https://upload.wikimedia.org/wikipedia/commons/0/04/NDL3540908_Intelligence_Estimate%2C_27_Jul_1951%22_%28GHQ%2C_8th_United_States_Army_Korea%2C_Office_of_the_AC_of_S%2C_G-2%29.pdf#page=16"]],[
+      G("II Corps · 18,200 estimated",[
+        {"kind":"hq","level":"co","short":"II","title":"Corps troops","roll":[["All ranks",2000,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"2","title":"2nd Division","roll":[["All ranks",4400,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"13","title":"13th Division","roll":[["All ranks",6200,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"27","title":"27th Division","roll":[["All ranks",5600,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","II"),
+      G("III Corps · 30,000 estimated",[
+        {"kind":"hq","level":"co","short":"III","title":"Corps troops","roll":[["All ranks",2500,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"1","title":"1st Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"15","title":"15th Division","roll":[["All ranks",8500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"45","title":"45th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","III"),
+      G("V Corps · 13,800 estimated",[
+        {"kind":"hq","level":"co","short":"V","title":"Corps troops","roll":[["All ranks",1500,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"6","title":"6th Division","roll":[["All ranks",3200,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"12","title":"12th Division","roll":[["All ranks",3700,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"32","title":"32nd Division","roll":[["All ranks",5400,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","V"),
+      G("Separate estimate",[
+        {"kind":"inf","level":"co","short":"G","title":"Guerrillas behind UN lines","roll":[["All ranks",7500,"rifle",100]],"note":"Excluded from the three corps.","companyRoll":false}
+      ])
+    ],"27 July 1951");
+  R("korean-war",1951,"RES","Korean People’s Army · reserves","army","army","North Korea",
+    "Eighth Army estimated 136,600 in reserve formations it had located, including two units whose parent command it could not identify. Another 19,000 personnel were believed to exist but had no known location. Charts give estimates by formation.",
+    [["US Eighth Army G-2 · Intelligence Estimate, 27 July 1951, map and strengths","https://upload.wikimedia.org/wikipedia/commons/0/04/NDL3540908_Intelligence_Estimate%2C_27_Jul_1951%22_%28GHQ%2C_8th_United_States_Army_Korea%2C_Office_of_the_AC_of_S%2C_G-2%29.pdf#page=16"]],[
+      G("I Corps · 23,700 estimated",[
+        {"kind":"hq","level":"co","short":"I","title":"Corps troops","roll":[["All ranks",1700,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"8","title":"8th Division","roll":[["All ranks",8000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"19","title":"19th Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"47","title":"47th Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","I"),
+      G("IV Corps · 29,200 estimated",[
+        {"kind":"hq","level":"co","short":"IV","title":"Corps troops","roll":[["All ranks",2500,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"4","title":"4th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"5","title":"5th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"armor","level":"co","short":"105","title":"105th Armoured Division","roll":[["All ranks",5200,"soldier",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"26","title":"26th Brigade","roll":[["All ranks",2500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","IV"),
+      G("VI Corps · 35,500 estimated",[
+        {"kind":"hq","level":"co","short":"VI","title":"Corps troops","roll":[["All ranks",2500,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"9","title":"9th Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"mech","level":"co","short":"17","title":"17th Mechanised Division","roll":[["All ranks",7000,"soldier",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"18","title":"18th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"23","title":"23rd Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","VI"),
+      G("VII Corps · 42,500 estimated",[
+        {"kind":"hq","level":"co","short":"VII","title":"Corps troops","roll":[["All ranks",2500,"soldier",100]],"note":"Personnel outside subordinate formations.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"3","title":"3rd Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"7","title":"7th Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"24","title":"24th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"37","title":"37th Division","roll":[["All ranks",7000,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"46","title":"46th Division","roll":[["All ranks",9500,"rifle",100]],"note":"Estimated strength in the US intelligence return.","companyRoll":false}
+      ],"inf","corps","VII"),
+      G("Parent command unidentified",[
+        {"kind":"inf","level":"co","short":"10","title":"10th Division","roll":[["All ranks",3200,"rifle",100]],"note":"Counted in located reserves.","companyRoll":false},
+        {"kind":"inf","level":"co","short":"63","title":"63rd Brigade","roll":[["All ranks",2500,"rifle",100]],"note":"Counted in located reserves.","companyRoll":false}
+      ])
+    ],"27 July 1951");
 })();

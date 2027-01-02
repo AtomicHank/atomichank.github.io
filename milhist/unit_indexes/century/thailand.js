@@ -88,4 +88,26 @@
       G("Land component",["inf|bn|TH|Thai infantry battalion"]),
       G("Transport support",["airforce|list|AF|C-130 transport aircraft","navy|list|722|HTMS Surin · landing ship"])
     ]);
+
+  R("modern",2000,"UNT","UNTAET · UN Transitional Administration in East Timor","command","list","East Timor",
+    "The return counts all military personnel including observers. The national figure does not specify their distribution among units.",
+    [["UN Security Council · S/2000/738, paragraph 55","https://digitallibrary.un.org/record/419525/files/S_2000_738-EN.pdf#page=8"]],[
+      G("National contingent",[
+        {kind:"inf",level:"co",short:"T",title:"Troops",roll:[["All military personnel",919,"soldier",1]],note:"919 personnel in the national return."}
+      ],"command")
+    ],"July 2000");
+
+  R("world-war-i",1919,"SEF","Siamese Expeditionary Force · occupation and return","train","command","Neustadt, Palatinate and France",
+    "The motor corps served in the German occupation zone around Neustadt into July, reporting directly to the French motor services. The air contingent had trained in France. It returned to Siam in May, four months before the motor corps.",
+    [["Jean-Noël Grandhomme · transfer to Neustadt, p. 46","https://www.cairn.info/load_pdf.php?ID_ARTICLE=GMCC_256_0033&download=1#page=15"],
+     ["Stefan Hell · Siam, occupation in Germany","https://encyclopedia.1914-1918-online.net/article/siam/?format=pdf#page=10"],
+     ["Stefan Hell · return of the expeditionary force","https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959505/pdf/1914-1918-Online-siam-2015-03-31.pdf#page=6"]],[
+      G("Palatinate · occupation duty",[
+        "train|list|T|Independent Siamese motor transport contingent",
+        "hq|list|L|French liaison · Captain Lelorain"
+      ],"train"),
+      G("France · return in May",[
+        {"kind":"air","level":"co","short":"AV","title":"Siamese aviation corps","roll":[["All ranks",400,"rifle",1]],"note":"Rounded figure in the return account. The earlier embarkation estimates differ.","companyRoll":false}
+      ],"air")
+    ],"January–September 1919");
 })();

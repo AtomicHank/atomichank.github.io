@@ -673,4 +673,41 @@
       G("Brigade troops",support,"command","list","")
     ],year===1994?"1 September 1994":"1 December 2000");
   }
+
+  R("southern-kingdom",1943,"1","1st Motorised Group · Monte Lungo","motor","brigade","Italian Co-belligerent Army",
+    "The Italian Army’s account lists two Legnano infantry battalions alongside the Bersaglieri. The battalion labels follow that account. The lower organisation is illustrative.",
+    [["Italian Army · Il primo raggruppamento motorizzato","https://www.esercito.difesa.it/comunicazione/calendesercito/Documents/calen_04.pdf#page=14"]],[
+      G("Infantry",[
+        "inf|bn|67|67th Legnano infantry battalion",
+        "inf|bn|68|68th Legnano infantry battalion",
+        "inf|bn|II|II Bersaglieri reserve officer cadet battalion"
+      ],"inf"),
+      G("Group troops",[
+        "art|reg|11|11th Artillery Regiment",
+        "at|bn|V|V Anti-Tank Battalion",
+        "pioneer|co|G|Mixed engineer company",
+        "support|list|S|Service unit"
+      ],"art")
+    ],"December 1943");
+
+  R("social-republic",1945,"4","4th Alpine Division Monterosa · western detachments","inf","division","Italian Social Republic · Western Alps",
+    "The division sent troops to the western frontier and received the Cadore battalion. The Mantova group’s 12th Battery supported the IV Alpini at La Thuile from 1 April. Other elements remained in Liguria and the Garfagnana.",
+    [["Museo Alessandro Roccavilla · La Divisione Monterosa","https://www.museoalessandroroccavilla.it/2018/10/25/la-divisione-monterosa/"],
+      ["4th Alpine Division Monterosa · final deployments","https://en.wikipedia.org/wiki/4th_Alpine_Division_%22Monterosa%22"]],[
+      G("Alpine troops",[
+        "inf|bn|Cad|Cadore Alpine Battalion|From the Cacciatori degli Appennini group"
+      ],"inf"),
+      G("Mantova artillery group",[
+        "art|co|12|12th Battery|Porta Littoria, now La Thuile"
+      ],"art")
+    ],"Spring 1945");
+
+  R("kingdom",1902,"CN","Mixed battalion · China garrison","inf","bn","China · Lieutenant Colonel Ameglio",
+    "The May reduction left 32 officers and 440 other ranks in the mixed battalion. The two rows give the strength of the entire detachment.",
+    [["Italian expeditionary corps · May 1902 reduction","https://www.esercito.difesa.it/comunicazione/editoria/Rivista-Militare/archivio/Documents/2000/Rivista%20Militare%202000%20-%20%20Numero%206.pdf#page=140"],
+      ["Giuliano Manzari · Italian garrison changes in China","https://www.difesa.it/assets/allegati/39406/atti_2000_missioni_militari_italiane_all_estero_in_tempo_di_pace.pdf#page=216"]],[
+      G("Strength after the reduction",[
+        {kind:"inf",level:"co",short:"472",title:"Mixed battalion · 472 all ranks",roll:[["Officers",32,"officer"],["Other ranks",440,"rifle",2]]}
+      ],"inf")
+    ],"May 1902");
 })();

@@ -188,4 +188,32 @@
     G("Army formations",["inf|list|6|6th Infantry Division|Southern approach","inf|list|4|4th Infantry Division|Western approach","inf|list|1|1st Infantry Division|Reserve"]),
     G("Joint support",["marine|list|MC|Two Philippine Marine Corps brigades","air|list|AF|Air support|OV-10 and F-5 aircraft"],"command")
   ],"1–9 July 2000");
+
+  R("commonwealth",1938,"PA","Commonwealth Army · reserve training districts","army","army","Philippines",
+    "The defence plan called for each of ten military districts to train the equivalent of one tactical division in roughly three years. The first two classes had sent 36,601 men to the reserve. Another 33,247 trained during 1938. District numbers identify training commands.",
+    [["Philippine presidential report · 1938, defence and training","https://www.govinfo.gov/content/pkg/SERIALSET-10477_00_00-002-0545-0000/pdf/SERIALSET-10477_00_00-002-0545-0000.pdf#page=16"],
+     ["Philippine presidential report · 1938, manoeuvres and constabulary, pp. 11–12","https://www.govinfo.gov/content/pkg/SERIALSET-10477_00_00/pdf/SERIALSET-10477_00_00.pdf#page=19"]],[
+      G("Military districts",[
+        "command|list|1|Military District 1|Reserve training district.",
+        "command|list|2|Military District 2|Trainees joined the US–Philippine manoeuvres in Pampanga.",
+        "command|list|3|Military District 3|Trainees joined the US–Philippine manoeuvres in Pampanga.",
+        "command|list|4|Military District 4|Trainees joined the US–Philippine manoeuvres in Pampanga.",
+        "command|list|5|Military District 5|Reserve training district.",
+        "command|list|6|Military District 6|Reserve training district.",
+        "command|list|7|Military District 7|Reserve training district.",
+        "command|list|8|Military District 8|Reserve training district.",
+        "command|list|9|Military District 9|Reserve training district.",
+        "command|list|10|Military District 10|Reserve training district."
+      ],"command"),
+      G("Regular and specialist training",[
+        "inf|list|1|First Regular Division · Rizal manoeuvres",
+        "art|list|FW|Coast artillery instruction · Fort Wint",
+        "air|list|ZF|Primary training school · Zablan Field, Camp Murphy",
+        "air|list|CF|Army Air Corps tactical unit · planned at Clark Field",
+        "air|list|21|Philippine Army · 21 aircraft at year-end"
+      ]),
+      G("Philippine Constabulary · detached from the army on 23 June",[
+        {"kind":"police","level":"co","short":"PC","title":"Constabulary establishment","roll":[["Officers",350,"officer"],["Other ranks",4500,"crew",10]],"note":"The year-end authorisation provided for 4,850 personnel in a separate national police force.","companyRoll":false}
+      ],"police")
+    ]);
 })();

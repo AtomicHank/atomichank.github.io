@@ -140,4 +140,25 @@
     [["United Nations · MINURCA return, 17 December 1998","https://digitallibrary.un.org/record/266262/files/S_1998_1203-EN.pdf#page=14"],peacekeepers],[
       G("Personnel return",["hq|list|S|Five staff officers","mech|list|M|Mechanised infantry contingent|120 troops"])
     ],"17 December 1998");
+
+  R("republic",1955,"A","Egyptian Army · before expansion","command","army","Egypt",
+    "The military aid assessment used approximately 71,000 personnel as the army baseline for 1955. It distinguished seven infantry brigades from three armoured groups. The numbers on the cards show totals by type.",
+    [["US intelligence assessment · Military Aid Program, section IV A","https://www.cia.gov/readingroom/docs/DOC_0000496350.pdf#page=21"]],[
+      G("Field forces",["inf|list|7|Seven infantry brigades","armor|list|3|Three armoured groups"])
+    ]);
+  R("united-arab-republic",1964,"Y","Egyptian expeditionary force · Yemen","command","army","Yemen Arab Republic",
+    "By 1964 General Anwar al-Qadi commanded about 70,000 personnel in Yemen. These entries identify selected land, air and sea elements from the wider intervention. The estimate covers the entire expeditionary force.",
+    [["US Army Infantry · Egypt’s Yemen war, April–August 2012, p. 22","https://www.benning.army.mil/Infantry/Magazine/issues/2012/APR-AUG/pdfs/APR-AUG12.pdf#page=24"],["Mohamed Fawzi · Reconstructing a Shattered Egyptian Army, intervention in Yemen","https://www.scribd.com/document/233491228/SNEAK-PEEK-Reconstructing-a-Shattered-Egyptian-Army-War-Minister-Gen-Mohamed-Fawzi-s-Memoirs-1967-1971"]],[
+      G("Selected army elements",["armor|list|1|One armoured division","inf|list|7|Seven special forces battalions","art|list|10|Ten artillery battalions"]),
+      G("Air component",["airforce|list|AF|MiG-15 and MiG-17 aircraft"],"airforce"),
+      G("Maritime support",["navy|list|D|One destroyer","navy|list|F|Two frigates","navy|list|T|Two troop transports","navy|list|M|One minesweeper"],"navy")
+    ],"1964 · campaign strength");
+  R("october-war",1979,"A","Sinai · peace treaty force limits","mech","division","Sinai zones A and B",
+    "Annex I authorised up to 22,000 Egyptian personnel, 230 tanks and 480 armoured personnel vehicles in Zone A. Zone B permitted another 4,000 personnel in four lightly equipped border battalions. These are treaty ceilings. Letters and numbers distinguish authorised slots and company diagrams illustrate their roles.",
+    [["UN Treaty Series · Egypt–Israel treaty, Annex I, Article II","https://peacemaker.un.org/sites/default/files/document/files/2024/05/eg20il790326egypt20and20israel20treaty20of20peace.pdf#page=7"],["Treaty of Peace · Egyptian zones A and B","https://israeled.org/wp-content/uploads/2015/06/1979-3-March-26-Peace-Treaty-between-Israel-and-Egypt.pdf#page=5"]],[
+      G("Zone A · mechanized infantry division",["mech|list|3|Three mechanized infantry brigades","armor|list|1|One armoured brigade"],"mech"),
+      G("Zone A · up to 126 field pieces",[1,2,3,4,5,6,7].map(n=>"art|bn|"+n+"|Field artillery battalion · "+n+" of 7"),"art"),
+      G("Zone A · up to 126 guns of 37 mm or larger",[1,2,3,4,5,6,7].map(n=>"aa|bn|"+n+"|Antiaircraft artillery battalion · "+n+" of 7"),"aa"),
+      G("Zone B · border units",[1,2,3,4].map(n=>"inf|bn|"+n+"|Border battalion · "+n+" of 4"))
+    ],"26 March 1979");
 })();

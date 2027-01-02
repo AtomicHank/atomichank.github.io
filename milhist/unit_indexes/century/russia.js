@@ -96,4 +96,15 @@
   for(const [period,y,code,title,kind,level,station,note,sources,groups,date] of rows){
     R(period,y,code,title,kind,level,station,note,sources,groups.map(g=>G(...g)),date);
   }
+
+  R("soviet-russia",1920,"6","6th Army · Perekop and Syvash","army","army","Southern Front · Crimea",
+    "The source places elements of three rifle divisions and a cavalry group in the Syvash crossing force. Other troops of the 51st attacked the Turkish Wall. The divisions appear once each to avoid counting the 51st twice.",
+    [["Siege of Perekop · 6th Army assault group","https://en.wikipedia.org/wiki/Siege_of_Perekop_%281920%29"]],[
+      G("Participating formations",[
+        "inf|list|15|15th Rifle Division",
+        "inf|list|51|51st Rifle Division|Four brigades of three regiments",
+        "inf|list|52|52nd Rifle Division",
+        "cav|list|C|Cavalry group"
+      ],"inf")
+    ],"November 1920");
 })();

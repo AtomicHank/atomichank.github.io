@@ -121,4 +121,81 @@
   R("post-cold-war",1995,"NPL","Nordic–Polish Brigade · Danish contribution","command","brigade","IFOR · Bosnia and Herzegovina","Denmark contributed the brigade commander and a battalion to the multinational force. Platoons from the Baltic states also served in the Danish battalion.",["https://marinehist.dk/orlogsbib/tidsskrifter/F/FMN-aarligredeg/FMN-arligredeg1995.pdf#page=6"],[
     G("National elements",["mech|bn|DK|Danish Battalion|Includes Baltic platoons","command|list|HQ|Brigade command"],"inf","list","")
   ],"December 1995");
+
+  const lightCompanies1945=()=>[
+    ...[1,2,3].map(n=>({kind:"inf",short:String(n),title:"Light Company "+n,
+      layout:{platoons:3,groups:5,hq:27,command:7,sizes:[8,8,8,8,7],branches:["mg","mg","mg","inf","mortar"]},
+      note:"165 all ranks. Each platoon has a seven-man command group, three light machine-gun groups, a submachine-gun group and a 47 mm mortar group."}))
+  ];
+  const heavyCompanies1945=()=>[
+    {kind:"art",short:"1",title:"Infantry guns · Company 1",
+      layout:{echelon:"platoon",hq:38,platoons:4,strength:4,crew:9},
+      note:"38 at headquarters and 4 platoons, each with 4 groups of 9. Weapon profiles illustrate the groups."},
+    {kind:"aa",short:"2",title:"Automatic cannon · Company 2",
+      layout:{echelon:"platoon",hq:26,platoons:3,strength:4,crew:9},
+      note:"26 at headquarters and 3 platoons, each with 4 groups of 9. Weapon profiles illustrate the groups."},
+    {kind:"mortar",short:"3",title:"Mortars · Company 3",
+      layout:{echelon:"platoon",hq:36,platoons:4,strength:3,crew:11},
+      note:"36 at headquarters and 4 platoons, each with 3 groups of 11. Weapon profiles illustrate the groups."},
+    {kind:"mg",short:"4",title:"Machine guns · Company 4",
+      layout:{echelon:"platoon",hq:25,platoons:2,strength:4,crew:9},
+      note:"25 at headquarters and 2 platoons, each with 4 groups of 9. Weapon profiles illustrate the groups."}
+  ];
+  R("world-war-ii",1945,"DK","Danish Brigade in Sweden","inf","brigade","Sweden",
+    "The February table separates four light battalions from the motorised heavy battalion. The detailed group figures differ from the summary totals, so the diagrams follow the detailed company tables.",
+    [["Per Finsted · Danish Brigade in Sweden, pp. 2–5","https://chakoten.dk/Den%20danske%20Brigade%20-%20Organisation.pdf#page=2"]],[
+      G("Light battalions",[
+        {kind:"inf",level:"bn",hqPersonnel:54,subunits:lightCompanies1945(),short:"1",title:"Light Battalion 1"},
+        {kind:"inf",level:"bn",hqPersonnel:54,subunits:lightCompanies1945(),short:"2",title:"Light Battalion 2"},
+        {kind:"inf",level:"bn",hqPersonnel:54,subunits:lightCompanies1945(),short:"3",title:"Light Battalion 3"},
+        {kind:"inf",level:"bn",hqPersonnel:54,subunits:lightCompanies1945(),short:"4",title:"Light Battalion 4"}
+      ],"inf"),
+      G("Heavy battalion",[
+        {kind:"inf",short:"5",level:"bn",title:"5th Battalion · heavy",hqPersonnel:34,subunits:heavyCompanies1945()}
+      ],"inf"),
+      G("Regimental and brigade troops",[
+        {kind:"hq",level:"co",short:"HQ",title:"Regimental headquarters company",roll:[["All ranks",198,"rifle",1]]},
+        {kind:"pioneer",level:"co",short:"E",title:"Pioneer command",note:"Twelve pioneer groups",roll:[["All ranks",262,"rifle",1]]},
+        {kind:"mortar",level:"co",short:"M",title:"120 mm mortar company",note:"108 personnel",pieces:4},
+        {kind:"at",level:"co",short:"AT",title:"Anti-tank company",note:"Training incomplete",roll:[["All ranks",121,"rifle",1]]},
+        {kind:"train",level:"co",short:"T",title:"Transport company",roll:[["All ranks",137,"rifle",1]]},
+        {kind:"medical",level:"co",short:"S",title:"Medical company",roll:[["All ranks",157,"rifle",1]]}
+      ],"inf")
+    ],"15 February 1945");
+  R("cold-war",1949,"19","Danish occupation force · advance party","inf","bn","Itzehoe, Schleswig-Holstein",
+    "The 2nd Company arrived on 1 November. Another infantry company and an engineer company followed before the year ended.",
+    [["Militär Aktuell · Danish garrison at Itzehoe","https://militaeraktuell.at/en/the-danish-brigade-in-germany/"]],[
+      G("Arrival sequence",[
+        "inf|co|2|2nd Company, 19th Infantry Battalion",
+        "inf|co|–|Follow-on infantry company",
+        "pioneer|co|E|Engineer company"
+      ],"inf")
+    ],"November–December 1949");
+  R("cold-war",1952,"DK","Danish Brigade in Germany","inf","brigade","Schleswig-Holstein",
+    "The brigade reached about 4,200 men before the midyear reduction to a 1,500-man command. The reconnaissance company included Staghound armoured cars.",
+    [["Militär Aktuell · the Danish brigade in Germany","https://militaeraktuell.at/en/the-danish-brigade-in-germany/"]],[
+      G("Combat elements",[
+        "inf|reg|9|9th Infantry Regiment||3",
+        "recon|co|J|Jutland Dragoons · reinforced reconnaissance company",
+        "art|reg|4|4th Field Artillery Regiment",
+        "aa|co|AD|Air defence battery"
+      ],"inf"),
+      G("Supporting arms",[
+        "pioneer|bn|E|Engineer battalion",
+        "signal|bn|S|Signals battalion",
+        "police|list|MP|Military police",
+        "train|list|T|Logistics units"
+      ],"inf")
+    ],"Early 1952");
+
+  R("world-war-i",1916,"1","1st Regiment · security force","inf","reg","Zealand",
+    "On 30 May the staff went to Køge. The 15th Battalion’s light machine-gun company had gone to Værløse while the rest of that battalion moved to Greve and Jersie.",
+    [["Sikringsstyrken · regimental station returns, pp. 5–6","https://mosedefort.dk/media/ylbpap3q/dislokation-sikringsstyrken.pdf#page=26"]],[
+      G("Regimental stations",[
+        "hq|list|HQ|Regimental staff|Køge",
+        "inf|bn|1|1st Battalion|North-west of Køge",
+        "inf|bn|15|15th Battalion|Greve and Jersie",
+        "mg|co|MG|Light machine-gun company · 15th Battalion|Værløse camp"
+      ],"inf")
+    ],"30 May 1916");
 })();

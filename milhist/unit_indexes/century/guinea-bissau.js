@@ -72,4 +72,15 @@
     "Vigh describes the Presidential Guard defending the presidency against the Military Junta. Militia recruits also served in the Presidência barracks battalion.",[civil],[
       G("Government forces",["guards|list|GP|Guarda Presidencial","inf|bn|P|Aguentas · Presidência barracks"],"guards")
     ],"1999");
+  R("interwar",1935,"B","Bijagós expedition · supporting contingents","inf","list","Canhabaque, Bijagós Islands",
+    "When Portuguese forces entered the islands in November, Fula leaders from Badora and Cussara brought their own fighters. Both leaders had served in the 1925 campaign. The account identifies their contingents without giving strengths.",
+    [["Universidade do Estado de Santa Catarina · Bijagós resistance, p. 61","https://www.udesc.br/arquivos/faed/id_cpmenu/8908/As_memoria_Bijag_s_na_luta_anticolonial_17334907993605_8908.pdf#page=61"]],[
+      G("Expedition and auxiliaries",["inf|list|P|Portuguese expeditionary troops","inf|list|B|Badora contingent · Bocô Sanha","inf|list|C|Cussara contingent · Mamadu Alfa"])
+    ],"November 1935");
+  R("independence",1989,"FA","FARP · three-service establishment","army","list","Guinea-Bissau",
+    "The People’s Revolutionary Armed Force maintained separate army, navy and air components. The military personnel series gives 10,000 for the force as a whole in 1989, up from 8,550 in 1985.",
+    [["World Factbook 1989 · Guinea-Bissau","https://www.worldfactbook.co/edition.php?country=guinea-bissau&year=1989"],["IISS · military personnel series, via IndexMundi","https://www.indexmundi.com/facts/guinea-bissau/indicator/MS.MIL.TOTL.P1"]],[
+      G("All-service estimate",[{"kind":"army","level":"co","short":"FA","title":"Forças Armadas Revolucionárias do Povo","roll":[["Combined military personnel",10000,"soldier",100]],"note":"","companyRoll":false}],"army"),
+      G("Service commands",["inf|list|A|Army","navy|list|N|Navy","airforce|list|AF|Air Force"])
+    ]);
 })();

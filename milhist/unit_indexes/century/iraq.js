@@ -164,4 +164,11 @@
       G("Infantry battalions",slots("guards","bn",13,"Guard battalion")),
       G("Supporting arms",["armor|list|T|Armour","aa|list|AA|Air defense","art|list|A|Artillery"])
     ]);
+
+  R("postwar",1994,"RG","Republican Guard · October deployment","guards","list","Southern Iraq",
+    "By 8 October the 15th Mechanized Brigade had moved close to the Kuwaiti border. Elements of its parent division moved to the Shaibah airfield area while Al Nida began moving south from Mosul and Baghdad. These entries cover the reported movements only.",
+    [["US President’s report to Congress · 27 October 1994, p. 2173","https://www.govinfo.gov/content/pkg/WCPD-1994-10-31/pdf/WCPD-1994-10-31.pdf#page=78"]],[
+      G("Hammurabi Division",["mech|list|15|15th Mechanized Brigade","armor|list|H|Other divisional elements · Shaibah"],"armor","division","H"),
+      G("Reinforcements",["armor|list|AN|Al Nida Division · elements moving south"],"armor")
+    ],"October 1994");
 })();

@@ -111,4 +111,57 @@
     "The new group drew its personnel from qualified parachute commandos. The company chart illustrates a battalion-sized group.",[refs.special],[
       G("New unit",["airborne|bn|9|9th Special Commando Group"])
     ],"May 1996")
+
+  R("world-war-ii",1939,"EE","Four-brigade army · establishment","army","army","Ecuador",
+    "The League of Nations recorded national arm totals. The sequence numbers identify places in those totals. Each infantry battalion had three rifle companies and one heavy machine-gun company. Personnel and equipment on the cards are illustrative.",
+    [["League of Nations · 1939 Armaments Year-Book · Ecuador · composition of the army","https://deriv.nls.uk/dcn23/1939/7130/193971305.23.pdf#page=120"]],[
+      G("Line infantry",[
+        "inf|bn|1|Line battalion · slot 1|||3",
+        "inf|bn|2|Line battalion · slot 2|||3",
+        "inf|bn|3|Line battalion · slot 3|||3",
+        "inf|bn|4|Line battalion · slot 4|||3",
+        "inf|bn|5|Line battalion · slot 5|||3",
+        "inf|bn|6|Line battalion · slot 6|||3",
+        "inf|bn|7|Line battalion · slot 7|||3",
+        "inf|bn|8|Line battalion · slot 8|||3",
+        "inf|bn|9|Line battalion · slot 9|||3",
+        "inf|bn|10|Line battalion · slot 10|||3",
+        "inf|bn|11|Line battalion · slot 11|||3"
+      ]),
+      G("Andes infantry",[
+        "inf|bn|1|Andes battalion · slot 1|||3",
+        "inf|bn|2|Andes battalion · slot 2|||3",
+        "inf|bn|3|Andes battalion · slot 3|||3",
+        "inf|bn|4|Andes battalion · slot 4|||3"
+      ]),
+      G("Cavalry",[
+        "cav|reg|C|Cavalry regiment||0|3",
+        "cav|list|3|Three independent cavalry groups"
+      ],"cav"),
+      G("Artillery",[
+        "art|list|4|Four artillery groups",
+        "art|list|M|Mountain artillery group"
+      ],"art"),
+      G("Engineers",[
+        "pioneer|bn|1|Engineer battalion · slot 1",
+        "pioneer|bn|2|Engineer battalion · slot 2",
+        "pioneer|bn|3|Engineer battalion · slot 3",
+        "pioneer|bn|4|Engineer battalion · slot 4",
+        "pioneer|bn|I1|Independent engineer battalion · slot 1",
+        "pioneer|bn|I2|Independent engineer battalion · slot 2",
+        "pioneer|co|S|Independent sapper company"
+      ],"pioneer"),
+      G("Aviation",[
+        "air|list|A|Army air group"
+      ],"air")
+    ]);
+  R("world-war-ii",1944,"GYE","Guayaquil · La Gloriosa","command","command","Guayaquil",
+    "Three formations identified in the account of the uprising in Guayaquil. Their appearance together indicates participation in the fighting, without implying a permanent command relationship.",
+    [["El Telégrafo · La Gloriosa in Guayaquil","https://www.eltelegrafo.com.ec/noticias/guayaquil-bicentenario/80/la-gloriosa-24-de-mayo-de-1944"]],[
+      G("Army units",[
+        "inf|bn|C|Batallón de Infantería Carchi",
+        "art|bn|V|Grupo de Artillería Villamil",
+        "pioneer|bn|Ch|Batallón de Ingenieros Chimborazo"
+      ])
+    ],"28 May 1944");
 })();

@@ -408,4 +408,95 @@
         "inf|reg|C|Cadre Regiment|Chen Geng and Song Renqiong"
       ])
     ],"May 1935");
+
+  R("qing",1900,"W","Wuwei Corps · five divisions","army","corps","Northern China · Boxer uprising",
+    "The five commands were separate forces under a collective title. The Right Division under Yuan Shikai remained apart from the fighting around Beijing. The Rear Division included the Gansu army.",
+    [["Wuwei Corps · five divisions and commanders","https://en.wikipedia.org/wiki/Wuwei_Corps"],
+      ["Gansu Braves · Rear Division","https://en.wikipedia.org/wiki/Kansu_Braves"]],[
+      G("Capital defence forces",[
+        "inf|list|F|Front Division|Nie Shicheng",
+        "inf|list|R|Rear Division|Dong Fuxiang",
+        "inf|list|L|Left Division|Song Qing",
+        "inf|list|Y|Right Division|Yuan Shikai",
+        "inf|list|C|Centre Division|Ronglu"
+      ],"inf")
+    ]);
+  R("nationalists",1942,"5","Fifth Army · Burma expedition","army","army","Burma · Tu Tu-ming",
+    "The regiments follow the expeditionary force order of battle. Lower diagrams illustrate roles. Many formations were substantially below their nominal strength.",
+    [["India-Burma Soldiers · Chinese Expeditionary Force, Burma 1942","https://indiaburmasoldiers.co.uk/ChineseXForce.htm"]],[
+      G("22nd Division",[
+        "inf|reg|64|Infantry Regiment 64",
+        "inf|reg|65|Infantry Regiment 65",
+        "inf|reg|66|Infantry Regiment 66"
+      ],"army"),
+      G("96th Division",[
+        "inf|reg|286|Infantry Regiment 286",
+        "inf|reg|287|Infantry Regiment 287",
+        "inf|reg|288|Infantry Regiment 288"
+      ],"army"),
+      G("200th Division",[
+        "inf|reg|598|Infantry Regiment 598",
+        "inf|reg|599|Infantry Regiment 599",
+        "inf|reg|600|Infantry Regiment 600"
+      ],"army"),
+      G("Training depot",[
+        "inf|reg|1|Reserve Regiment 1",
+        "inf|reg|2|Reserve Regiment 2"
+      ],"inf"),
+      G("Attached troops",[
+        "cav|reg|C|Cavalry regiment",
+        "art|reg|A|Artillery regiment",
+        "pioneer|reg|E|Engineer regiment",
+        "armor|reg|T|Armoured regiment",
+        "motor|reg|M|Motor regiment",
+        "signal|bn|S|Signal battalion"
+      ],"art")
+    ],"March 1942");
+  R("nationalists",1942,"6","Sixth Army · Burma expedition","army","army","Burma · Kan Li-chu",
+    "The regiments follow the expeditionary force order of battle. Lower diagrams illustrate roles. Many formations were substantially below their nominal strength.",
+    [["India-Burma Soldiers · Chinese Expeditionary Force, Burma 1942","https://indiaburmasoldiers.co.uk/ChineseXForce.htm"]],[
+      G("49th Division",[
+        "inf|reg|145|Infantry Regiment 145",
+        "inf|reg|146|Infantry Regiment 146",
+        "inf|reg|147|Infantry Regiment 147"
+      ],"army"),
+      G("55th Division",[
+        "inf|reg|1|Infantry Regiment 1",
+        "inf|reg|2|Infantry Regiment 2",
+        "inf|reg|3|Infantry Regiment 3"
+      ],"army"),
+      G("93rd Division",[
+        "inf|reg|277|Infantry Regiment 277",
+        "inf|reg|278|Infantry Regiment 278",
+        "inf|reg|279|Infantry Regiment 279"
+      ],"army"),
+      G("Attached troops",[
+        "pioneer|bn|E|Engineer battalion",
+        "train|bn|T|Transport battalion",
+        "signal|bn|S|Signal battalion",
+        "art|bn|13|1st Battalion, 13th Artillery Regiment"
+      ],"pioneer")
+    ],"February 1942");
+  R("nationalists",1942,"66","Sixty-Sixth Army · Burma expedition","army","army","Burma · Ma Wei-chi",
+    "The regiments follow the expeditionary force order of battle. Lower diagrams illustrate roles. Many formations were substantially below their nominal strength.",
+    [["India-Burma Soldiers · Chinese Expeditionary Force, Burma 1942","https://indiaburmasoldiers.co.uk/ChineseXForce.htm"]],[
+      G("28th Division",[
+        "inf|reg|82|Infantry Regiment 82",
+        "inf|reg|83|Infantry Regiment 83",
+        "inf|reg|84|Infantry Regiment 84"
+      ],"army"),
+      G("38th Division",[
+        "inf|reg|112|Infantry Regiment 112",
+        "inf|reg|113|Infantry Regiment 113",
+        "inf|reg|114|Infantry Regiment 114"
+      ],"army"),
+      G("29th Division",[
+        "inf|reg|85|Infantry Regiment 85",
+        "inf|reg|86|Infantry Regiment 86",
+        "inf|reg|87|Infantry Regiment 87"
+      ],"army"),
+      G("Attached troops",[
+        "art|bn|18|1st Battalion, 18th Artillery Regiment"
+      ],"art")
+    ],"April 1942");
 })();

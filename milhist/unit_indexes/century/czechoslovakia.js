@@ -1322,4 +1322,125 @@
         "art|bn|81|81st Artillery Battalion"
       ])
     ],"Early 1937");
+
+  R("cold-war",1960,"CS","Czechoslovak People’s Army · divisional stations","command","list","Czechoslovakia",
+    "The 1960 station table separates motor rifle and tank divisions. The first and fourth armies appear separately from the 2nd Military District. The chart records garrisons and distinguishes cadre formations.",
+    [["Slovak Military History Institute · deployment of tank and motor rifle divisions, p. 135","https://www.vhu.sk/data/att/181/15650.fb21de.pdf#page=135"]],[
+      G("1st Army",[
+        "mech|list|20|Motor Rifle Division 20|Karlovy Vary",
+        "mech|list|19|Motor Rifle Division 19|Plzeň",
+        "armor|list|1|Tank Division 1|Slaný",
+        "armor|list|13|Tank Division 13|Mladá"
+      ],"command"),
+      G("4th Army",[
+        "mech|list|2|Motor Rifle Division 2|Sušice",
+        "mech|list|15|Motor Rifle Division 15|České Budějovice",
+        "armor|list|4|Tank Division 4|Havlíčkův Brod",
+        "armor|list|9|Tank Division 9|Písek"
+      ],"command"),
+      G("2nd Military District",[
+        "mech|list|3|Motor Rifle Division 3|Kroměříž · cadre",
+        "mech|list|14|Motor Rifle Division 14|Olomouc",
+        "mech|list|18|Motor Rifle Division 18|Prešov"
+      ],"command")
+    ]);
+  R("cold-war",1962,"CS","Czechoslovak People’s Army · divisional stations","command","list","Czechoslovakia",
+    "The 1962 station table separates motor rifle and tank divisions. The first and fourth armies appear separately from the 2nd Military District. The chart records garrisons and distinguishes cadre formations.",
+    [["Slovak Military History Institute · deployment of tank and motor rifle divisions, p. 135","https://www.vhu.sk/data/att/181/15650.fb21de.pdf#page=135"]],[
+      G("1st Army",[
+        "mech|list|20|Motor Rifle Division 20|Karlovy Vary",
+        "mech|list|19|Motor Rifle Division 19|Plzeň",
+        "armor|list|1|Tank Division 1|Slaný",
+        "armor|list|13|Tank Division 13|Mladá"
+      ],"command"),
+      G("4th Army",[
+        "mech|list|2|Motor Rifle Division 2|Sušice",
+        "mech|list|15|Motor Rifle Division 15|České Budějovice",
+        "armor|list|4|Tank Division 4|Havlíčkův Brod",
+        "armor|list|9|Tank Division 9|Písek"
+      ],"command"),
+      G("2nd Military District",[
+        "mech|list|3|Motor Rifle Division 3|Kroměříž · cadre",
+        "mech|list|18|Motor Rifle Division 18|Prešov · cadre",
+        "armor|list|14|Tank Division 14|Olomouc"
+      ],"command")
+    ]);
+  R("cold-war",1965,"CS","Czechoslovak People’s Army · divisional stations","command","list","Czechoslovakia",
+    "The 1965 station table separates motor rifle and tank divisions. Military districts group the headquarters. The chart records garrisons and distinguishes cadre formations.",
+    [["Slovak Military History Institute · deployment of tank and motor rifle divisions, p. 135","https://www.vhu.sk/data/att/181/15650.fb21de.pdf#page=135"]],[
+      G("Western Military District",[
+        "mech|list|2|Motor Rifle Division 2|Sušice",
+        "mech|list|19|Motor Rifle Division 19|Plzeň",
+        "mech|list|20|Motor Rifle Division 20|Karlovy Vary",
+        "armor|list|1|Tank Division 1|Slaný",
+        "armor|list|13|Tank Division 13|Mladá"
+      ],"command"),
+      G("Central Military District",[
+        "mech|list|15|Motor Rifle Division 15|České Budějovice",
+        "mech|list|3|Motor Rifle Division 3|Kroměříž · cadre",
+        "armor|list|4|Tank Division 4|Havlíčkův Brod",
+        "armor|list|9|Tank Division 9|Písek"
+      ],"command"),
+      G("Eastern Military District",[
+        "mech|list|18|Motor Rifle Division 18|Prešov · cadre",
+        "armor|list|14|Tank Division 14|Olomouc · cadre"
+      ],"command")
+    ]);
+  R("cold-war",1966,"CS","Czechoslovak People’s Army · divisional stations","command","list","Czechoslovakia",
+    "The 1966 station table separates motor rifle and tank divisions. Military districts group the headquarters. The chart records garrisons and distinguishes cadre formations.",
+    [["Slovak Military History Institute · deployment of tank and motor rifle divisions, p. 135","https://www.vhu.sk/data/att/181/15650.fb21de.pdf#page=135"]],[
+      G("Western Military District",[
+        "mech|list|2|Motor Rifle Division 2|Sušice",
+        "mech|list|19|Motor Rifle Division 19|Plzeň",
+        "mech|list|20|Motor Rifle Division 20|Karlovy Vary",
+        "armor|list|1|Tank Division 1|Slaný",
+        "armor|list|13|Tank Division 13|Mladá"
+      ],"command"),
+      G("Central Military District",[
+        "mech|list|15|Motor Rifle Division 15|České Budějovice",
+        "mech|list|3|Motor Rifle Division 3|Kroměříž · cadre",
+        "armor|list|4|Tank Division 4|Havlíčkův Brod",
+        "armor|list|9|Tank Division 9|Písek"
+      ],"command"),
+      G("Eastern Military District",[
+        "armor|list|14|Tank Division 14|Prešov · cadre"
+      ],"command")
+    ]);
+  R("cold-war",1969,"CS","Czechoslovak People’s Army · divisional stations","command","list","Czechoslovakia",
+    "The 1969 station table separates motor rifle and tank divisions. Military districts group the headquarters. The chart records garrisons and distinguishes cadre formations.",
+    [["Slovak Military History Institute · deployment of tank and motor rifle divisions, p. 135","https://www.vhu.sk/data/att/181/15650.fb21de.pdf#page=135"]],[
+      G("Western Military District",[
+        "mech|list|2|Motor Rifle Division 2|Sušice",
+        "mech|list|19|Motor Rifle Division 19|Plzeň",
+        "mech|list|20|Motor Rifle Division 20|Karlovy Vary",
+        "armor|list|1|Tank Division 1|Slaný"
+      ],"command"),
+      G("Central Military District",[
+        "mech|list|15|Motor Rifle Division 15|České Budějovice",
+        "mech|list|3|Motor Rifle Division 3|Kroměříž · cadre",
+        "armor|list|4|Tank Division 4|Havlíčkův Brod",
+        "armor|list|9|Tank Division 9|Tábor"
+      ],"command"),
+      G("Eastern Military District",[
+        "armor|list|13|Tank Division 13|Topoľčany · cadre",
+        "armor|list|14|Tank Division 14|Prešov · cadre"
+      ],"command")
+    ]);
+
+  R("cold-war",1968,"13","13th Tank Division · before the August invasion","armor","division","Mladá",
+    "The 8th Motor Rifle Regiment had exercised with reservists in December 1967. This roster shows the division in Bohemia before its move to Slovakia.",
+    [["13th Tank Division · organisation and relocation","https://en.wikipedia.org/wiki/13th_Tank_Division_%28Czechoslovakia%29"]],[
+      G("Combat regiments",[
+        "armor|reg|13|13th Tank Regiment|Čáslav",
+        "armor|reg|15|15th Tank Regiment|Mladá",
+        "armor|reg|103|103rd Tank Regiment|Mladá",
+        "mech|reg|8|8th Motor Rifle Regiment|Mladá Boleslav"
+      ],"armor"),
+      G("Training and fire support",[
+        "armor|bn|3|3rd Tank School Battalion|Luštěnice",
+        "art|reg|361|361st Artillery Regiment|Turnov",
+        "aa|bn|3|3rd Anti-Aircraft Battalion|Mladá",
+        "art|list|13|13th Rocket Launcher Battalion|Mladá"
+      ],"art")
+    ]);
 })();
